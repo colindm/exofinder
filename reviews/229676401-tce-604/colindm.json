@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Most likely a near-twin M-dwarf EB at 2x the TCE period, P=1.20751 d. The out-of-eclipse PDCSAP flux holds a 1100 ppm sinusoid at exactly 2P, phase-locked to the eclipses (dimmest at even events, brightest at odd) and with the same sign in all 10 sectors over 270 d. It is the top Lomb-Scargle peak; +-1% control periods show nothing. A planet at 0.604 d would not explain that. The dips are V-shaped and the host has Gaia RUWE 6.2 and sits ~0.5 mag above a single M0V. Odd/even depths agree (0.6 sigma), so it is a near-twin, grazing pair.",
+  "evidence": [
+    "Gaia DR3 1705788081704480000: G=15.17, BP-RP=1.84, plx 2.98 mas, RUWE 6.23; M_G ~7.5, ~0.5 mag brighter than a single M0V (unresolved binary?); bound neighbour G=17.79 at 1.5 arcsec, plx 2.93",
+    "SPOC 2-min s73-s82: trapezoid depth 25300+-340 ppm, T14 1.12 h, ingress 0.47 h = 0.83 of half-duration (V-shaped); per-sector depths 23900-27000 ppm, refined P 0.6037565 d",
+    "out-of-eclipse PDCSAP (eclipses masked, cubic per sector): sinusoid at 2P=1.20751 d, cos -1101+-63, sin -179+-103 ppm; cos term negative in all 10 sectors (-875 to -1437 ppm)",
+    "control periods 2P x 0.90-1.10: coherent amplitude 45-270 ppm (insignificant) vs 1115 ppm at exactly 2P; global LS peak of OOT flux at 1.2076 d",
+    "no modulation at P (66+-64, 192+-77 ppm) or P/2 (84+-68 ppm)",
+    "odd/even, per-event local quadratic baselines on unflattened PDCSAP: 23719+-397 vs 23381+-439 ppm, 0.6 sigma (a 1-day flatten makes a false 6 sigma odd/even here because it partly follows the 2P modulation)",
+    "secondary at phase 0.5 of P: 62+-198 ppm; nothing at 0.5 of 2P beyond the odd/even events",
+    "catalogs: not in VSX, Gaia DR3 vari tables, TESS-EB (J/ApJS/258/16) or ExoFOP TOI list; ZTF (J/ApJS/249/18) shows only an unrelated 914 d / 0.4995 d period; no SIMBAD entry within 20 arcsec",
+    "vet.py centroid 3.2 arcsec (3.2 sigma); I did no pixel analysis, and the 1.5 arcsec companion (G flux ratio 0.09) cannot be separated with TESS pixels"
+  ],
+  "model": "claude-opus-5-5"
+}
