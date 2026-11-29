@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Known eclipsing binary. VSX lists KELT KC05C19062 (type EA, P=2.25024 d, V 11.81) 12.8 arcsec from the TIC position and the TESS EB catalog (Prsa+2022) has this TIC with P=2.24998 d, same epoch. Gaia DR3 gives an SB1 orbit with K1=26.4 km/s, far too large for a planet (about 0.2 Msun companion if the period is the eclipse period). The light curve agrees: a 1.48% eclipse implying 20.7 Re (1.84 RJ), and a significant flat secondary at phase 0.5 (500 ppm, 18 sigma), above the maximum hot-dayside thermal emission. Signal is on target in the pixels.",
+  "evidence": [
+    "VSX: KELT KC05C19062 at 12.8 arcsec, type EA, P=2.25024 d, V 11.81 (target V 11.71); same star, coordinates offset within KELT pixel scale",
+    "TESS EB catalog J/ApJS/258/16: TIC 371165722 listed, P=2.2499775 d, BJD0 1842.775, morph 0.51",
+    "Gaia DR3 886293989320887040: NSS flag 2, SB1 solution P=3.06 d (alias of the 2.25 d eclipses?), e=0.37, K1=26.4+-2.3 km/s, significance 11.4; RV error 6.6 km/s at G=11.65",
+    "per-sector primary depth (7 SPOC 2-min sectors 20-72): 13821-14936 ppm, errors ~90-110 ppm; stable, no dilution changes",
+    "odd/even: 14336+-50 vs 14312+-54 ppm, 0.3 sigma (no period doubling)",
+    "secondary scan over phase 0.05-0.95: only significant dip is at phase 0.500, 502+-27 ppm (18.5 sigma); vet.py has 279 ppm at 13.4 sigma",
+    "implied geometric albedo 0.83 (a/R*=4.96 from TIC M=1.22, R=1.56); max-dayside thermal for Teq~2000-2550 K is roughly 100-210 ppm in TESS band, below what is observed; an M dwarf of about 3200 K would give about 900 ppm",
+    "shape: T14 3.08 h, flat bottom about 60% of T14 (U-shaped, b about 0.6); k=0.122 gives Rp=20.7 Re, consistent with a small star",
+    "pixels: difference image peaks on the target pixel in S71 and S72 with 1.37% and 1.57% fractional depth; vet.py centroid offset 1.2 arcsec (1.2 sigma); nearest comparable neighbour Tmag 13.43 at 51 arcsec"
+  ],
+  "model": "claude-opus-5-5"
+}
