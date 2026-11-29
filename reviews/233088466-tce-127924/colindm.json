@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "I inspected all 5 covered events (S17, S22, S26, S40, S54) in PDCSAP, SAP and background at 4 h binning. None is a box-shaped dip on a flat baseline: S22 falls 0.4 d after the sector starts and S54 0.1 d before data ends, both in scattered-light ramps; S17 sits on a 5 ppt 2-day slide into an orbit gap; S40 shows no dip; S26 sits in a background that swings by +-1000 e/s. The per-event dips are in PDC but not in SAP (or the other way round), and vet's own noise brightening (SNR 25.6) beats the signal (23.9).",
+  "evidence": [
+    "Star: HIP 88973 / Gaia DR3 2158583600136073216, G=9.87, BP-RP 0.82, RUWE 0.95, 1.03 Rsun; ExoFOP: no TOIs/CTOIs; contamination 0.0018; Gaia within 60\": only G>=16.9 stars, none flagged.",
+    "Ephemeris P=127.924 d, t0=1772.64 is covered in only 5 of 31 SPOC 120 s sectors: S17 (1772.64), S22 (1900.56), S26 (2028.49), S40 (2412.26), S54 (2796.03).",
+    "S22: data start at 1900.16, 0.40 d before mid-transit; background starts +1898 e/s above median and decays. PDC dip -729/-969 ppm (4 h bins) is absent in SAP (+41/-13 ppm).",
+    "S54: data end at 2796.13, 0.10 d after mid-transit, so only the first half is covered. Quadratic-baseline depth is PDC -2340+-469 ppm (a brightening) vs SAP +1071 ppm; background drops by 1400 e/s.",
+    "S17: transit 1.4 d before the orbit gap (1774.04-1777.73). PDC falls steadily from +2095 to -3316 ppm over 2 d, SAP from +5919 to -2398, with background rising 2300 e/s: a ramp, not a box. Momentum dump at -0.18 d.",
+    "S40: PDC 4 h bins at mid-transit +163/+88 ppm vs +1582 ppm 1 d earlier; SAP drifts monotonically by 5 ppt: no dip visible above the trends. Momentum dump at -0.15 d.",
+    "S26: background median 9691 e/s (high scattered light) and swinging by about +-1000 e/s on 4 h scales; PDC 'dip' -2114/-1688 ppm, but similar -1778 ppm at -1.3 d; SAP shows only a smooth ramp.",
+    "Per-event quadratic-baseline depths (+-1.5 d): PDC 1517, 835, 1037, 640, -2340 ppm; SAP 761, -62, 154, -222, 1071 ppm: inconsistent between events and between PDC and SAP.",
+    "Record: vet.dip_noise_snr 25.55 (strongest brightening in the fold) exceeds the transit SNR of 23.91, so red noise on the 10.7 h timescale is as large as the signal.",
+    "Flux-weighted centroids (mom_centr1/2), in transit minus out: <=0.003 px in every event, so no shift; this says nothing about the signal's origin because no real dip is present."
+  ],
+  "model": "claude-opus-5-5"
+}
