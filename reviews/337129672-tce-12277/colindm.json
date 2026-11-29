@@ -1,0 +1,16 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "This is a known TOI: Ross 327 = TOI-4635.01 (K4V, 75 pc), TESS disposition EB, TFOPWG FP, 'retired as TFOP FP/SEB1' (single-lined spectroscopic binary) after 11 spectra. ExoFOP lists P=49.1077 d, exactly 4x this TCE's 12.2769 d, so vet.py's known-signal match (harmonics 1/3-3 only) missed it. The 12.277 d period is the right one (equal 26.7k ppm events at 49.1-d phases 0, 0.25 and 0.5). Gaia DR3 RV varies too: 14.1 km/s peak-to-peak over 7 epochs, chi2 p=0, gof 10.1, so the companion is >~60 M_Jup, not a planet.",
+  "evidence": [
+    "ExoFOP TOI table: TIC 337129672 = TOI-4635.01, P 49.1077047 d, depth 28125 ppm, dur 2.94 h, TESS disp EB, TFOPWG FP, comment 'retired as TFOP FP/SEB1', 11 spectroscopy obs",
+    "49.1077047 / 12.2769 = 4.000; vet.py HARMONICS = (1/3, 1/2, 1, 2, 3) has no 1/4, so the TOI match failed",
+    "SPOC 2-min s42,s43,s70,s71: events at 12.2769-d epochs 0,4,62,63,66, depths 26911, 26587, 26700, 26645, 27373 ppm (+-190-280); epoch 63 falls at 49.1-d phase 0.25, so 12.277 d is the true period",
+    "Gaia DR3 2521579495665163008: RV 1.14+-2.42 km/s, 7 transits, rv_amplitude_robust 14.13 km/s, rv_chisq_pvalue 0.0, rv_renormalised_gof 10.07 (G_RVS 10.23)",
+    "K >~7 km/s at P=12.28 d around 0.655 Msun means M sin i >~60 M_Jup (117 m/s per M_Jup), a brown dwarf or low-mass star, consistent with TFOP SEB1",
+    "literature: J/AJ/170/68 (2025) lists TOI-4635 at P 12.2769349 d with 12 RVs; J/A+A/703/A8 (2025) lists it as TFOPWG FP",
+    "SIMBAD: Ross 327 K4V with Ross 327B (Gaia G=15.75 at 3.7 arcsec, same parallax 13.0 mas) and Ross 327C (LM*, 0.68 arcsec), so it is a multiple system",
+    "radius 11.2 R_E (vet.py) / ~12.8 R_E from my 26.7k ppm depth on 0.72 Rsun: planet-sized, but brown dwarfs and late M dwarfs are ~1 R_Jup too, so the radius alone can't tell"
+  ],
+  "model": "claude-opus-5-5"
+}
