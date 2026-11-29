@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Host is HD 109667 = HIP 61569, a B7IV/V star at ~900 pc (Gaia plx 1.068 mas), so R* ~3.3 Rsun; vet.py skipped the radius check because TIC has no radius. The 1.1% eclipse then implies a companion of >=0.35 Rsun (~3.4 RJ), too big for a planet, and the strongly V-shaped profile plus a duration far shorter than a central transit across this star say it is grazing, so the companion is larger still. The star is already listed as an eclipsing-binary candidate at P=10.937 d in IJspeert et al. 2021 (OBA-type EBs in TESS). Signal is on target and stable over 2019-2026.",
+  "evidence": [
+    "SIMBAD: HD 109667 / HIP 61569, SpT B7IV/V (Houk 1975); Gaia DR3 6059689991279593600 G=9.27, BP-RP=0.02, plx 1.068+-0.025 mas, RUWE 0.93",
+    "R* estimate: M_G ~ -0.4 (ALS, Pantaleoni Gonzalez 2021), Teff ~13000 K, BC_G ~ -0.95 -> L ~280 Lsun, R* ~3.3 Rsun; TIC has no Teff/radius so vet.py radius check was 'not checked'",
+    "global trapezoid fit (SPOC s37,s38 + TESS-SPOC s64): depth 11150+-90 ppm, T14 3.61+-0.02 h, ingress 1.42+-0.02 h = 0.78 of half-duration, flat bottom only 0.78 h (V-shaped)",
+    "companion radius >= sqrt(0.0111)*3.3 Rsun = 0.35 Rsun ~3.4 RJ before any grazing correction",
+    "for M~3.5 Msun, R*=3.3 Rsun, P=10.943 d: a/R* ~9.5, central duration ~9 h; observed 3.6 h needs b ~1.0 (grazing); trapezoid-implied rho* 0.41 rho_sun vs ~0.1 expected for B7V",
+    "catalogued: IJspeert et al. 2021 (J/A+A/652/A120) EB candidate TIC 273996323, eclPer 10.93737 d, primary depth 0.0104, score 0.70",
+    "refined ephemeris over 15 events 2019-2026 (QLP s11,s100,s101; SPOC s37,s38; TESS-SPOC s64): P=10.943300 d, t0=2309.8479 BTJD, O-C rms 20 min; depths 9000-12700 ppm per event, no sector where it vanishes",
+    "secondary search, per-event local-line baselines across all phases (SPOC + TESS-SPOC): max 541+-173 ppm (3.1 sigma) at phase 0.835, phase 0.5 433+-335 ppm; nothing significant, as expected for an M-dwarf companion to a B star",
+    "blend: brightest Gaia neighbour within 15 arcsec is G=15.42 at 14.6 arcsec (flux ratio 0.0035, cannot make a 1.1% dip); vet.py centroid offset 2.4 arcsec (1.7 sigma)",
+    "Hipparcos-Gaia proper-motion anomaly chi2=787 (Brandt 2021): additional wide companion, so the system is multiple",
+    "out-of-transit variability in s37 PDCSAP: rms 1090 ppm, LS peak 0.738 d (~650 ppm), likely pulsation or rotation, does not produce the dips"
+  ],
+  "model": "claude-opus-5-5"
+}
