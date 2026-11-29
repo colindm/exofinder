@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Eclipsing binary with a low-mass stellar companion. Gaia DR3 has an SB1 orbit for this star at P=2.22699 d (TESS 2.22696 d), K1=21.29+-0.28 km/s, e=0.064, significance 75, so m2 sin i is about 0.18 Msun. In all 4 SPOC sectors there is a secondary eclipse at phase 0.46 (461 ppm, about 47 sigma). It is not at phase 0.5, which fits the Gaia eccentricity. The TESS EB catalog (Prsa+2022) already lists this TIC at the same period. The 1.4% eclipse is U-shaped and implies a companion of 23 Re (2.1 RJ), the size of an M dwarf.",
+  "evidence": [
+    "Gaia DR3 581760299565650688 SB1 (I/357/tbosb1): P=2.22698900+-0.00006 d, K1=21.29+-0.28 km/s, e=0.064, significance 74.7; f(M)=2.2e-3 Msun gives m2 sin i about 0.18 Msun for M1=1.45 Msun",
+    "TESS EB catalog J/ApJS/258/16: TIC 265353588 listed, P=2.2270091 d, BJD0 1517.458, morph 0.54",
+    "secondary eclipse at phase 0.46 (primary masked, box = duration): 461 ppm, about 47 sigma white-noise; per sector S8/S34/S61/S72 = 472/436/553/384 ppm; at phase 0.50 only 46-179 ppm",
+    "secondary offset of -0.04 in phase means e cos(w) is about -0.063, consistent with Gaia e=0.064; implied albedo about 0.67 if a planet",
+    "per-sector primary depth (box, central 30% of duration): 13584/13864/13783/14210 ppm, errors about 25 ppm",
+    "odd/even: 13763+-19 vs 13891+-17 ppm, 5.0 sigma (0.9%); vet.py also gives 5.0 sigma",
+    "shape: T14 3.97 h, flat bottom about 69% of T14 (U-shaped), k=0.119 gives 23.4 Re with TIC R*=1.79 Rsun; a/R* from T14 = 4.8 vs 4.5 from TIC, so the duration fits this star",
+    "phases 0.25/0.75 of the flattened light curve are 37-356 ppm brighter than local baseline in each sector (residual out-of-eclipse modulation, not studied further)",
+    "pixels: vet.py centroid offset 8.2 arcsec; the only Gaia sources within 30 arcsec are G 17.3 (3.5 arcsec), 21.1 and 18.2 (about 8 mag fainter), too faint to make a 1.4% dip, so the eclipse is on the target, as the on-target Gaia RV orbit confirms",
+    "VSX/ASAS-SN variable catalogs (via VizieR CfA mirror): no entry within 60 arcsec; SIMBAD unreachable (CDS returned 404)"
+  ],
+  "model": "claude-opus-5-5"
+}
