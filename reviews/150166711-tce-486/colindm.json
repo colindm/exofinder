@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Not a transit: the 0.4859 d signal is a continuous quasi-sinusoidal modulation whose amplitude halves between sectors 4-8 and 9-13 and whose phase drifts ~50 deg, while crowding stays constant. That is evolving spot/rotational (or pulsational) variability on the target or its unresolved companion (Gaia IPD multi-peak 78%, RUWE 2.3), not a fixed-depth transit. Removing only the fundamental sinusoid per sector cuts the box depth from ~450 to 40-320 ppm, varying with the modulation amplitude.",
+  "evidence": [
+    "LS on raw PDCSAP S4-13 (median-normalised): strongest peak 2.05875 c/d (P 0.48573 d, TCE 0.485852 d), then harmonics 4.11722 (2f) and 6.17609 (3f); the fold at the TCE period has no flat out-of-transit level and swings -526 to +437 ppm.",
+    "Harmonic fit at the TCE period: k1 amplitude 466 ppm in S4-8 vs 230 ppm in S9-13 (per-sector k1 408-591 in S4-8, 192-284 in S9-13; formal error ~10 ppm). A transit's depth would not halve.",
+    "k1 phase drifts 231, 228, 212, 204, 219, 203, 193, 200, 181 deg over S4-S13 (~0.14 cycle), i.e. not strictly periodic: spot evolution / shifting phase, not an orbit.",
+    "Per-sector fold peak-to-peak: 1256, 1590, 1393, 1350, 1160 ppm (S4-8) then 866, 760, 838, 703 ppm (S9-13); maximum moves from phase -0.19..-0.26 to +0.46/-0.44 in later sectors.",
+    "CROWDSAP 0.875-0.903 and FLFRCSAP 0.84-0.89 in all 9 sectors: dilution changes cannot explain the factor-2 amplitude change.",
+    "Box depth in the 1.56 h window after removing only a k1 sinusoid per sector: S4-8 -250+-15 ppm, S9-13 -76+-18 ppm; the residual 'transit' tracks the modulation amplitude.",
+    "vet.py's own record shows it: secondary at phase 0.5 is a brightening (-109 ppm, SNR -6.2) and the out-of-transit orbit curve spans -650 to +337 ppm.",
+    "Gaia DR3 5481319387227133568: G 11.24, BP-RP 0.67, RUWE 2.32, IPD multi-peak 78% (likely close double, no GSP-Phot params), NSS 0. Neighbour at 17.3\" G 13.60 has RUWE 13.3.",
+    "ExoFOP TIC 150166711: no TOI/CTOI, no imaging/spectroscopy, contamination ratio 0.125. VSX: no entry within 60\"."
+  ],
+  "model": "claude-opus-5-5"
+}
