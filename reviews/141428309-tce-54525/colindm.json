@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Eccentric G+M eclipsing binary; the TCE is the secondary eclipse. A ~12.6% deep primary eclipse sits at phase 0.507 (10 h from phase 0.5, outside vet.py's secondary window) in all 12 covered orbits. Gaia DR3 has an SB1 orbit with the same period (54.51+-0.08 d), K1=16.4 km/s, e=0.14, giving M2~0.35-0.37 Msun. The flat-bottomed 1.2% TCE event is the total occultation of that M dwarf; depth ratio 0.094 fits its surface brightness.",
+  "evidence": [
+    "all-phase box search, 29 SPOC 2-min sectors, 1.5 d running-median detrend: dip at phase 0.508, ~117,000 ppm in each of 12 events (105-118 kppm), 61 sigma; elsewhere 3-sigma limit ~224 ppm",
+    "deep eclipse profile (per-event local baseline): ~125,000-128,000 ppm at centre, FWHM 6.7 h, total ~9.5 h, centre phase 0.5071; vet.py's secondary window (phase 0.5 +- 4.1 h) missed it, so vet.py's secondary SNR -4.98 is the wing of this eclipse",
+    "Gaia DR3 NSS=2, SB1 orbit (I/357/tbosb1, CfA VizieR mirror): P=54.511+-0.077 d (TCE 54.5247 d), K1=16.42+-0.66 km/s, e=0.140+-0.036, omega=249+-18 deg, significance 24.8",
+    "mass function 0.0242 Msun -> M2 = 0.354-0.371 Msun for M1 = 1.00-1.08 Msun at i~90 deg: a star, not a planet",
+    "TCE event shape (14 events stacked): flat 11.8-12.0 kppm for |t|<0.25 T14, ingress/egress ~0.23 T14 each; total occultation of a smaller body",
+    "consistency: primary depth 12.6% -> k~0.33 -> R2 ~0.37 R_sun (Gaia FLAME R1=1.17); secondary/primary depth 0.094 ~ M-dwarf/G surface-brightness ratio in TESS band",
+    "per-event TCE depth 10784-12449 ppm (+-~175), mid-times within -9 to +2 min; odd 11982+-94 vs even 11661+-197 ppm",
+    "Gaia DR3 neighbours within 13 arcsec all G>=18.9 (7+ mag fainter), cannot host either eclipse; vet.py 9.8 arcsec centroid offset (2 sectors) not followed up, unnecessary given the SB1 orbit",
+    "not run: SIMBAD (CDS down); VSX and Gaia DR3 EB catalog: no entry within 60 arcsec"
+  ],
+  "model": "claude-opus-5-5"
+}
