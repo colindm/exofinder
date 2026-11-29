@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "Clean, stable 0.49% transit every 0.797 d on a fast-rotating A star (7980 K). Odd/even match, the difference image is on target and ellipsoidal variation is small. But Gaia shows an unresolved companion (RUWE 3.4, 86% multi-peak scans). The LD fit gives rho*=0.30 vs ~0.6 expected. The shape fits a k~0.2 EB on a companion <=2.3 mag fainter just as well, with a host density of 1.1. A 450 ppm phase-0.5 secondary fits either an ultra-hot Jupiter (T_b~3950 K) or an M dwarf. High-res imaging/RVs needed; leaning blend.",
+  "evidence": [
+    "data: S8 TESS-SPOC 30-min, S35 SPOC 2-min, QLP S61,62,89,99; ~138 transits; refined P=0.797134 d, t0=1518.5055 BTJD",
+    "depth stable: S8 5850, S35 4940, S61 4840, S62 5210, S89 4700 ppm (box, in-transit mean); odd 5030+-45 vs even 4940+-43 ppm (1.4 sigma)",
+    "quadratic-LD fit (u=0.20,0.30): k=0.0715, b=0.82+-0.01, a/R=2.41 -> rho*=0.30 rho_sun; b=0.7 (rho 0.52) worse by dchi2=93. Gaia FLAME 1.67 Msun/1.43 Rsun -> 0.57; TIC 0.63+-0.15",
+    "dilution profile: k=0.15/0.2 eclipse diluted to f=0.20/0.11 (companion dmag 1.5/2.3) fits as well (dchi2 -0.4/+0.5) with host rho 0.77/1.11; k=0.3 disfavoured (dchi2 67)",
+    "Gaia DR3 5641347566574957696: RUWE 3.38, ipd_frac_multi_peak 86%, no NSS solution, so a close (<~1\") companion that TESS can't separate; no second Gaia source within 15\"",
+    "secondary at phase 0.50 (raw flux, local quadratic): 441+-47 ppm; other phases 0.25-0.75 scatter -290..+160 ppm, so a ~3 sigma real dip; ratio 0.09 of primary",
+    "if it's on the target: dayside T_b~3950 K needed vs max 4160 K for a/R=2.4, so an extreme ultra-hot Jupiter (Teq~3300 K, Rp~11-12 Re) would be plausible but rare",
+    "phase curve cos(4 pi phase) term -110 to -750 ppm per sector (on-target implies M2 <~0.02 Msun; a 0.1 Msun star would give ~3500 ppm), but diluted by the companion if blended",
+    "OOT variability: ~1.3-1.5 kppm signal at 1.25-1.26 c/d (= orbital 1.2545 within resolution) whose phase changes between sectors, plus side peaks at 1.19/1.31 c/d; Vbroad 102 km/s",
+    "pixels: S35 SPOC difference image peaks on the target pixel, 4000-5100 ppm in all 5 target PSF pixels, ~0 elsewhere; the G=16.9 star at 15\" (dG 6.0) can't host it",
+    "Gaia RV: 24 epochs, RVamp 24 km/s, chi2 p 0.25 (no variability, but weak for Vbroad 102 km/s); no VSX/ASAS-SN/TESS-EB/Gaia-EB/WDS match within 30\"; no ExoFOP follow-up",
+    "vet.py's phase-0.5 secondary (207 ppm, SNR 3.6) was measured on flattened flux; my local-baseline value is 2x larger. Its albedo test (0.54) ignores thermal emission, which dominates at Teq 3300 K"
+  ],
+  "model": "claude-opus-5-5"
+}
