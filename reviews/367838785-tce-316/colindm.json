@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.3157 d 'transit' is the 3rd harmonic of a continuous 0.94714 d double-humped variation of this G=8.8, 9360 K A star (unequal minima: ellipsoidal/EB-like or rotational). Lomb-Scargle on raw PDCSAP (12 sectors) has its strongest peak at 2.1116 c/d and the TCE frequency 3.1674 c/d is exactly 1.5x that. Removing a 6-harmonic fit at 0.947 d leaves ~50 of the 453 ppm. The shape is stable in all 12 sectors; no transit-like feature exists.",
+  "evidence": [
+    "LS on PDCSAP S14-26 (median-normalised, no detrending): peaks 2.11157 c/d (pow 0.55), 3.16741 (0.11, = TCE 1/P), 1.05582 (0.06), 4.22325 (0.05): harmonics 2,3,1,4 of a fundamental 1.0558 c/d.",
+    "TCE period 0.315718 d x 3 = 0.947154 d vs fitted fundamental 0.947137 d (ratio 3.0000).",
+    "Harmonic amplitudes at 0.947137 d: k1 439, k2 1363, k3 625, k4 408, k5 49, k6 136 ppm. Fold at 0.947 d: ~3900 ppm peak-to-peak, minima -2324 and -1510 ppm, unequal maxima: double-humped (ellipsoidal/EB-like or spotted rotator).",
+    "Fold at the TCE period is a continuous wave, not a transit: p2p 1770-2025 ppm in every one of 12 sectors, minimum at phase -0.09 to -0.21 (not at t0), out-of-window rms 1270-1330 ppm per sector.",
+    "After subtracting the 6-harmonic model, residual in the 0.64 h window at the TCE ephemeris is -51 ppm (vs vet depth 453 ppm): ~90% of the signal is the harmonic series.",
+    "vet.py's own fold/orbit arrays already show this: flux swings from -676 to +575 ppm across the whole orbit, and 'eccentric secondary' dip SNR 18.2 at phase 0.834 > primary SNR 12.8.",
+    "Gaia DR3 2267256271408757248: G 8.80, BP-RP 0.15, Teff 9358 K, logg 3.94, R_FLAME 2.48 Rsun, RUWE 4.56, NSS flag 1 (Acceleration9 astrometric solution, I/357): a binary system.",
+    "Neighbour Gaia DR3 2267256267113413248 at 6.55\" (G 14.67, flux ratio 0.0045) matches the 6.4\" (2.2 sigma) centroid offset, but would need ~87% amplitude to produce the 3900 ppm wave; target is the likely source.",
+    "ExoFOP TIC 367838785: no TOI/CTOI, no follow-up; VSX (B/vsx) no entry within 60\"; Gaia VarFlag NOT_AVAILABLE."
+  ],
+  "model": "claude-opus-5-5"
+}
