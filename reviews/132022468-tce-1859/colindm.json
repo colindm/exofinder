@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Known eclipsing binary. VSX lists KELT KS14C001431 (type EA, P=1.8590175 d, V 8.39) 0.16 arcsec from the target, with the same period as the TCE. The TESS sector 54 light curve agrees: the 1.1-1.4% eclipse is V-shaped (no flat bottom), and odd and even depths differ at 4.7 sigma, so the true period is probably 3.718 d with two slightly unequal eclipses. Gaia DR3 flags the star as non-single (NSS 2, RUWE 4.56). Faint neighbours (G>=17.7 within 15 arcsec) cannot produce a 1% dip, so the signal is on this star. One sector only.",
+  "evidence": [
+    "VSX: KELT KS14C001431 at 0.16 arcsec, type EA, P=1.8590175 d (TCE 1.85921 d), V 8.39 (TIC V 8.34)",
+    "Gaia DR3 4295623330821970048: RUWE 4.56, non_single_star=2 (spectroscopic); no SB1/SB2/acceleration orbit found in I/357 tables I queried",
+    "odd/even at P=1.85921 d (S54, 2-min SPOC): 11341+-29 vs 11147+-29 ppm, 4.7 sigma (vet.py: 5.5 sigma); at 2P, the alternate eclipse is 8120 ppm in a box fit and is the same in both halves of the sector",
+    "shape: binned fold is V-shaped, T14 2.93 h, the part deeper than 90% of max lasts about 0.8 h (bin-limited), flat/total 0.28; looks grazing or stellar, not a flat-bottomed planet transit",
+    "depth 11226+-21 ppm in-box (peak about 13600 ppm), k=0.117; R* about 2.0 Rsun from Gaia (M_G 2.71, Teff 6458 K) gives a companion radius about 25 Re, stellar-sized",
+    "secondary scan (primary masked): strongest dip at phase 0.455, 162 ppm, nominal 9.5 sigma white-noise, but phases 0.635/0.835 reach 7.5-7.7 sigma, so this is at the red-noise floor and not significant; none at 0.5 (-55+-18 ppm)",
+    "TIC 132022468 has a duplicate entry TIC 1903938467 at 0 arcsec with the same Tmag 7.90, and the TIC has no radius/mass/logg (consistent with a problematic, binary source)",
+    "pixels: vet.py centroid offset 3.0 arcsec (1.5 sigma); every Gaia source within 15 arcsec is G>=17.7 (about 9.5 mag fainter), so it could not make a 1.1% dip even if fully eclipsed",
+    "only one TESS sector (54) has 2-min SPOC data, 8 transits"
+  ],
+  "model": "claude-opus-5-5"
+}
