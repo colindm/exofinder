@@ -1,0 +1,16 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The TCE comes from S74 alone. In S74 the PDCSAP light curve has a consistent ~1.1 ppt dip at 1.4987 d, but the same events are absent from SAP_FLUX (-148+-51 ppm) and from my own aperture sum of the S74 TPF (-144+-51 ppm), so PDC cotrending put it there. None of the other 22 sectors shows it: BLS near 1.4-1.6 d finds only noise-level depths. The record's 114 ppm 23-sector depth is just the S74 artefact diluted by the other sectors.",
+  "evidence": [
+    "Per-sector depth at the record ephemeris (vet-style 3-duration flatten, transits masked): S74 1166+-45 ppm; the other 22 sectors range from -160 to +157 ppm (S80 542+-286, noisy), mostly consistent with zero. Adjacent S73 -34+-62, S75 -1+-58.",
+    "Per-sector BLS over 1.40-1.60 d: S74 best P 1.4987 d, depth 1149 ppm. Every other sector's best peak is 187-553 ppm at an unrelated period, and the 1.4964 d trial gives 55-421 ppm.",
+    "S74 per-event depths: 16 of 18 events between 811 and 2129 ppm (+-~250 each), so the dip is persistent through S74 and gone in S73/S75, which sit on either side of it in time.",
+    "S74 SPOC LC file, 0.75 d median detrend, oot minus in-transit: PDCSAP +1084+-60 ppm (18 sigma) vs SAP_FLUX -148+-51 ppm. The dip exists only after PDC cotrending.",
+    "S74 TPF, pipeline-aperture sum: -144+-51 ppm (no dip). The difference image shows no positive deficit at the target pixel (4.33,4.59); its largest features are a +/- dipole (-8.6/+6.1 sigma) on the G=10.96 neighbour's PSF, which points to image motion.",
+    "S74 pos_corr1 oot-in 4.5e-4 px (6.4 sigma), mom_centr1 2.3e-4 px (4.2 sigma), sap_bkg 2.8 e/s (9 sigma): pointing and background track the 1.4987 d phase. Momentum dumps (3312.86, 3319.47, 3326.06, 3333.12) are not at 1.5 d.",
+    "Raw PDCSAP Lomb-Scargle per sector: no peak at 1.5 d or 0.75 d; the top peaks (2.0-12 d, 330-1970 ppm) differ from sector to sector, so this is not coherent stellar variability.",
+    "Star: Gaia DR3 2288959149176044160, G=11.65, BP-RP 0.85, RUWE 1.00, Tmag 11.2, R=1.98 Rsun. Neighbours G=10.96 at 35.3\", 12.50 at 40.6\" and 10.85 at 56.3\" (CROWDSAP 0.77 in S74); none Gaia-variable or NSS."
+  ],
+  "model": "claude-opus-5-5"
+}
