@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "TIC 125736426 is a Gaia-confirmed Pleiades M dwarf (G 16.6, BP-RP 3.19, plx 7.56 mas, pm +20.9/-46.9 mas/yr; listed in Gaia DR2 Pleiades members). Young M dwarfs spin fast, and the 5.65 h TCE is its spot rotation: the fold is a sinusoid at P with 2-6 ppt semi-amplitude, larger than the 4.8 ppt 'depth', whose minimum wanders in phase from orbit to orbit (to +0.32 by S71), and the box depth falls from ~7000 ppm (S42-44) to 641+-905 ppm (S71). A transit can't do either.",
+  "evidence": [
+    "Gaia DR3 69856272976786560 (CfA VizieR): G 16.59, BP-RP 3.19, Teff 3278 K, plx 7.556 mas (132 pc), pm (+20.9, -46.9) mas/yr = Pleiades motion and distance; cross-matched in the Gaia DR2 Pleiades membership list (J/A+A/616/A10, table A1a), same source id.",
+    "SPOC 2-min S42,43,44,70,71. Per-sector Lomb-Scargle of undetrended flux: top peak 0.2354-0.2357 d in S43 and S44 (2nd in S42); in S70-71 the top peak is 0.3332 d with 0.2361 d still present.",
+    "Sinusoid at P fitted per ~12-day orbit to undetrended flux: semi-amplitude 2924, 3558, 4085, 4758, 4055, 5695 ppm (S42-44) and 2234, 2672, 4031, 3807 ppm (S70-71), errors 600-890 ppm. Peak-to-peak 4.5-11 ppt vs the 4815 ppm vet depth.",
+    "Phase of that sinusoid's minimum per orbit: -0.05,-0.09,-0.12,-0.09,-0.11,-0.14 (S42-44), then -0.03,+0.08,+0.14,+0.32 (S70-71). The 'transit' migrates in phase: spot evolution, not an orbit.",
+    "Box depth at the TCE ephemeris after vet-style flattening: S42 7073+-1013, S43 7277+-726, S44 6157+-774, S70 4039+-723, S71 641+-905 ppm. Vanishes in S71.",
+    "Binned fold (20 bins) per orbit: the trough spans ~0.3-0.45 of phase (1.7-2.5 h) vs the 1.0 h TCE duration, with no flat out-of-transit baseline in any orbit. Record's vet.wave_depth_left -0.26: a 4-harmonic wave predicts all of the dip.",
+    "Rotation at 5.65 h for a ~0.3 M_sun Pleiades (~125 Myr) member is typical of fast M-dwarf rotators in that cluster (context from the literature, not a check I ran).",
+    "Centroid in the record: 0.9 arcsec, 0.7 sigma from target, so the 0.2356 d modulation is on the target. Neighbours within 90 arcsec: G 12.28 at 56\" and G 12.94 at 68\" (NSS flag 2); the 0.3332 d signal in S70-71 may come from one of them (not tested).",
+    "ExoFOP: no TOIs/CTOIs, contamination ratio 0.075. Rebull+2016 K2 Pleiades periods (J/AJ/152/113): no entry within 30 arcsec. Gaia DR3 vari_classifier: no entry within 5 arcsec.",
+    "Pixel difference images not run beyond the record's centroid."
+  ],
+  "model": "claude-opus-5-5"
+}
