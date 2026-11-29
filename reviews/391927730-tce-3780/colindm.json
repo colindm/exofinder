@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 129 ppm 'transit' is the trough of a coherent ~450-520 ppm quasi-sinusoid at 3.78 d. That sinusoid is the strongest Lomb-Scargle peak across all 34 SPOC sectors of this Teff 7200 K star, and it keeps the same phase from 2018 to 2025 (likely a gamma Dor g-mode, or a blended variable). SPOC's sibling TCE -01, at the same period 0.25 phase earlier, is the same broad trough. The 9.5 h duration is ~2.2x the longest central transit across this star. After fitting out the sinusoid, no box dip is left above the scatter at other phases. The 1.2-d flatten window turned the sinusoid into a dip.",
+  "evidence": [
+    "Lomb-Scargle of raw PDCSAP over 34 SPOC 2-min sectors (S1-98, 568k points): top peak 3.7800 d (power 0.173), with no comparable power at P/2 or P/3 (0.004, 0.002).",
+    "4-harmonic sinusoid fit to raw PDCSAP (per-sector offsets): fundamental 445/430/524 ppm, 2nd harmonic 64/64/97 ppm, phase angle 153/158/157 deg in Y1 (S1-13), Y3 (S27-39) and Y7 (S87-98). Coherent over ~640 cycles; SAP flux shows the same 504 ppm amplitude.",
+    "Fold of 2-d-median-flattened PDCSAP at P, 40 bins: flux is low from phase -0.35 to +0.05 (min -293 ppm) and high (+100 to +160 ppm) over the rest, the same in all three years. There is no flat baseline and no box-shaped dip.",
+    "On the flattened data, sinusoid+harmonic beats a 9.53 h box by dchi2 7446/6755/8804 (Y1/Y3/Y7).",
+    "Residual test: a box on top of the 4-harmonic sinusoid gives 26/29/33 ppm at 9.5/4.3/2.0 h, vs 30/24/21 ppm scatter of the same box at 40 control phases. No significant transit beyond the modulation.",
+    "SPOC s0001-s0096 DV: TCE -01 at P 3.78009 d, t0 1326.05 (0.93 d = 0.246 phase before this TCE -02), 101 ppm, 12.7 h. Fitted a/R* 2.26-2.37 vs ~6.8 expected; trapezoid durations 21 h. These are two halves of one broad trough.",
+    "TIC 8.2 / ExoFOP: Tmag 9.24, Teff 7197 K, logg 4.15, R 1.77, M 1.61, rho 0.41 g/cc, d 230 pc. Max central duration at 3.78 d is ~4.3 h vs SPOC's 9.53 h. ExoFOP: no TOI/CTOI, notes, imaging or spectroscopy.",
+    "Gaia DR3 5263981736965971328: G 9.52, BP-RP 0.53, RUWE 0.93, NSS 0, RV 5.98+-0.24, no variability flag. Neighbours within 36\": brightest G 15.02 at 35.6\" (5.5 mag fainter, would need ~8% amplitude). VSX within 5': none.",
+    "Pixels not analysed by me. Record centroid 15.4\" at 2.5 sigma; SPOC DV ditco_jsky 12.0\"+-2.5 (both TCEs point west). A blended variable cannot be excluded, but it does not change the verdict."
+  ],
+  "model": "claude-opus-5-5"
+}
