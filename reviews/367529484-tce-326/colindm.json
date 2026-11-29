@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Not a transit: the 0.3256 d signal is continuous quasi-sinusoidal modulation (rotation of an active M dwarf, or a blended variable). Raw PDCSAP folded per sector dips over ~40% of the phase and brightens by +1-2% opposite; a 2-harmonic sinusoid beats a 0.99 h box by dchi2 ~1000 per sector, the amplitude changes 1.6x between sectors, and the dip is ~3x longer than a transit across this 0.41 R_sun star allows. Centroid points ~3.5\" W, toward a G=17.8 neighbour, so the variable may not even be the target.",
+  "evidence": [
+    "SPOC 2-min PDCSAP S59 and S86 (unflattened), fold at P in 20 bins: S59 runs -19094 to +12328 ppm, S86 -36372 to +19134 ppm; flux falls over phase -0.2..0 and rises over 0..0.4, no flat out-of-transit baseline.",
+    "Lomb-Scargle on raw flux: top peak 0.32567 d (S59) and 0.32564 d (S86), with 0.1629 d harmonic: signal is a periodic modulation at P itself.",
+    "Fit per sector (3-d flatten): sinusoid+1st harmonic amp1 12487/18878 ppm, amp2 6082/7078 ppm vs 0.99 h box 20069/34440 ppm; sinusoid wins by dchi2 = 980 (S59) and 1204 (S86).",
+    "Amplitude changes ~1.6x between S59 (2022) and S86 (2024) at the same phase of minimum: spot-like evolution, not a fixed transit depth.",
+    "TIC 8.2: Teff 3144 K, R 0.413, M 0.406 R/M_sun (rho ~5.8 rho_sun), Tmag 14.34, d 125 pc. Max central transit duration at P=0.3256 d is ~0.7 h; observed dip FWHM in the fold is ~2 h and vet's own fold is still at -7000 ppm at +-1.46 h.",
+    "Gaia DR3 225327354588235008: G 15.71, BP-RP 3.07, plx 7.88 mas, RUWE 1.16, NSS 0, no variability flag; no RV.",
+    "Neighbour Gaia DR3 225327354588235136 / TIC 664887110 at 3.7\" (E-3.5\", N+1.1\" J2000; ~4.5\" W at sector epoch after target PM), G 17.85, BP-RP 1.60, plx 0.73 mas; TIC contamination ratio 0.074.",
+    "Difference-image centroid (repo centroid.sector_offset, PM-corrected): S59 E-3.39\" N+1.17\", S86 E-3.65\" N-1.29\", sigma ~2.1\" each: both west, toward the neighbour (1.4 sigma from it, 2.4 sigma from target). Not decisive; the neighbour would need ~0.6 mag variation.",
+    "Catalogs within 1-2 arcmin via CfA VizieR: VSX (B/vsx) none, ZTF periodic variables (J/ApJS/249/18) none, ASAS-SN variables (II/366) none. ExoFOP TIC 367529484: no TOI/CTOI, no notes, imaging or spectroscopy.",
+    "vet.py's negative secondary (-6427 ppm at phase 0.5, SNR -8.3) is the bright half of the same sinusoid, i.e. the checks saw the modulation but read it as 'no secondary'."
+  ],
+  "model": "claude-opus-5-5"
+}
