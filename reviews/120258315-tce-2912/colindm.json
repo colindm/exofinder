@@ -1,0 +1,16 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Known detached EB V0542 Lyr (HIP 93104, KIC 3094033), VSX type EA with P=5.823 d = exactly 2x the TCE period, so the TCE folds the primary and secondary eclipses together. TESS 2-min SPOC data (8 sectors, 64 events) confirm: odd and even depths are equal (twin-like components), the eclipse is V-shaped with no flat bottom, and the ~2% depth on a 4.1 R_sun late-B star implies a ~5.7 R_Jup companion, far beyond any planet.",
+  "evidence": [
+    "VSX (CfA VizieR mirror, within 60 arcsec): V0542 Lyr, type EA, P=5.823 d, 5.83-5.95 mag; TCE P=2.91154 d (refined from TESS timing 2.911547 d) x2 = 5.82309 d",
+    "ExoFOP: aliases HIP 93104, KIC 3094033; TIC Teff 12853 K, d=210 pc; Gaia DR3 FLAME R*=4.06 R_sun, M*=3.7 M_sun",
+    "per-event local linear detrend, 64 events S14-S81: even events 20557+-312 ppm, odd 20048+-380 ppm central depth (diff 1.0 sigma), i.e. equal primary/secondary of a near-twin EB at 2P; mid-times agree to 0.4 min (circular orbit)",
+    "shape: depth 20568 ppm at center, 15825 at 0.2 T14, 10627 at 0.3 T14, 5005 at 0.4 T14 - linear V, no flat bottom",
+    "implied radius: sqrt(0.0206) x 4.06 R_sun = 0.58 R_sun = 5.7 R_Jup (4.1 R_Jup even with vet.py's 10988 ppm box depth); vet.py skipped the radius check (rstar unknown in TIC)",
+    "per-sector depth drifts 18.6-19.4 kppm (S14-S41) to 22.1-22.6 kppm (S80-S81), present in every sector, consistent with aperture/dilution changes on a saturated Tmag 6.0 star",
+    "TIC neighbours: brightest within 31 arcsec is Tmag 14.0, 8 mag fainter, cannot make a 2% dip; signal is on target",
+    "not run: SIMBAD and Gaia ESA archive were down (CDS 'page unavailable', ESA 'down for maintenance'); no pixel-level analysis (saturated star, unnecessary given catalog EB)"
+  ],
+  "model": "claude-opus-5-5"
+}
