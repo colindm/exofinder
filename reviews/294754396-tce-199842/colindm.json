@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This is a spotted, flaring early-M dwarf (Teff 3810 K) with a 7.9 d rotation and 1.6-8.4% peak-to-peak modulation. Of the 6 predicted epochs, 1 falls in a PDC gap. Of the other 5, two (S88, S95) show no dip at the predicted time (56+-182 and -253+-139 ppm vs 1039 expected). The other three come and go with detrending (S36 3513 -> 1745 ppm, S66 3997 -> 1058 ppm, deg 1 -> 3), and S36 has a flare right at egress. Random 4 h windows within +-3 d of each epoch give dips with SNR std 3-14, so the 'transits' sit inside the star's red noise. The signal is not periodic.",
+  "evidence": [
+    "Star: Gaia DR3 4662589219211975296, G 11.68, BP-RP 1.95, plx 16.6 mas; TIC Teff 3812 K, R 0.67, M 0.64, d 60 pc; RUWE 1.00, NSS 0. ExoFOP: no TOI/CTOI, no imaging or spectroscopy; contamination 0.055",
+    "Rotation: LS peak 7.4-8.5 d in 34 of 43 SPOC 2-min sectors, 3.8-4.0 d (half) in 6, 5.2-5.4 d in 3; 2-98% flux range 1.6-8.4% per sector. S7 alone has 66 points >5 sigma above a 0.3 d running median (flares)",
+    "Predicted epochs (P 199.842 d) fall in S7, S29, S36, S66, S88, S95. In S29 the whole +-9 h window is flagged (quality 4096) and NaN in PDCSAP, so there is no coverage",
+    "Per-epoch depth, local poly fit over +-0.6 d excluding +-0.75 T14, deg 1/2/3: S7 802/907/907 +-163; S36 3513/1745/1743 +-200; S66 3997/1584/1058 +-250-320; S88 1126/56/57 +-182; S95 -1614/-252/-253 +-139 ppm",
+    "S88 and S95 rule out a 1039 ppm transit at the predicted times (5.4 and 9 sigma with deg 2). The surviving dips don't repeat at P, 2P or 4P (epochs 0, 4, 8 have one, epoch 12 does not)",
+    "Sliding 4 h box (deg-2 local fit) over +-3 d around each epoch: dip SNR std 3.4/13.6/12.9/2.9/10.2 (S7/S36/S66/S88/S95). The best S7 dip is SNR 7.1 at the predicted time; the best S66 dip (SNR 17.8, 3454 ppm) is at 3099.96, 1.8 d off",
+    "S36 epoch: PDCSAP rises from -24000 to -7800 ppm (vs 3 d median) at +2 h, a flare at egress; max excursion within +-0.6 d is 17000-19000 ppm. The record's fold also shows +3547 ppm at +2.2 h",
+    "vet.py's own numbers point the same way: odd/even differ by 1.19x the depth; strongest dip elsewhere in orbit SNR 42 (2962 ppm) vs noise reaching SNR 225",
+    "Gaia within 60\": nearest neighbour G 20.5 at 6\" (8.8 mag fainter); vet.py skipped the centroid ('transit not measurable in the pixels')",
+    "Not run: TPF difference imaging, SIMBAD/literature, K2/Kepler (none on ExoFOP)"
+  ],
+  "model": "claude-opus-5-5"
+}
