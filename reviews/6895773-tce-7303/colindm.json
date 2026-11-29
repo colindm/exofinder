@@ -6,9 +6,11 @@
     "Gaia DR3 656309730551452800: G 8.12, plx 11.53 mas, RUWE 5.17, RV -0.47 +- 3.91 km/s from 19 transits (implies ~14 km/s RV scatter; a planet gives <0.2 km/s), NSS 0; FLAME R 1.46 R_sun, M 1.25 M_sun",
     "6 sectors: per-sector BLS P 7.2986-7.3044 d, depth 2956-3103 ppm (S44, S45, S46, S71, S72); all-data P=7.303044 d; 17 events, central depth 3905-4873 ppm, no missing or variable events",
     "odd/even central depth 4721 +- 53 vs 4627 +- 61 ppm (1.2 sigma)",
-    "secondary at phase 0.5: 2 +- 18 ppm (S44-46), -43 +- 26 ppm (S71-72); an M-dwarf companion on a circular orbit would give >~100 ppm, so it is excluded unless eccentric or blended; strongest dip elsewhere is phase 0.064, 88 ppm, 4.9 sigma, but 17 +- 20 ppm in S44-46 vs 85 +- 24 in S71-72, so not consistent",
+    "secondary at phase 0.5: 2 +- 18 ppm (S44-46), -43 +- 26 ppm (S71-72); a circular M-dwarf companion would give >~100 ppm, so excluded unless eccentric or blended",
+    "strongest dip elsewhere: phase 0.064, 88 ppm, 4.9 sigma, but 17 +- 20 ppm in S44-46 vs 85 +- 24 ppm in S71-72, so not consistent",
     "shape (2-min S71-72): 5052 ppm at center, 4406 at +-0.25 h, ~2840 at +-0.5 h, ~830 at +-0.75 h, 0 at +-1.0 h; T14 about 1.75 h vs 4.8 h for a central transit",
-    "limb-darkened grazing fit (60 bins): best k 0.215, b 1.12, a/R* 14.2 (chi2 78); k 0.12 chi2 81, k 0.10 chi2 86, k 0.07 chi2 446; with a/R* fixed at the Gaia-density value 11.7 the best chi2 is 567 (k 0.3, b 1.22), so circular orbit around this star is disfavoured",
+    "limb-darkened grazing fit (60 bins): best k 0.215, b 1.12, a/R* 14.2 (chi2 78); k 0.12 chi2 81, k 0.10 chi2 86, k 0.07 chi2 446",
+    "with a/R* fixed at the Gaia-density value 11.7, best chi2 is 567 (k 0.3, b 1.22): a circular orbit around this star is disfavoured",
     "Gaia within 60 arcsec: only G 18.4 (35 arcsec) and G 20.8 (39 arcsec), far too faint for a 0.5% dip; vet.py centroid 4.0 arcsec at 2.6 sigma; not run: pixel difference images, high-resolution imaging (none on ExoFOP)"
   ],
   "model": "claude-opus-5-5"
