@@ -1,0 +1,15 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The signal comes from the RRab star Gaia DR3 4818595453733732352 (VSX ASAS J044850-3728.4), 99\" away, with P = 0.504285 d, the same as the TCE period (0.504257). In the SPOC TPFs the dips line up with the RR Lyrae's maximum light. The star's PSF wing raises the SPOC background estimate by ~0.6 e/s/px, and subtracting that over the 18-pixel aperture makes a ~2500 ppm false dip. The dip shape follows the RRab curve: a sharp drop, then a slow recovery over ~0.3 in phase.",
+  "evidence": [
+    "VSX within 300\": ASAS J044850-3728.4, RRAB, P=0.50428 d, amplitude 1.03 mag (V 13.95-14.98), at 98.65\". Gaia DR3 vari_rrlyrae: source 4818595453733732352, RRab, PF=0.5042846 d, G=14.26. Ratio to the TCE period: 0.99994.",
+    "SPOC 2-min TPF S31/S32: the RR Lyrae falls at pixel (7.1,1.1)/(9.4,1.9) of the 11x11 stamp, and its pixels brighten by +30%/+52% at TCE phase 0 (sharp rise between phase -0.075 and -0.025). That is exactly where the target aperture flux drops.",
+    "Target SAP flux binned in 0.05 phase (S31): +700 ppm at phase -0.3 to -0.1, -1441 ppm at +0.025, recovering slowly to ~0 by +0.3. S32 is the same (-1128 at +0.025). This is the RRab light curve inverted, not a box or U-shaped transit.",
+    "SPOC background per pixel rises from 71.17 to 71.75 e/s (S31) and from 73.4 to 74.05 (S32) at phase 0. 0.6 e/s x 18 aperture pixels / 4300 e/s SAP = ~2500 ppm of over-subtraction, matching the 1800-2200 ppm dip.",
+    "vet.py side effects: control-period modulation 6437 ppm (vs 223 at 2P), off-transit dip at phase 0.222 SNR 8.5 with albedo 2.6, and centroid offset 9.6\" at 4.0 sigma (just under the 10.5\" cut). All fit a contaminated aperture.",
+    "Separately, the target is a bound visual pair: Gaia DR3 G=12.64 and G=13.26, 1.9\" apart, plx 10.12/10.07 mas. Any real signal would be diluted ~36%. Not needed for the verdict.",
+    "ExoFOP: no TOI/CTOI, TIC Teff 4213 K, no radius or mass in the TIC (so vet.py's 0.58 Rsun / 2.7 R_E comes from elsewhere)."
+  ],
+  "model": "claude-opus-5-5"
+}
