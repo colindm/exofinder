@@ -1,0 +1,16 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The dip is the RRab star V0753 Sco (Gaia DR3 6038409012403068416, G 14.7, 86\" away, Gaia P 0.4877728 d) leaking into the SPOC background estimate. The TCE period 0.487413 d is one cycle-count alias of it across the 707-d gap between S65 and S91. Folded SAP_BKG rises fast and decays slowly (an RRab shape) and peaks in exactly the phase bin where the target dips. The target's 'transit' is that shape inverted: a sharp drop, then a slow recovery over the whole orbit, with no flat baseline. The target itself is a Gaia YSO-class M dwarf.",
+  "evidence": [
+    "VSX: V0753 Sco, type RRAB, P 0.487772 d, at 85.9\" (~4 TESS px). Gaia DR3 vari_rrlyrae: source 6038409012403068416, PF 0.48777282 d, G 14.70, BP-RP 0.96. TIC P 0.487413 d differs by 0.074%.",
+    "Alias check: S65 (BTJD 3068.7-3094.6) to S91 (3775.3-3798.9) is ~707 d, so cycle-count aliases are spaced P^2/dT = 0.00034 d. The 0.00036 d offset from the RR Lyrae period is one alias step.",
+    "SPOC SAP_BKG folded at 0.4877728 d in 20 bins: S91 jumps from -4.9 to +9.3 e/s in 2 bins, then decays over ~12 bins (RRab shape). Its maximum falls in the same bin as the PDCSAP flux minimum in both S65 and S91 (also true at the TCE period).",
+    "PDCSAP folded at P in 20 bins: S65 runs -2616 to +1598 ppm, S91 -4403 to +3040 ppm. The drop takes ~1 bin and the recovery ~10 bins (an inverted RRab), with no flat out-of-transit level. Amplitude differs ~1.7x between sectors (different background apertures and cameras: cam1 vs cam3).",
+    "Sinusoid plus 1st harmonic vs a 1.57 h box: sinusoid preferred by dchi2 220 (S65) and 1377 (S91). Lomb-Scargle top peaks 0.48817 d (S65) and 0.48747 d (S91), with 0.2438 d harmonics.",
+    "vet.py's own 'eccentric secondary' at phase 0.201 (SNR 8.6) and negative secondary (-606 ppm) are the RRab's slow recovery, not separate eclipses.",
+    "Target: TIC 98178510, Tmag 12.71, Teff 3531 K, R 0.85 R_sun (inflated: young?), d 136 pc, Rcont 0.109. Gaia DR3 6038409321640732672: G 13.76, BP-RP 2.50, RUWE 1.08, VarFlag VARIABLE, vari_classifier class YSO. VSX lists it as a YSO. On the Upper Sco/Lupus side of Sco-Cen.",
+    "Centroid in the record: 5.0\" at 3.0 sigma. A background over-subtraction moves the centroid little, which explains why the centroid check passed. ExoFOP: no TOI/CTOI, notes, imaging or spectroscopy."
+  ],
+  "model": "claude-opus-5-5"
+}
