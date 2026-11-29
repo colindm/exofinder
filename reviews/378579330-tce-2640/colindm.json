@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Host is catalogued as an O9.5V eclipsing binary in VSX (GSC 04026-00334, EA, at 0 arcsec); vet.py missed it only because VSX lists P=18.831 d, not a harmonic of 2.6396 d. TESS data (S17-S85) show a V-shaped 1.7% eclipse, which on an O9.5V star (R roughly 7-10 R_sun) means a ~1 R_sun stellar companion, plus a phase-locked out-of-eclipse modulation of about +-0.3% repeated in S58, S78 and S85. Not a planet.",
+  "evidence": [
+    "VSX (CfA mirror): GSC 04026-00334 at 0.00 arcsec, type EA, V 9.59, 0.39 mag (R) amplitude, P=18.831 d, Sp O9.5V; 18.831/2.6396 = 7.13, not a harmonic, so known_eb() did not match",
+    "Gaia DR3 528593517887714560: G 9.10, BP-RP 1.53 (reddened), plx 0.952 mas (~1.05 kpc), RUWE 1.73, RV -49 +- 28.6 km/s; no FLAME radius, TIC has no Teff/radius, so vet.py's radius check was skipped",
+    "eclipse in 7 sectors (QLP S17/18/24/25, TESS-SPOC S58/78, SPOC S85); BLS over all data P=2.639601 d; central depth 11.2-12.2 kppm in 30-min QLP, 15.6-16.9 kppm in 2-min/200-s data",
+    "shape (S58-S85 stacked): 16.9 kppm at center, 11.4 at +-1 h, 6.6 at +-1.5 h, ~3 at +-2 h: V-shaped, no flat bottom",
+    "implied companion radius sqrt(0.017) x 7-10 R_sun = 0.9-1.3 R_sun, a star",
+    "out-of-eclipse: raw PDCSAP folds show the same asymmetric phase-locked modulation in S58, S78 and S85, +2.5 to +2.9 kppm at phase -0.16 and -2.4 to -3.9 kppm at phase +0.04..+0.09; a planet cannot cause this on an O star",
+    "odd/even central depth 15409 +- 123 vs 15089 +- 212 ppm (1.3 sigma); no phase-0.5 secondary above about 0.5 kppm",
+    "QLP S17-S25 show a ~1.5-2.4 kppm dip at phase -0.33 in most epochs that is absent in S58-S85 (possible eccentric secondary with apsidal motion or QLP artefact; not resolved)",
+    "TIC neighbours within 20 arcsec: brightest Tmag 12.6 (4.2 mag fainter), vet.py centroid offset 1.6 arcsec (0.8 sigma); not run: pixel difference images"
+  ],
+  "model": "claude-opus-5-5"
+}
