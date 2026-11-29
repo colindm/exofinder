@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "Gaia-flagged gamma Dor F star (7100 K, 1.6 Rsun) with 2-6% pulsations. After per-sector prewhitening and local cubic detrending, 35 transits in 7 sectors (S39 SPOC + 6 QLP, 2021-2026) give a stable, flat-bottomed 1.0% dip with no odd/even difference, no secondary, a stellar density matching the star, a linear ephemeris, and the difference image centred on the target. Gaia RVs show no significant variation. Nothing rules it out, but at ~19 Re it could still be a very low-mass star; RVs would settle it.",
+  "evidence": [
+    "light curve: Gaia DR3 5795723599025315456 VSX/Gaia class DSCT|GDOR|SXPHE; 2-6% peak-to-peak g-mode beating near 0.85-1.23 c/d in every sector",
+    "used S39 SPOC 2-min + QLP S65,66,93,99,100,102 (vet.py used only S39); prewhitened 30 frequencies per sector, then a local cubic baseline around each event",
+    "stacked trapezoid: depth 10080 ppm, T14 3.47 h, ingress 0.54 h (Ti/T14 0.16, flat-bottomed); a V-shape fits worse by delta-chi2 ~1970",
+    "odd/even from per-event depths: even 10340+-660 ppm (18), odd 10680+-500 ppm (17), 0.4 sigma",
+    "per-event depth scatter 2480 ppm (pulsation residuals); no sector-dependent trend (S39 ~9.8k, QLP sectors ~10.5k ppm)",
+    "timing: linear ephemeris P=4.266823 d, t0=2363.4062 BTJD; O-C rms 4.9 min over 35 events spanning 1790 d",
+    "secondary: 445+-600 ppm at phase 0.50; no dip > 3 sigma at phases 0.1-0.9 (scan with the same trapezoid shape, per-event errors)",
+    "density: a/R*~8.6 and b~0.6 from the shape give rho~0.47 rho_sun vs TIC 0.55+-0.12 and Gaia FLAME 1.50 Msun/1.62 Rsun (0.35)",
+    "pixels: S39 difference image peaks on the target pixel (13.5 kppm); the G=11.19 star 67\" away shows 215 ppm. G=17.7 at 8.6\" and 18.0 at 11.9\" (dG>=6.2) would need >100% eclipses",
+    "Gaia DR3 RV: 24 epochs, RVamp 19.2 km/s, chi2 p-value 0.17 (not variable), RUWE 0.997, no NSS solution; a 0.2 Msun companion would give K~18 km/s, so that's disfavoured but not a 0.1 Msun one",
+    "size: Rp/R*~0.10-0.11 -> 18-20 Re (1.6-1.8 RJup), plausible for an inflated hot Jupiter (Teq~1700 K) but also for a late M dwarf/brown dwarf; secondary limit (~1.6 kppm at 3 sigma) can't exclude an M dwarf (~300 ppm expected)",
+    "not in NASA archive or ExoFOP TOI/CTOI lists; ExoFOP shows no follow-up; TIC contamination ratio 0.19"
+  ],
+  "model": "claude-opus-5-5"
+}
