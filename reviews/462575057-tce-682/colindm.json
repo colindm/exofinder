@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 75983 is a Teff 6900 K F star in the gamma Dor range. Its strongest photometric signal is a coherent sinusoid at 1.46722 c/d (124 ppm), the same as the TCE frequency 1/P = 1.46716 c/d, with nearby g-mode-like peaks at 1.463, 1.473, 1.478 and 1.456 c/d. In all 17 data segments over 6 years its minimum falls at TCE phase 0 (within +-0.13). The TCE is the trough of this pulsation. Once it is removed, a ~40 ppm residual dip remains, but it scatters from -30 to +173 ppm between segments, so it is not a credible transit.",
+  "evidence": [
+    "Star: HIP 75983, Gaia DR3 1644726737815031808, G 8.19, BP-RP 0.48, GSP-Phot Teff 6903 K, R 1.53 R_sun, FLAME M 1.42; TIC Teff 6892 K, d 109 pc; RUWE 0.87, NSS 0, VarFlag NOT_AVAILABLE",
+    "SPOC 2-min PDCSAP, 14 sectors S14-S84: the top LS peak in every sector is at 0.678-0.6846 d (TCE P 0.68159 d), with side peaks at 0.645-0.71 d and ~0.32 d",
+    "Combined LS, transits masked: 1.46722 c/d at 124 ppm vs 1/P = 1.46716 c/d; more peaks at 1.46295 (62), 1.47320 (45), 1.47840 (44), 1.45632 (36) c/d, a gamma Dor-like g-mode cluster",
+    "Fitting a 1/P sinusoid per segment (17 segments, transits masked): amplitude 74-216 ppm, minimum at TCE phase 0.87-0.13 in every one. The amplitude changes but the phase holds, like beating coherent modes; 2/P amplitude only 6-64 ppm",
+    "A 124 ppm phase signal at 1/P cannot come from a 1.1 R_earth planet (it would need an albedo far above 1). vet.py's phase-0.5 'secondary' at SNR -6.6 (-21 ppm) is the crest of this sinusoid",
+    "Raw/1-day-flattened box depth per sector 116-294 ppm (vet.py 46.5 ppm after its 3x-duration detrend), tracking the sinusoid amplitude, not a fixed transit",
+    "After prewhitening 3-10 free-frequency sinusoids per segment (transits masked): residual 38-39 ppm vs 12-19 ppm std at 33 other phases; residual fold 1 h bins -8..+8 h: 0 3 2 4 -5 -13 -27 -46 -47 -27 -1 11 4 6 2 -7 ppm",
+    "That residual is not stable: per segment -30, -22, -16, -8, 13, 20, 20, 25, 33, 34, 44, 48, 61, 99, 125, 135, 173 ppm (white error ~13 ppm each), so it does not look like a constant transit",
+    "The 50 ppm injection test at phase 0.25 recovered only ~22 ppm after the same cleaning, so the cleaning is lossy and the residual size is uncertain",
+    "ExoFOP TIC 462575057: no TOI/CTOI, no imaging or spectroscopy, contamination 0.0005. Gaia within 60\": nearest is G 19.9 at 8.8\" (11.7 mag fainter, too faint to make 124 ppm); vet.py centroid 27.6\" at 0.9 sigma",
+    "Not run: TPF difference imaging, SIMBAD/literature search for HIP 75983 variability, K2/Kepler (none on ExoFOP)"
+  ],
+  "model": "claude-opus-5-5"
+}
