@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Already known: K2 candidate EPIC 211606790.01 (Kruse+2019, P=37.24709 d) and CTOI TIC 257217518.01 (2025 single transit, same event). K2 shows the same transits. The host is a G subgiant (5620 K, ~1.7 Rsun) that Gaia finds strongly RV-variable (26 km/s, p<1e-6), so it has a stellar-mass companion. The limb-darkened fit prefers a grazing/high-b shape with k>=0.085 (>=15 Re), too big for a 770 K warm giant. K2 rules out a phase-0.5 secondary to ~30 ppm, so the eclipse is likely grazing/eccentric. Most likely an EB; RVs would confirm.",
+  "evidence": [
+    "known under other names: NASA k2pandc EPIC 211606790.01 CANDIDATE (Kruse et al. 2019), P=37.2469/37.2470 d; ExoFOP CTOI TIC 257217518.01 (TSTPC single transit, epoch BJD 2460278.852 = our transit E20 at 3278.85)",
+    "TESS SPOC S45, S46, S72 + TESS-SPOC 'S1751' (BTJD 4055.8-4063.0, not used by vet.py): 4 transits, local trapezoid depths 5510/5810/5050/5010 ppm; P=37.246913 d, t0=2533.9075, O-C within +-14 min",
+    "K2 EVEREST C5/C16/C18: transits at the predicted times (projected back 63 epochs), central depths 6350/6190/6010/5890 ppm; EVEREST flagged them as outliers (bit 2^24)",
+    "aliases: P/2 epoch at BTJD 2515.28 (S44) shows -218+-293 ppm, so P is 37.25 d, not 18.6 d",
+    "quadratic-LD fit (u=0.38,0.21): b=0.915+-0.02, k=0.093, a/R=36.5; b=0 (k=0.071) worse by dchi2=47, b=0.8 by 19.5; grazing b>1 with k=0.15-0.4 fits equally well",
+    "size: k>=0.085 at 3 sigma -> Rp>=15 Re (1.3 RJ) with R*=1.6-1.77 Rsun; Teq~770 K, age 10 Gyr (Gaia FLAME), so too large for a non-inflated warm giant; ExoFOP K2 entry lists Rp=24.1+-2.5 Re",
+    "Gaia DR3 607109952460866560: RV 63.9 km/s, 26 epochs, rv_amplitude_robust 25.9 km/s, rv_chisq_pvalue 0.000000, rv_gof 11.7, so RV-variable (a planet at 37 d gives K<1 km/s); RUWE 1.31, no NSS solution",
+    "secondary at phase 0.5: K2 12+-14 ppm (6 epochs), TESS no dip; K2 robust (median over epochs) scan at all phases finds no dip > ~85 ppm. Single-epoch dips at 0.08/0.19/0.82 are C5-start/C18 glitches",
+    "TESS dips vet.py saw elsewhere (phase 0.476, 765 ppm) rest on one epoch (~2-3 sigma); my 0.806 dip comes from the S45 start edge (1890 ppm in one epoch, 160/470 in the others)",
+    "pixels: vet centroid offset 1.1\" (0.9 sigma, 3 sectors); nearest neighbours G=16.4-16.9 at 40\" (dG>=4.3); WIYN/NESSI speckle (2019) exists on ExoFOP with no companion listed",
+    "spectra: two TRES spectra (2015-12, 2016-01) on ExoFOP from K2 follow-up, but no published RVs; not confirmed or validated in the 7+ years since"
+  ],
+  "model": "claude-opus-5-5"
+}
