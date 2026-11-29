@@ -1,0 +1,16 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The dip is ~4x too long for a transit of this 0.31 Rsun M dwarf: FWHM 2.9 h against a maximum central-transit T14 of ~0.7 h at P=0.409 d. The fold is a continuous single-humped wave whose fundamental amplitude drops ~3x from S42-44 (2021) to S70-71 (2023) while crowding is unchanged. Most likely spot modulation on a fast-rotating M dwarf. A contact/ellipsoidal binary at 2P on the 2.35\" background neighbour (unresolvable by TESS) is the alternative. Either way it is not a planet.",
+  "evidence": [
+    "TIC/Gaia: Tmag 15.15, G 16.53, BP-RP 2.98, Teff 3204 K, R 0.31 Rsun, M 0.29 Msun, rho 13.3 g/cc, d 129 pc, RUWE 1.05. Kepler a = 1.54 Rsun, R*/a = 0.20: max T14 (b=0, Rp/R* 0.11) = 0.71 h vs SPOC 1.66 h.",
+    "24-bin fold of PDCSAP (S42,43,44,70,71) at the TCE ephemeris: dip FWHM 0.29 phase = 2.87 h, smooth V/rounded, depth ~1.4-1.6%; no flat out-of-transit level (orbit curve spans -15600 to +6600 ppm).",
+    "LS on median-normalised PDCSAP: top peak 2.44191 c/d (P 0.40951 d, same as TCE within resolution) and 2f at 4.88514 c/d; nothing else comparable.",
+    "Fundamental (k1) amplitude at the TCE period: S42 10203, S43 9177, S44 9571 ppm vs S70 4300, S71 3003 ppm (formal err ~500 ppm). Per-sector p2p 28.7k, 26.8k, 26.7k, 19.8k, 16.1k ppm: amplitude evolves, unlike a transit.",
+    "CROWDSAP 0.73-0.78 in all 5 sectors (FLFRCSAP 0.58-0.76): dilution changes cannot explain the ~3x amplitude drop.",
+    "Neighbour Gaia DR3 111728390182594432 at 2.35\" (G 17.22, BP-RP 1.05, plx 0.18 mas, background) sits in the same TESS pixel; at ~0.2-0.5 flux ratio it could host a W UMa-like signal at 2P = 0.819 d. The centroid (1.2\", 1.0 sigma) cannot exclude it.",
+    "vet.py's own numbers point the same way: secondary at phase 0.5 is a brightening (-1564 ppm, SNR -3.4), and the 2P modulation check was not run (no mod_2p in the record).",
+    "ExoFOP TIC 34854440: no TOI/CTOI, no imaging/spectroscopy, contamination ratio 0.064. VSX: no entry within 60\". Gaia VarFlag NOT_AVAILABLE, NSS 0."
+  ],
+  "model": "claude-opus-5-5"
+}
