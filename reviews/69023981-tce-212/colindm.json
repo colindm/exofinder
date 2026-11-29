@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "other",
+  "summary": "The dip is real, keeps the same depth in 4 sectors and sits on the target pixel, but it cannot be a planet orbiting this star. The host is an 8000 K A star (TIC: 1.94 Msun, 1.66 Rsun), so P = 5.09 h puts any companion at a = 1.13 R*, essentially at the stellar surface and well inside the Roche limit (~2.4 R*) for a 5 R_E body. The profile is V-shaped (flat bottom about 7% of the 0.85 h duration), which does not match a small planet even at b ~ 0.84. The most likely source is a diluted EB on an unresolved companion, or something intrinsic to the star.",
+  "evidence": [
+    "ExoFOP TIC 69023981: Teff 8015 K, logg 4.29, R 1.66 Rsun, M 1.94 Msun, rho 0.60 rho_sun, Tmag 11.10, contamination 0.005. No TOI/CTOI. VSX has nothing within 130\"; Gaia DR3 VarFlag NOT_AVAILABLE, NSS 0, RUWE 0.95.",
+    "Kepler's law with M=1.94 Msun and P=0.21203 d gives a = 0.0087 AU = 1.87 Rsun = 1.13 R*. A 5 R_E planet (rho ~1 g/cc) has a fluid Roche limit of ~2.4 R* around a 0.85 g/cc star, so the orbit is physically impossible.",
+    "Per-sector BLS (0.5 d running-median detrend), depths in ppm: S20 (30 min) 555, S44 674, S47 791, S60 (200 s) 714. The signal is present in every sector 2019-2022. Mid-times fit P = 0.2120257 d (record has 0.212009, which drifts 50 min by S20) with residuals < 1.5 min.",
+    "Folded S44+S47+S60 at the refined ephemeris, a trapezoid fit gives depth ~1000 ppm, total duration 0.85 h, flat bottom 0.06 h: V-shaped. For k=0.028 and a/R*=1.13, the duration needs b~0.84, which would give a ~82% flat bottom. Asymmetric fit: dchi2 only 3.",
+    "Odd/even in-transit depths -760+-44 and -804+-44 ppm (consistent). Phase 0.5: +2+-31 ppm. There is no secondary, but an equal-component EB at 2P would also show neither.",
+    "Raw periodograms: the strongest peaks are the transit comb (4.717, 9.43, 14.15, 18.87 c/d, 110-210 ppm). No independent delta Scuti mode above ~90-160 ppm, so the dip is not a detrended pulsation.",
+    "SPOC TPF difference images (S44, S47): the in-minus-out flux peaks on the target's brightest pixel in both sectors. The difference-image centroid shifts 4.7\" and 6.5\" in inconsistent directions (under 1 pixel), matching vet.py's 2.1\" (0.7 sigma).",
+    "Gaia DR3 within 90\": no source within 38\". The nearest are G=20.5 at 39-40\" (would need >100% depth). The G=17.5 star at 46\" would need ~25% eclipses but is 2+ px away from the difference peak. The G=13.6 star at 72\" (RUWE 9.1) is excluded by the centroid.",
+    "Gaia DR3 RV 16.9+-3.9 km/s with RVamp 30.6 km/s. I did not test this for significance."
+  ],
+  "model": "claude-opus-5-5"
+}
