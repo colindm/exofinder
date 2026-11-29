@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "A-type (Teff 7590-8320 K) delta Scuti/gamma Dor hybrid. Besides 700-850 ppm p-modes at 33-43 c/d, every sector shows two coherent low-frequency signals at 1.983 and 2.963 c/d (50-150 ppm), close to 2/P and 3/P of the 1.01179 d TCE. Fitting just those two free-frequency sinusoids (transits masked) cuts the dip from 166 to 57 ppm, while an injected 250 ppm box survives the same procedure (267 ppm). The fold is not box-shaped. The ~60 ppm residual is only ~3 sigma against off-phase scatter, so the TCE is mostly beating g-modes and not a credible transit.",
+  "evidence": [
+    "Star: Gaia DR3 5327470703751154176, G 9.45, BP-RP 0.32, Teff 7593 K (GSP-Phot), R 1.57 R_sun; TIC Teff 8320 K, M 2.05, d 243 pc; RUWE 0.88, NSS 0, VarFlag NOT_AVAILABLE",
+    "SPOC 2-min PDCSAP S35,S36,S62,S63: rms 1475-1565 ppm per sector; strongest periodogram peaks 0.0301/0.0254/0.0233 d (33-43 c/d) at 650-850 ppm each, i.e. delta Scuti p-modes",
+    "After prewhitening 30 p-modes per season, low-frequency LS (transits masked): 2.963 c/d at 43-149 ppm and 1.98 c/d at 52-93 ppm in all four sectors; 3/P = 2.965 and 2/P = 1.977 c/d. Measured 1/P amplitude is only 1-38 ppm",
+    "A real 250 ppm, 3.1 h box would put about 62/57/49 ppm at 1/P, 2/P, 3/P. The observed 3/P power is far larger than 1/P, which fits pulsation and not a transit",
+    "Light detrending changes nothing: deepest 0.5 h fold bin -248 ppm undetrended, -239/-240 ppm with 2 d/1 d median filters; box depth 166 ppm undetrended. Out of transit the fold swings +-150-200 ppm within 6 h, so there is no flat baseline",
+    "Free-frequency fit of 2 sinusoids per season (found 1.983, 2.963 c/d; transits masked) drops depth to 57 ppm; 4 or 6 sinusoids give 62 ppm",
+    "Injection: 250 ppm box at phase 0.25, same cleaning -> recovered 266-272 ppm, so the cleaning does not eat transits; the TCE dip is mostly the two modes",
+    "Residual after cleaning: 62 ppm vs std 20 ppm of the same statistic at 37 other phases (max 49) and 14 ppm at 38 nearby trial periods; per sector 42/61/63/77 ppm; residual dip ~1-2 h wide, narrower than the 3.1 h TCE",
+    "Shape before cleaning (1 h bins, -6..+6 h): +174 +130 +3 -65 -130 -218 -200 -52 +78 +62 -4 -30 ppm, a slow wave with overshoot, not flat-bottomed; dips also at phase 1/3 (-100) and 2/3 (-91)",
+    "ExoFOP TIC 75315883: no TOI/CTOI, no imaging or spectroscopy; contamination ratio 0.0099. Gaia within 60\": brightest neighbour G 16.8 at 40\" (7.4 mag fainter); vet.py centroid 8.3\" at 2.0 sigma",
+    "Not run: TPF difference imaging, SIMBAD/ASAS-SN lookup, K2/Kepler (none listed on ExoFOP)"
+  ],
+  "model": "claude-opus-5-5"
+}
