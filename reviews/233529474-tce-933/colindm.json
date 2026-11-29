@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "TIC 233529474 (Gaia Teff 6719 K, logg 4.12, G 9.86) is a multi-periodic gamma Dor-type pulsator. Its strongest periodogram peak (0.46661 d) is almost exactly P/2 of the TCE, and the 'transit' is that pulsation folded: the depth at the fixed ephemeris drifts per sector from +1750 ppm (S14) through zero (S40-47) to -1310 ppm, a brightening, in S84-85, as the pulsation slips 0.0003 c/d against 2/P. A transit would keep its depth; this does not. Neighbours are too faint to matter.",
+  "evidence": [
+    "SPOC 2-min, 19 sectors (S14-85). Lomb-Scargle of the undetrended normalized flux, all sectors: peaks 2.14314 c/d (0.46661 d, power 0.164), 2.34940 c/d (0.42564 d, 0.154), 4.45363 c/d = their sum (0.045). Same two peaks top every single sector.",
+    "TCE 2/P = 2.14284 c/d vs the pulsation at 2.14314 c/d: 0.014% apart, so over the 1700-day baseline the pulsation drifts ~0.5 cycle against the TCE ephemeris.",
+    "Per-sector depth at the TCE ephemeris after vet-style flattening (0.53 d window, transits masked): S14 1748, S15 1212, S16 1517, S19-S26 1196-1353, S40 405, S47 -208, S49-S54 -366 to -653, S84 -1312, S85 -1267 ppm (errors 15-22 ppm). Sign flip = not a transit.",
+    "Raw (unflattened) per-sector p5-p95 range 3540-3840 ppm and rms ~1100 ppm in every sector: no flat baseline exists anywhere; the star varies at ~10x the 394 ppm vet depth.",
+    "Combination frequency f1+f2 at 4.454 c/d and two close g-mode-like peaks near 2.1-2.4 c/d on a 6700 K, logg 4.1 star are the classic gamma Doradus signature.",
+    "Record's own orbit fold shows a two-humped wave (minima at phase 0 and ~0.42, maxima ~+150-220 ppm at 0.25 and 0.65) and vet.wave_ppm 751 vs depth 394: consistent with pulsation, not a box transit.",
+    "Gaia DR3 cone 60 arcsec (CfA VizieR I/355/gaiadr3): target G 9.86, RUWE 1.001, NSS 0; the 8 neighbours are G 18.2-20.7 (>=8.3 mag fainter), unable to produce a 0.35% variation. TIC contamination ratio 0.0014.",
+    "ExoFOP: no TOIs/CTOIs; no Gaia DR3 variability classification found (I/358/vclassre empty at 5 arcsec); VSX 150 arcsec returned nothing.",
+    "Pixel difference image not run; not needed given the signal is the target's own dominant pulsation and neighbours are negligible."
+  ],
+  "model": "claude-opus-5-5"
+}
