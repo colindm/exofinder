@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 87215 is a 6850 K subgiant (TIC: R 3.17 Rsun, M 1.48 Msun) and, across 38 SPOC 2-min sectors, a multi-periodic pulsator: g-mode-like groups near 0.72, 0.84-0.89 and 5.29 c/d. The TCE at 1.4418 c/d is not a transit. Once the other modes are removed, the fold is a smooth wave (+60/-70 ppm) spanning the whole phase, not a box. Its amplitude changes from 85 to 98 to 23 ppm between the 2019, 2021-22 and 2023-24 seasons, and its best period drifts. Also, P = 0.694 d would put a planet at a/R* = 1.19, grazing this star's photosphere.",
+  "evidence": [
+    "ExoFOP TIC 219812966 = HIP 87215: Teff 6854 K, logg 3.61, R 3.17 Rsun, M 1.48 Msun, rho 0.065 rho_sun, Tmag 8.26. No TOI/CTOI. No VSX within 300\". No Gaia DR3 variability or NSS entry. RUWE 0.84.",
+    "Lomb-Scargle of all 38 PDCSAP sectors (604k points): 0.8603 c/d 107 ppm, 0.8682 85, 0.7206 50-68, 2.163 56-63, 1.4409 64, 5.295 71, 0.8451 46, plus close multiplets (0.7182/0.7188/0.7212, 5.265-5.295). This is a hybrid gamma Dor/delta Sct-like spectrum.",
+    "1/P = 1.4418 c/d sits on the harmonic ladder of the 0.7206 c/d group: peaks at 0.72060, 1.44094, 2.16298, 2.88362 c/d (ratios 1 : 2.000 : 3.002 : 4.002 within ~2 frequency-resolution elements).",
+    "After prewhitening 25 non-1/P frequencies, the fold at P (40 bins, ~5 ppm errors) is a smooth wave: +45 to +68 ppm over phase -0.37 to -0.15, -44 to -71 over +0.03 to +0.23. The minimum is broad and offset, with no flat out-of-transit baseline.",
+    "Per-season BLS on the residuals always takes the widest allowed duration (3.6 h vs 2.4 h in the TCE). Depths are 102, 124, 49 ppm. The sinusoid amplitude near 1/P is 85 ppm (S14-26), 98 ppm (S40-60), 23 ppm (S73-86). Best periods drift from 0.69363 to 0.69375 d.",
+    "Fixed-ephemeris box depth (2.4 h) on the residuals: 58.8+-3.6, 122.8+-3.2, 5.7+-3.3 ppm per season. A real transit cannot vanish in 2023-24.",
+    "Odd/even on the residuals: 64.6 vs 67.0 ppm, so no 2P EB signature. vet.py's 2P control noise is 127 ppm, which shows how strong the variability is.",
+    "Kepler's law: M=1.48 Msun, P=0.69357 d gives a = 0.0175 AU = 3.76 Rsun = 1.19 R*. A 2.6 R_E planet would orbit just 0.19 R* above the photosphere of an evolved star.",
+    "Not done: pixel-level difference image. Gaia shows G=15.88 at 19.5\" and G=18.31 at 26.4\" (could host 57 ppm only with 4.7% / 43% eclipses), but an EB would not change amplitude 4x between seasons."
+  ],
+  "model": "claude-opus-5-5"
+}
