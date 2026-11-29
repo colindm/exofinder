@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.504 d 'transit' is the trough of a quasi-sinusoidal 0.504 d modulation (8.6 ppt semi-amplitude in S42-43, 14.2 ppt in S70-71) on this M dwarf, almost certainly spot rotation. There is no flat out-of-transit baseline: the 2-day detrend leaves a 16 ppt 'dip' in S42/43 only because it follows the sine; in S70/71 the modulation minimum shifts to phase ~0.71 and the ephemeris depth is -0.8 to -1.3 ppt (none). Pixel amplitude map puts the variability on the target, not the G=15.3 neighbour at 32\".",
+  "evidence": [
+    "SPOC 120 s PDCSAP S42/43/70/71: Lomb-Scargle top peak in every sector at 0.5033-0.5052 d (raw flux, no detrending); the TCE period is 0.504384 d, i.e. the signal is the variability period itself.",
+    "Raw fold with 3-day median trend removed, 1+2 harmonic fit at P: semi-amplitude 8248/8778 ppm (S42/S43) vs 13772/14537 ppm (S70/S71); 2nd harmonic only 1.6-2.8 ppt: smooth sinusoid, no box or flat baseline.",
+    "Phase of minimum on the record ephemeris: 0.91/0.94 in S42/S43 but 0.72/0.71 in S70/S71; amplitude changed ~60% between 2021 and 2023: evolving spots, not a fixed-phase eclipse.",
+    "Depth at ephemeris after 2-day flatten (transits masked): S42 15770+-1069, S43 16592+-1073, S70 -848+-896, S71 -1265+-1010 ppm: 'transit' only exists where the sine trough lines up.",
+    "Record itself: vet.wave_ppm 20282 vs depth 7119 ppm; strongest dip elsewhere at phase 0.612 is 7938 ppm, deeper than the 'transit'.",
+    "2P fold (S42+43 and S70+71): amplitude at 2P 736/907 ppm vs 8631/14157 ppm at P: no alternating minima, so not a contact binary at 1.009 d.",
+    "Star: Gaia DR3 41872327659525504, G=16.30, BP-RP=3.02, plx 6.89 mas, RUWE 1.044, M dwarf (R=0.38 Rsun); a 0.5 d rotation is plausible for an active young M dwarf.",
+    "Pixels (S71 SPOC TPF): per-pixel sinusoid amplitude at 0.5045 d peaks on the 2x2 aperture pixels; amplitude-weighted centroid (4.74,4.62) vs target (4.51,4.53) and neighbour (6.05,4.26).",
+    "Gaia within 60\": G=15.30 (BP-RP 1.42) at 32.0\", G=19.8 at 28.6\", G=20.4 at 59.1\"; none flagged variable or NSS. ExoFOP TIC 435280782: no TOIs, CTOIs or planets; contamination 0.061."
+  ],
+  "model": "claude-opus-5-5"
+}
