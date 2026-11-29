@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 102684 (F star, 6710 K, 2.05 R_sun, Tmag 6.6) varies at the TCE period itself: the strongest periodogram peak in every sector is 2.14-2.16 d, a 160-400 ppm semi-amplitude wave with a strong 3rd harmonic whose amplitude and shape change between sectors. The 132 ppm 'transit' sits on its steep falling flank. Fitting the raw flux per sector with the wave (4 harmonics of P) plus a box gives box depths -51 to +61 ppm (mean ~14), while an injected 132 ppm box is fully recovered. The dip is the wave carved by the 0.62 d detrending.",
+  "evidence": [
+    "SPOC 2-min, 15 sectors (S16-85). Lomb-Scargle of undetrended normalized flux, every sector: top peak 2.137-2.159 d (power 0.12-0.48), plus 0.715 d = P/3. All-data: 0.46594 c/d (2.14622 d, power 0.307) vs TCE 1/P 0.46584 c/d.",
+    "Raw per-sector p5-p95 range 1000-1340 ppm vs ~330 ppm rms of white noise: no flat baseline; the 20-bin raw fold shows a ~600-900 ppm peak-to-peak wave with the TCE dip on the descending flank right after a +250-320 ppm bump.",
+    "Joint fit per sector, raw flux = quadratic per orbit + 4 harmonics of P + box at the ephemeris: box -51 to +61 ppm (errors 10-17), sector mean ~14 ppm. With only 2 harmonics the box is 55-224 ppm, i.e. what 'depth' exists depends on how much of the wave is modelled.",
+    "Injection: adding a 132 ppm, 4.97 h box to every sector and refitting the same 4-harmonic model recovers 81-193 ppm (offset by the true values above), so the model would keep a real transit of this depth.",
+    "Wave changes: fundamental semi-amplitude 164-207 ppm (S16-25), 296-330 (S52-58), 323-395 (S76-78), 257-271 (S83-85); 3rd harmonic 39-126 ppm; phase drifts -0.18 to -0.38 over 5 yr. Evolving, not a fixed orbit-locked phase curve.",
+    "Vet-style flattened depth per sector is inconsistent: 66-261 ppm with 5-8 ppm errors. Record's vet.wave_depth_left 0.29 agrees that most of the dip is predicted by the out-of-transit wave.",
+    "Gaia DR3: target G 6.89, plx 12.74, RUWE 0.81, NSS 0. A common-proper-motion companion 4.2\" south (Gaia DR3 2270940872315200640, G 13.89, plx 12.59, RUWE 8.18) adds ~0.16% of the flux; unresolved by TESS. Which star makes the 2.15 d wave was not determined.",
+    "Rotation at 2.15 d on a 2.05 R_sun star means v_eq ~48 km/s, ordinary for an F star; a 6700 K, logg 3.9 star could also pulsate. Either way the signal is variability, not a transit.",
+    "ExoFOP: HIP 102684, no TOIs/CTOIs, contamination ratio 0.013. Gaia DR3 vari_classifier: no entry within 5\". Pixel/centroid test not possible (saturated, record skipped it; companion 4.2\" is sub-pixel)."
+  ],
+  "model": "claude-opus-5-5"
+}
