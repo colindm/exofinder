@@ -1,0 +1,16 @@
+{
+  "verdict": "planet-like",
+  "summary": "Already known: this is TOI-1708.01 (ExoFOP: TESS disposition PC, TFOP APC; QLP P=11.44192 d), which vet.py missed because the TOI period is 0.25% off the SPOC period and PERIOD_TOL is 0.2%. Independently, the 5 TESS transits (S20, S47, S60) are flat-bottomed and consistent in depth (k 0.065, 8.9 R_earth). The duration fits the Gaia stellar density, there is no secondary, and Gaia (RUWE 0.90) and Gemini speckle show no companion. Nothing I checked rules out a planet, but it is not a new candidate.",
+  "evidence": [
+    "ExoFOP TIC 241173474 = TOI-1708 (Gaia DR3 924349877760324480); TOI 1708.01 P=11.44192 d, 5510 ppm, 3.84 h, disp PC / TFOP APC; second parameter set P=11.470237 d (Lafarga et al. 2026, RAVEN)",
+    "known-TOI filter miss: 11.4702/11.44192 = 1.00248, outside vet.py PERIOD_TOL 0.002, so same_signal() was false although it is the same transit",
+    "5 events (S20 TESS-SPOC 30-min, S47/S60 SPOC 2-min), central depths 4278, 4432, 4907, 4578, 4643 ppm; all-data BLS P=11.470343 d",
+    "shape (2-min): 4400-5160 ppm from -1.5 h to +1.5 h of a ~4.3 h transit, flat-bottomed U, not V",
+    "limb-darkened fit: k 0.064, b 0.20, a/R* 21.5 (chi2 53.8 / 50 bins); with a/R* fixed at 18.0 (Gaia FLAME R 1.25, M 1.11), chi2 53.4, k 0.066, b 0.58: duration fits the star; Rp about 8.9 R_earth",
+    "odd/even and secondary: phase 0.5 -32 +- 50 ppm; strongest dip elsewhere phase 0.182, 233 ppm, 3.8 sigma in 1230 ppm rms data (not significant)",
+    "Gaia DR3: G 10.76, plx 4.32 mas, RUWE 0.90, RV 25.80 +- 0.28 km/s (18 transits, no excess scatter), NSS 0; VSX: nothing within 120 arcsec",
+    "ExoFOP: Gemini/Alopeke speckle, delta 5.41 mag at 0.5 arcsec, no companion listed; Keck/HIRES and TRES spectra on file; LCO 1 m zs time series 2021-02-08",
+    "neighbours: brightest within 60 arcsec Tmag 16.1 (5.7 mag fainter), too faint for a 0.45% dip; vet.py centroid 1.0 arcsec (0.7 sigma)"
+  ],
+  "model": "claude-opus-5-5"
+}
