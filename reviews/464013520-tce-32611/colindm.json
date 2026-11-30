@@ -1,0 +1,16 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Four 2-min SPOC sectors (12, 39, 66, 93) cover three epochs of the 32.61 d ephemeris. The S12 event is absent in PDCSAP (-120 ppm). Epoch 45 (S66) falls in a data gap. The two events that carry the depth sit within 0.01 d of a gap edge (S39) and 0.03 d of the sector end (S93), and both coincide with a ~3300 e-/s jump in SAP background plus quality flags. The in-transit shape is a slow decline and an abrupt edge, not a transit. This looks like a scattered-light or edge artefact, not a planet.",
+  "evidence": [
+    "Per-epoch, quality_bitmask=none, local baseline 0.75-4 durations from mid-time. S12 epoch 0 (tc 1637.53): PDCSAP depth -120 ppm, i.e. no dip. Flags 32/128 (desaturation/manual exclude) within 1.5 durations.",
+    "S39 epoch 23 (tc 2387.578): PDCSAP 960 ppm, but mid-transit is 0.01 d before a 1.0 d data gap (2387.59-2388.60). SAP background rises by ~3311 e-/s in transit vs the local baseline. Flags 128, 512, 32768 nearby.",
+    "S66 epoch 45 (tc 3105.02) falls in the mid-sector gap (3107.91-3110.78 edge region; no in-transit cadences), so it gives no test.",
+    "S93 epoch 68 (tc 3855.064): PDCSAP 1125 ppm, 0.03 d from the last good cadence of the sector (3855.10). SAP background +3305 e-/s in transit. Flags 128, 4096, 32768.",
+    "Ingress and egress halves are unequal: S39 PDCSAP 832 vs 1625 ppm (SAP 568 vs 2134); S93 PDCSAP 859 vs 1712 ppm. The deepening runs into the data edge, a ramp rather than a flat-bottomed transit.",
+    "Record fold (vet.fold) drops gradually from ~-90 to -1950 ppm across the window, then jumps back to about +400 in a single bin. Record sector check: S93 2404 ppm vs the rest 463 ppm (ratio 0.19).",
+    "SAP vs PDCSAP disagree event by event: S12 SAP 625 vs PDC -120 ppm. Only two usable events, both at data edges with background excursions. That is consistent with scattered light, not an astrophysical eclipse.",
+    "Not run: pixel-level difference images (Tmag 7.2, saturated, so vet.py skipped the centroid) and ExoFOP/Gaia lookups. The verdict rests on the timing and background evidence above."
+  ],
+  "model": "claude-opus-5-5"
+}
