@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 107 ppm 'transit' sits at the trough of a coherent 2.08-d wave that is 2-3x deeper than the dip. The strongest Lomb-Scargle peak in the light curve is at P (220 ppm). Out-of-transit data alone carry a 140-331 ppm sinusoid at P in all 9 sectors, with its minimum at phase 0.00-0.17. A 3.8 R_E body cannot make that: its reflection limit is ~20 ppm. Per-sector depths scatter from 0 to 90 ppm. The host is a 6556 K, logg 3.5 subgiant. The per-pixel fit did not place the wave on the 44\" variable neighbour, but it was too noisy to localise it either.",
+  "evidence": [
+    "Lomb-Scargle of PDCSAP (2-d running median), 0.2-5 c/d: top peak 0.4813 c/d (2.078 d, 220 ppm) = 1/P within resolution (0.0023 c/d over S40-55); its window aliases at 0.4913/0.4712 c/d come next",
+    "Sinusoid at P fit to out-of-transit data only (+-1.5 dur masked), per sector S40,47-52,54,55: 315,191,255,140,193,331,206,247,296 ppm; phase of minimum 0.00-0.17 in every sector (coherent over ~430 d)",
+    "Same fit at control periods 0.75-1.33 P: median 18 ppm, max 72 ppm, so the P wave is >3x any control",
+    "At 2P the out-of-transit wave is all in the 2nd harmonic (233 ppm) with a 31 ppm fundamental: alternate cycles match, no 2P binary orbit",
+    "Reflection limit for a 3.8 R_E body at a/R* 2.26 around 3.36 R_sun: (Rp/a)^2 ~21 ppm, 10x below the observed wave",
+    "Per-sector box depth (0.5-d running median), PDCSAP: S40 0+-17, S47 44, S48 71, S49 65, S50 58, S51 90, S52 45, S54 39, S55 21+-18 ppm; SAP similar (24-90). vet.wave_ppm 354, wave_depth_left -0.55",
+    "TIC 8.2: Teff 6556 K, logg 3.52, R 3.36, M 1.36, Tmag 9.40; ExoFOP: no TOI/CTOI/planet, contamination ratio 0.009",
+    "Gaia DR3 within 60\": G=14.53 at 44.3\" (Teff 4338, RUWE 2.20, Gaia VARIABLE, classifier SOLAR_LIKE); needs ~2% amplitude to make 225 ppm on target",
+    "Per-pixel P-sine fit, S51/S55 2-min TPFs: aperture wave 306/164 ppm; the wave-weighted centroid shifts 0.7 px and 2.4 px in different directions, neither toward the neighbour. Not localised"
+  ],
+  "model": "claude-opus-5-5"
+}
