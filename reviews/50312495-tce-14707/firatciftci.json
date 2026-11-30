@@ -1,0 +1,16 @@
+{
+  "verdict": "false-positive",
+  "reason": "other",
+  "summary": "Not a new signal: a period alias of the known TOI-1211.01 on the same star (TIC 50312495 = TOI-1211, PC, P=18.16636 d). The SPOC s1-s13 TCE saw only S2 and S13, and 14.705 d fits two real TOI-1211.01 transits 308.8 d apart (21 x 14.705 = 17 x 18.166) plus noise. Folding all 11 sectors at 14.705 d leaves no dip outside those two events (50+-30 ppm), and a blind BLS over S2-S96 recovers 18.1664 d at SNR 13. The TOI cross-match missed it because 14.705/18.166 = 17/21, not a simple harmonic.",
+  "evidence": [
+    "ExoFOP: TIC 50312495 is TOI-1211 (TFOPWG PC); TOI-1211.01 P=18.1663644+-0.0000712 d, epoch BJD 2460180.1464, depth 624 ppm, 2.46 h, 2.8 R_earth (qlp-s69-ffi)",
+    "ephemeris link: (TCE t0 1363.5406 - TOI t0 3180.1464)/18.16636 = -99.998 epochs, so the TCE's first event is a TOI-1211.01 transit; S2->S13 events 308.81 d apart = 21 x 14.7050 = 17 x 18.1650",
+    "SPOC 2-min PDCSAP, S2,13,27-29,67-69,94-96, flattened 0.75 d with transits masked: of 17 TCE events only S2 1363.54 and S13 1672.35 sit on a TOI transit (0.03 and 0.01 d); depth there 511+-83 ppm, the other 15 events 50+-30 ppm",
+    "depth at P=14.705 d by season: S2+13 363+-60, S27-29 99+-53, S67-69 -39+-51, S94-96 14+-67 ppm; the 14.7 d signal does not persist after year 1",
+    "depth at TOI P=18.16636 d by season: S2+13 512+-70, S27-29 437+-58, S67-69 454+-74, S94-96 308+-61 ppm; present in every season",
+    "blind BLS 1-40 d, all sectors: top peak P=18.16643 d SNR 13.2, 380 ppm, t0 1363.506; its aliases (9.083, 36.33, 27.25 d) follow; nothing at 14.70 d (best in 14.6-14.8 d: SNR 5.5, 151 ppm)",
+    "BLS on S27-S96 alone, independent of the year-1 data: top peak again 18.16643 d (SNR 10.0, 328 ppm)",
+    "star: TIC v8 G dwarf Teff 5573 K, R*=1.14 R_sun, Tmag 9.81, d=133 pc, contamination ratio 0.007; vet.py's 1.6 R_earth comes from the alias diluting the 18.17 d transits"
+  ],
+  "model": "claude-opus-5-5"
+}
