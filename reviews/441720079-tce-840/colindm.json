@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 70-90 ppm dip is the trough of a coherent stellar oscillation at exactly P, not a transit. Out-of-transit data alone (transits masked +-1.5 dur) carry a 63-87 ppm sinusoid at P in every season from 2019 to 2024, 3x above any control period, with its minimum offset ~0.15 in phase from the 'transit'. That offset rules out reflection or ellipsoidal light. The host is a 7026 K, logg 4.06 F0 star in the gamma Dor strip, with several other 43-54 ppm peaks at 0.3-0.63 c/d. The signal is in both SAP and PDCSAP, so it is astrophysical but not a planet.",
+  "evidence": [
+    "PDCSAP, 2-d median detrend, transits masked +-1.5 dur: 1-harmonic fit at P=0.839772 d gives 63.4 (S14-20), 86.7 (S21-26), 73.1 ppm (S84-86); phase of minimum 0.881/0.858/0.813",
+    "Same fit at control periods 0.75-1.33 P (harmonics excluded): median 7.9 ppm, max 25.3 ppm; the P term is ~3x the largest",
+    "Lomb-Scargle of detrended PDCSAP, 0.2-5 c/d: top peak 1.1908 c/d = 1/P (67 ppm); next peaks 0.39, 0.55, 0.30, 0.32, 0.63 c/d at 43-54 ppm, i.e. multi-periodic low-frequency variability",
+    "Unflattened PDCSAP periodogram: 0.8398 d peak at 73.6 ppm. A 70-80 ppm box with a 0.14 duty cycle makes only ~22 ppm at the fundamental, so most of the power is a wave",
+    "0.5-d detrended fold in 40 bins: -84/-92 ppm around phase 0, plus a second -73 ppm trough at phase ~0.70 and +44 ppm at ~0.45, a multi-harmonic wave rather than one box",
+    "Record: vet.wave_ppm 126.9 (1.8x depth), wave_depth_left -1.23, matching the 'carved dip' pattern of earlier review FPs",
+    "TIC 8.2: Teff 7026 K, logg 4.06, R 1.92, M 1.55 (HIP 83092, Tmag 9.08); 1.19 c/d sits in the gamma Dor g-mode range",
+    "Per-sector depths (0.5-d running median, box): PDCSAP 40-119 ppm (S85 -3+-20, S22 40+-19); SAP 15-183 ppm; both present, so not a PDC artefact",
+    "Box depth 79+-5 ppm (0.5-d window) vs 97+-5 ppm (2-d window): depth grows with gentler detrending, as expected for a long-period wave, not a fixed transit",
+    "Gaia DR3 within 60\": G=10.12 at 45.6\" (Teff 6299, RUWE 0.82) could host ~200 ppm if diluted; vet centroid 27.2\" at 1.9 sigma. Not resolved, does not change the verdict",
+    "ExoFOP TIC 441720079: no planets or TOIs listed; TIC contamination ratio 0.20; Gaia RUWE 0.998, NSS 0"
+  ],
+  "model": "claude-opus-5-5"
+}
