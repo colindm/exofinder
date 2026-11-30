@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 289 ppm 'transit' is the trough of a strong, coherent periodic modulation, not a separate dip. Undetrended PDCSAP (30 sectors, S27-S96) is dominated by a 1.45596 d sinusoid (~1350 ppm semi-amplitude, the star's top periodogram peak) with exact harmonics of 2.91192 d; the TCE sits at its minima. Fitting that waveform out of transit leaves 240+-86 ppm (2.8 sigma, off-centre) in PDCSAP and 21+-86 ppm in SAP. Gaia DR3 flags the star VARIABLE (class DSCT|GDOR|SXPHE). Either a pulsator/rotator or an ellipsoidal binary at 2P; not a transit.",
+  "evidence": [
+    "Lomb-Scargle of undetrended SPOC 2-min PDCSAP, 30 sectors (471k points): top peak 0.686832 c/d (P=1.455960 d, ~1360 ppm, 0.01% off the TCE period); next 0.343416 c/d (2.911920 d, exactly half the frequency) and 1.030281 c/d (3x that); one harmonic series of a 2.912 d fundamental.",
+    "Per-sector fit (quadratic per orbit + harmonics of 2P) on PDCSAP: P term 948-2039 ppm semi-amplitude in all 30 sectors, phase drifting smoothly 175 -> 130 deg from S28 to S96 (matches the 1.6e-4 d offset between TCE and periodogram period); 2P term 383-2332 ppm in every sector.",
+    "Fold of undetrended PDCSAP at 2P: peak-to-peak ~4000 ppm, unequal maxima (+2250, +1160 ppm) and minima (-1820, -1010 ppm); both TCE epochs fall at the minima. The vet's 289 ppm box is this trough left behind by the 0.69 d flattening window.",
+    "Harmonics 1-6 of 2P (or 1-3 of P) fitted to out-of-transit data only, then box depth in transit: PDCSAP 240+-86 ppm (SNR 2.8, vs 10.4 in the record), residual dip centred +0.04 phase (+1.4 h), not at T0; elsewhere the same residual swings +-100-150 ppm.",
+    "SAP flux with the same fit: in-transit residual 21+-86 ppm (SNR 0.2). SAP P-modulation 480-1750 ppm vs PDCSAP 950-2040 ppm, as expected from CROWDSAP 0.46-0.51 (half the aperture light is from other stars).",
+    "Gaia DR3 5262235270121936768 (CfA VizieR): G 13.04, BP-RP 0.68, plx 0.891 mas, RUWE 1.26, VarFlag VARIABLE; vari_classifier (I/358/vclassre) class DSCT|GDOR|SXPHE, score 0.64. TIC Teff 6827 K: an F star in the gamma Dor range.",
+    "Neighbour 2.15\" away: Gaia 5262235270120571392, G 13.91, same parallax (0.858) and proper motion, so a wide companion. RUWE 2.18, ipd_frac_multi_peak 3, RV 18.7+-5.4 km/s. TIC 176874136 is flagged SPLIT into 764706087 + 764706085 (Tmag 12.70/13.54). The pixels can't separate them.",
+    "TPF S90 per-pixel fit of the P term: the fractional amplitude rises toward the target (row 5: 374-409 ppm on the Tmag 11.5 giant 29\" away, 842-1521 ppm on the target pixels). Amplitude-weighted centroid is 0.24 px nearer the target than the flux centroid: not the giant.",
+    "Duration vs density: R*~2.08 R_sun (record; Gaia L ~8 L_sun at 1.12 kpc agrees) and M~1.6 M_sun give a/R*~3.0 and a ~3.7 h longest central transit; 5.55 h is 1.5x that. The record has no duration_factor (TIC mass missing), so this check was not run by vet.py.",
+    "Record hints agree: vet.wave_ppm 2400 = 8x the 289 ppm depth. mod_2p passed only because its control-period noise (12955 ppm) comes from the slow-flattened curve's red noise, not because 2P is quiet: 925 ppm at 2P here, coherent in every sector.",
+    "Not checked: ExoFOP page and K2/Kepler (far southern CVZ, no K2 coverage); a VSX/ASAS-SN search beyond what vet.py ran; spectroscopy that could tell pulsation from an ellipsoidal binary."
+  ],
+  "model": "claude-opus-5-5"
+}
