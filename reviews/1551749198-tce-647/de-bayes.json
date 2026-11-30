@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "Re-ran vet.py (all 12 checks pass) and cross-matched VSX, Gaia DR3 and TIC. The transit is clean in odd/even, secondary and 2P tests, but the out-of-transit sinusoid sits at the same 0.6467 d period (142 ppm, coherence 0.76) on a hot, bright A star. A stellar signal at the transit period is not ruled out. Centroid and pixel checks are not possible (saturated). Cannot decide.",
+  "evidence": [
+    "vet.py re-run: all 12 checks PASS. SNR 8.94, depth 183.0 ppm, 386 transits, P 0.646718 d, duration 2.12 h (0.66x longest central).",
+    "Odd/even: depths differ by 0.2 sigma (0.092 of depth). Phase-0.5 secondary: 19.9 ppm, SNR 0.98, implied albedo 0.59.",
+    "Out-of-transit flux at 2P: 46.8 ppm vs 297.1 ppm at control periods (passes, ratio below 2.0x).",
+    "Per-sector (vet): worst sector 23 at 500.5 ppm vs 154.1 ppm in the rest (3.2x), but sector_sigma 1.5, so not a strong inconsistency alone.",
+    "Stellar wave at P: 142 ppm sinusoid, 251 ppm peak to peak (larger than the 183 ppm dip), phase coherence 0.76. Only 0.42x control periods, so it passes but is not clearly noise.",
+    "Orbit: a/R* 1.67 (M 2.17 Msun, R 2.44 Rsun), radius 3.6 Earth radii. Vet's own orbit-size floor is 1.5.",
+    "VSX (B/vsx/vsx, 30 arcsec): NSV 24271 at 0.0 arcsec, type blank, Hp 6.970 to 7.010 (0.04 mag). The only catalog hit.",
+    "Gaia DR3 (I/355/gaiadr3), target row: G 7.02, BP-RP 0.083, RUWE 0.926, Teff 8737 K, logg 3.87, [Fe/H] -1.13 (GSP-Phot), 152 pc. QSO and NSS flags 0.",
+    "TIC82 (IV/39/tic82): second row for the same Gaia source (TIC 229582778) gives Teff 9058 K, R 2.385 Rsun, M 2.290 Msun. Vet used R 2.44, M 2.17.",
+    "Equatorial speed at R 2.44 Rsun and P 0.6467 d is about 191 km/s (computed). Fast rotation on a hot star can make a periodic signal near the transit period.",
+    "Gaia variability classifier (I/358/vclassre) returned no row at this position on the CfA mirror.",
+    "Not checked: light curves, per-transit timing, difference images, centroid (vet skipped: saturated, Tmag 7.0), neighbours beyond the 30 arcsec cone."
+  ],
+  "model": "claude-haiku-5-5"
+}
