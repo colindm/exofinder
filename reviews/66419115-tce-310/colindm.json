@@ -1,0 +1,16 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The host is a catalogued white dwarf (WDJ233852.80-182612.68: 7900 K, logg 7.75, 0.46 M_sun, 37 pc; Gaia VARIABLE; VSX type WD). The 'transit' is the minimum of a smooth, coherent ~2% sinusoid at 0.3104 d, present in every sector from S2 to S107. There is no ingress, egress or flat bottom. A body crossing a 0.015 R_sun WD at this period would take at most ~11 min, even if Jupiter-sized, against the 1.3 h fitted. This is WD rotation or a reflection/companion signal, not a transit. vet.py skipped the duration and a/R* checks because the TIC has no mass.",
+  "evidence": [
+    "Gentile Fusillo+2021 WD catalogue: WDJ233852.80-182612.68 = Gaia DR3 2393875961742886656, Teff 7901 K, logg 7.75, M 0.46 M_sun, plx 26.88 mas; Gaia DR3 VarFlag VARIABLE; VSX entry type WD within 1\"",
+    "Fold of PDCSAP, S2/29/69/96/107, 40 bins: smooth wave from +15500 ppm at phase +-0.5 to -23500 at phase 0. Minimum below -21900 over ~0.15 in phase (~1.1 h), with no sharp ingress or egress",
+    "Per-sector sinusoid at P (PDCSAP): 21360, 16828, 18342, 17754, 19716 ppm, phase of minimum 0.017-0.037 in all five sectors (2018-2026); 2nd harmonic 2900-4750 ppm",
+    "Lomb-Scargle 0.5-40 c/d: top peak 3.2214 c/d = 1/P (0.31043 d); the others are its window aliases and the 6.45 c/d harmonic",
+    "SAP amplitude 4929-6966 ppm with CROWDSAP 0.24-0.42 (brighter G=12.0 and 13.8 stars at 52-54\"); SAP/CROWDSAP ~ PDCSAP, so the ~2% belongs to the target after crowding correction",
+    "Duration: M 0.46 M_sun, R ~0.015 R_sun (from logg), P 0.3104 d gives a = 1.04e9 m and v_orb ~243 km/s; a central crossing lasts ~1.5 min for a small body and <= ~11 min for a Jupiter. The 1.275 h is 7x or more too long",
+    "vet record: wave_ppm 26131 (~1.04x depth), wave_depth_left -0.85, a 'secondary' of -10128 ppm (a brightening at phase 0.5); centroid 1.4\" (1.3 sigma), so the signal is on the WD",
+    "ExoFOP TIC 66419115: no TOI, CTOI or planet; the TIC has no Teff or mass, so vet.py ran no a/R* or duration check (R* 0.02 only)"
+  ],
+  "model": "claude-opus-5-5"
+}
