@@ -1,0 +1,15 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Host is NSV 4118, a V=7.0 A9V star listed as a suspected variable, so pulsation is expected. The folded signal at 0.415 d is a smooth sinusoid-like wave, not a flat-bottomed transit, and the star would need a/R*=1.69 (grazing its own surface) to hold a planet. Depth also varies strongly between sectors.",
+  "evidence": [
+    "SIMBAD/VSX (CfA mirror): target is NSV 4118, V=7.0, spectral type A9V, an NSV suspected variable with no period given; A9V sits in the delta Sct / gamma Dor instability region.",
+    "Fold shape: dip is broad and rounded over the full orbit, with a matching brightening near phase 0.5 (+50 ppm), unlike a 1.5 h flat-bottomed transit in a 10 h period.",
+    "vet.py stellar wave: out-of-transit sinusoid 111 ppm at P (3.7x control periods), phase coherence 0.96 across sectors, wave period 0.41535 d vs 0.41506 d. The 95 ppm dip sits inside a 167 ppm wave.",
+    "Orbit size: a/R*=1.69 for 1.65 Rsun, 1.67 Msun star; a 1.8 Re planet at 10 h would orbit almost touching the photosphere (vet.py itself notes no known planet is under a/R*=2).",
+    "Sector consistency: sector 8 depth 174 ppm vs 64 ppm in the rest (7.4 sigma, ratio 0.37), which a transiting planet should not show; pulsation amplitude can change.",
+    "Centroid test skipped (saturated, Tmag 6.8), so a blend cannot be excluded from pixels; Gaia RUWE 1.01 (no binarity flag); the 8 Gaia sources returned within 30 arcsec are all G>15.9, so none is bright enough to mimic it.",
+    "Not checked: pixel difference images, momentum dump coincidence, and a full periodogram for other pulsation peaks."
+  ],
+  "model": "claude-sonnet-5-5"
+}
