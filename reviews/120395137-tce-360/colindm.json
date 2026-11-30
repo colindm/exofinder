@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 91810 is a 9250 K A star (one sector, S13). The 0.3597 d 'transit' is not a symmetric dip: flux drops sharply and then recovers slowly over ~0.3 in phase, so the orbit fold looks like a sawtooth. A 2-harmonic sinusoid fits the fold better than a box, and flux is 174 ppm higher before the dip than after it (7.5 sigma). This looks like A-star variability (pulsation or rotation at 2.78 c/d) that the detrending carved into a dip. It is not a transit.",
+  "evidence": [
+    "TIC v8.2: Teff 9253 K, R 1.63 Rsun, M 2.35 Msun, HIP 91810, G=8.80; only sector 13 at 2-min cadence (SPOC). No TOI/CTOI, no ExoFOP imaging or spectra.",
+    "Lomb-Scargle of PDCSAP S13: strongest peak 2.7815 c/d (P 0.3595 d, 112 ppm) plus 5.560 (77 ppm) and 8.341 c/d (49 ppm) harmonics. A 252 ppm, 1 h box would give only ~58 ppm at the fundamental.",
+    "Fold binned over the whole orbit (40 bins, 1 d median detrend, errors ~26 ppm): +50..+115 ppm over phase -0.3..-0.08, sharp drop to -289 ppm, then a slow climb through -176, -132, -78, -53 back to ~0 by phase +0.25. Asymmetric, sawtooth-like.",
+    "Mean flux at phase -0.2..-0.08 is 72 ppm, at +0.08..+0.2 it is -102 ppm. The 174+-23 ppm difference is 7.5 sigma using per-orbit scatter (6.7 sigma for 0.06..0.3 windows). A transit's ingress and egress sides would match.",
+    "Least-squares fits to the fold: box alone chi2 19019; 1f+2f sinusoid alone 18903 (better by 116 with 4 vs 1 free parameters); box+sines 18810. Even then the sine terms keep 81/49 ppm and the box shrinks from 263 to 171 ppm.",
+    "Matches the record's hint: vet.wave_ppm 207 against a 252 ppm depth, and wave_depth_left 0.57.",
+    "Depth holds across detrendings and halves: PDCSAP raw 260+-12, lightly flattened 257+-12, SAP 296+-16 ppm; first half of S13 293, second half 261 ppm. So it is coherent and on the target, as expected for a pulsation or rotation.",
+    "Gaia DR3 within 63\": brightest neighbour G=13.36 at 42\" (1.5% of the flux). Contamination 0.02 and vet centroid offset only 1.8 sigma, so a blend is not favoured. No Gaia DR3 variability-classifier or vari entry within 10\".",
+    "Duration is not the problem: 1.0 h vs ~3.2 h maximum for a central transit at a/R* 1.73. The shape is what rules it out."
+  ],
+  "model": "claude-opus-5-5"
+}
