@@ -1,0 +1,18 @@
+{
+  "verdict": "unsure",
+  "summary": "vet.py passes every automated check and VSX has no variable within 60 arcsec. But my per-transit depths are 34 +/- 19, 194 +/- 18 and 313 +/- 16 ppm, a 5 to 6 sigma spread by binned noise that a fixed-depth transit should not show. A Gaia common-proper-motion companion at 1.3 arcsec is a possible source. Pixels and centroid were not checked, so the data cannot decide.",
+  "evidence": [
+    "vet.py: SNR 25.02, depth 187 ppm, 3 clean transits (need 3), odd/even 0.1 sigma (0.13 of depth), secondary at phase 0.5 SNR -0.76 (-6.9 ppm), radius 1.3 Re, a/R* 139.8, duration 1.0x expected.",
+    "vet.py sector check: worst sector 23 at 29.4 ppm vs rest 260.1 ppm, sector_sigma -1.1, ratio 0.11. Not flagged, since its error is inflated by the 3-event scatter.",
+    "My per-transit depths (lightkurve flatten, transit masked, 2-min cadence, 9.06 h window): epoch +1 BTJD 1947.35 (S23) 34 +/- 19 ppm; epoch +10 BTJD 3421.29 (S77) 194 +/- 18 ppm; epoch +11 BTJD 3585.06 (S84) 313 +/- 16 ppm.",
+    "Epoch differences using out-of-transit scatter as error: +1 vs +10 is 160 +/- 26 ppm (about 6 sigma); +10 vs +11 is 119 +/- 24 ppm (about 5 sigma).",
+    "Only 3 transits fall in SPOC sectors 14 to 86 (24 sectors) for P = 163.771 d. All 3 have full in-transit coverage and flanks.",
+    "Gaia DR3 1625058605098521600 (target): G 7.53, BP-RP 0.85, RUWE 0.986, parallax 32.34 mas, pm (27.8, 445.9). TIC: Teff 5600 K, R 0.898 Rsun, M 0.990 Msun.",
+    "Gaia DR3 1625058605097111168 at about 1.3 arcsec: G 11.76 (about 2 percent of the combined flux), parallax 32.36 mas, pm (40.3, 436.7), RUWE 2.37. Common proper motion, so likely a bound companion.",
+    "VSX (B/vsx/vsx) within 60 arcsec: no rows returned. Vet's EB and TOI/CTOI cross-match found no match.",
+    "Other Gaia sources: G 16.3 at about 9 arcsec, G 15.8 and 15.2 at about 20 arcsec. Their flux is about 1/3000 to 1/1000 of the target, so each would need a 20 to 60 percent deep eclipse to make 187 ppm. Not checked in pixels.",
+    "Not checked: difference images in or out of transit, pixel-level aperture contamination, centroid (vet says not checked, saturated Tmag 7.1), momentum dumps and scattered light per event.",
+    "Not checked: whether the companion at 1.3 arcsec is an eclipsing binary (no light curve pulled), and the ASAS-SN or ZTF light curves."
+  ],
+  "model": "claude-haiku-5-5"
+}
