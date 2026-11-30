@@ -1,0 +1,18 @@
+{
+  "verdict": "unsure",
+  "summary": "Re-ran vet.py (all 13 checks pass, SNR 14.5, 473 transits, odd/even 1.0 sigma). Two things stay open: sector 50 shows the dip with the opposite sign (z -7.0, ratio -1.91), and an out-of-transit sinusoid at a period 0.05 percent from the transit period has an amplitude (49 ppm) close to the 55 ppm dip. Catalog checks found no VSX variable and no Gaia non-single-star flag. Pixel images were not inspected. The data do not settle planet versus stellar variability.",
+  "evidence": [
+    "vet.py re-run on candidates/462575057-tce-646.json: 13 of 13 checks PASS; SNR 14.54, depth 55.2 ppm, 473 transits (469 clean), P 0.646212 d, duration 2.02 h",
+    "odd/even: depths differ by 1.03 sigma (0.253 of depth); secondary at phase 0.5: -19.8 ppm, SNR -5.24; strongest other dip at phase 0.651 SNR 8.93 (noise 11.29)",
+    "stellar wave: sinusoid at 0.645889 d (0.05 percent from P), 49.3 ppm amplitude, 0.85x control periods, phase coherence 0.63; removing it leaves -0.44 of the dip, so the wave does not explain the dip",
+    "sector depth: worst sector 50, depth -132.3 ppm vs rest +69.2 ppm (opposite sign), sector_sigma -7.0, sector_ratio -1.91. Not listed among the 13 PASS checks in the record; I read it as a warning",
+    "stellar params from vet: R* 1.52 Rsun, M* 1.50 Msun, a/R* 2.37, duration factor 0.93x the central-transit expectation, Rp 1.2 Rearth",
+    "TIC 82 cross-match (CfA mirror, 30 arcsec): TIC 462575057, Teff 6892 K, logg 4.25, R 1.522 Rsun, M 1.498 Msun, dist 118 pc (Teff implies an F-type star in the delta Scuti / gamma Dor range)",
+    "Gaia DR3 (CfA, 30 arcsec): target Gaia 1644726737815031808, G 8.19, RUWE 0.870, NSS 0 (no non-single-star solution), Vbroad 0.72 km/s",
+    "Gaia neighbour 8.8 arcsec away: G 19.93. From the G magnitudes this is about 2e-5 of the target flux, so it cannot supply a 55 ppm dip even if fully eclipsed",
+    "VSX (CfA, 120 arcsec): no rows returned, so no catalogued variable or EB at this position",
+    "centroid: dimming source 29.3 arcsec from target, 1.2 sigma (1 sector used); not significant",
+    "Not checked: target pixel difference images, TESScut or lightkurve TPF inspection, and a fresh light-curve fit for sector 50. The sector-50 sign flip and the wave period are the main open items."
+  ],
+  "model": "claude-haiku-5-5"
+}
