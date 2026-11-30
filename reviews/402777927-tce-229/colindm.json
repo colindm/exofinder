@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The dip comes from a faint star 35\" away, not the M dwarf. With the period refined to 0.2284924 d (the TCE's 0.228665 d drifts by ~0.5 phase between sectors, which is why vet.py's sector check saw it in S18 only), the dip is in all 4 sectors at 468-1089 ppm. Per-pixel in-transit deficit maps put it on Gaia DR3 519919676816690304 (G 18.83, 34.9\") in both S18 and S24, and in S24 it peaks at 37 sigma on a pixel outside the SPOC aperture. The dip is also V-shaped and ~2.5x longer than a transit of this star allows.",
+  "evidence": [
+    "SPOC 2-min PDCSAP S18, S24, S25, S52. BLS per ~13-d orbit at the TCE period: dips of 530-1122 ppm in every orbit, but the phase vs the TCE ephemeris drifts -0.00/-0.04 (S18), +0.47/+0.42 (S24), +0.34/+0.31 (S25), -0.11/-0.10 (S52): the TCE period is off.",
+    "Global BLS (0.5 d flatten, grid 2e-8 d): P = 0.2284924 d, t0 1790.6618, 717+-26 ppm, SNR 27.9 (vs 8.1 at the TCE P). Per-sector depth at that ephemeris: S18 1089+-46, S24 468+-42, S25 744+-49, S52 777+-50 ppm. Odd 741 vs even 779+-33 ppm; phase 0.5: -60 ppm.",
+    "S24 TPF, per-pixel in-transit deficit at the refined ephemeris: peak at SNR 36.9 on pixel (row 4, col 6), outside the SPOC aperture; next is 18.3 beside it. The target is at col 5.65, row 5.95. Gaia DR3 519919676816690304 (G 18.83, 34.9\") falls at col 5.95, row 4.23, on the peak pixel.",
+    "S18 TPF, same test: the deficit peaks at SNR 6.6 and 5.7 on (row 6, cols 4-5). The target is at col 4.53, row 4.36. The same G 18.83 star falls at col 4.61, row 6.09, again on the peak pixels. The deficit-weighted centroid in S18 is 0.8 px from the target, toward that star.",
+    "So the source moves with the G 18.83 star between sectors, not with the target. The aperture depth changes with how much of its light each aperture catches: S18 1011 ppm, S24 398 ppm from the TPF sums. CROWDSAP is 0.936-0.966, so the SPOC correction misses this star.",
+    "Shape: the 40-bin fold at the refined P is V-shaped, with a FWHM of ~0.96 h and a total width of ~2.2 h. For the target (TIC 0.61 R_sun, 0.60 M_sun, a/R* 2.16) a central transit lasts at most ~0.84 h, and a/R* 2.16 sits at the Roche limit for a rocky planet.",
+    "Contaminant depth: G 18.83 is ~6.7 mag fainter than the target (G 12.14), so a 717 ppm dip in the target aperture needs a >=35% eclipse on that star. An EB (possibly W UMa type at 2P = 0.457 d) is plausible; not tested.",
+    "Gaia DR3 target 519919672515103104: G 12.14, BP-RP 1.85, plx 14.50 mas, RUWE 0.945, VarFlag VARIABLE (no vari_classifier entry checked). Other neighbours within 25\": G 17.21 at 12.0\", G 19.11 at 16.4\", G 18.70 at 21.4\", G 18.57 at 23.7\"; none falls on the deficit peaks.",
+    "Record hints: sector_sigma 11.1 with ratio 0.03 (S18 909 vs rest 30 ppm) was caused by the period error, not by the signal turning off. The centroid check (15.4\", 1.7 sigma, 1 sector) pointed the right way but was below its 3-sigma cut.",
+    "Not run: ExoFOP notes for the TIC (not in the TOI table I downloaded), VSX for the G 18.83 star, TPFs for S25 and S52, and a fold at 2P to test the EB idea."
+  ],
+  "model": "claude-opus-5-5"
+}
