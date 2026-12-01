@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "M dwarf (Teff 3332 K, R 0.346 R_sun). No TOI, CTOI, or known planet on the target or on the four TIC neighbors within 60 arcsec with Tmag under 17.25. The 3045 ppm box (SNR 8.5) shows in all six Sector 38 transits, odd and even depths agree, there is no secondary, and the depth sits 7 sigma above the red-noise null. Sector 91 shows a weaker dip at the same period (SNR 5.9). Open question: a 1.6 arcsec companion (Gaia G 17.8) would need a roughly 16% eclipse to produce the dip, and pixel data cannot separate it.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 309155144; star_names list only 2MASS, Gaia, UCAC4, and WISE IDs.",
+    "Neighbors with Tmag < 17.25 within 60 arcsec (1179041492 at 1.6\", 309155151, 309153478, 309155140): none has a TOI, CTOI, or planet on ExoFOP.",
+    "VSX, ASAS-SN (II/366), and Gaia vari_summary cones at 60 arcsec returned no rows; target RUWE 1.27, non_single_star 0.",
+    "SPOC S38 2-min PDCSAP, 0.5 d flatten with transits masked: box depth 3045 +- 358 ppm, SNR 8.5 (vet.py: 3153 ppm, SNR 9.7); per transit 3681, 3326, 2654, 3371, 2762, 2362 ppm, each +- about 870 ppm.",
+    "Odd and even depths agree (3016 and 3023 ppm); secondary at phase 0.5 is -338 +- 354 ppm (SNR -0.95).",
+    "Red-noise null at 300 random phases: std 432 ppm, 99th percentile 893 ppm, max 1055 ppm; real depth is 7.0 sigma above the null std.",
+    "Blind BLS 1-40 d (SNR objective): top peak 4.5128 d (SNR 8.3); 9.024 d (2P) at SNR 6.1; Lomb-Scargle power 0.0014, so no stellar sinusoid.",
+    "S91 QLP 200 s, points within 0.3 d of gaps removed: phase-free BLS within 1% of P gives 4.5157 d, SNR 5.9, depth 3147 +- 532 ppm. Blind peaks at 12.6 and 18.6 d came from deep gap-edge points.",
+    "Systematics at S38 epochs: no momentum-dump flags, in-transit background change within +-20 e/s of about 1000 e/s, centroid shifts at most 0.004 px.",
+    "S38 TPF in-minus-out depth (per-pixel detrended): signal sits on the aperture core; depth-weighted centroid (5.75, 5.21) vs target (6.15, 5.05) px at low SNR; the 1.6\" neighbor shares the target's pixel.",
+    "Shape: Rp/R* 0.055 gives 2.1 Earth radii; duration 0.81 h vs 1.51 h central expected, so impact parameter about 0.84.",
+    "Not run: AO or speckle imaging, a dilution fit against the 1.6\" companion, sectors other than 38 and 91, and TESS-SPOC or TARS light curves."
+  ],
+  "model": "claude-haiku-5-5"
+}
