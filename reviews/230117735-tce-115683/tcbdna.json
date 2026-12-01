@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The three measurable 115.68 d events disagree (622, 247 and 1331 ppm, +-191-236) and the deepest one, at 3637.03 in S86, coincides with a +1087 e/s background rise. In my fold they reach SNR 4.2 (vet.py reports 10.96 and SPOC 8.9 with their own detrending), and the fold's phase scan has a dip of SNR 5.6 at phase 0.48. A box search gives 8.5 at the candidate period against 20.0 at an unrelated 152.9 d and 14.0 on inverted flux. With the TIC star the 3.04 h duration is 0.30 of the 10.0 h central maximum and needs b near 0.98.",
+  "evidence": [
+    "SPOC s0014-s0086 TCE 01: fit SNR 8.9, 1339 ppm, 3.04 h, a/R* 154 and b 0.89 from its own fit. Difference images 0 of 2 good; TIC centroid offset 28.6\" +- 27.7\". Ghost diagnostic 3.70 in the core and -0.66 in the halo. TCE 02 on this star is at 224.1 d (888 ppm, 12.1 h).",
+    "PDCSAP over 16 sectors (S14-S86), TCE 02 masked, 0.76 d running median with transits masked from the trend: fold 490 +- 117 ppm. Per transit: 2595.90 (S47) 622 +- 193, 2711.59 (S51) 247 +- 191, 3637.03 (S86) 1331 +- 236 ppm; SAP_BKG in-transit minus out +185, -63 and +1087 e/s.",
+    "vet.py, with its own detrending, measured 824 ppm overall, 1873 ppm in S86 and 503 ppm elsewhere. Phase scan of my fold: a dip of SNR 5.6 (611 ppm) at phase 0.48.",
+    "BLS over 0.3-347 d (plain running median): 8.5 at the candidate period, 20.0 at 152.9 d, and 14.0 at 241.3 d on inverted flux.",
+    "Star: Gaia DR3 1649983262389995648, G 11.29, 280 pc, Teff 6013 K, RUWE 0.85; TIC 1.19 Rsun, 1.16 Msun, a/R* 88 at 115.68 d. The one Gaia source within 60\" (G 20.3 at 34\", RP 8.3 mag fainter) gives at most about 490 ppm even if totally eclipsed. VSX, Gaia variability and ExoFOP list nothing for it."
+  ],
+  "model": "claude-opus-5-5"
+}
