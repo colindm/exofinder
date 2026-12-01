@@ -1,0 +1,12 @@
+{
+  "verdict": "planet-like",
+  "summary": "This 7.349 d signal may be a second planet, about 1.1 Earth radii, around the M dwarf TOI-6284 (21 pc), outside TOI-6284.01 at 3.448 d. With TOI-6284.01 masked, all 20 transits in six sectors are positive, the fold is 480 +- 30 ppm, odd and even agree within 1.1 sigma in my fold, no other phase shows a dip above SNR 3.6, and the stacked difference images fit the target within dchi2 3.7 while every neighbour fits worse by 32 or more. Caveats: the star is a spotted variable, S99 is deeper (756 ppm), and a plain-detrend box search gives 8.6 here against 10.6 at an unrelated 14.2 d.",
+  "evidence": [
+    "SPOC s0001-s0096 (S99 not included): TCE 01 at 7.34932 d (this one: 469 ppm, 1.93 h, fit SNR 11.2; own fit a/R* 16.9, b 0.84) and TCE 02 at 3.44759 d (TOI-6284.01, PC). TCE 01: 5 of 5 difference images passed, TIC offset 5.0\" +- 3.8\", ghost 4.44 core, -0.92 halo.",
+    "PDCSAP S9, S62, S63, S89, S90, S99 (0.75 d running median, transits masked from the trend, TOI-6284.01 masked): fold 480 +- 30 ppm (SNR 16.2); per sector 446, 459, 408, 452, 424, 756 ppm (+-67-79), chi2 14.3 for 5 dof; 20 single events, all positive, chi2 55 for 19 dof.",
+    "Odd 509 +- 39, even 446 +- 45 ppm (vet.py, own detrending: 2.4 sigma). Phase scan: strongest other dip SNR 3.6, strongest brightening 4.5; phase 0.5 at -12 ppm. BLS (plain running median): 8.6 at P, 10.6 at 14.216 d, inverted flux up to 9.8.",
+    "Star: Gaia DR3 5421345941377717760, G 10.84, 21 pc, RUWE 1.19, Gaia VarFlag VARIABLE and class SOLAR_LIKE; VSX lists it as a rotational variable. TIC 0.47 Rsun, 0.47 Msun; a/R* 26.3 and a 2.13 h central transit, so 1.93 h fits b near 0.5. ExoFOP Zorro speckle: no companion to delta 6.91 mag at 0.5\".",
+    "My stacked difference images (6 sectors): best point 5.4\" from the TIC position, target dchi2 3.7; in S89 and S90 the best point is on the target. Gaia neighbours within 60\" fit worse by dchi2 32-68; the brightest that could matter (G 15.07 at 34.6\") would need a 3.5% eclipse in RP."
+  ],
+  "model": "claude-opus-5-5"
+}
