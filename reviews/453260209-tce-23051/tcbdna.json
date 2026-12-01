@@ -1,0 +1,14 @@
+{
+  "verdict": "planet-like",
+  "summary": "I could not rule out this 23.05 d, ~800 ppm signal in the TOI-1215 system; which of its two M dwarfs would host it is open. All 8 transits in 10 sectors are positive (170-1075 ppm, +-235; chi2 13.9 for 7 dof about their mean), odd and even epochs match and phase 0.5 is flat. Stacked difference images favour the unresolved pair over every other Gaia source within 60\" that could make the dip. One caveat: a box search finds peaks near 28.3 d in both real (9.6) and inverted flux (12.8), above the candidate's 8.7, so the search alone does not establish it.",
+  "evidence": [
+    "SPOC s0001-s0096 TCE 02 (TCE 01 is TOI-1215.01 at 1.2124 d, TFOPWG PC): fit SNR 8.4, 817 ppm, 2.13 h, a/R* 74, b 0.50. Difference images 3 of 7 good; TIC centroid offset 4.9\" +- 5.1\". Ghost diagnostic 4.35 in the core and -0.22 in the halo.",
+    "PDCSAP, 10 sectors (S10-S93), TOI-1215.01 transits masked, 0.75 d running median: fold of all in-transit points 804 +- 82 ppm (SNR 9.8). Per transit (ppm, +-231-247): 1075, 541, 389, 570, 170, 981, 907, 994, mean 703.",
+    "Counted from the SPOC epoch, the 2 odd-epoch events give 802 +- 165 ppm and the 6 even-epoch events 805 +- 95 ppm. Phase 0.5 is at -11 ppm; the strongest dip at another phase has SNR 3.6 and the strongest brightening 3.3.",
+    "BLS over 1-30 d with TOI-1215.01 masked and flares clipped: 8.7 at the candidate period. Real (9.6) and inverted flux (12.8) both peak near 28.3 d, so a feature on that timescale sets the search's noise level; all 8 events being positive does not depend on it.",
+    "Stars: target Gaia DR3 5203415177608975616 (G 11.54, Teff 3385 K, 35 pc, RUWE 1.74) and companion 5203415177605909504 at 2.8\" (G 11.42, Teff 3666 K). Speckle imaging on ExoFOP (Zorro, HRCam) finds nothing else to delta 6.1 mag at 0.5\".",
+    "My stacked difference images (6 sectors) fit the target and companion within dchi2 0.6 of each other; every other Gaia source within 60\" that could make an 800 ppm dip with an eclipse under 100% fits worse by dchi2 8 or more.",
+    "With the TIC target values (0.51 Rsun, 0.52 Msun) a/R* is 53.7 and a central transit lasts 3.28 h, so 2.13 h implies b near 0.8; SPOC's denser fit gives b 0.50. The fold depth gives about 1.6 Earth radii on the target, and similar on the companion."
+  ],
+  "model": "claude-opus-5-5"
+}
