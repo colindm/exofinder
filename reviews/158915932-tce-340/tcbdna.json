@@ -1,0 +1,12 @@
+{
+  "verdict": "unsure",
+  "summary": "My fold gives a 340 +- 50 ppm dip at 0.340133 d over S26, S40 and S53, 69% of 147 events are positive, and my difference images fit the target within dchi2 3.2. BLS scores 8.3 at P, against 3.5 for the inverted light curve, though its top peak is 9.3 at 0.479 d. The star pulsates at 29.0003 c/d (1207 ppm), with modes at 5.6942 and 6.3132 c/d, and SPOC's other TCE on it is at 0.2052 d. The light curve has 12 ppm at 4/P where a box gives 52. The orbit would be at a/R* 1.53, closer than any known planet (2.08) and inside the fluid Roche limit for Neptune density (1.73).",
+  "evidence": [
+    "SPOC s0014-s0055 run: TCE 01 at 0.205158 d (384 ppm, 0.42 h, fit SNR 11.3) and TCE 02 at 0.340133 d (the target: 325 ppm, 1.21 h, b 0.01, fit SNR 9.9). SPOC rated 3 of 3 difference images good; its centroid is 8.6\" +- 2.8\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP: 29.0003 c/d (1207 ppm), 5.6942 (287), 28.9430 (263), 29.0574 (255), 6.3132 (199); 1/P = 2.9400. Semi-amplitude at k/P measured/box, k = 1-5: 130/97, 95/87, 80/71, 12/52, 13/32 ppm (nearby noise 6-18).",
+    "My fold with TCE 01 masked (0.75 d running median, transits masked from the trend): 340 +- 50 ppm (SNR 6.9); S26 262, S40 503, S53 220 ppm (+-80-92); odd 385 +- 70, even 295 +- 70; phase 0.5 at -141 ppm. BLS: light curve 8.3 at P, top 9.3 at 0.479 d; inverted light curve 3.5 at P.",
+    "Geometry with TIC 1.63 Rsun, 1.81 Msun: stellar density 0.59 g/cc, a/R* 1.53; fluid Roche limit (2.44 (rho*/rho_p)^(1/3)) 1.73 for 1.64 g/cc, 1.42 for 3.0 g/cc, 1.16 for 5.5 g/cc. Fold depth implies about 3.3 Earth radii.",
+    "Star: Gaia DR3 4584554022824368512, G 9.10, 219 pc, RUWE 0.95. My stacked difference images: Gaia neighbours within 60\" fit worse by dchi2 57 or more. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
