@@ -1,0 +1,18 @@
+{
+  "verdict": "unsure",
+  "summary": "Re-ran vet.py (all checks pass; SNR 11.0, 318 transits, P 0.794395 d). Odd/even and secondary are clean and the centroid offset is 1.3 sigma. But a coherent sinusoid at exactly the transit period (191 ppm, 6.2x control, coherence 0.97) is larger than the 68 ppm dip, on a 7900 K star. Stellar variability at the transit period is the leading alternative and is not ruled out. Cannot decide.",
+  "evidence": [
+    "vet.py re-run: all checks PASS. SNR 11.04, depth 67.7 ppm, 318 transits (307 clean), duration 3.62 h (1.12x longest central), a/R* 1.99, Rp 2.0 Earth radii, RUWE 0.882.",
+    "Odd/even: depths differ by 0.84 sigma (0.224 of depth). The fractional difference is large but the sigma is low, so it passes.",
+    "Secondary at phase 0.5: -14.9 ppm, SNR -2.4 (no secondary). Strongest other dip at phase 0.688: -2.4 ppm, nothing there.",
+    "Stellar wave at P: sinusoid 190.6 ppm, 168.4 ppm peak to peak, 6.24x control periods, phase coherence 0.97. Larger than the 67.7 ppm dip. Vet says removing it leaves 1.58x the dip, so the rule does not fire.",
+    "Per-sector (vet): worst sector 18 at 115.8 ppm vs 64.1 ppm in the rest, sector_sigma 1.6 (not significant).",
+    "Centroid (vet, not skipped): dimming source 21.9 arcsec from the target, 1.3 sigma, 2 sectors. Not significant.",
+    "Gaia DR3 (I/355/gaiadr3, 60 arcsec): target source 1652678405907724288, G 8.907, BP-RP 0.280, RUWE 0.882, NSS 0, GSP-Phot Teff 7682 K. TIC82: Teff 7888 K, R 2.241, M 1.885 Msun.",
+    "Nearest faint Gaia neighbours: G 20.88 at 11.9 arcsec, G 20.68 at 34.9 arcsec, G 18.28 at 54.4 arcsec. Fully eclipsing any of them gives at most about 16 ppm, below 67.7 ppm.",
+    "VSX (B/vsx/vsx, 60 arcsec): no catalogued variable in the cone. The vet 2P-orbit check is absent from this record's output.",
+    "Teff about 7700 to 7900 K is in the gamma Doradus and delta Scuti range, where a periodic pulsation near 0.8 d would be plausible. Not tested; no periodogram run.",
+    "Not checked: light curves, per-transit timing, difference images, periodogram of the full light curve, neighbours beyond 60 arcsec, Gaia NSS for non-catalogued companions."
+  ],
+  "model": "claude-haiku-5-5"
+}
