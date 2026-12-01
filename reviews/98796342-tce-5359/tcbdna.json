@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The target is LTT 1445 B (with C at 0.8\"), and this TCE matches the confirmed planet LTT 1445 A b (TOI-455.01) on LTT 1445 A, about 9.6\" away in the same TESS pixels. ExoFOP lists that planet at P 5.3587635 d, epoch BTJD 1412.7091 and duration 1.366 h; SPOC's DV fit for this TCE gives P 5.358765 d, T0 1412.7089 and 1.355 h, so the period, epoch and duration agree to 0.000002 d, 0.0002 d and 0.01 h. ExoFOP gives this target a TIC contamination ratio of 0.79, and SPOC's centroid for it is offset by 6.9\" +- 2.7\".",
+  "evidence": [
+    "SPOC s0001-s0036 TCE 01: fit SNR 22.8, 2119 ppm, 1.36 h, b 0.01, Rp 1.79 Re on a 0.38 Rsun star. SPOC rated 2 of 2 difference images good; its centroid is 6.9\" +- 2.7\" from the TIC position; ghost diagnostic 12.68 core, 1.36 halo.",
+    "ExoFOP TIC 98796342: names LTT 1445 B, 2MASS J03015107-1635306; contamination ratio 0.787; companion at 0.78\" (speckle, 2017). ExoFOP TIC 98796344: LTT 1445 A, TOI-455, confirmed planets LTT 1445 A b and c; listed periods 5.3587635 d and 3.1239035 d.",
+    "PDCSAP S4, S31 and S108 (S108 is after the SPOC run) (0.75 d running median, transits masked from the trend): fold 1667 +- 54 ppm; S4 1882, S31 1559, S108 1530 ppm (+-89-105); all 11 single transits positive, 1057-2280 ppm; odd 1594 +- 79, even 1749 +- 74.",
+    "The TIC positions of A and B differ by 9.6\" (A is 1.2\" W and 9.5\" S of B). VSX lists LTT 1445A with variability type EP+UV (exoplanet transits and flares)."
+  ],
+  "model": "claude-opus-5-5"
+}
