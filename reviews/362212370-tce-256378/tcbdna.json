@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Most of this 256.38 d signal comes from the S22 event at BTJD 1900.30. Measured against its own surroundings it is 2384 +- 100 ppm in PDCSAP and 43 ppm in SAP; it starts 28 good cadences after a data gap, and its background is 562 e-/s above its surroundings. The other two events, S40 (2413.05) and S50 (2669.43), give 292 +- 129 and 116 +- 97 ppm in PDCSAP and 268 and 193 ppm in SAP. BLS scores 15.7 at P on the light curve and 14.9 on the inverted light curve; each has a higher peak elsewhere (24.5 at 201.86 d and 24.5 at 248.22 d).",
+  "evidence": [
+    "SPOC s0014-s0055 run: TCE 01 at 256.378 d (this one: 953 ppm, 4.70 h, b 0.01, fit SNR 9.0) and TCE 02 at 456.91 d (490 ppm, fit SNR 3.6). SPOC rated 0 of 2 difference images good; its centroid is 12.7\" +- 7.9\" from the TIC position.",
+    "Per event (PDCSAP vs SAP depth, ppm; background in minus out, e-/s): S22 1900.30 2384 vs 43, +562 (quality flags 32896 within one duration); S40 2413.05 292 vs 268, -58; S50 2669.43 116 vs 193, -222. Flux-weighted centroid shifts are below 1.7 sigma in all three events.",
+    "My fold with TCE 02 masked (1.18 d running median, transits masked from the trend, all-sector baseline): 1254 +- 61 ppm; events against that baseline 2615, 847, 346 ppm (+-103-111). vet.py, own detrending: S22 2089 ppm against 266 ppm in the rest.",
+    "BLS over 0.3-769 d: light curve top 24.5 at 201.86 d, 15.7 at P; inverted light curve top 24.5 at 248.22 d, 14.9 at P.",
+    "Star: Gaia DR3 2150400691005230336, G 10.48, 182 pc, Teff 6116 K, RUWE 1.05; TIC 1.09 Rsun, 1.21 Msun; the 4.70 h duration is 0.40 times the 11.80 h central maximum. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
