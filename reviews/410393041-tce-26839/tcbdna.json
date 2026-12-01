@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "SPOC's 26.839 d detection depends on its deepest event, S9 1544.24 (999 ppm in my 0.75 d running-median fold), which falls on a background excess of 1109 e/s over a 2576 e/s median, flags set; a local quadratic fit there gives -16 ppm in PDCSAP and -175 +- 136 in SAP. The four later events give SAP depths of 310 +- 82 (S36), 424 +- 84 (S63), 168 +- 90 (S90) and -326 +- 163 ppm (S100), weighted mean 254 +- 47. Unrelated single dips in the same light curve reach 6.4 sigma (4096.05) and 5.6 sigma (3758.01), and BLS at P scores 5.6 against 5.3 inverted, so I do not count this as a detection.",
+  "evidence": [
+    "SPOC s0001-s0096 TCE 01: 447 ppm, 2.82 h, b 0.86, fit SNR 8.0, Rp 2.37 Re. SPOC rated 1 of 3 difference images good; its centroid is 2.9\" +- 5.2\" from the TIC position.",
+    "Triage fold (0.75 d running median): S9 999, S36 428, S63 405, S90 262, S100 49 ppm (+-90-120), chi2 40.6 for 4 dof; odd 273, even 660 (+-56-70), split by the S9 event; S9 background +1415 e/s in the triage window, +1109 in the local fit.",
+    "Local quadratic per event (PDCSAP / SAP ppm): 1544.24 -16/-175 (flags 36992, 4 momentum dumps nearby), 2295.74 320/310, 3020.39 387/424, 3771.89 207/168, 4093.96 -78/-326 (flags 640).",
+    "Noise test (2.82 h box, 118 d of data): 16 dips above 3 sigma, 3 above 5 sigma; S36 and S63 events at 4.3 sigma each. BLS 0.3-81 d top 10.1 at 48.15 d; 5.6 at P; inverted light curve 5.3 at P.",
+    "Star: Gaia DR3 3552063130615834624, G 10.00, 100 pc, Teff 5469 K, RUWE 1.11; TIC 0.98 Rsun. 2.82 h is 0.52 of the 5.42 h central maximum. ExoFOP has no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
