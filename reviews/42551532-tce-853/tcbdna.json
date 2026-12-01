@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The folded 0.8534 d signal on this bright F star (HIP 93917, Tmag 4.86) is a smooth double wave from variability at 0.8514 d. The strongest periodogram peaks are 2.3490 and 1.1745 c/d (51 and 35 ppm), 0.2-0.3% from 2/P = 2.3434 and 1/P = 1.1717. Fitted at k/P the light curve has 28, 45 and 5 ppm for k = 1-3, where a box of my 74 ppm fold depth and 3.0 h gives 21, 19 and 15 ppm. The light curve's BLS top is 45.7 at 0.85142 d, the inverted light curve's 51.0 at 0.42574 d (half of that period), and the depth changes between sectors from 36 to 113 ppm (+-4-5, chi2 373 for 7 dof).",
+  "evidence": [
+    "SPOC s0014-s0086 run: TCE 01 at 0.853429 d (this one: 32 ppm, 3.00 h, fit SNR 7.4; secondary search MES 6.95 at 0.360 d) and TCE 02 at 8.53422 d (104 ppm), close to 10 times P. SPOC rated 0 of 8 difference images good.",
+    "Lomb-Scargle of PDCSAP (8 sectors): 2.3490 (51 ppm), 1.1745 (35), 1.1440 (20), 1.1084 (17), 0.7165 (14), 2.3054 c/d (14). Semi-amplitude at k/P measured/box, k = 1-5: 28/21, 45/19, 5/15, 4/11, 4/7 ppm (nearby noise 2-4). vet.py: the wave at P is 4.0 times that at its control periods.",
+    "My fold with TCE 02 masked (0.75 d running median, transits masked from the trend): 74 +- 1 ppm; S14 113, S40 65, S41 85, S53 107, S54 96, S74 36, S80 41, S81 52 ppm; odd 69 +- 2, even 79 +- 2 (3.5 sigma apart); 80% of 203 events positive, chi2 4166 for 202 dof.",
+    "BLS over 0.3-15 d: light curve top 45.7 at 0.85142 d, 43.3 at P; inverted light curve top 51.0 at 0.42574 d, 40.7 at P.",
+    "Star: Gaia DR3 2042936967135806848, G 5.13, 44 pc, Teff 6737 K, RUWE 1.11; saturated in TESS. A G 9.29 Gaia source 2.0\" away is unresolved and would need a 0.2% eclipse in RP for the 74 ppm fold depth. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
