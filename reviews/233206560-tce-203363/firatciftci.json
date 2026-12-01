@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Not a stable transit. Only three SPOC transits fall on data (BTJD 2668.6, 2871.9, 3482.0), and their depths disagree: 237 +/- 52 ppm, 337 +/- 42 ppm (a flux step, not a box), and 49 +/- 42 ppm, against the 177 ppm the TCE reports. The first event sits in a scattered-light interval and the third sits on a momentum dump. No TOI, CTOI, planet, or neighbor explains the signal, but the dips look like systematics.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or planet for TIC 233206560 (Tmag 8.99, R* 1.66 Rsun, M* 0.97 Msun). TIC and Gaia DR3 60 arcsec cones hold only the target; VSX and ASAS-SN are empty.",
+    "Gaia DR3 RUWE 0.971, non_single_star 0. No neighbor within 60 arcsec could dilute or cause the dip.",
+    "Per-epoch local depths, 2-min PDCSAP, transits masked: BTJD 2668.58 (S50) 237 +/- 52 ppm; 2871.95 (S57) 337 +/- 42 ppm; 3482.03 (S80) 49 +/- 42 ppm. BTJD 1855.13 falls in a data gap.",
+    "BTJD 2668.58 (S50): background 7300 to 7500 e/s against a sector median of 3617. About 1300 cadences within 3 d carry the stray-light flag (4096). SAP rises 276 to 449 ppm while PDCSAP drops.",
+    "BTJD 2871.95 (S57): PDCSAP sits near +400 ppm before the event and near -350 ppm after a step at about -0.3 d that lasts past +1.2 d. That is not a 15.3 h box. Background is flat at 1660 e/s with 3 flagged cadences.",
+    "BTJD 3482.03 (S80): flux is flat at about -50 ppm through the box, and 4 cadences flagged as momentum dumps (32) lie within 3 d. Background rises from 1700 to 1950 e/s across the window.",
+    "Stacked fold at 203.363 d: 211 ppm, SNR 10.2. Red-noise null at 300 random phases: depth std 23 ppm, p99 43 ppm, max 66 ppm; max null SNR 4.3. The stack is above noise only because two events carry systematics.",
+    "Per-sector free-phase box scan (0.64 d box, uncorrected SNR): five sectors reach SNR 6.6 to 12.6 at BTJD 2668.5, 2693.4, 2871.9, 3313.5, and 3636.9. Three of these sit 0.45 to 0.68 d after a sector start, where background is high.",
+    "Blind BLS over 1 to 40 d (30-min bins, 77,199 trial periods): top peaks at 36.97 d (SNR 6.1), 1.344 d (SNR 6.0), and 23.88 d (SNR 5.9), all 20 to 90 ppm. The 203.36 d candidate lies outside this range.",
+    "vet.py shape checks pass: odd/even 1.62 sigma, secondary SNR -1.4 at phase 0.5, radius 2.4 Rearth, a/R* 86.6, duration 0.84x the central value. These do not rule out a transit but do not support one.",
+    "Not run: pixel difference imaging and centroid analysis (depth too shallow for a per-transit centroid on this star, and vet.py skipped it); a Gaia neighbor search beyond 60 arcsec; a separate phase-free +/-1% BLS per sector beyond the free-phase box scan."
+  ],
+  "model": "claude-haiku-5-5"
+}
