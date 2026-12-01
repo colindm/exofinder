@@ -1,0 +1,12 @@
+{
+  "verdict": "unsure",
+  "summary": "Four fully covered epochs of the 135.967 d period show no matching dip, while the S40 (BTJD 2407.73) and S75 (3359.50) events show 22.6 +- 2.1 and 23.0 +- 2.5 ppt in my box fits, and also appear in SAP flux. The S20, S55, S80 and S85 epochs give 1.8, 0.5, 2.6 and 4.7 ppt (+-1.6-2.0). Every period from 119 to 476 d that divides the 951.77 d gap predicts covered transits with at most 4.7 ppt, so the allowed periods are 951.77 d or longer. The events may not be on the target: the in-transit centroid moves in both (7 and 4.5 sigma), and my pixel fits disagree between S40 and S75.",
+  "evidence": [
+    "SPOC s0014-s0078 run: TCE 02 at 135.967 d (this one: 16896 ppm, 4.80 h, b 0.80, fit SNR 8.3) and TCE 01 at 0.2648 d (fit SNR 1.1). SPOC rated 0 of 4 difference images good; its centroid is 54.3\" +- 21.8\" from the TIC position.",
+    "Per epoch from a second detrending (events.py), PDCSAP vs SAP depth (ppm): S20 3298 vs 2880; S40 18226 vs 22731; S55 -633 vs -1157; S75 21358 vs 21109; S80 2263 vs 1896; S85 4969 vs 4375 (+-1150-2200). The S50 epoch falls in a gap.",
+    "Box fits at the times predicted by P = 951.77/n for n = 2-8 (475.9 to 119.0 d, including the TCE's 135.97 d) give -4818 to +4661 ppm (+-1300-2200), against 22570 and 23047 ppm for the two events.",
+    "Flux-weighted centroid shifts during the events: S40 -2.7 +- 1.0 and 6.8 +- 1.0 mpix; S75 0.4 +- 1.3 and -3.6 +- 0.8 mpix. My stacked difference images: S40 best point 60\" from the target (target worse by dchi2 461); S75 best point 4\" from it.",
+    "Star: Gaia DR3 2261806095349960960, G 14.34, G-RP -0.02, 1151 pc, RUWE 1.16; TIC 0.36 Rsun, 0.47 Msun. Blue colour and absolute G about 4 suggest a hot subdwarf, with the TIC radius a 2.3% dip would be a body of about 6 Earth radii. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
