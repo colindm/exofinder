@@ -1,0 +1,12 @@
+{
+  "verdict": "planet-like",
+  "summary": "This is a possible ultra-short-period planet of about 1.1 Earth radii around an M dwarf 39 pc away (TIC 0.46 Rsun). At vet.py's refined 0.486605 d my fold gives 506 +- 56 ppm; S21 gives 537 and S48 472 ppm, odd 541 and even 472 (+-79); 89% of 93 events are positive (chi2 77 for 92 dof), phase 0.5 shows 48 ppm, and my difference images fit the target within dchi2 1.5. With flares clipped the depth is 465 +- 52 ppm and BLS scores 8.0 at P against 3.3 for the inverted light curve. The star is a rotational variable; its periodogram peaks lie at 0.39-0.81 c/d, away from 1/P = 2.055.",
+  "evidence": [
+    "SPOC s0014-s0050 TCE 01: 0.486846 d, 612 ppm, 0.60 h, b 0.32, fit SNR 7.4. SPOC rated 1 of 2 difference images good; its centroid is 3.1\" +- 6.3\" from the TIC position. vet.py refined the period to 0.4866053 d.",
+    "Flare-clipped fold (points 3 sigma high and the 30 min after them removed, 6.6% of data): box depth 441 +- 64 (0.4 h), 465 +- 52 (0.6 h), 379 +- 45 ppm (0.8 h); profile in 0.25 h bins peaks at 555 ppm at the transit centre.",
+    "Phase scan: strongest other dip SNR 1.7, strongest brightening SNR 3.4. Semi-amplitude at k/P measured/box, k = 1-6: 75/52, 53/51, 19/50, 63/49, 61/47, 51/44 ppm (scatter of the fit at nearby frequencies 17-33).",
+    "Lomb-Scargle of PDCSAP: 0.8071 c/d (154 ppm), 0.5380 (133), 0.3888 (130), 0.5001 (129); 1/P = 2.055. VSX lists the target (0.04\") as a rotational variable; Gaia VarFlag VARIABLE, class SOLAR_LIKE.",
+    "Star: Gaia DR3 745259529746692736, G 12.27, 39 pc, RUWE 1.17; TIC 0.46 Msun, a/R* 4.37; the 0.60 h duration is 0.70 of the 0.86 h maximum, so b is about 0.7. A G 12.08 rotational variable 46\" away fits worse by dchi2 21.1 and would need a 0.1% eclipse in RP. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
