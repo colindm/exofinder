@@ -1,0 +1,12 @@
+{
+  "verdict": "planet-like",
+  "summary": "A possible 2.3 Earth-radius planet (from 853 ppm) at 11.0668 d around a spotted K dwarf (Gaia Teff 4980 K, rotation about 10.1 d, 2500-6000 ppm rms per sector). I attribute the triage fold's odd/even split (217 vs 1351 ppm) and PDCSAP depths of -370 and -39 ppm at two epochs to PDC on this variable star, because in SAP all 8 events are positive, 668-1250 ppm (even epochs 721, odd 953, about +-95). The flare-clipped SAP fold gives 733-1012 ppm per sector, 853 over the 8 events. My difference images fit the target within dchi2 3.3; the Gaia neighbours fit worse by 41 or more.",
+  "evidence": [
+    "SPOC s0014-s0050 TCE 01 (2-min data in S14, S20, S26, S47): 1189 ppm, 2.64 h, b 0.86, fit SNR 9.4, Rp 2.96 Re. SPOC rated 4 of 4 difference images good; its centroid is 3.8\" +- 4.0\" from the TIC position.",
+    "Per event, local quadratic over +-3 durations (PDCSAP / SAP ppm): 1692.34 939/822, 1703.41 -39/750, 1847.28 2724/678, 1858.34 -370/806, 2013.28 1093/1250, 2024.34 867/717, 2588.75 859/1006, 2599.82 640/668; SAP errors 153-214.",
+    "Flare-clipped fold (0.75 d running median; points 3 sigma high and the 30 min after them removed): SAP S14 739, S20 840, S26 1012, S47 733 ppm, all 8 events positive; PDCSAP S14 553, S20 1350, S26 983, S47 755 ppm, 6 of 8 positive.",
+    "Lomb-Scargle peak per sector: 10.17 d (S14, S20), 10.07 d (S26), 5.05 d (S47, half the rotation period). Background and flux-weighted centroid shifts at the events are at most 0.47 +- 0.39 mpix.",
+    "Star: Gaia DR3 1147889215982690432, G 11.42, 114 pc, RUWE 1.12; TIC 0.74 Rsun, 0.81 Msun; 2.64 h is 0.82 of the 3.21 h central maximum. The nearest Gaia source is G 21.21 at 26.7\". ExoFOP has no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
