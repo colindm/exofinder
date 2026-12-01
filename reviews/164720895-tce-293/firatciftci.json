@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "The 293 ppm dip is real-looking: same phase in sectors 3 and 30, SNR 13 combined, far above the red-noise null, with no TOI, known variable, or bright neighbor explaining it, and no background or centroid trend. The 17-minute duration fits a 1.09 R_sun star at 0.293 days only for an impact parameter near 0.99, so the geometry is grazing and planet versus grazing binary cannot be decided from two sectors.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 164720895. VizieR VSX and ASAS-SN return no variable within 60 arcsec.",
+    "Gaia DR3 neighbor within 60 arcsec: G=18.04 at 5.6 arcsec (dG 8.7, flux fraction 3.3e-4). Explaining a 293 ppm dip would need about 90% eclipse of that star.",
+    "Refined ephemeris P=0.2930338 d, t0=BTJD 1386.2135, 16.8-min box: 293 ppm, SNR 13.1 on SPOC 2-min data, sectors 3 and 30.",
+    "Per sector (17-min box): sector 3 253 ppm at SNR 7.7, sector 30 327 ppm at SNR 10.8. Same dip phase in both. Per transit: median 291 ppm, 93% of 137 transits positive.",
+    "Blind BLS per sector, 0.2-40 d: the candidate period is the top peak in both (SNR 8.3 and 10.6). The next peaks sit at SNR 6 to 7.7.",
+    "Odd 279 ppm (SNR 8.6) and even 307 ppm (SNR 10.0) agree within about 1 sigma. Phase 0.5 secondary is -23 ppm (SNR -1.1).",
+    "Red-noise null, 300 random phases: 17-min box std 22 ppm, max 32 ppm, max SNR 1.5. The real dip is 13 sigma from the null.",
+    "Background and centroids: sap_bkg in-minus-out difference 0.4 e/s against 286 e/s scatter. mom_centr shifts 0.02 +- 0.21 mpix (column) and 0.25 +- 0.99 mpix (row).",
+    "Duration: a central transit at P=0.293 d and a/R*=1.79 lasts about 75 min. The observed 17 min needs impact parameter near 0.99, which is at the grazing limit (1 minus k, about 0.98).",
+    "Orbit: a/R* 1.79 for a 1.09 R_sun, 1.17 M_sun star puts the orbit near the Roche limit for a rocky planet; vet.py's 34-min box gives 139 ppm (SNR 8.9), so the 17-min box depth above was tuned on the same data",
+    "Lomb-Scargle: no significant sinusoid at P in either sector or combined; the dip is the strongest feature in the folded data.",
+    "Not run: pixel-level difference image (a neighbor with flux fraction 3.3e-4 cannot move the centroid measurably), V-versus-box transit fit, limb-darkened fit of the implied radius, TESS-SPOC or QLP cross-check, and sectors beyond 3 and 30 (none in SPOC 2-min)."
+  ],
+  "model": "claude-haiku-5-5"
+}
