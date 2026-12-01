@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Most of the 13.171 d signal comes from one event at the edge of a data gap. Measured against their own surroundings, the five covered events give 84, 291 +- 161 (partly covered), 776, 94 and 53 ppm in PDCSAP (others +-43-85). The 776 ppm event (S68, BTJD 3179.25) is 1219 ppm in SAP, has 2 good cadences after it before the gap, and its background is 328 e-/s above its surroundings. A box search scores 5.3 at P against 13.5 at 39.03 d, and the inverted light curve scores 6.5 at P. The 1.09 h duration is 0.27 times the 4.10 h central maximum for this G star from TIC values.",
+  "evidence": [
+    "SPOC s0001-s0069 TCE 01: fit SNR 9.7, 573 ppm, 1.09 h, b 0.67, a/R* 71.5 from its own fit (TIC values give 24.5); SPOC produced no rated difference images for it.",
+    "Per event, PDCSAP vs SAP depth (ppm), local baseline: S1 1335.36 84 vs -58; S1 1348.53 291 +- 161 vs 111 +- 308 (18 cadences); S68 3179.25 776 vs 1219, background +328 e-/s, 2 cadences after it; S95 3890.47 94 vs 30; S95 3903.64 53 vs 16 (+-43-98). The two S28 epochs and another in S68 fall in gaps.",
+    "My fold (0.75 d running median, transits masked from the trend, all-sector baseline): 304 +- 31 ppm; S1 311, S68 863, S95 30 ppm (+-45-69). vet.py, own detrending: S68 753 ppm against 143 ppm elsewhere (4.3 sigma).",
+    "BLS over 0.3-40 d: light curve top 13.5 at 39.03 d, 5.3 at P; inverted light curve top 16.6 at 31.58 d, 6.5 at P.",
+    "Star: Gaia DR3 6589329277812374784 (HIP 106931), G 7.91, 38 pc, Teff 5507 K, RUWE 0.99; TIC 0.95 Rsun, 0.98 Msun, a/R* 24.5. ExoFOP lists no TOI or CTOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
