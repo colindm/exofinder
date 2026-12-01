@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Not a transit. The 0.717526 d dip is the third subharmonic of a 4.181 c/d pulsation (0.23918 d, 84 to 108 ppm in every sector). The fold is a smooth wave with the opposite sign at phase 0.5, not a box, and the candidate ephemeris falls to SNR 7.2 after removing four sinusoids. No TOI, EB, or bright neighbor explains it.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 183649782; star names list no TOI.",
+    "TIC cone (60 arcsec): five sources, nearest 42.9 arcsec at Tmag 19.7. None is brighter than Tmag 13.2, so no neighbor TOI check applied. VSX returned no entries.",
+    "Gaia DR3 target row: RUWE 1.03, NSS 0, phot_variable_flag NOT_AVAILABLE; star is Teff 6693 K, R 2.4 Rsun (TIC).",
+    "Per-sector BLS at 0.717526 d (quadratic detrend): depth 99 to 143 ppm and SNR 9.9 to 13.4 in sectors 9, 36, 46, 63, 90, and 91.",
+    "0.717526 d is 0.23918 d / 3. Lomb-Scargle peak at 4.181 c/d (amp 96 ppm) equals 3/P_cand = 4.1810 c/d to four figures.",
+    "Fold at P_cand is a smooth wave, not a box: 30-bin means swing from +99 to -106 ppm; box depth at phase 0, 1/3, 2/3 is 88, 66, 78 ppm, and at 1/2 it is -81 ppm.",
+    "Per-sector 4.181 c/d amplitude 84 to 108 ppm in all six sectors; the box depth at P_cand tracks it (59 to 120 ppm).",
+    "Red-noise null at P_cand (300 random phases): std 55 ppm, p99 86 ppm; real depth 87.5 ppm sits at the null's 99th percentile.",
+    "Blind BLS (0.2 to 20 d): top peaks 1.15433 d (SNR 61), 0.23918 d (SNR 46), and 0.717526 d (SNR 24).",
+    "After prewhitening 4.181, 0.866, 3.465, and 0.862 c/d: P_cand falls to SNR 7.2 and 27 ppm. Residual top peak is 0.3848 d, so the star has several variability frequencies.",
+    "Odd and even depths at P_cand (flattened flux): 77 plus or minus 6 and 64 plus or minus 6 ppm. vet.py's centroid offset (15 arcsec, 2.2 sigma) is not used given the pulsation.",
+    "Not run: TESS-SPOC or QLP cross-check, target-pixel difference imaging, and ExoFOP fetch of neighbors (none qualified)."
+  ],
+  "model": "claude-haiku-5-5"
+}
