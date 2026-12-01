@@ -1,0 +1,14 @@
+{
+  "verdict": "unsure",
+  "summary": "TOI-2289 shows a 37.08 d signal whose four transits disagree in depth: 568, 939, 371 and 1356 ppm (+-115), chi2 about 43 for 3 dof. The 1356 ppm event (S79) coincides with a -513 e/s background change, and the one event with a quiet background (S78) is the shallowest. With the transits masked from the trend the fold reaches SNR 13.7, but with a plain detrend a box search gives 6.6 at this period against 7.5 on inverted flux. Another planet in the TOI-2289 system is possible but not established by these data.",
+  "evidence": [
+    "SPOC s0014-s0086 run: TCE 01 at 31.6964 d (808 ppm, 4.92 h; TOI-2289.01, TFOPWG PC), TCE 02 at 37.0814 d (this one: 615 ppm, 3.29 h, fit SNR 8.5, b 0.68) and TCE 03 at 80.1065 d (539 ppm, 5.99 h). Period ratio of TCE 02 to TOI-2289.01: 1.17.",
+    "PDCSAP, S24-S79 (6 sectors), TCE 01 and 03 masked, 0.82 d running median with transits masked from the trend: fold of all in-transit points 787 +- 57 ppm. Per transit: 2029.26 (S26) 568, 2733.80 (S52) 939, 3438.35 (S78) 371, 3475.43 (S79) 1356 ppm (+-115).",
+    "SAP_BKG in-transit minus out: -19, +152, 0 and -513 e/s. The S26 and S79 backgrounds oscillate by 200-1000 e/s on about a 1 d cycle and S52's sits near 4800 e/s; S78's is flat near 1100 e/s.",
+    "Odd/even depends on the method: with my detrending the S26 and S78 events average 470 ppm and the S52 and S79 events 1148 ppm (6.6 sigma), while vet.py, with its own detrending, found 0.26 sigma.",
+    "BLS over 0.3-111 d (plain 0.82 d running median): 6.6 at the candidate period, 12.4 at an unrelated 60.1 d, and on inverted flux 7.5 at this period and 13.9 at 66.7 d.",
+    "SPOC centroid 11.5\" +- 6.4\" from the TIC position (3 of 4 images good); vet.py 15.6\" at 2.6 sigma. My stacked difference images fit the target within dchi2 3.7 in S26, S52 and S79, but put the S78 source 17\" north (target dchi2 138), near a G 19.21 star that would need a 162% eclipse.",
+    "Star: Gaia DR3 1353631412319001600, G 10.45, 141 pc, Teff 5731 K, RUWE 1.10; TIC 1.01 Rsun. ExoFOP: speckle imaging to delta 6.7 mag at 1\", three spectra, and TOI-2289.01 described as V-shaped with its period halved to about 31.7 d."
+  ],
+  "model": "claude-opus-5-5"
+}
