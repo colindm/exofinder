@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "Tiebreak. Re-measured SPOC 2-min S22+S48 (PDCSAP and SAP), QLP, SPOC TPFs and the SPOC DV report. The 6.2505 d dip is present in all 7 individual transits and all three pipelines, in both apertures; no transit touches a flagged cadence or gap. Difference images and DV put the dimming on the target; no Gaia star within 2 arcmin is bright enough to fake 400 ppm. No secondary, Gaia RUWE 0.94, no NSS/VSX/ASAS-SN/TESS-EB entry. Duration fits this star (b~0.66, Rp~1.8-2.1 Re). Caveats: low SNR (MES 8.2), odd/even and S22-vs-S48 depth differ at ~2 sigma; an unresolved EB companion cannot be excluded.",
+  "evidence": [
+    "Star: TYC 3013-2379-1, G=10.74, Tmag 10.26, 116 pc, Teff 5460-5520 K, R=0.81, M=0.95, logg 4.6; Gaia RUWE 0.94, no NSS orbit, no var flag, not in VSX, ASAS-SN or TESS EB catalogs; SIMBAD only HighPM*. ExoFOP: no TOI/CTOI.",
+    "Neighbours: Gaia DR3 within 60\" only G=21.1 at 17\" and G=19.5 at 20\" (>8.8 mag fainter, flux ratio <3e-4: cannot produce 408 ppm even fully eclipsed); next G=16.9 at 77\", G=13.2 at 127\" (outside aperture). TIC contratio 0.0005, CROWDSAP 0.998.",
+    "Per-transit depths (PDCSAP, local detrend): S22 202,561,244,501 ppm; S48 453,660,578 ppm (+/-160 each), transit 113 only in SAP (581). All 7 positive; SAP depths agree. Zero quality-flagged cadences (bits 4/8/32) within 1.5 durations of any transit; transit 115 falls in the S48 orbit gap.",
+    "Independent pipelines: QLP S22 404+/-99 ppm (kspsap) / 425+/-114 (sap); QLP S48 564+/-96 / 653+/-120. SPOC PDCSAP S22 373-415, S48 578-694 ppm. Sector depths differ by ~1.9 sigma; not decisive.",
+    "BLS on flattened S22+S48: top peak P=6.2507 d, SNR 7.7, depth 419 ppm, dur 2.2 h; next distinct peaks SNR 6.5 (13.07 d) and 6.3. At P/2 SNR 6.5 (depth 267), at 2P SNR 7.2.",
+    "Odd/even: BLS 544+/-83 vs 304+/-73 ppm (2.2 sigma); simple mean 597+/-94 vs 373+/-81 (1.8 sigma). DV oddEven significance 0.82. Not significant but noted as the main residual EB-at-12.5 d risk.",
+    "Secondary: phase 0.5 depth 7+/-55 ppm (3-sigma limit ~170 ppm); strongest dip elsewhere 2.0 sigma (phase -0.46); DV weak secondary max MES 2.5, 177+/-71 ppm. No 2P out-of-transit modulation.",
+    "Shape: trapezoid fit depth 539+/-76 ppm, T14 2.15+/-0.30 h, T12 0.52+/-0.27 h (not V-shaped, ingress poorly constrained). For rho*=1.8 g/cc, a/R*=17.4, max central duration 2.82 h -> b~0.66; Rp/R* 0.022-0.023 -> Rp 1.8-2.1 Re.",
+    "Timing: per-sector mid-time offsets S22 -13+/-8 min, S48 +4+/-5 min over 117 cycles; period holds. DV: P=6.25044 d, epoch 1903.4545, 7 of 118 expected transits observed.",
+    "Pixels: PSF-shift fit of in/out difference images: S22 offset 5.3\"+/-11.8\", S48 6.5\"+/-4.5\"; brightest diff pixel = brightest star pixel in both sectors; per-pixel depths in the PSF core consistent with a uniform ~400-1000 ppm dip, wing-pixel excursions <1.7 sigma.",
+    "SPOC DV (s14-s50 run): MES 8.25, model-fit SNR 8.2, bootstrap FA 3e-17 (threshold 7.0), mean difference-image centroid offset 4.1\"+/-2.9\" (TIC) vs control 3.7\"+/-2.8\", ghost diagnostic core 4.9 / halo -0.47 (signal in core, not scattered light), Rp 1.95 Re, depth 544+/-69 ppm.",
+    "Only 2 sectors exist (TESScut lists s22, s48 only), so sector-to-sector consistency rests on one pair. Likely reason it was never a TOI: marginal MES ~8 in a 2-sector detection, not a failed diagnostic."
+  ],
+  "model": "claude-fable-5-1"
+}
