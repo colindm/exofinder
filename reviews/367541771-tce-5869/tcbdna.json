@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "In this single-sector (S59) light curve a box search at P = 5.869 d scores 6.5, below the 9.4 it scores at P on the inverted light curve, whose top peak is 15.7 at 12.44 d; the phase scan's strongest brightening (SNR 11.2) exceeds the fold (8.1). Of the four transits, the one at 2925.58 is 4 +- 119 ppm, against 399-616 ppm for the other three. In my stacked difference images a source at the target position fits a depth of 29 ppm, against 468 ppm in the light curve. SPOC's fit is grazing (b 0.99, 11.8 Re).",
+  "evidence": [
+    "SPOC s0059-s0059 TCE 01: fit SNR 9.0, 1721 ppm, 6.60 h; SPOC's fit gives a/R* 2.80, b 0.99, Rp 11.78 Re. SPOC rated 0 of 1 difference images good; ghost diagnostic 5.12 core, 0.64 halo.",
+    "PDCSAP S59 (1.65 d running median, transits masked from the trend): fold 468 +- 57 ppm against all out-of-transit points; single transits against each epoch's own out-of-transit points 425, 399, 4, 616 ppm (+-114-119), chi2 17 for 3 dof.",
+    "BLS over 0.3-13 d: light curve top 7.6 at 8.370 d, 6.5 at P; inverted light curve top 15.7 at 12.442 d, 9.4 at P. Phase scan: strongest brightening SNR 11.2, strongest other dip SNR 6.6 at phase 0.75; phase 0.5 at 238 ppm.",
+    "Star: Gaia DR3 204555277835841024, G 9.99, 193 pc, Teff 5856 K, RUWE 0.92; TIC 1.73 Rsun, 1.17 Msun; the 6.60 h duration is 1.22 times the 5.39 h longest central transit from TIC values. ExoFOP lists no TOI or CTOI for it.",
+    "My stacked difference images (S59, 4 transits, 793 in-transit cadences): depth at the target PSF 29 ppm; best point 32\" from the target, which fits worse by dchi2 23.1; no Gaia source within 30\" fits better than dchi2 13.3 from that point."
+  ],
+  "model": "claude-opus-5-5"
+}
