@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The target is a known variable M dwarf, and the 8.20 d dip is dominated by one sector. VSX lists it as the rotational variable ASASSN-V J133531.20-424148.8 and Gaia DR3 classifies it as a YSO. Per sector at the SPOC ephemeris the depth is 183, -1237, 1470, 1230, 9405 and 77 ppm (S11-S102, +-526-650), chi2 192 for 5 dof; SPOC's TCE comes from the single-sector S101 run. At the candidate period a box search gives 28.2 on inverted flux against 12.5 on real flux, and inverted flux peaks at 90.5 near 23.2 d. Each method sees a different S101 depth because the star varies by about 1.4%.",
+  "evidence": [
+    "SPOC TCE 01 from the s0101-s0101 run: fit SNR 10.1, 19966 ppm, 2.55 h, b 0.02. The SPOC difference image (rated good) gives a TIC centroid offset of 2.4\" +- 2.6\"; the ghost diagnostic is 4.50 in the core and 4.23 in the halo.",
+    "Star: Gaia DR3 6112553720023656192, G 13.88, 122 pc, Teff 3485 K, RUWE 1.14, VarFlag VARIABLE, Gaia DR3 variability class YSO. VSX: ASASSN-V J133531.20-424148.8, type ROT, at 0.01\". TIC 0.65 Rsun.",
+    "PDCSAP over S11, S37, S38, S64, S101 and S102 (quality 0, 0.75 d running median with transits masked from the trend): point scatter 7398 ppm; fold 1683 +- 229 ppm. 16 transits measured singly: 75% positive, chi2 324 for 15 dof, the largest 15.5 sigma from the mean at 4109.42 (S101).",
+    "vet.py: an out-of-transit wave of 14429 ppm peak to peak at the candidate period, with the same phase in every sector, S101 at 12890 ppm against 1088 ppm elsewhere (6.1 sigma), and its own centroid offset of 6.3\" at 3.4 sigma.",
+    "My stacked difference images: depth fitted with the target's PSF 13086 ppm in S101 (best source 6\" south, target dchi2 37) and -147 to -2794 ppm in the other five sectors. Phase scan of my fold: a dip of SNR 14.1 at phase 0.41 and a brightening of SNR 12.6."
+  ],
+  "model": "claude-opus-5-5"
+}
