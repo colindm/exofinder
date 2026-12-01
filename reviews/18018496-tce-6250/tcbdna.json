@@ -1,0 +1,16 @@
+{
+  "verdict": "planet-like",
+  "summary": "I could not rule out this 6.25 d dip on a G 10.7, 0.81 Rsun star, though it is a low-SNR signal from two sectors. The five transits with clean data measure 491-624 ppm (+-128-153); in them SAP_BKG changes by less than 7 e/s and MOM_CENTR shifts are within 1 sigma. The two shallow S22 transits sit beside cadences flagged for manual exclusion. The difference images fit the target within dchi2 6.6 and the Gaia neighbours worse, and none of those is bright enough to make the dip. The candidate is the top BLS peak (SNR 7.8); the same search on inverted flux reaches 6.3.",
+  "evidence": [
+    "SPOC s0014-s0050 run, TCE 01 of 1: MES 8.2, DV model SNR 8.2, 544 +- 69 ppm, 2.15 h, 7 transits in S22 and S48. Odd/even differ by 0.22 sigma; secondary 177 +- 71 ppm at MES 2.5. ExoFOP lists no TOI, CTOI, imaging or spectroscopy for TIC 18018496.",
+    "Per transit (PDCSAP, local quadratic baseline): S22 551 +- 143, 624 +- 151, 121 +- 133, 346 +- 167; S48 570 +- 153, 537 +- 128, 491 +- 143 ppm. The two S22 epochs at 1915.96 and 1922.21 have QUALITY 128 cadences within one duration; at 1915.96 SAP gives 788 ppm and background rises 112 e/s.",
+    "Those two epochs are the shallow S22 transits behind vet.py's S22 vs S48 depth difference (321 vs 521 ppm, 2.4 sigma). Two more S48 epochs fall in gaps. In the five clean transits, SAP_BKG changes by less than 7 e/s in transit and MOM_CENTR shifts are within 1 sigma.",
+    "Fold of PDCSAP over both sectors (0.75 d running median, transits masked from the trend): 458 +- 59 ppm. BLS over 1-15 d (plain running median): the candidate period is the top peak at SNR 7.8, the next peaks (7.0 and below) sit at 13.2-13.7 d, and the same search on inverted flux reaches 6.3.",
+    "Duration: for 0.95 Msun and 0.81 Rsun, a/R* is 17.3 and a central transit at 6.25 d lasts at most 2.76 h; the observed 2.15 h fits a moderate impact parameter. A 458-544 ppm depth gives Rp of about 1.9-2.1 Earth radii.",
+    "SPOC difference images: good quality in both sectors, source 3.7\" from the out-of-transit centroid (1.3 sigma). Ghost diagnostic: core-aperture correlation 4.92 and halo -0.47, so the signal sits in the core aperture.",
+    "My stacked difference images (Gaussian PSF plus constant, 1.5\" sky grid, one outlier transit dropped in S48): best source 9\" from the target, and the target position fits worse than that point by dchi2 6.6; the Gaia stars at 16.8\" and 19.7\" fit worse by dchi2 19 and 22.",
+    "Gaia DR3 within 60\" of the target (G 10.74, 114 pc, RUWE 0.94): G 21.1 at 16.8\", G 19.5 at 19.7\" and G 21.2 at 56\". The brightest is 8.25 mag fainter in RP and would need a 92-109% eclipse. No VSX entry within 150\" and no Gaia variability class within 60\".",
+    "Open points: only 7 transits in two sectors, an SNR not far above the inverted-flux ceiling, and no high-resolution imaging to exclude a companion within a few arcsec. More TESS sectors or one ground-based transit would test it."
+  ],
+  "model": "claude-opus-5-5"
+}
