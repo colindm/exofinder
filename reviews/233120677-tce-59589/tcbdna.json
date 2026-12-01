@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 11 events at 59.59 d range from -73 to 550 ppm (+-43): three are below 70 ppm and one is 550 ppm, more spread than the star's own 123 ppm semi-amplitude, 1.045 d variation can explain. SPOC found six TCEs on this F subgiant, two of them at 2.09 d, twice the variability period, with a/R* of 1.1-1.3, an orbit barely outside the star. The candidate's depth depends on the detrending (107 ppm in vet.py, 251 ppm in my fold, 431 ppm in SPOC's fit), and at its period a box search gives 13.7 on real flux and 13.0 on inverted flux.",
+  "evidence": [
+    "SPOC's s0014-s0086 run found six TCEs: 2.0896 d (41 ppm, a/R* 1.33), 2.0885 d (102 ppm, a/R* 1.09), 18.13, 59.59 (this one, TCE 04: 431 ppm, 5.48 h, fit SNR 8.2), 62.41 and 95.84 d. TCE 04 has a ghost diagnostic of 4.41 in the core and 0.11 in the halo.",
+    "Lomb-Scargle of PDCSAP over 31 sectors: strongest peak 0.9572 c/d (1.045 d) at 123 ppm semi-amplitude, with its harmonic at 1.9144 c/d (41 ppm). A box search on inverted flux peaks at 1.0449 d (SNR 35.5).",
+    "Per transit (1.4 d running median, transits masked from the trend; ppm, +-43): 1740.1 348, 1799.7 45, 1918.8 361, 2633.9 339, 2753.1 328, 2812.7 298, 2931.9 169, 3349.0 68, 3468.2 308, 3587.3 -73, 3646.9 550. Fold of all 11: 251 +- 13 ppm.",
+    "vet.py measured 107 ppm at SNR 7.14, just over its 7.1 cut, with S79 at -195 ppm. With the other five TCEs masked, the fold's phase scan has a dip of SNR 17.9 at phase 0.84 and a brightening of SNR 14.6.",
+    "Star: Gaia DR3 2159169571114480640, G 8.45, 234 pc, Teff 6542 K, RUWE 0.84; TIC 3.18 Rsun, 1.39 Msun. A central transit at 59.59 d lasts 20.2 h, so 5.48 h needs b near 0.98. VSX and Gaia list no variability for the star, and ExoFOP lists no TOI, CTOI or follow-up."
+  ],
+  "model": "claude-opus-5-5"
+}
