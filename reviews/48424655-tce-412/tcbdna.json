@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "At the 0.4123 d period this pulsating A/F star (Teff 7440 K) brightens as strongly as it dims. A BLS box search (plain detrend) gives 10.5 on the light curve and 10.3 on the inverted light curve at the candidate period, and the inverted light curve's own strongest peak is at 0.41227 d. The semi-amplitudes at 1/P and 2/P (47 and 51 ppm) exceed what a box of the 115 ppm fold depth gives (31 and 28 ppm), vet.py found a wave at P at 2.34 times its control periods with phase coherence 0.94, and the depth falls from 160 ppm in S40 to 32 ppm in S55 (chi2 19.5 for 5 dof).",
+  "evidence": [
+    "SPOC s0014-s0055 TCE 01: fit SNR 7.3, 98 ppm, 1.39 h, a/R* 1.84 and b 0.70 from its own fit; weak secondary max MES 4.27. SPOC rated 1 of 6 difference images good; TIC centroid offset 7.9\" +- 11.9\", consistent with zero; ghost diagnostic 4.74 core, 1.43 halo.",
+    "Lomb-Scargle of PDCSAP (S40-S55): 4.8480 c/d (69 ppm, near 2/P = 4.8512), 22.6039 (68, a delta Scuti mode), 0.8557 (58), 0.2439 (58). Semi-amplitude at k/P against a 115 ppm, 1.39 h box: 47/31, 51/28, 28/24, 14/18 ppm for k=1-4.",
+    "My fold (0.75 d running median, transits masked from the trend): 115 +- 12 ppm; per sector S40 160, S41 152, S49 151, S53 118, S54 49, S55 32 ppm (+-26-32). The phase scan of this fold (box means, white-noise errors) finds a dip of SNR 9.2 at phase 0.05 and a brightening of SNR 10.5.",
+    "vet.py: a wave at P of 142 ppm peak to peak, 2.34 times its control periods, phase coherence 0.94; with it removed 0.62 of the dip remains.",
+    "Star: Gaia DR3 2146589818064035712, G 10.45, 406 pc, Teff 7440 K, RUWE 1.01; TIC 1.75 Rsun, 1.71 Msun, a/R* 1.6. My stacked difference images fit the target within dchi2 5.8 of the best point. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
