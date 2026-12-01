@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This F star (6765 K) varies at the 2.497 d candidate period, with power at 1/P, 2/P and 3/P. The three largest periodogram peaks, 0.4000, 0.7998 and 1.2033 c/d, lie within 0.002 c/d of 1/P, 2/P and 3/P. At k = 1-3 the light curve has 74, 74 and 84 ppm, where a box of my 126 ppm fold depth and 5.67 h would give 23, 22 and 21 ppm. A box search on the inverted light curve scores higher at P (26.4) than on the light curve (20.1). The depth falls from 200 ppm in S43 to 62 ppm in S45 (chi2 108 for 2 dof), and the 5.67 h duration is 1.40 times the 4.05 h longest central transit from TIC values.",
+  "evidence": [
+    "SPOC s0042-s0046 TCE 01: fit SNR 8.8, 117 ppm, 5.67 h; SPOC's fit gives a/R* 2.38, b 0.77. SPOC rated 3 of 3 difference images good; centroid 4.2\" +- 3.5\" from the TIC position; ghost diagnostic 9.01 core, 5.88 halo.",
+    "Lomb-Scargle of PDCSAP S43-S45: 1.2033 c/d (87 ppm), 0.7998 (75), 0.4000 (74), then 0.6284 (28); 1/P is 0.4005. Semi-amplitude at k/P against the box, k = 1-6: 74/23, 74/22, 84/21, 26/19, 23/16, 21/13 ppm (nearby noise 5-10).",
+    "My fold (1.42 d running median, transits masked from the trend): 126 +- 6 ppm; S43 200, S44 100, S45 62 ppm (+-9-10); 27 single events, chi2 518 for 26 dof. Phase 0.5 is 106 ppm brighter; the phase scan has a dip of SNR 30.6 at phase 0.21 and a brightening of 40.4.",
+    "BLS over 0.3-15 d: light curve top 20.2 at 2.49711 d, 20.1 at P; inverted light curve top 26.6 at 2.49691 d, 26.4 at P.",
+    "Gaia DR3 3431617850909731200, G 7.42 (saturated in TESS, Tmag 7.13), 91 pc, RUWE 0.88; TIC 1.85 Rsun, 1.46 Msun, a/R* 4.75. VSX has no entry within 150\"; ExoFOP has no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
