@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The star is LP 119-15, a BY Dra variable (spotted, flaring M dwarf, TIC 0.17 Rsun) rotating at 0.648 d: after flare clipping BLS peaks there for both the light curve (33.4) and the inverted light curve (35.2). Sliding 1.74 h boxes find 30 dips and 42 brightenings of 4 sigma or more. In that test S59 has seven other dips of 5922-7838 ppm besides the 6548 ppm one on the 17.588 d ephemeris, and the deepest of the three events (S19, 13162 ppm) sits between brightenings of 6683 and 8693 ppm. In my fold the three events have depths of 13381, 3094 and 6563 ppm (+-1123-1132).",
+  "evidence": [
+    "SPOC s0014-s0060 TCE 01: fit SNR 7.3, 8087 ppm, 1.74 h, b 0.24. SPOC rated 0 of 2 difference images good; its centroid is 17.5\" +- 11.8\" from the TIC position.",
+    "Events (BTJD; ppm, local baseline in my fold): 1825.57 (S19) 13381, 2915.99 (S59) 3094, 2933.58 (S59) 6563. In the sliding-box test the S19 event is 13162 ppm (11.2 sigma), with brightenings of 6683 ppm at 1825.35 and 8693 ppm at 1825.67.",
+    "Sliding 1.74 h box test on PDCSAP (0.75 d running median): 70 dips and 87 brightenings of 3 sigma or more in 64 days. S59 dips: 7838 (2930.26), 6923 (2927.06), 6595 (2925.77), 6565 (2917.38), 6269, 6211, 5922 ppm, against the on-ephemeris 6548 ppm.",
+    "BLS without clipping (0.3-53 d): light curve 27.6 and inverted light curve 29.4, both at 0.64679 d; at the candidate period 9.9 and 10.7. After clipping flares: 33.4 and 35.2 at 0.6479 d; at the candidate period 11.0 and 8.1.",
+    "Star: Gaia DR3 266051547290512384, G 14.33, no Gaia parallax or RUWE; VSX lists LP 119-15 as a BY Dra variable at 0.2\". TIC 0.17 Rsun, 0.14 Msun. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
