@@ -1,0 +1,16 @@
+{
+  "verdict": "unsure",
+  "summary": "S21 and S48 each show a 0.50 h dip at vet.py's refined period of 0.7064 d; which star hosts it is not settled. The combined BLS peak has SNR 10.0 and the same search on inverted flux reaches 7.6. On the K dwarf target a central transit would last 1.58 h, so the dip needs an impact parameter near 0.96, possible for an ultra-short-period planet. Three measurements weakly favour a neighbour (SPOC ghost diagnostic 0.58, SPOC centroid 22\" at 1.9 sigma, vet.py centroid 14.5\"), while my difference images fit the target within dchi2 2.6. Ground photometry of the 22-34\" neighbours would test them.",
+  "evidence": [
+    "SPOC s0014-s0050 TCE 01: MES 8.5, DV SNR 8.3, 201 +- 26 ppm, 0.51 h, 65 transits. Ghost diagnostic 0.58 (flagged: halo above core); difference images 0 of 2 good, mean offset 22\" from the TIC position (1.9 sigma). DV secondary 37 +- 17 ppm.",
+    "SPOC's period, 0.70663 d, loses the signal in S48 (5 +- 20 ppm). vet.py's refined 0.7063718 d keeps it: S21 161 +- 19 ppm, S48 107 +- 20 ppm, both together 136 +- 14 ppm (0.51 h box, 0.5 d running median).",
+    "Each sector alone, BLS over 0.700-0.713 d: S21 peaks at 0.70641 d (SNR 10.1, 180 ppm, 0.50 h) and S48 at 0.70638 d (SNR 6.6, 125 ppm, 0.50 h). Both sectors, 0.3-10 d with 0.36-1.2 h boxes: real flux peaks at 0.70638 d (SNR 10.0); inverted flux reaches 7.6.",
+    "Star: Gaia DR3 807528622735433216, G 8.55, 43.6 pc, Teff 5183 K, RUWE 1.02; TIC 0.93 Rsun, 0.89 Msun. a/R* is 3.46 at this period and a central transit lasts 1.58 h; SPOC's fit (a/R* 10.2) implies a far denser host than the TIC values.",
+    "On the target, a 0.50 h chord needs b of about 0.96 with Rp/R* near 0.014; with limb darkening at that chord that is about 1.5 Earth radii. Of random transit geometries, about 4% have b of 0.95 or more.",
+    "Gaia DR3 neighbours: G 17.64 at 22.0\" (BP-RP 2.2), G 17.87 at 30.6\" (Teff 3698 K), G 14.68 at 33.9\" (Teff 5179 K, 570 pc), G 17.11 at 44.4\". From RP magnitudes, a 136 ppm dip needs eclipses of about 4%, 22% and 48% on the 33.9\", 22.0\" and 30.6\" stars.",
+    "My stacked difference images (Gaussian PSF plus constant, 1.5\" grid): best source 7.5\" from the target; the target fits dchi2 2.6 worse and the neighbours 1.7-6.0 worse, so the pixels do not separate them at this depth.",
+    "The only VSX entry within 150\" is a variable 114\" away; no Gaia variability class within 60\", no TOI, CTOI, imaging or spectroscopy on ExoFOP. vet.py: odd/even 1.12 sigma, secondary 9.7 ppm, centroid 14.5\" at 1.3 sigma, S21 vs S48 depth 2.8 sigma.",
+    "Ground-based photometry at the predicted times of the neighbours 22-34\" away would show a 4-48% eclipse if one of them hosts the signal; a transit on the target needs space photometry or more TESS sectors."
+  ],
+  "model": "claude-opus-5-5"
+}
