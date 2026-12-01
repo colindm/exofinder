@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The three predicted epochs (BTJD 1956.22, 2581.64, 2737.99) do not show a stable transit. Only two have a usable baseline, and both sit at data-segment starts or in high scattered-light background (SAP_BKG 2.3x the sector median at the S52 event). The deepest 12.5 h box in most sectors also sits at a segment edge, so dips of this size are common in this data. No TOI, CTOI, or bright neighbor explains it.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or planet for the target or for five nearby TICs: 237116245 (86 arcsec, Tmag 13.8), 237116254, 237116255, 237116256, and 1400791563. No TIC within 60 arcsec is brighter than Tmag 16.06.",
+    "Gaia DR3: target RUWE 0.85 and no non-single-star solution. Nearest Gaia source is 35 arcsec away (G 17.9). VSX returns nothing within 90 arcsec.",
+    "Predicted epochs in data: BTJD 1956.22 (S24), 2581.64 (S47), 2737.99 (S52). Epoch 0 sits 0.4 d into a 0.7 d data fragment with no out-of-transit baseline.",
+    "Epoch S47 (2581.64): 1169 +/- 101 ppm with a local linear baseline, from only 179 cadences on the left side. In-transit SAP_BKG 1636 e/s vs 1216 sector median (94th percentile).",
+    "Epoch S52 (2737.99): 955 +/- 157 ppm. In-transit SAP_BKG 7235 e/s vs 3117 sector median (2.3x, 80th percentile), inside a scattered-light spike.",
+    "Deepest 12.5 h box per sector: S24 2069 ppm (SNR 19.9) at BTJD 1955.96; S25 1280 (8.4) at 1995.64; S47 684 (7.6) at 2581.66; S48 677 (7.2) at 2635.81; S49 1530 (12.5) at 2640.51. All sit within about a day of a segment edge.",
+    "Blind BLS 1 to 40 d (10-min bins, SNR objective): best peaks have power 9.4 to 12.3 at 23 to 39 d, all with t0 near BTJD 1982.2 (S24 segment end). Nothing near 156 d, which lies outside the search range.",
+    "vet.py's own fold finds an equally deep dip elsewhere: 866.6 ppm at phase 0.263 (SNR 10.8) vs the 877.4 ppm transit, so dips this size occur at random phases in this light curve",
+    "Red-noise null (230 valid random phases, unmasked flattened LC): real phase depth 483 ppm. Null std 261 ppm, p99 635, max 943. 2.2% of null phases reach the real depth.",
+    "Centroid: vet offset 10.9 arcsec at 2.4 sigma. No catalog star lies within 35 arcsec, so the offset does not point to a known neighbor. This is a weak test.",
+    "Odd/even and secondary: vet odd/even 1.96 sigma, secondary SNR 0.75 at phase 0.5. Not decisive with two usable transits.",
+    "Not run: target pixel difference imaging, ASAS-SN catalog (VizieR II/366 not on the mirror), per-sector BLS restricted to P within 1% (used the deepest-box search instead), and a BLS grid covering 156 d."
+  ],
+  "model": "claude-haiku-5-5"
+}
