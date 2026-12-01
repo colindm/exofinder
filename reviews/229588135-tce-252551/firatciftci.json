@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "Three SPOC transits at the TCE ephemeris (P 252.551 d) are the only ones with data (S41, S50, S60), each 800-1460 ppm after flattening. The period rests on those three events alone: no independent epoch is covered. Each event is only 2.7-5.3 sigma, the same-size dips at two gap edges show systematics reach that level, and a 31.7 arcsec neighbor carrying about a quarter of the flux could not be excluded.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 229588135; the TCE is not in the catalogs checked.",
+    "Per-transit depths (2-min SPOC, flattened, 4.40 h box): S41 802 ppm (SNR 2.7), S50 1462 ppm (SNR 5.3), S60 1066 ppm (SNR 4.2); pooled 1131 ppm at SNR 7.0.",
+    "Red-noise null at 300 random phases: std 135 ppm, 99th percentile 377 ppm, max 537 ppm; the real pooled depth is 2.1x the null maximum.",
+    "No dip at P/2 (epoch in S55: -26 ppm, SNR -0.1) or at P/3 (S47, S54, S57 within +-170 ppm), so the period is not a sub-harmonic artifact.",
+    "Odd/even: even events 934 +- 190 ppm, odd 1462 +- 270 ppm (about 1.6 sigma by my estimate); vet.py reports 3.57 sigma, below its 4.0 sigma cutoff.",
+    "Duration 4.40 h is 0.71x the 6.2 h central-transit expectation for TIC density 8.96 g/cm^3; depth gives Rp about 1.4 R_earth for R* 0.39 R_sun.",
+    "Blind BLS over 1-40 d (SNR objective): best peaks at 29.0 d (SNR 5.7), 39.8 d (5.6), and 38.1 d (5.6), none dominant; 252.55 d lies outside that range.",
+    "Phase-free single-sector search: S15 (BTJD 1737.1, 2057 ppm, SNR 6.2) and S23 (1940.9, 2042 ppm, SNR 5.3) beat the candidate events, but both sit at data-gap edges with scattered-light flags.",
+    "Coverage: the predicted epochs at 1931.04 and 2183.6 fall before S23 data or in the S27-S39 gap, and 3193.8 in the S61-S83 gap, so no independent epoch was observed.",
+    "Systematics: no quality-flagged or NaN cadences within 1 d of the three events, and each sits at least 1.2 d from a sector edge; sap_bkg shifts +185 e/s (S50, on 770) and -61 and +2 e/s elsewhere.",
+    "Neighbor TIC 229588134 (31.7 arcsec, Tmag 13.2, no TOI) would need about a 0.5% eclipse. In-transit centroid shifts of 0.0001-0.0003 px, projected +0.0003, +0.0002, and -0.0001 px toward it, sit inside null sd 0.0005-0.002 px, so it is not excluded; target RUWE 1.22.",
+    "Not run: per-pixel difference-image localization (noise dominated), TESS-SPOC or QLP cross-check, per-transit centroid fits, and a full 252-day phase-free BLS."
+  ],
+  "model": "claude-haiku-5-5"
+}
