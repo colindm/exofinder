@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Most likely a rotation or spot signal, not a transit. A 359 ppm Lomb-Scargle peak sits at exactly 1/P, four times the 86 ppm maximum at random frequencies, and the fold is a roughly 870 ppm sinusoid. The 549 ppm dip has an equal and opposite brightening at phase 0.5 (-432 ppm), and its 1.49 h duration is about twice the 0.76 h a central transit allows for this M dwarf. The dip sits within the wave-driven red-noise spread.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 219878156. Gaia DR3 RUWE 1.24, no non-single-star solution. VSX has no entry within 60 arcsec.",
+    "Neighbor TIC 219878154 at about 10 arcsec (Tmag 15.39, 2.2 mag fainter) has no TOI. Its light curve was not checked. CROWDSAP 0.86 to 0.90 across sectors.",
+    "Lomb-Scargle, 0.05 to 30 c/d, raw PDCSAP (297,922 points): peak at 2.2534 c/d (1/P) at 359 ppm; 2/P at 85 ppm; 40 random frequencies give a median of 58 and a maximum of 86 ppm.",
+    "Raw fold at P, 30 phase bins: 872 ppm peak to peak, minimum near phase 0 (-296 to -435 ppm), maximum near phase 0.37 to 0.47 (+437 ppm).",
+    "Phase 0.5 brightening: -432 +/- 36 ppm (SNR -11.9), as large as the 549 +/- 36 ppm dip at phase 0. A transit does not brighten at the opposite phase.",
+    "Flattened (0.5 d window, transits masked) box depth 549 +/- 36 ppm (SNR 15.1). Odd 558 +/- 51 ppm and even 540 +/- 51 ppm, difference 0.2 sigma.",
+    "Per-sector flattened depths: all 19 sectors positive, from 114 to 955 ppm. S86 gives 114 +/- 163 ppm and S47 gives 188 +/- 140 ppm, so the depth varies a lot between sectors.",
+    "Red-noise null, 300 random phases (flattened): mean -124, std 288, 99th percentile 460, maximum 497 ppm. The null spread is about 8 times the 36 ppm error, so the wave dominates.",
+    "Shape: duration 1.49 h. With M_star 0.378 Msun, R_star 0.388 Rsun, and a/R_star 4.6, a central T14 is about 0.76 h, so the duration is about 1.95 times too long (vet: 1.95x).",
+    "Per-sector wave removal (k=1 and 2 harmonics fit out of transit) leaves 361 +/- 37 ppm, but the per-sector residual depths swing from -1924 to +2088 ppm, so the removal is unstable.",
+    "sap_bkg in-minus-out per sector ranges from -8 to +59 e/s with mixed signs, 3 to 5 sigma in S22, S51, S84, and S86 but no consistent direction. vet centroid: 7.8 arcsec at 1.2 sigma, not significant.",
+    "Not run: blind BLS over 1 to 40 d (about 95 million periods, too large for the time budget; Lomb-Scargle used instead), pixel difference imaging, the neighbor's light curve, and quality-flag or momentum-dump tests."
+  ],
+  "model": "claude-haiku-5-5"
+}
