@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This F star (Gaia Teff 6710 K, TIC 2.35 Rsun) pulsates in several g-mode-like frequencies around the candidate's 1/P = 0.7864 c/d: 0.7502, 0.8023, 0.8457 and 0.8908 c/d (151, 103, 53, 44 ppm). The 1.2716 d dip changes depth between its three sectors (187, 67, 131 ppm, +-8-9, chi2 110 for 2 dof) and between events (chi2 1492 for 56 dof). BLS gives 25.2 at P and 24.1 at 1.3282 d, and the inverted light curve reaches 22.0 at 1.3252 d. The 4.63 h duration is 1.1 times the 4.19 h a central transit would last with TIC values. The dip is best explained by the pulsations.",
+  "evidence": [
+    "SPOC s0014-s0086 TCE 01: fit SNR 7.5, 91 ppm, 4.63 h; its own fit gives a/R* 1.35, b 0.90 (TIC values give a/R* 2.39). SPOC rated 3 of 3 difference images good; its centroid is 13.3\" +- 5.1\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (S16, S56, S83): 0.7502 c/d (151 ppm), 0.8023 (103), 1.6340 (61), 0.8457 (53), 1.5597 (51), 0.8908 (44). Semi-amplitude at k/P measured/box, k = 1-5: 58/36, 27/32, 26/26, 43/18, 20/11 ppm (nearby noise 4-12).",
+    "My fold (1.16 d running median, transits masked from the trend): 123 +- 5 ppm; S16 187, S56 67, S83 131 ppm; odd 109 +- 7, even 137 +- 7; 79% of 57 events positive, chi2 1492 for 56 dof. A phase scan finds a dip of SNR 21.5 at phase 0.05, close to the fold's own SNR.",
+    "Star: Gaia DR3 1891294007051875968 (HIP 112837), G 7.27, 105 pc, RUWE 0.86; saturated in TESS (Tmag 6.96). ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
