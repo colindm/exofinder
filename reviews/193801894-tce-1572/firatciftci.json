@@ -1,0 +1,16 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.57 d dip measures about 76 ppm across all six SPOC sectors, but sector 41 reverses it to -91 ppm. Every sector also carries 180-400 ppm of variability near 3.1 d and a 1.58 d peak at 90-150 ppm, the same size as the claimed dip. Random-phase controls reach 126 ppm at the 95th percentile, so the dip sits within stellar red noise. No TOI or known planet exists for this star.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 193801894 (HIP 100736, Gaia DR3 G 6.8, Teff about 6455 K, logg 3.6).",
+    "VSX lists no entry for the target; Gaia DR3 neighbor 2068923409058940288 (about 83 arcsec, G 13.8) is tagged DSCT|GDOR|SXPHE. Target RUWE 0.83.",
+    "SPOC 2-min PDCSAP, depth at 1.57187 d per sector (ppm): S14 +109, S15 +120, S41 -91, S55 +125, S56 +79, S75 +135; all sectors +76, excluding S41 +113.",
+    "Blind BLS over 1-40 d (SNR objective, 6 h to 2 h box grid): strongest peak 3.1492 d at 290 ppm, not the candidate; 2x the candidate is 3.1437 d.",
+    "Per-sector Lomb-Scargle (0.5-5 d, raw PDCSAP): dominant peak 3.07-3.16 d at 180-400 ppm in every sector, plus a 1.58 d peak at 90-150 ppm.",
+    "Random-phase controls at the candidate period: median -49 ppm, std 47 ppm; random period and phase trials reached 126 ppm at the 95th percentile.",
+    "Odd/even per sector swing far beyond the vet's 1.36 sigma (S75 odd -87, even +348 ppm; S14 odd 32, even 186 ppm); no clean 2x-period EB signature.",
+    "Not run: pixel difference imaging and centroid tests (target saturated at Tmag 6.4, dips of 70-110 ppm too shallow for TPF work); ASAS-SN query returned no rows, possibly a query failure."
+  ],
+  "model": "claude-haiku-5-5"
+}
