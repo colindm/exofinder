@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "On HD 109271, host of the confirmed planets HD 109271 b and c, the three 28.601 d events measured against their own surroundings give 251, 187 +- 39 and 32 ppm in PDCSAP but 638, -42 +- 48 and -199 ppm in SAP. The S63 event (3038.40) shows in PDCSAP and not in SAP, and the S91 event (3782.03) has 72 points before it and a background 3484 e/s above a 9249 e/s median. Only S10 (1579.75) remains, and its SAP depth is 2.5 times its PDCSAP depth. The 2.87 h duration is 0.42 of the 6.88 h central maximum, which needs b about 0.91.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-92): 274 ppm, 2.87 h, b 0.90, fit SNR 9.5, Rp 2.43 Re. SPOC rated 0 of 2 difference images good; its centroid is 5.9\" +- 2.5\" from the TIC position. vet.py skipped centroids (Tmag 7.4).",
+    "Triage fold (0.75 d running median, a different baseline from the local fits): 281 +- 22 ppm; per event 349 (S10), 314 (S63), 140 ppm (S91, background +5060 e/s in its window); the S46 epoch (2552.19) is in a data gap. BLS: top 12.6 at 45.50 d, 8.1 at P; inverted top 19.0 at 37.96 d.",
+    "My difference images, fitted with the target's PSF: 1293 ppm (S10), -148 (S63), -713 (S91); the target fits worse than the best point by dchi2 70-207 per sector. The star is saturated.",
+    "Star: HD 109271 = HIP 61300, Gaia DR3 3578137842709899648, G 7.89, 56 pc, Teff 5662 K, RUWE 0.92; TIC 1.26 Rsun, 1.05 Msun. ExoFOP lists no TOI or CTOI, and lists HD 109271 b and c as confirmed planets."
+  ],
+  "model": "claude-opus-5-5"
+}
