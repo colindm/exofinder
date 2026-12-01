@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "Re-ran vet.py (all checks pass; SNR 7.8, 96 transits, P 5.85442 d). Odd/even, 2P and the stellar wave look clean. But the worst sector (85) shows a brightening of -468 ppm at -3.7 sigma, and the centroid was skipped. Faint Gaia neighbours within 40 arcsec (one at 10 arcsec) could supply the 228 ppm dip if eclipsing. Blend and systematic are not ruled out. Cannot decide.",
+  "evidence": [
+    "vet.py re-run: all checks PASS. SNR 7.81 (need 7.1), depth 227.9 ppm, 96 transits (90 clean), duration 8.81 h (1.76x longest central, limit 2.0), a/R* 9.08, Rp 2.9 Earth radii.",
+    "Per-sector (vet): worst sector 85 at -467.7 ppm (a brightening, opposite sign), sector_sigma -3.7, sector_ratio -1.92. Rest of the sectors average 243.8 ppm. Only the worst sector is reported.",
+    "Odd/even: depths differ by 0.73 sigma (0.248 of depth). Large fractional difference, low sigma, passes.",
+    "Secondary at phase 0.5: 30.6 ppm, SNR 1.0. Strongest other dip at phase 0.423: 123 ppm, SNR 4.2 vs noise 4.6 (not significant).",
+    "2P: out-of-transit flux varies 20.3 ppm vs 21.6 ppm at control periods (no EB at 2P signature).",
+    "Stellar wave at P: sinusoid 43.2 ppm, 0.92x control, coherence 0.4. No periodic variability at the transit period.",
+    "Centroid: skipped by vet ('transit not measurable in the pixels'). ipd_multi_peak = 3.0 in the record; no check interprets it.",
+    "Gaia DR3 (I/355/gaiadr3, 60 arcsec): target 2158212854262541952, G 9.511, BP-RP 0.406, RUWE 0.820, NSS 0, GSP-Phot Teff 7172 K. TIC82: Teff 7317 K, R 1.782, M 1.656.",
+    "Nearby Gaia sources: G 16.63 at 33 arcsec (flux ratio about 1.4e-3, could supply 228 ppm if its own eclipse is about 16% deep); G 17.76 at 39 arcsec (about 500 ppm max); G 18.54 at 10 arcsec (about 250 ppm max). Each is max if fully eclipsed.",
+    "VSX (B/vsx/vsx, 60 arcsec): no catalogued variable in the cone.",
+    "Circular-orbit central duration from a/R* 9.08 and P 5.854 d is about 4.9 h; observed 8.8 h. Consistent with the vet's 1.76x figure; a long duration can fit a grazing or eccentric or blended EB.",
+    "Not checked: light curves, per-transit timing, difference images, centroid (not measurable per vet), the G 16.6 and G 17.8 neighbours' light curves, the S84 and S85 data quality."
+  ],
+  "model": "claude-haiku-5-5"
+}
