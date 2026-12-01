@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This K star (Gaia Teff 4939 K) is a rotational variable (ASAS-SN V J065422.72-571957.8, ROT; Gaia VARIABLE, class SOLAR_LIKE), and its nine measured 93.413 d epochs range from -423 to 4850 ppm: 570, 4319, 4850, 786, 3522, 1016, -423, 171 and 386 ppm (+-249-314); S34, S38 and S65 have 4319, 4850 and 3522 ppm, the other six 1016 ppm or less. My fold also dips 1224 ppm at phase 0.5 (SNR 14.5), and BLS scores the inverted light curve higher at P (33.6) than the light curve (18.3), with its top peak at 88.1. The 2.90 h duration is 0.44 of the 6.66 h a central transit of this star would last.",
+  "evidence": [
+    "SPOC s0001-s0065 run: TCE 01 at 93.4134 d (this one: 2415 ppm, 2.90 h, b 0.02, fit SNR 10.2) and TCE 02 at 147.555 d (1692 ppm, fit SNR 4.8). SPOC rated 0 of 3 difference images good; its centroid is 10.2\" +- 2.8\" from the TIC position.",
+    "Epochs (BTJD, ppm, local baseline): 2055.69 570; 2242.53 4319; 2335.93 4850; 2989.85 786 (background +436); 3083.24 3522; 3176.65 1016; 3737.13 -423; 3923.96 171; 4017.37 386. My fold with TCE 02 masked: odd epoch numbers 3363 +- 148, even 971 +- 107 ppm (epochs 3, 11, 21 vs 0, 2, 10, 12, 18, 20).",
+    "BLS over 0.3-280 d: light curve top 46.5 at 275.53 d, 18.3 at P; inverted light curve top 88.1 at 229.00 d, 33.6 at P. Phase scan: phase 0.5 at 1224 ppm (SNR 14.5), strongest brightening SNR 28.8.",
+    "My stacked difference images (5 sectors): best point 29\" from the target, which fits worse by dchi2 151; most of that comes from S65, whose difference image has the strongest signal (dchi2 263 against no signal). Gaia sources within 60\" are G 19-21 and would need eclipses of 93% or more in RP.",
+    "Star: Gaia DR3 5484036830215159808, G 11.83, 144 pc, RUWE 0.85; TIC 0.76 Rsun, 0.83 Msun. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
