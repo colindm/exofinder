@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "other",
+  "summary": "ExoFOP lists this star as TOI 6012.01 at 16.21 d, and the TCE's dips are mostly that TOI's transits or scattered-light excursions. After masking the TOI transits, the 20.85 d ephemeris leaves one 1508 ppm dip, which sits on a background ramp, and the red-noise null reaches 2033 ppm at random phases.",
+  "evidence": [
+    "ExoFOP: TOI 6012.01 (SPOC S57), P = 16.21176 d, epoch BTJD 2861.6585, depth 3669 ppm, duration 5.35 h, disposition PC. This TCE is SPOC's second on the star (-02); the TOI sits at a different period, so the pipeline's same-period match missed it.",
+    "Alias test: (2856.64 - 2861.6585) / 16.2118 = -0.31 and 20.8523 / 16.2118 = 1.286, so no integer or simple ratio. Blind BLS over 1-40 d peaks at 16.211 d (depth 3059 ppm, SNR power 54); 20.85 d is not in the top 10.",
+    "TCE epoch BTJD 3607.32 falls 0.08 d from TOI transit 3607.40, inside its 5.35 h window. TCE epoch 2877.49 gave -684 +- 212 ppm with TOI points included and -20 +- 147 ppm after masking them.",
+    "Neighbors: no TIC star brighter than Tmag 15.5 within 60 arcsec (target Tmag 10.54; nearest 16.6 at about 51 arcsec). Gaia DR3 RUWE 1.077. VSX, ASAS-SN, and Gaia variable summary have no entries.",
+    "Only SPOC 2-min data exist for S57 and S84. TESS-SPOC and QLP also cover only S57 and S84, so persistence rests on two sectors.",
+    "TOI-masked (1817 points removed), fixed TCE ephemeris: BLS depth 462 +- 90 ppm, odd 774 +- 112 ppm, even -83 +- 148 ppm, phase-0.5 depth -112 +- 148 ppm.",
+    "Red-noise null, 300 random phases at 20.8523 d, TOI-masked: std 328 ppm, 99th percentile 1050 ppm, max 2033 ppm. 6.0% of null depths reach the real 489 ppm.",
+    "The one remaining TCE-epoch dip at BTJD 3586.47 (1508 +- 156 ppm) sits on the scattered-light ramp, with sap_bkg 1.29x the sector median. A deeper dip at BTJD 3588.5, which is not a TCE epoch, has background 1.12x.",
+    "Free-phase BLS within +-1% of 20.85 d: S57 alone best at 20.646 d, t0 2861.40, 0.26 d before TOI transit 2861.66 (its wing), SNR 11.3. S84 alone best at 21.017 d, t0 3588.73, SNR 22.6, the background-linked dip.",
+    "Not run: target pixel difference image and centroid test (on-target signal is the TOI, and the TCE residual is about 490 ppm), stellar density fit, and comparison with vet.py's refined ephemeris."
+  ],
+  "model": "claude-haiku-5-5"
+}
