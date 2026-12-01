@@ -1,0 +1,12 @@
+{
+  "verdict": "planet-like",
+  "summary": "A 1.839 d, ~720 ppm signal survives my checks; it would be about 1.0 Earth radius on a 0.35 Rsun M dwarf 24 pc away. It is consistent over 54 transits in five sectors from 2018 to 2026 (sector chi2 7.0 for 4 dof; single events chi2 68 for 53 dof, 98% positive), it is the top box-search peak (12.9 against 8.4 unrelated and 8.7 inverted), and the 0.98 h duration fits the star. Stacked difference images fit the target best and disfavour both neighbours bright enough to make the dip. Odd and even depths differ by 2.3-2.9 sigma in vet.py and my fold, and I found no high-resolution imaging.",
+  "evidence": [
+    "SPOC TCE 01 from s0001-s0096 (S106 not included): fit SNR 11.0, 730 ppm, 0.98 h, a/R* 14.6 and b 0.11 from its own fit, Rp 0.95 Re. 3 of 4 difference images good; TIC centroid offset 3.1\" +- 4.3\". Ghost diagnostic 3.26 core, 0.43 halo. DV odd/even depth statistic 0.0005, no difference.",
+    "PDCSAP over S1, S28, S68, S95, S106 (0.75 d running median, transits masked from the trend): fold 718 +- 51 ppm (SNR 14.1); per sector 774, 870, 648, 501, 839 ppm (+-103-131). Odd 859 +- 71, even 559 +- 73; vet.py gives 2.32 sigma. Phase 0.5 is 144 ppm brighter, no dip.",
+    "Semi-amplitude at k/P for k=1-8: 26, 31, 43, 24, 37, 25, 30, 26 ppm, against 30-32 ppm for a box and 12-34 ppm noise. BLS over 0.3-15 d (plain running median): 12.9 at P, 8.4 at an unrelated 7.36 d, 8.7 on inverted flux.",
+    "Star: Gaia DR3 6613707340384992896, G 12.30, 24 pc, RUWE 1.35 (4.2\" from the TIC position, high proper motion); TIC 0.35 Rsun, 0.33 Msun, a/R* 12.5, central transit 1.13 h, so 0.98 h fits b near 0.55 with the 0.027 radius ratio.",
+    "My stacked difference images (5 sectors) fit the target within dchi2 1.0 of the best point. Neighbours, eclipse needed in RP: G 17.59 at 12.2\" (18%) fits worse by dchi2 44; G 19.20 at 11.0\" (58%) by 15. The target has no entry in VSX, Gaia variability or ExoFOP."
+  ],
+  "model": "claude-opus-5-5"
+}
