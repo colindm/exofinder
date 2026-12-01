@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "My difference images place the 542 +- 35 ppm dip at 1.3145 d about 8\" east of the target, near two faint Gaia sources 0.7\" apart. Four of five sectors put the best point 3-9\" E (combined E+7.5\" N+1.5\"); summed over sectors the target fits worse by dchi2 31.0, while Gaia DR3 3426116925512070912 (G 17.32, E+8.3\" N+2.3\") and 3426116925512071040 (G 18.12, E+8.8\" N+2.8\") fit within 1.6. They would need about 6% or 24% eclipses. The light curve shows a dip of about 95 ppm at phase 0.5 and, out of eclipse, a cos(4 pi phase) term of -42 +- 11 ppm, as an eclipsing binary at this period would.",
+  "evidence": [
+    "SPOC s0002-s0072 TCE 01: 524 ppm, 1.65 h, b 0.21, fit SNR 13.7, Rp 3.55 Re. SPOC rated 1 of 5 difference images good; its centroid is 7.0\" +- 6.0\" from the TIC position.",
+    "Best point in each sector's difference image: S43 E+9.0 N-1.5 (target dchi2 11.5), S44 E+6.0 N+1.5 (3.5), S45 E+9.0 N+0.0 (8.3), S71 E+3.0 N+15.0 (12.6), S72 E+4.5 N+1.5 (1.7); depths fitted with the target's PSF 365-548 ppm.",
+    "My fold (0.75 d running median): 542 +- 35 ppm; S43-S72 467-630 ppm, chi2 2.3 for 4 dof; odd 558, even 525 (+-49-51); 95% of 83 events positive. Phase 0.5 bins (2 d detrend, 0.05 wide): -110 and -81 ppm.",
+    "Lomb-Scargle of PDCSAP, eclipses included: top peak 1.5216 c/d (114 ppm) = 2/P. With both eclipses masked (2 d detrend) the fit gives cos(2 pi phase) -2, sin -4, cos(4 pi phase) -42, sin 15 ppm, +-11.",
+    "Target: EPIC 202089657, Gaia DR3 3426117131673547392, G 11.51, 386 pc, Teff 6303 K; TIC 1.52 Rsun. Eclipse needed: 6.1% from RP for the G 17.32 star, about 24% from G for the G 18.12 star (no RP). 1.65 h is 0.57 of the 2.90 h central maximum. ExoFOP: 6 spectra, PHARO and LMIRcam imaging, no TOI."
+  ],
+  "model": "claude-opus-5-5"
+}
