@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This F star varies sinusoidally at the candidate period, 0.973 d. The strongest periodogram peak is at 1.0276 c/d (114 ppm), the same frequency as 1/P (1.0275 c/d). Fitted at exactly 1/P the light curve has 124 ppm, but only 6 ppm at 2/P and 1 ppm at 3/P, where a box of my fold's 134 ppm depth would give 35 and 28 ppm; vet.py found that removing its wave at P leaves 0.14 of its own dip depth. The depth changes from sector to sector (-72 to 447 ppm over 40 sectors, chi2 2195 for 39 dof), and SPOC found another TCE at 0.929 d besides this one.",
+  "evidence": [
+    "SPOC s0014-s0086 run: TCE 01 at 0.928792 d (36 ppm, 3.90 h) and TCE 02 at 0.97328 d (this one: 43 ppm, 3.55 h, fit SNR 11.0, b 0.70). TCE 02 ghost diagnostic 14.11 core, 2.65 halo; TIC centroid offset 3.6\" +- 3.9\".",
+    "Lomb-Scargle of PDCSAP (S14-S85): 1.0276 c/d (114 ppm), 1.0769 (55), 2.1533 (48), 0.9533 (23). Semi-amplitude at k/P against a 134 ppm, 3.55 h box: 124/39, 6/35, 1/28, 2/20 ppm for k=1-4 (nearby noise 1-4 ppm).",
+    "My fold with TCE 01 masked (0.89 d running median, transits masked from the trend): 134 +- 2 ppm; sector depths from -72 (S50) to 447 ppm (S25), +-13-23. Phase scan: a dip of SNR 50.5 at phase 0.05 and a brightening of SNR 49.0, against the fold's 54.3.",
+    "BLS over 0.3-15 d: light curve 37.1 at 0.47525 d and 27.1 at the candidate period; inverted light curve 38.2 at 0.47525 d and 22.9 at the candidate period.",
+    "Star: Gaia DR3 1435068184138959232, G 8.47, 141 pc, Teff 6684 K, RUWE 0.88; TIC 1.79 Rsun, 1.47 Msun; the 3.55 h duration is 1.22 times the central maximum. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
