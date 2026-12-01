@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The five fully covered epochs at 112.247 d give 307, 346, 513, 7 and -153 ppm in PDCSAP, each against its own surroundings (+-56-64). The S48 and S52 epochs (BTJD 2615.75, 2728.00) give 7 and -153 ppm where the first three average about 390 ppm, 5.5 and 9 sigma below it. The S40 epoch, the deepest, coincides with a background 580 e-/s below its surroundings. In my stacked difference images only S19 puts a clear dip on the target. BLS at P = 112.247 d scores 7.5 on the light curve and 7.9 on the inverted light curve, whose top peaks (16.7, 18.5) fall at other periods.",
+  "evidence": [
+    "SPOC s0014-s0041 TCE 01: fit SNR 7.7, 447 ppm, 10.96 h, b 0.50. SPOC rated 0 of 2 difference images good; its centroid is 19.8\" +- 7.1\" from the TIC position.",
+    "Per epoch (BTJD, sector; PDCSAP vs SAP depth, ppm; background in minus out, e-/s): 1717.77 S15 307 vs 385, +253; 1830.02 S19 346 vs 542, +47; 2391.25 S40 513 vs 530, -580; 2615.75 S48 7 vs 135, -2; 2728.00 S52 -153 vs -119, +51.",
+    "My fold (2.74 d running median, all-sector baseline): 310 +- 30 ppm; the same epochs give 101, 436, 1045, -75, -154 ppm (+-66-70); odd 125 +- 47, even 420 +- 39. Phase scan: a dip of SNR 7.8 at phase 0.49.",
+    "In my stacked difference images the depth at the target position is -25 (S15), 726 (S19), -49 (S40), -867 (S48), -238 ppm (S52); summed, the target fits worse by dchi2 520 than the best point, 21.6\" away.",
+    "Star: Gaia DR3 2156865505842101504, G 10.53, 210 pc, Teff 5820 K, RUWE 0.95; TIC 1.34 Rsun, 1.11 Msun. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
