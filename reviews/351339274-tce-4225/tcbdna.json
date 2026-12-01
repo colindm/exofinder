@@ -1,0 +1,12 @@
+{
+  "verdict": "planet-like",
+  "summary": "The candidate is a planet-sized body in a pair of M dwarfs 12.9 pc away. The target is V0375 Pav (Gaia parallax 77.79 mas); Gaia DR3 6427708902552813824 (G 11.63, parallax 77.87 mas, same proper motion) sits 17.7\" W. At 4.22514 d my fold is 274 +- 31 ppm, 22 of 23 events are positive (chi2 25 for 22 dof), odd and even agree (255 vs 292 +- 44), phase 0.5 is at -12 ppm, and with flares clipped the depth is 298 +- 29 ppm with BLS 9.0 at P against 3.9 inverted. My difference images do not show which star it is on: about 0.7 Earth radii on the target, about 0.9 on the companion.",
+  "evidence": [
+    "SPOC s0001-s0096 TCE 01: fit SNR 10.2, 405 ppm, 1.34 h, b 0.90, Rp 0.88 Re. SPOC rated 3 of 4 difference images good; its centroid is 5.0\" +- 5.1\" from the TIC position.",
+    "My fold (0.75 d running median, transits masked from the trend): 274 +- 31 ppm (SNR 8.9); S13 255, S27 92, S67 378, S94 350 ppm (+-60-64), chi2 12.6 for 3 dof. Phase scan: strongest other dip SNR 2.1. BLS before flare clipping: light curve 8.5 at P, inverted light curve 4.7 at P.",
+    "Flare-clipped fold (points 3 sigma high and the 30 min after them removed, 9.1% of data): 384 +- 37 (0.8 h), 298 +- 29 (1.34 h), 210 +- 23 ppm (2.0 h); profile peaks at 538 ppm at the transit centre.",
+    "Difference images with Gaia positions moved for proper motion (133, -852 mas/yr) to each sector, dchi2 from the best point for target / companion (lower fits better): 4.1 / 4.3 (S13), 6.9 / 7.5 (S27), 35.2 / 23.4 (S67); the best points themselves lie 15-55\" away in different directions.",
+    "Target Gaia DR3 6427708902553822592: G 10.34, RUWE 1.37, VarFlag VARIABLE; VSX: BY Dra (V0375 Pav). Companion: RUWE 1.91, VSX ROT, RP flux ratio 0.33, radius about 0.30 Rsun assumed. Target TIC 0.37 Rsun, 0.36 Msun; 1.34 h is 0.88 of the 1.53 h central maximum. No TOI or CTOI on ExoFOP."
+  ],
+  "model": "claude-opus-5-5"
+}
