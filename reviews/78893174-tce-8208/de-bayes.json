@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "Re-ran vet.py: all 11 checks pass (SNR 24.7, depth 649 ppm, Rp 2.2 Rearth for a K dwarf, density and duration consistent). But the signal rests on only 3 transits in one sector (108). A G=12.5 neighbour 13 arcsec away is not excluded by the single-sector centroid. No pixel-level check was done, so the data cannot decide.",
+  "evidence": [
+    "vet.py re-run on candidates/78893174-tce-8208.json: 11 of 11 checks PASS; SNR 24.72, depth 648.7 ppm, P 8.20797 d, duration 3.37 h, data: sector 108 only",
+    "only 3 transits (3 clean events, each with data a duration either side). Odd/even 1.03 sigma (0.127 of depth), but 3 events gives little power to test it",
+    "secondary at phase 0.5: 44.5 ppm, SNR 1.29 (no detection). Strongest other dip at phase 0.567: SNR 4.23 vs noise 4.24, so it is noise-level",
+    "stellar wave check: sinusoid at 8.2 d of 8.0 ppm amplitude (control noise ratio 0.78), removing it leaves 0.99 of the dip. No stellar-wave signature",
+    "density: a/R* 21.18 for M 0.92 Msun, R 0.79 Rsun; duration factor 1.11x the central-transit expectation (need <= 2.0x). Consistent with a planet on this orbit",
+    "radius: Rp/Rs = sqrt(649 ppm) = 0.0255, giving 2.2 Rearth for R 0.79 Rsun (vet agrees)",
+    "TIC 82 (CfA mirror): target TIC 78893174, Teff 5322 K, R 0.786 Rsun, DWARF. Nearest TIC neighbour 13.1 arcsec (TIC 78893173, Teff 3755 K, R 0.505 Rsun)",
+    "Gaia DR3 (CfA, 40 arcsec): target Gaia 2925825219190680576, G 9.36, RUWE 1.054, NSS 0. Brighter-than-faint neighbour 13.4 arcsec away: Gaia 2925825214885915136, G 12.46, BP-RP 2.01, RUWE 1.171",
+    "The G 12.46 neighbour is about 5 percent of the target flux, so a 649 ppm dip needs only about a 1.3 percent eclipse of it. A 1.3 percent eclipse is not implausible for a blended EB",
+    "centroid: dimming source 3.5 arcsec from target, 0.8 sigma (1 sector). I infer roughly a 4 arcsec 1-sigma error from that, which puts the 13.4 arcsec neighbour about 2 sigma from the fit. This is my estimate, not a vet output",
+    "VSX (CfA, 40 arcsec): no rows returned, so no catalogued variable at this position",
+    "Not checked: target pixel difference images or TESScut, a second sector (none exist in this record), and the G 12.46 neighbour's own light curve"
+  ],
+  "model": "claude-haiku-5-5"
+}
