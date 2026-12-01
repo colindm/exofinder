@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The light curve of this delta Scuti star (Gaia Teff 7550 K; 27.967 and 22.318 c/d at 723 and 660 ppm) has a 405 ppm dip at 0.436874 d, but its shape does not match a transit. Fitted at k/P the amplitudes are 167, 42, 13 and 221 ppm for k = 1-4, where a 405 ppm, 1.48 h box gives 111, 100, 83 and 63 ppm. The BLS score at P is 13.5 for the light curve and 11.1 for the inverted light curve, both runs find SPOC's other TCE (0.3136 d) next, and my fold is 129 ppm brighter at phase 0.5 than outside the dip.",
+  "evidence": [
+    "SPOC s0014-s0055 run: TCE 01 at 0.436874 d (this one: 422 ppm, 1.48 h, b 0.50, fit SNR 10.3) and TCE 02 at 0.313573 d (946 ppm, 0.50 h, fit SNR 13.0). SPOC rated 2 of 2 difference images good; its centroid is 1.4\" +- 2.7\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (S41, S55): 27.9672 c/d (723 ppm), 22.3184 (660), 0.8533 (302), 0.4168 (256), 20.2175 (249), 2.6555 (247); 1/P = 2.2890, 4/P = 9.156. Semi-amplitude at k/P measured/box, k = 1-6: 167/111, 42/100, 13/83, 221/63, 15/41, 20/20 ppm.",
+    "My fold with TCE 02 masked (0.75 d running median, transits masked from the trend): 405 +- 27 ppm; S41 411, S55 397; odd 418, even 393 (+-38-39); 70 of 90 events positive, chi2 288 for 89 dof. Phase scan: strongest other dip SNR 12.5, strongest brightening 12.0.",
+    "Star: Gaia DR3 2064325595024036608, G 10.46, 353 pc, RUWE 0.94; TIC 1.51 Rsun, 1.75 Msun. A G 13.41 Gaia source 2.9\" away cannot be separated by my difference images (both fit within dchi2 0.6). ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
