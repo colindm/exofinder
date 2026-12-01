@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "For P = 0.358037 d, 7/P is 19.551 c/d, and this delta Scuti star (Gaia Teff 7370 K) has a 136 ppm pulsation at 19.554 c/d. Its strongest periodogram peaks are 27.4508, 19.7710, 25.9126 and 19.5540 c/d (170, 143, 138, 136 ppm). Fitted at k/P the light curve has 126 ppm at k = 7 and 68 ppm at k = 2; a box with my 226 ppm fold depth and 0.49 h gives 20 and 25 ppm there. At k = 1, 3, 4 and 5 it has 1-8 ppm. The 0.49 h duration is 0.25 of the 1.95 h longest central transit for this star, and BLS gives 27.2 at 0.3219 d for both the light curve and the inverted light curve.",
+  "evidence": [
+    "SPOC s0014-s0078 TCE 01 at 0.358037 d, 0.49 h; vet.py, with its own detrending, measured 203 ppm, SNR 7.8. The DV report for this TCE was not in the files I downloaded, so I used the record's ephemeris.",
+    "Lomb-Scargle of PDCSAP (S23, S49, S50, S76, S77): 27.4508 (170 ppm), 19.7710 (143), 25.9126 (138), 19.5540 (136), 26.6452 (113), 2.4584 c/d (108). Semi-amplitude at k/P measured/box, k = 1-8: 8/26, 68/25, 1/25, 2/24, 8/23, 10/21, 126/20, 3/18 ppm.",
+    "My fold (0.75 d running median, transits masked from the trend): 226 +- 17 ppm; S23 282, S49 201, S50 226, S76 258, S77 102 ppm (+-34-50); odd 244 +- 24, even 208 +- 24. Phase scan: strongest brightening SNR 10.7, strongest other dip SNR 9.6.",
+    "BLS over 0.3-15 d: light curve and inverted light curve both peak at 27.2 at 0.32191 d; at P they score 6.7 and 6.5.",
+    "Star: Gaia DR3 1468679258169190016 (HIP 65764), G 8.42, 147 pc, RUWE 1.02; TIC 1.64 Rsun, 1.66 Msun, a/R* 1.53. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
