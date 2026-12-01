@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The light curve of this star (Gaia Teff 7326 K) has a sinusoidal signal at the 0.9473 d candidate period. The strongest periodogram peak is 1.0555 c/d (72 ppm), equal to 1/P = 1.0556 c/d. Fitted at k/P the light curve has 73, 10 and 4 ppm for k = 1-3, where a box of my 94 ppm fold depth and 3.60 h gives 28, 25 and 20 ppm. My fold is 69 ppm brighter at phase 0.5 than outside the dip, and BLS scores the inverted light curve at P (15.3) almost as high as the light curve (15.8). The 3.60 h duration is 1.32 times the 2.72 h longest central transit from TIC values.",
+  "evidence": [
+    "SPOC s0002-s0072 TCE 01: fit SNR 7.1, 35 ppm, 3.60 h; its own fit gives a/R* 1.90, b 0.49 (TIC values give a/R* 2.73). SPOC rated 5 of 7 difference images good; its centroid is 13.0\" +- 5.2\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP: 1.0555 c/d (72 ppm), 1.0018 (26), 0.2567 (25), 0.7966 (24). Semi-amplitude at k/P measured/box, k = 1-4: 73/28, 10/25, 4/20, 6/14 ppm (nearby noise 2-8).",
+    "My fold (0.90 d running median, transits masked from the trend): 94 +- 4 ppm; S20-S73 51-96 ppm (+-11-12); odd 93 +- 5, even 94 +- 6. A 5.7 d 2026 product labelled sector 1751 gives 877 +- 25 ppm, nine times the others; I did not rely on it. vet.py: 109 ppm peak-to-peak wave at P.",
+    "Star: Gaia DR3 938079754335786496, G 8.46, 152 pc, RUWE 0.97; TIC 1.76 Rsun, 1.65 Msun. ExoFOP lists no TOI or CTOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
