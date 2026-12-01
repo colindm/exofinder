@@ -1,0 +1,17 @@
+{
+  "verdict": "unsure",
+  "summary": "20 transits at 50.84 d, SNR 19, and every vet.py check that ran passes (odd/even, secondary, 2P and eccentric-dip checks clean). Two things stand out: the target is a catalogued variable (VSX NSV 3349, type 'V', F0V, V 6.0) and the dip is about 3.4x shorter than a central transit would be for this star. The centroid was skipped (saturated, Tmag 5.7). The data cannot decide. Pixels were not checked.",
+  "evidence": [
+    "vet.py re-run on candidates/279476396-tce-50842.json: 11 of 11 checks that ran PASS; SNR 19.21, depth 98.5 ppm, 20 transits, P 50.8417 d, duration 3.41 h",
+    "centroid: skipped by vet.py, 'saturated star (Tmag 5.7)'. No pixel-level localisation is available from the pipeline",
+    "duration: 3.41 h observed vs about 11.5 h expected for a central transit (P/(pi a/R*) with a/R* 33.8). Factor 0.29. The duration check only tests an upper bound (<= 2.0x), so it passes; a dip this short needs a high impact parameter (near-grazing) that I did not fit",
+    "VSX (CfA, 60 arcsec): NSV 3349 at RA 105.27129, Dec -58.93994 (0.2 arcsec from the target), type 'V' (unspecified variable), V 6.0, spectral type F0V. No period in the printed row, so the variability cannot be linked to 50.84 d from this catalog",
+    "TIC 82 (CfA mirror): target TIC 279476396, Teff 7119 K, R 1.99 Rsun, M 1.58 Msun. Nearest other TIC source 14.7 arcsec away is a faint star with no Teff listed",
+    "Gaia DR3 (CfA, 60 arcsec): target Gaia 5480548595216965120, G 5.94, RUWE 0.904, NSS 0 (single star), Vbroad 0.16 km/s. Next Gaia source 14.8 arcsec away, G 16.28 (about 0.007 percent of the target flux)",
+    "odd/even 0.38 sigma (0.114 of depth); secondary at phase 0.5 10.4 ppm, SNR 2.17 (below the 3.0 fail threshold); 2P modulation 1.2 ppm vs control 1.4 ppm",
+    "strongest other dip at phase 0.969: SNR 5.78 (noise reaches 7.21), 28.5 ppm: noise-level",
+    "per-sector: worst sector 64, depth 240 ppm vs rest 91 ppm, sigma 2.6, ratio 0.38 (below the 5-sigma failure threshold, so it is not a failing sector)",
+    "Not checked: pixel-level difference images or a TESScut check (saturated star, so bleed columns and aperture effects are a real concern), a grazing-transit fit to see if the shape matches, and any light-curve search for the variability period of NSV 3349"
+  ],
+  "model": "claude-haiku-5-5"
+}
