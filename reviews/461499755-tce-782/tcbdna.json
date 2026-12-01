@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "A smooth wave at 1/P and 2/P fits the 0.7816 d signal on this hot star (Gaia Teff 9996 K, TIC 2.15 Rsun) better than a box does. The two strongest periodogram peaks are 1.2788 c/d (23 ppm) and 2.5588 c/d (19 ppm), within 0.001 c/d of 1/P = 1.2795 and 2/P = 2.5590. Fitted at k/P the light curve has 22, 19 and 2 ppm for k = 1-3, where a box of my 48 ppm fold depth and 3.27 h gives 16, 13 and 10 ppm. The 3.27 h duration is 1.17 times the 2.80 h longest central transit from TIC values, and the depth is 18 ppm in S18 and 51-61 ppm in S19, S20, S25 and S26.",
+  "evidence": [
+    "SPOC s0014-s0026 TCE 01: fit SNR 7.1, fitted depth 26 ppm, 3.27 h; its own fit gives a/R* 1.85, b 0.35 (TIC values give a/R* 2.21). SPOC rated 3 of 5 difference images good; its centroid is 12.0\" +- 5.5\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (S18-S20, S25, S26): 1.2788 c/d (23 ppm), 2.5588 (19), 0.1506 (14), 1.2013 (13). Semi-amplitude at k/P measured/box, k = 1-4: 22/16, 19/13, 2/10, 3/6 ppm (nearby noise 2-3).",
+    "My fold (0.82 d running median, transits masked from the trend): 48 +- 3 ppm; S18 18, S19 54, S20 61, S25 51, S26 51 ppm (+-7-8), chi2 18.6 for 4 dof; odd 50 +- 5, even 45 +- 5. BLS: light curve 10.6 at P; inverted light curve 6.6 at P.",
+    "Star: Gaia DR3 2300473651555289728 (HIP 109985), G 7.57, 181 pc, RUWE 0.92; TIC 2.37 Msun. ExoFOP lists no TOI or CTOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
