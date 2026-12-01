@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Of the three 19.255 d events on HIP 46196, the deepest, 2987.56, is the last data in S61, with no points after it, a background 1060 e/s above the 2227 e/s median, flags for scattered light and a column-centroid shift of 4.71 +- 0.63 mpix; it measures 3149 ppm in PDCSAP and 2321 in SAP. Each measured against its own surroundings, 2968.31 (S61) gives 791 +- 141 ppm in SAP and 1524.18 (S8) 449 +- 144, next to a 670 ppm brightening at 1524.27. The S61 light curve also has an off-ephemeris 1194 ppm dip at 2974.75 (5.9 sigma), so the period rests on one dip at 2968.31 and a 3 sigma event.",
+  "evidence": [
+    "SPOC s0001-s0065 TCE 01: 1076 ppm, 2.44 h, b 0.84, fit SNR 9.4, Rp 2.66 Re. SPOC rated 0 of 2 difference images good; its centroid is 48.6\" +- 43.0\" from the TIC position.",
+    "Per event, local quadratic (PDCSAP / SAP ppm): 1524.18 453 / 449 +- 144 (S8, clean); 1543.43 in the S8 data gap; 2968.31 912 / 791 +- 141 (S61, clean); 2987.56 3149 / 2321 +- 151 (flags 4096, background +1060 e/s).",
+    "Triage fold (0.75 d running median, all three events): 1109 +- 91 ppm, S8 288 +- 150, S61 1526 +- 115 (chi2 42.7 for 1 dof). BLS 0.3-58 d: top 12.0 at 23.88 d, 6.9 at P; inverted light curve 4.4 at P.",
+    "Noise test (2.44 h box, sigma from the whole light curve): dips at 2987.57 (7.4 sigma), 2968.31 (7.3), 2974.75 (5.9, off ephemeris) and five more above 3 sigma; nine brightenings above 3 sigma, one at 1524.27.",
+    "Star: Gaia DR3 585610200875375232, G 10.83, 88 pc, Teff 4964 K, RUWE 0.89; TIC 0.71 Rsun. A G 15.40 star 11.5\" away would need a 4.6% eclipse (from RP). ExoFOP has no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
