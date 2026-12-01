@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Most of the 15.169 d signal comes from one event at the end of S61's data (BTJD 2974.81). Against its own surroundings it is 3425 +- 104 ppm in PDCSAP and 3411 in SAP; there is no data after it, quality flag 4096 (scattered light) is set within one duration, and the background is 1243 e-/s above its surroundings on a median of 2328. The other three events give 405, 208 and 150 ppm in PDCSAP (+-97-117) and -31, 231 and 265 ppm in SAP. BLS peaks at 42.35 d (38.3) and gives 16.3 at P; the inverted light curve reaches 20.1 at 39.13 d.",
+  "evidence": [
+    "SPOC s0001-s0065 TCE 01: fit SNR 7.9, 869 ppm, 3.46 h, b 0.50; SPOC rated 0 of 1 difference images good.",
+    "Per event (BTJD, sector; PDCSAP vs SAP ppm; background in minus out e-/s): 1518.58 S8 405 vs -31, -95; 2974.81 S61 3425 vs 3411, +1243; 2989.98 S62 208 vs 231, +34; 3005.15 S62 150 vs 265, 0. The 1533.75 epoch falls in a gap.",
+    "My fold (0.86 d running median, transits masked from the trend): 880 +- 59 ppm; S8 234, S61 2969, S62 257 ppm (+-83-126), chi2 361 for 2 dof. vet.py, own detrending and baseline: S61 2770 ppm against 567 ppm elsewhere. The phase scan finds another dip at phase 0.09 (SNR 16.5).",
+    "BLS over 0.3-46 d: light curve top 38.3 at 42.345 d, 16.3 at P; inverted light curve top 20.1 at 39.131 d, 12.1 at P.",
+    "Star: Gaia DR3 5729666933289426304, G 10.41, 138 pc, Teff 5804 K, RUWE 0.87; TIC 1.00 Rsun, 1.04 Msun. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
