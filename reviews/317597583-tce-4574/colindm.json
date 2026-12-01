@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "TOI-1630 (BD+74 1020, Tmag 9.0), host of the confirmed 12.06 d sub-Neptune TOI-1630.01; this 4.574 d, ~140 ppm signal is SPOC TCE 4, not a harmonic. With the known planet masked it is present in 9 of 11 sectors over 5 years in SAP and PDCSAP, odd/even equal, no secondary, duration fits the star. Difference images and its own light curve exclude the comoving Tmag 11 star 40 arcsec away. A Tmag 15.4 M dwarf 10 arcsec (0.5 px) away could mimic it only with a ~5% eclipse; SPOC's centroid leans that way at 1.9 sigma but per-pixel depths do not. Nothing found rules out a ~1.1 Re planet.",
+  "evidence": [
+    "Identity: TOI-1630 / BD+74 1020, G5, Tmag 8.99, 66 pc, R* 0.83; known CP TOI-1630.01 at P=12.0557 d, 807 ppm (Crossfield+2025 OrCAS). This TCE: P=4.57378 d, period ratio 2.636, no ephemeris match. Other extra TCEs are 2-transit events at P 1112 and 1641 d.",
+    "Light curve, known planet masked and both masked in detrending: PDCSAP depth 142+-13 ppm, SAP 102+-14 ppm; 54 events; dip ~2.4 h wide, roughly flat-bottomed in 10-min bins; other phases within +-33 ppm; phase 0.5 box -13 ppm (no secondary).",
+    "Per sector (ppm): S17 175+-45, S18 122+-50, S24 182+-38, S25 50+-39, S52 181+-44, S58 185+-37, S59 195+-36, S78 -20+-46, S79 180+-37, S85 83+-40, S86 230+-53. Odd 138+-18 vs even 146+-17.",
+    "Per-event depth scatter 177 ppm vs 131-371 ppm at control phases re-flattened with the same mask; control means -43..+54 ppm vs 143 ppm at the ephemeris: consistent depth, well above the red-noise floor.",
+    "SPOC DV (S14-86): MES 8.9, SNR 9.7, depth 163+-18 ppm, Rp 1.14+-0.60 Re, odd/even 0.00 sigma, secondary MES 2.1, bootstrap pfa 2e-18, ghost core/halo 8.4; centroid offset 7.7 arcsec [1.9 sigma] from the TIC position, diff image quality 2/10 sectors.",
+    "Neighbours (Gaia DR3/TIC): comoving Tmag 11.08 K/M dwarf TIC 317597579 at 40 arcsec (same plx 15.2 mas, same pm); Tmag 15.41 M dwarf TIC 317593874 at 10 arcsec (G 16.5, 360 pc, not comoving); TIC contamination ratio 0.073.",
+    "Companion TIC 317597579 2-min light curves (S18/24/25, CROWDSAP 0.64-0.77) at this ephemeris: 37+-217, -84+-146, -86+-179 ppm; a dip on it feeding 140 ppm into the target aperture would be several 1000 ppm there. Excluded.",
+    "Difference images (S24,52,58,59,79, in minus out per event): dimming on the target's bright pixels in every sector, nothing on the companion 2 px away; aperture depth 120-167 ppm; template-shift fit within ~0.3 px of the target in S24/52/59; S58/S79 wander ~1 px toward no catalogued star (noisy).",
+    "Tmag 15.4 star at 10 arcsec: flux ratio 0.0027, so mimicking 142 ppm needs a ~5% eclipse (a twin M-dwarf EB at 9.15 d would pass odd/even). Pooled per-pixel depth slope toward it -39+-7 ppm/px (fit chi2/dof 3.4) vs ~+130 ppm/px expected if the dip sat there: not excluded, not supported.",
+    "Flux-weighted centroid in vs out: |shift| < 0.4 mpix in 10 sectors (S86 0.85+-0.21 mpix, its SAP depth is also -131 ppm); an expected shift of 0.07 mpix for a source 0.5 px away is below the noise, so this test is uninformative.",
+    "Shape/star: a/R* 13.7, duration factor 0.93 of the max central transit (vet.py); DV rho 0.78+-6.2 vs star 1.65; implied radius 1.0-1.1 Re, a plausible inner sibling of the 2.3 Re planet. No stellar wave at P (sinusoid 56 ppm, 0.93x controls). Not in VSX; Gaia RUWE 0.94, no NSS."
+  ],
+  "model": "claude-fable-5-1"
+}
