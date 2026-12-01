@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This F star (Teff 6606 K) varies near 2 d: the periodogram has 0.4959 c/d (168 ppm semi-amplitude) and 1.0020, 1.5030 and 2.0075 c/d, about 2, 3 and 4 times 0.501 c/d. SPOC reported three TCEs within 0.008 d of each other (1.9898, 1.9959 and 1.9979 d). Folded at this candidate's 1.98976 d, the depth drifts and changes sign between sectors: 443, 316, 185 and -161 ppm in S20, S40, S60 and S73 (+-12-35). On the inverted light curve a box search peaks at 58.0 at 1.996 d, and the phase scan finds a dip of SNR 51.8 against my fold's 40.3.",
+  "evidence": [
+    "SPOC s0014-s0078 run: TCE 01 at 1.99586 d (94 ppm, 7.53 h), TCE 02 at 1.98976 d (this one: 134 ppm, 5.10 h, fit SNR 11.0) and TCE 03 at 1.99791 d (93 ppm, 5.23 h). TCE 02 ghost diagnostic 2.17 core, 1.29 halo; TIC centroid offset 2.0\" +- 3.2\".",
+    "Lomb-Scargle of PDCSAP (S20-S74): 0.4959 c/d (168 ppm), 1.0020 (87), 1.5030 (72), 0.5552 (51), 0.4411 (42), 2.0075 (34). vet.py fits a wave at P of 253 ppm peak to peak; with it removed, 0.79 of its dip remains.",
+    "My fold with TCE 01 and 03 masked (1.28 d running median, transits masked from the trend): 272 +- 7 ppm (SNR 40.3) over all sectors; per sector S20 443, S40 316, S60 185, S73 -161 ppm. vet.py: S47 at 324 ppm against 28 ppm in the other sectors (3.5 sigma).",
+    "BLS over 0.3-15 d: light curve 40.7 at 0.99814 d and 30.3 at the candidate period; inverted light curve 58.0 at 1.99612 d and 26.3 at the candidate period. Phase scan: a 355 ppm dip of SNR 51.8 at phase 0.95 and a brightening of SNR 40.0.",
+    "Star: Gaia DR3 1136064071505630208, G 7.96, 145 pc, Teff 6606 K, RUWE 1.04; TIC 2.38 Rsun, 1.42 Msun, a/R* 3.1. ExoFOP lists no TOI, CTOI or follow-up; VSX and Gaia variability have no entry."
+  ],
+  "model": "claude-opus-5-5"
+}
