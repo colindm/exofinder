@@ -1,0 +1,14 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Downloaded all 35 SPOC 2-min sectors and inspected each of the 3 covered events in PDCSAP, SAP and flux-weighted centroids. The two events that carry the depth both sit at sector edges: S37's starts 0.36 d after the first cadence of the sector, on PDC's start-of-sector ramp, and S90's ends 0.77 d before the last cadence, with a step rather than a transit shape. Neither shows any dip in SAP flux. The only interior event (S4) is ~170 ppm, about 3 sigma, consistent with noise. The signal is detrending artefacts at sector boundaries, not a transit.",
+  "evidence": [
+    "Coverage: only epochs 0, 3, 8 of P=292.871 d fall in data (S4 tc 1430.07, S37 tc 2308.68, S90 tc 3773.04); all other epochs land in unobserved time, so the period itself rests on these three events.",
+    "S37 event: sector data begins at BTJD 2308.32, 0.36 d before mid-transit (only 57 pre-transit cadences); PDCSAP falls from +3000 ppm through the window (start-of-sector ramp), giving 708 ppm; SAP over the same window gives 118 ppm with no dip shape.",
+    "S90 event: sector data ends at BTJD 3773.81, 0.77 d after mid-transit; PDCSAP declines slowly and then jumps up by ~1500 ppm at +0.2 d (a step, not an egress), 642 ppm; SAP gives 70 ppm with no dip.",
+    "S4 event (only one with full baseline both sides): PDCSAP 169 ppm, SAP 195 ppm, against 890 ppm per-2-min scatter (~60 ppm white error, more with red noise): at most ~3 sigma and too shallow to support the 590 ppm folded depth.",
+    "vet.py itself hints at this: worst sector S37 at 1202 ppm vs 285 ppm elsewhere (ratio 0.24), only 2 'clean' events, red-noise brightening SNR 15.3 against 26.5, and odd/even difference 1.55x the depth.",
+    "Centroids (MOM_CENTR1/2) show only smooth pointing drifts through all three windows, no in-transit shift; consistent with no astrophysical signal rather than a blend."
+  ],
+  "model": "claude-opus-5-5"
+}
