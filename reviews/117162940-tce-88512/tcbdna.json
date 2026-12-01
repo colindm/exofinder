@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 88.512 d signal on HIP 42356 rests on two dips 88.53 d apart, which disagree in depth: 2507.80 (S44) is 191 ppm in PDCSAP and 232 +- 34 in SAP, and 2596.32 sits at the start of S47, with no data before it, background 1976 e/s above the sector median and 603 ppm in PDCSAP. Every period that fits both, 88.53/n d, predicts an event at 1888.1 in S21, where the depth is -114 to 82 ppm depending on the detrend (+-31-66). The noise test finds unrelated dips of up to 5.5 sigma in this saturated light curve, so the S44 event alone could be noise or a single transit.",
+  "evidence": [
+    "SPOC TCE 01, sectors 2-72: 88.512 d, 209 ppm, 3.16 h, b 0.41 (its a/R* 198.7), fit SNR 7.8. SPOC rated 1 of 2 difference images good; centroid 13.3\" +- 6.8\" from the TIC position. vet.py skipped centroids (Tmag 7.0).",
+    "Per event (PDCSAP / SAP ppm, 3.16 h box): 1888.22 82 / 23 +- 66 (S21, 128 flagged cadences nearby); 2507.80 191 / 232 (S44, a momentum dump 4.3 h after mid-event); 2596.32 603 / 772 (S47, data begin inside the event).",
+    "Allowed periods 88.53/n, n = 1-30 (down to 2.95 d): 1888.1 is an epoch of all of them, -114 +- 33 ppm with a 0.4 d detrend; the other covered epochs (0-49 per n) are mostly within 2 sigma of zero, the deepest 196 +- 37 (2578.6) and 150 +- 27 ppm (3235.7).",
+    "Noise test (3.16 h box, 157 d of data): 29 dips above 3 sigma, the strongest unrelated at 1871.17 (5.5 sigma, 188 ppm) and 3259.31 (5.3 sigma, 239 ppm); 32 brightenings above 3 sigma. BLS: top 15.4 at 62.03 d; inverted light curve 14.8 at 189.7 d.",
+    "Star: Gaia DR3 702798559642115584, G 7.41, 44 pc, Teff 5765 K, RUWE 1.01; TIC 1.23 Rsun, a/R* 69. At 88.5 d a central transit would last 9.76 h; 3.16 h needs b 0.96. ExoFOP has no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
