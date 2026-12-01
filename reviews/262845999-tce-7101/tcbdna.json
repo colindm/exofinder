@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "SPOC found this 7.10 d signal in S30 alone, and there my difference image places the dimming about 44\" south of the target. The target is a nearby M dwarf (Gaia DR3 2510475768254568832, G 10.65, 21 pc). In S30 my stacked difference image fits the target worse than a point 44\" south by dchi2 50, and no Gaia star within 15\" of that point is bright enough to make the dip. In S42 and S43 the depth falls to 151 and 95 ppm against 511 ppm in S30 (chi2 24 for 2 dof). A box search gives 7.5 at the candidate period, below 14.5 at 13.27 d and 17.1 on inverted flux.",
+  "evidence": [
+    "SPOC TCE 01 from the single-sector run s0030-s0030: fit SNR 7.3, 539 ppm, 1.94 h, b 0.15, Rp 1.13 Re. SPOC rated its one difference image poor, and its TIC centroid offset from that image is 1.7\" +- 3.4\"; ghost diagnostic 0.78 core, -0.20 halo.",
+    "PDCSAP S30, S42, S43 (0.75 d running median, transits masked from the trend): fold 298 +- 40 ppm; per sector S30 511 +- 60, S42 151 +- 85, S43 95 +- 70 (chi2 24 for 2 dof). Per transit (ppm, +-119-125): 345, 989, 375, 344 in S30; 45, 256, 348, -78, 75 in S42-S43. Single events chi2 51 for 8 dof.",
+    "Stacked difference images: target-PSF depth 476 ppm in S30 with the best source E-6.0\" N-43.5\" (target dchi2 50.2); 186 and 28 ppm in S42 and S43, where the fit is weak (no-signal dchi2 11.6 and 13.7).",
+    "Neighbours: G 20.08 at 11.6\" from the target (9.45 mag fainter in RP, too faint for this depth even if totally eclipsed), G 18.63 about 25\" away, G 17.81 about 60\" away; none lies within 15\" of the S30 best point. ExoFOP speckle imaging ('Alopeke) finds nothing within delta 5.1-7.0 mag at 0.5\".",
+    "Star: TIC 0.48 Rsun, 0.48 Msun, RUWE 1.27; a/R* 25.4 and a central transit of 2.14 h, so 1.94 h fits b near 0.46. VSX and Gaia variability have no entry; ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
