@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.42888 d signal is present in S59 and missing from S58 and S19. With a 1.5 d running median, S59 gives a 592 ppm fold in PDCSAP (563 in SAP) and sine amplitudes of 133 ppm at 1/P and 195 ppm at 2/P; S58, the sector just before, and S19 give folds of 17 and -7 ppm and PDCSAP amplitudes of 7-21 ppm. A planet at this period would transit in all three sectors. Over all sectors the strongest periodogram peak, 1.3996 c/d (69 ppm), sits at 2/P = 1.3997, so the S59 dip is the low point of a double wave in this F star (Teff 6368 K) that the other sectors lack.",
+  "evidence": [
+    "SPOC s0059-s0059 TCE 01: fit SNR 23.8, 636 ppm, 4.63 h, b 0.97, a/R* 1.28 from its own fit (TIC values give 2.55); secondary search MES 6.26 at 0.684 d after transit. SPOC rated 1 of 1 difference images good.",
+    "Triage fold, using a 1.16 d running median with transits masked: S19 14 +- 8, S58 14 +- 7, S59 576 +- 8 ppm, chi2 3315 for 2 dof; 71% of 51 events positive. vet.py, with its own detrending and errors: S59 535 ppm against -4 ppm in the other sectors (11.8 sigma).",
+    "Per sector with a 1.5 d running median (PDCSAP / SAP): fold S19 -7 / -27, S58 17 / 6, S59 592 / 563 ppm; amplitude at 1/P S19 21 / 44, S58 7 / 27, S59 133 / 121; at 2/P S19 11 / 15, S58 14 / 15, S59 195 / 189 ppm.",
+    "My stacked difference images: S59 puts 554 ppm on the target PSF (best point 6\" away); S19 and S58 give -85 and -5 ppm.",
+    "Star: Gaia DR3 468118557294558208 (HIP 13437), G 7.53, 120 pc, RUWE 0.98; TIC 2.38 Rsun, 1.47 Msun; saturated in TESS. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
