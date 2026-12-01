@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This F star (Teff 6860 K) has a 316 ppm oscillation at 0.6831 c/d, 0.7% below the candidate's 1/P = 0.6881 c/d (P = 1.45334 d). The depth changes sign between its two sectors, -214 +- 13 ppm in S11 and 543 +- 11 ppm in S38. SPOC found two TCEs at 1.45334 and 1.45021 d. At k/P the light curve has 105, 42 and 104 ppm for k = 1-3, against 60, 54 and 44 ppm for a box of my 214 ppm fold depth, and with vet.py's wave at P removed, 0.14 of its dip depth remains. The 5.03 h duration is 1.90 times the 2.65 h longest central transit computed from TIC values.",
+  "evidence": [
+    "SPOC s0001-s0039 run: TCE 01 at 1.45334 d (this one: 124 ppm, 5.03 h, fit SNR 7.5) and TCE 02 at 1.45021 d (110 ppm, 5.34 h, fit SNR 7.2). SPOC rated 2 of 2 difference images good; its centroid is 13.4\" +- 6.6\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (S11, S38): 0.6831 c/d (316 ppm), 0.7430 (139), 1.3702 (121), 0.6274 (120), 2.0603 (109). Semi-amplitude at k/P measured/box, k = 1-5: 105/60, 42/54, 104/44, 49/33, 26/21 ppm (nearby noise 6-15).",
+    "My fold with TCE 02 masked (1.26 d running median, transits masked from the trend): 214 +- 8 ppm; S11 -214, S38 543 ppm, chi2 1901 for 1 dof; 27 single events, 70% positive, chi2 2054 for 26 dof; odd 263 +- 12, even 166 +- 12 ppm (5.7 sigma apart).",
+    "BLS over 0.3-15 d: light curve top 43.7 at 1.45435 d, 29.4 at P; inverted light curve top 30.7 at 1.45242 d, 24.8 at P.",
+    "Star: Gaia DR3 6122210696284665344 (HIP 68646), G 7.59, 80 pc, RUWE 0.88; TIC 1.46 Rsun, 1.5 Msun, a/R* 4.23. ExoFOP lists no TOI or CTOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
