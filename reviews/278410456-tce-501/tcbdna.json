@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.5007 d signal on this hot, pulsating star (Teff 10388 K, delta Scuti modes near 22 c/d) has its power at 2/P and 3/P and almost none at 1/P, so I do not read it as a transit: 33 and 26 ppm at 2/P and 3/P (2.4 and 1.9 times a box of the 227 ppm fold depth) against 5 ppm at 1/P, where the box gives 14. The depth falls over three sectors (311, 282 and 120 ppm, chi2 29 for 2 dof), and the 0.38 h duration is 0.17 times the longest central transit of this 1.83 Rsun star. At the candidate period a box search gives 21.2 on real flux and 19.9 on inverted flux.",
+  "evidence": [
+    "SPOC s0001-s0013 TCE 01: fit SNR 7.2, 187 ppm, 0.38 h, b 0.70, a/R* 7.45 from its own fit (1.83 from the TIC values); secondary max MES 6.76 at 0.173 d. SPOC rated 3 of 3 difference images good; TIC centroid offset 4.1\" +- 5.6\".",
+    "Lomb-Scargle of PDCSAP (S11-S13): 21.8452 c/d (274 ppm), 16.2453 (139), 22.2231 (116), 26.5132 (98), 17.9716 (95). Semi-amplitude at k/P against a 227 ppm, 0.38 h box: 5/14, 33/14, 26/14, 3/14, 5/14 ppm for k=1-5 (nearby noise 3-6 ppm).",
+    "My fold (0.75 d running median, transits masked from the trend): 227 +- 16 ppm; S11 311 +- 31, S12 282 +- 28, S13 120 +- 25 ppm; 120 single events, 75% positive, chi2 386 for 119 dof. Phase scan: a dip of SNR 12.0 at phase 0.35 and a brightening of SNR 13.5.",
+    "BLS over 0.3-15 d: real flux 22.1 at 0.50071 d, 21.2 at the candidate period and 21.3 at 0.3662 d; inverted flux 21.4 at 0.3204 d and 19.9 at the candidate period.",
+    "Star: Gaia DR3 5194852249768916224, G 7.48, 115 pc, Teff 10388 K, RUWE 0.91; TIC 1.83 Rsun, 2.0 Msun, a/R* 1.83, central transit 2.22 h. A G 12.10 Gaia source lies 2.2\" away. My stacked difference images fit the target worse than a point 13.5\" west by dchi2 41."
+  ],
+  "model": "claude-opus-5-5"
+}
