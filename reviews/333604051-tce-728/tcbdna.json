@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 3935 (Gaia Teff 6810 K, TIC 2.04 Rsun) varies at 1.3750 c/d with a 150 ppm semi-amplitude, 0.0015 c/d from 1/P = 1.3735 for P = 0.728046 d, with a peak near 2/P at 2.7445 c/d (44 ppm). Fitted at k/P the light curve has 41, 34, 27 and 5 ppm for k = 1-4, where a 55 ppm, 2.64 h box gives 16, 14, 11 and 8. The fold depth changes sign between sectors, 292 (S3), 220 (S30), -177 (S42) and -175 ppm (S43), +-9-10, consistent with a sinusoid 0.0015 c/d from 1/P drifting against the ephemeris (beat about 680 d). 56 of 103 events are positive.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-36): 110 ppm, 2.64 h, b 0.90, fit SNR 9.1, Rp 2.45 Re. SPOC rated 1 of 2 difference images good; its centroid is 7.4\" +- 11.2\" from the TIC position.",
+    "Triage fold (0.75 d running median, S3, S30, S42, S43): 55 +- 5 ppm, chi2 2140 for 3 dof across sectors; odd 36, even 74 (+-6-7). Other periodogram peaks: 1.4419 (61 ppm), 1.3082 (48), 1.4052 (41), 4.1153 c/d (32).",
+    "BLS over 0.3-15 d peaks at 0.72871 d (40.3) and gives 10.0 at P; the inverted light curve peaks at 0.72854 d (28.8) and gives 16.8 at P.",
+    "Star: Gaia DR3 2525500285411569280, G 7.89, 124 pc, RUWE 1.22; TIC 1.52 Msun. A G 15.93 star 8.4\" away would need a 4.0% eclipse (from RP). ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
