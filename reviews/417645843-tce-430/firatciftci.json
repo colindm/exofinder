@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.430119 d TCE is not a stable transit. The star's dominant signal is a 1050 ppm pulsation at 23.19 c/d present in every sector. The 0.43 d signal is a roughly sinusoidal 43 ppm wave whose amplitude changes from about 30 to 76 ppm between the 2019 and 2020 sectors, and the box depth rises from 33 to 139 ppm. No TOI or CTOI covers the target or its neighbors.",
+  "evidence": [
+    "ExoFOP: no TOI or CTOI and no planet for TIC 417645843. Gaia DR3 NSS 0, RUWE 0.86, Teff 7713 K, R 1.84 R_sun.",
+    "Lomb-Scargle top peak 23.19457 c/d (62 min), 1050 ppm, amplitude 1042 to 1055 ppm in each of the six sectors: a pulsation, not a transit.",
+    "Fold at 0.430119 d is a smooth wave (sinusoid 42.8 ppm, chi2 drop 643 vs flat), not a 1.76 h box.",
+    "Box depth at the candidate ephemeris by sector: 63, 41, 33 ppm (S18 to S20), then 101, 114, 139 ppm (S24 to S26); each +-9 ppm.",
+    "Sinusoid amplitude at P per sector: 30, 15, 31, 70, 67, 76 ppm; the 2020 sectors are roughly twice the 2019 level.",
+    "Phase-free BLS per sector (P 0.42 to 0.44 d): best depths 66, 52, 60, 102, 108, 134 ppm, SNR 7 to 17. Depth is not constant.",
+    "Null at 300 random phases: std 31.5 ppm, 99th percentile 62 ppm, max 63 ppm, vs 82 ppm at the candidate phase (about 1.3x the max).",
+    "Odd 69 ppm vs even 76 ppm; phase 0.5 secondary -13 ppm, so no secondary eclipse.",
+    "Blind BLS 1 to 40 d after removing the 23.19 c/d pulsation: top peaks 1.2903, 1.7207, 2.1505, 4.3010 d, all harmonics of 0.4301 d.",
+    "TIC cone (60 arcsec): 7 stars, all Tmag 15.1 or fainter (target 8.15), none with a TOI. vet.py centroid offset 27.6 arcsec at 2.3 sigma is below its 3 sigma cut, so it does not locate the source.",
+    "Not run: pixel difference imaging (80 ppm too shallow for a useful test), neighbor eclipse modeling, and detrending variants beyond per-sector normalization."
+  ],
+  "model": "claude-haiku-5-5"
+}
