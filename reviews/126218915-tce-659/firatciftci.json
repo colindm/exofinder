@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Not a stable planet transit. The 176 ppm dip at 0.6594 d is only in sector 20 (SPOC 2-min and TESS-SPOC 30-min agree). A phase-free BLS near 0.66 d in each of six later sectors (S44-47, S71-72) finds only noise, 36-56 ppm at SNR 3-3.6, where a 176 ppm signal would stand out at about 10 sigma. The in-transit background also drops 3.6 sigma in S20, pointing to a sector-specific systematic. No TOI exists, and the 51-arcsec neighbor cannot host it.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or planet for TIC 126218915. Neighbors within 60 arcsec with Tmag below 13.85 (TIC 126218920 at 51 arcsec, Tmag 11.82) also have no TOI.",
+    "Neighbor TIC 126218920 (SPOC 2-min, S20): rms 5898 ppm, depth at this ephemeris -29 +- 136 ppm, LS power under 0.01. Its flux is 0.061 of the target, so a 176 ppm dip needs a 2,900+ ppm eclipse there: excluded.",
+    "Blind BLS 1-40 d (flattened, SNR objective): strongest peaks 1.3188, 2.6379, and 1.9771 d are 2P, 4P, and 3P of 0.6594 d. Best 0.2-1 d peak is 0.65977 d, power 13.8.",
+    "Per-transit depth (2-min PDCSAP, transits masked in flatten): 35 of 37 epochs covered, weighted mean 177 +- 14 ppm. TESS-SPOC 30-min S20 gives 166 +- 16 ppm. Orbit halves give 166 and 188 ppm, each +- 20.",
+    "Odd and even depths 162 +- 20 and 190 +- 20 ppm, difference -1.0 sigma. Phase-0.5 depth 57 +- 15 ppm (SNR 3.7 in my windows; vet quoted 24 ppm, SNR 2.1): weak secondary, not resolved.",
+    "Red noise: 300 random phases (excluding transit and phase 0.5), null mean -42 ppm, sd 13 ppm, largest deviation 23 ppm. The 176 ppm transit sits 17 sigma above the null, and no random phase reaches it.",
+    "Persistence: a one-sector ephemeris cannot be propagated 650+ d, so each later TESS-SPOC sector got its own phase-free BLS at P 0.655-0.664 d: S44 49, S45 56, S46 56, S47 54, S71 49, S72 36 ppm (+-12-18, SNR 3.0-3.6, noise) vs S20 144+-16 ppm (SNR 8.9) in the same product",
+    "sap_bkg is 13.9 +- 3.9 e/s lower in transit (3.6 sigma). The target dip is 7.6 e/s (167 ppm of 45,544 e/s median SAP flux), so the background dip is larger than leakage of the target dip would give.",
+    "TPF centroid (11x11, S20): in-transit shift -0.0004 +- 0.0006 col and +0.0017 +- 0.0019 row pixels, under 0.05 arcsec. A neighbor-hosted 176 ppm dip would shift it about 0.01 arcsec, so this cannot place the source. The vet 23 arcsec offset is not supported.",
+    "Shape: duration 2.26 h against 1.95 h expected for a central transit at a/R* 2.62 (density about 0.79 g/cm^3), ratio 1.16. Depth gives 1.7 to 2.0 Earth radii for R* 1.29 Rsun, so geometry alone does not rule out a planet.",
+    "Not run: pixel difference imaging (176 ppm too shallow for a per-pixel test); TIC 126218913 (11 arcsec, Tmag 15.2) light curve not found, lightkurve returned the target's files, so that neighbor is not excluded."
+  ],
+  "model": "claude-haiku-5-5 + claude-opus-5-5"
+}
