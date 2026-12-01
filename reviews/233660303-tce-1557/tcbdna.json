@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "SPOC found four TCEs on this F star (Teff 6533 K) within 0.006 d of each other: 1.55116, 1.55204, 1.5523 and 1.55676 d (this one). The periodogram has peaks at 0.6348 and 0.6702 c/d (74 and 59 ppm) on either side of 1/P = 0.6424, consistent with a spotted star rotating near 1.55 d, and BLS finds a dip at 1.5552 d (23.7) and a brightening of the same strength at 1.5640 d (23.9 on the inverted light curve). In the 14 sectors that cover a transit, the depth at this ephemeris ranges from -23 to 354 ppm.",
+  "evidence": [
+    "SPOC s0014-s0078 run: TCEs at 1.55116 d (52 ppm, 3.50 h), 1.55204 d (54 ppm, 5.26 h), 1.55676 d (this one: 89 ppm, 4.58 h, fit SNR 13.2), 1.5523 d (77 ppm, 3.01 h), 14.1797 d and 13.9454 d. SPOC rated 11 of 32 difference images good for this TCE (TCE 03).",
+    "Lomb-Scargle of PDCSAP (37 sectors): 0.6348 c/d (74 ppm), 0.6702 (59), 2.5788 (44), 1.2786 (25). At k/P = 1-3 the light curve has 16, 6, 3 ppm against 18, 17, 15 for a box of my 77 ppm fold depth.",
+    "My fold with the other five TCEs masked (1.15 d running median, transits masked from the trend): 77 +- 4 ppm against all out-of-transit points; per sector, against each sector's own points, S14 254, S15 148, S25 -23, S26 11, S47 223, S54 312, S55 354, S73 240, S85 -16 ppm (+-10-42).",
+    "BLS over 0.3-15 d: light curve top 23.7 at 1.55521 d, 18.8 at P; inverted light curve top 23.9 at 1.56400 d, 10.4 at P.",
+    "Star: Gaia DR3 1633762403567294464 (HIP 84864), G 7.62, 120 pc, RUWE 1.12; TIC 2.36 Rsun, 1.4 Msun. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
