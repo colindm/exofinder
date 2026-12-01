@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "HD 85706 (K0V, G=8.55, 43.6 pc, RUWE 1.02, no VSX/SIMBAD variability or binarity). A 0.7064 d, ~100-170 ppm, 0.5 h dip: blind BLS top peak in S21 alone, recovered at the same ephemeris in S48 two years later. No odd/even, no secondary, no 2P/P/2 signal, no stellar wave; duration fits a b~0.9 orbit around this star. Pixels are too low-S/N to locate the source, so a faint neighbour 22\" W cannot be excluded, and S48 is shallower than S21 (2.7 sigma). Nothing found that rules out a ~1.1 R_E ultra-short-period planet.",
+  "evidence": [
+    "Star: HD 85706 = TIC 105506140, K0, V 8.73, plx 22.92 mas (43.6 pc), Gaia RUWE 1.022, ipd_frac_multi_peak 0, NSS 0; SIMBAD lists no binary/variable flag; VSX and ASAS-SN variables: nothing within 2'. Literature only stellar catalogs (HWO/HPIC target lists).",
+    "Blind BLS (0.3-10 d) on S21 2-min PDCSAP alone: top peak 0.70634 d, SDE 14.8 (next 0.35323 = P/2 alias, SDE 10.0). Joint S21+S48 BLS top peak 0.706376 d; SPOC trapezoid fit tcet_period 0.7063746 agrees.",
+    "SPOC DV model period 0.706627 d (no uncertainties: fit did not converge) is off by 2.5e-4 d; at that ephemeris S48 shows -17 ppm, at the refined one +95 ppm. Likely why DV/TOI vetting looked weak (tce_model_snr 8.35).",
+    "Per-sector depth (box, errors from per-event scatter): S21 173 +- 20 ppm (halves 173/172), S48 99 +- 19 ppm (halves 118/78). 2.7 sigma apart; S21 was the detection sector, so its depth is likely biased high.",
+    "S48 depth at neighbouring cycle-count aliases falls to 12-63 ppm; random-phase scatter 17 ppm, so the S48 dip at the S21-consistent period is ~5.5 sigma.",
+    "Odd/even at 2P: 135 vs 130 ppm (+-18). P/2 phase 0.5: -9 +- 9 ppm. Secondary at phase 0.5: 10 +- 13 ppm. No EB signature at P, P/2 or 2P.",
+    "Shape (0.125 h bins): flat ~110-150 ppm from -0.25 to +0.19 h, ~0 outside; duration 0.51 h vs 1.56 h central for a/R* 3.46 implies b ~0.9-0.95 (Rp/R* ~0.011, not grazing). Ingress not resolvable at this S/N.",
+    "Gaia DR3 within 90\": G 17.64 at 22.0\" W (2-parameter solution, ipd_frac_multi_peak 62), G 17.87 at 30.6\" S, G 14.68 at 33.9\" E. The 22\" star would need a ~50% eclipse; the 14.68 star ~4%.",
+    "My difference images (36+31 events, local out-of-transit per event): per-pixel S/N <= 2.8; diff vs no-signal only delta chi2 ~5 per sector. PRF-shift fits at target / 22\"W / 34\"E / 31\"S: delta chi2 0 / 0.6 / 0 / 4.2. Pixels cannot locate the source.",
+    "Centroids: my in-aperture diff-image offsets S21 E+3 N+7 (+-13-15\"), S48 E-34 N+10 (+-15\"); vet.py 14.5\" at 1.3 sigma. SPOC DV dicco E-16.5+-15 N+14.5+-3.3 points to no Gaia star (5 sigma from the 22\" W one), so probably systematic.",
+    "Systematics/variability: signal present in both halves of S21 and in S48, 0.706 d unrelated to momentum dumps or the 13.7 d orbit; vet.py out-of-transit wave 0.37x control periods; light-curve rms 430/394 ppm per 2 min, no rotation signal."
+  ],
+  "model": "claude-opus-5-5"
+}
