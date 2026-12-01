@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "vet.py passes every automated check and VSX has no variable within 60 arcsec. But the depth is not stable across sectors: my per-sector depths run from -117 to 1080 ppm (chi2 44 on 10 dof, p about 3e-6 with binned errors). A co-moving Gaia twin of nearly equal brightness sits 1.8 arcsec away. I did not run pixel or difference-image checks, so the data cannot decide.",
+  "evidence": [
+    "vet.py: SNR 10.72, depth 446 ppm, 106 transits, P 2.33713 d, duration 1.67 h, odd/even 1.34 sigma (0.43 of depth), secondary at phase 0.5 SNR -0.88 (-36 ppm), 1.5 Re for a 0.65 Rsun star. All checks PASS.",
+    "vet.py sector check: worst sector 37 at -248 ppm vs rest 510 ppm, sector_sigma -3.0, ratio -0.49. Its fail rule needs 5.0 sigma and ratio below 0.25, so it passes.",
+    "My per-sector depths (2-min flattened LC, transit masked, 1.67 h window, error from out-of-transit scatter): S34 141+/-155, S35 341+/-153, S36 1080+/-159, S37 -117+/-148 ppm.",
+    "More sectors: S61 308+/-143, S62 664+/-146, S63 388+/-120, S64 412+/-135, S88 481+/-122, S89 761+/-130, S90 485+/-141 ppm.",
+    "Heterogeneity: weighted mean 451 ppm, chi2 44.2 on 10 dof, p about 3e-6. Errors are binned-noise only and may be too small for this star, so treat this as a sign, not a test.",
+    "Gaia DR3 5290588754427683712 (target, coordinates match TIC 342449055): G 12.38, BP-RP 1.60, plx 10.51 mas, pm (-77.0, 34.2) mas/yr, RUWE 1.10, no NSS orbit.",
+    "Gaia DR3 5290588754422664320 at about 1.8 arcsec: G 12.29, plx 10.50 mas, pm (-77.1, 34.6) mas/yr, RUWE 1.02. Same distance and motion, so likely a physical twin within one TESS pixel.",
+    "A twin of this brightness could carry an eclipse of about 900 ppm and still give 446 ppm in the aperture. That is a blend that vet's checks cannot exclude.",
+    "vet.py centroid: dimming source 5.5 arcsec from the target at 1.0 sigma over 3 sectors. The offset does not name the 1.8 arcsec twin, so the centroid check does not settle it.",
+    "vet.py stellar wave: sinusoid at P of 294 ppm, 0.56x the control periods, removing it leaves 1.05 of the 446 ppm dip. Not flagged.",
+    "VSX (B/vsx/vsx) within 60 arcsec: no rows returned. Vet's TOI/CTOI and EB cross-match found nothing.",
+    "Not checked: difference images in and out of transit, TPF pixel aperture contamination, the twin's own light curve, momentum dumps and scattered light per event."
+  ],
+  "model": "claude-haiku-5-5"
+}
