@@ -1,0 +1,18 @@
+{
+  "verdict": "unsure",
+  "summary": "Re-ran vet.py (all checks pass; SNR 24.2, 62 transits, P 1.74957 d). Odd/even and 2P are clean. But a coherent 231 ppm sinusoid at the transit period (4.1x control, coherence 0.86) is larger than the 98 ppm dip, the duration is about 2x circular, the centroid was skipped (saturated), and bright Gaia neighbours within 30 arcsec could host the signal. Blend and stellar variability are not ruled out. Cannot decide.",
+  "evidence": [
+    "vet.py re-run: all checks PASS. SNR 24.2, depth 98.4 ppm, 62 transits (52 clean), duration 6.05 h (1.93x longest central, limit 2.0), a/R* 4.34, Rp 1.8 Earth radii, RUWE 1.031.",
+    "Odd/even: depths differ by 0.29 sigma (0.049 of depth). Out-of-transit at 2P: 6.2 ppm vs 87.1 ppm at control periods (passes).",
+    "Phase-0.5 secondary: 5.0 ppm, SNR 1.2 (none). Strongest other dip at phase 0.252: 29.8 ppm, SNR 7.3 vs noise 5.95, albedo 1.48. Passes the rule but is near significance.",
+    "Stellar wave at P: sinusoid 230.6 ppm, 4.12x control periods, coherence 0.86, 170 ppm peak to peak. Vet says removing it leaves 1.23x the dip, so the rule does not fire, but the amplitude is 2.3x the dip.",
+    "Per-sector (vet): worst sector 10 at 133.4 ppm vs 88.8 ppm in the rest, sector_sigma 3.0, sector_ratio 0.67.",
+    "Centroid: skipped by vet (saturated, Tmag 7.3). No pixel-level blend test was possible from the record.",
+    "Circular central duration from a/R* 4.34 and P 1.7496 d is about 3.1 h (my calculation); observed 6.05 h, about 2x. Long durations can come from grazing, eccentricity or a blend.",
+    "Gaia DR3 (I/355/gaiadr3, 30 arcsec): target 5388783904519911168, G 7.562, BP-RP 0.454, RUWE 1.031, NSS 0, GSP-Phot Teff 6964 K, 91.5 pc.",
+    "Bright neighbours (Gaia G): G 12.89 at 28.6 arcsec (up to about 7400 ppm; a 1.3% eclipse gives 98 ppm); G 16.28 at 10.5 arcsec (up to about 325 ppm; needs about 30% eclipse); G 17.44 at 11.8 arcsec (up to about 110 ppm).",
+    "VSX (B/vsx/vsx, 30 arcsec): no catalogued variable in the cone.",
+    "Not checked: light curves, per-transit timing, difference images, centroid (skipped by vet), the G 12.9 and G 16.3 neighbours' light curves, periodogram of the star's full light curve (rotation vs the 1.75 d period)."
+  ],
+  "model": "claude-haiku-5-5"
+}
