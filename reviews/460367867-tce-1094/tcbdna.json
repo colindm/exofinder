@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 51446 (Gaia Teff 6850 K, TIC 2.15 Rsun) varies at the candidate period with harmonics: the periodogram has 0.9145 c/d (73 ppm), 1.8287 c/d (46) and 2.7425 c/d (65), within resolution of 1/P, 2/P and 3/P for P = 1.094055 d. Fitted at k/P the light curve has 73, 45, 65 and 16 ppm for k = 1-4, where a 130 ppm, 3.69 h box gives 35, 32, 27 and 20. BLS scores the inverted light curve higher at P (11.9) than the light curve (10.6). The fold depth differs between the two sectors, 184 +- 14 ppm in S36 and 82 +- 13 in S38 (chi2 27 for 1 dof), and phase 0.5 is 30 ppm brighter than the baseline.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-39): 143 ppm, 3.69 h, b 0.23, fit SNR 10.3, Rp 2.64 Re. SPOC rated 2 of the 2 difference images as good; its centroid is 2.0\" +- 2.7\" from the TIC position.",
+    "My fold (0.92 d running median, S36 and S38): 130 +- 10 ppm; odd 103, even 156 (+-14); 78% of 45 events positive, chi2 229 for 44 dof. Phase scan: a 97 ppm dip at phase 0.95 (SNR 10.0) and a brightening at SNR 12.5.",
+    "Other periodogram peaks: 0.4633 c/d (68 ppm), 0.3330 (42), 0.8611 (36). 1/P = 0.9140, 2/P = 1.8281, 3/P = 2.7421 c/d.",
+    "Star: Gaia DR3 5251899173658173568, G 8.97, 201 pc, RUWE 0.99; TIC 1.46 Msun. 10 Gaia sources lie within 10\", the brightest G 17.09 at 7.8\" (would need a 13.5% eclipse). ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
