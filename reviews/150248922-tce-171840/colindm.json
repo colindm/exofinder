@@ -1,0 +1,16 @@
+{
+  "verdict": "unsure",
+  "summary": "TYC 8894-1322-1 (Teff 5940 K, 1.88 R_sun). Six events at P=171.84 d. Detrended (3 d window) per-event depths are 315, 515, 182, 10, 104, 286 ppm, while random 10-h boxes in the same data scatter ~55 ppm. That spread is far beyond a constant transit: one predicted event is flat and the depth leans on S38. Pixels, catalogues and shape show nothing wrong, and no systematic lines up with the dips. But gap-edge artefacts reach ~1000 ppm in this light curve, so the signal could be a real ~230 ppm planet or a mix of noise and systematics.",
+  "evidence": [
+    "Per-event depths, flattened with the transits masked (vet-style 31 h window): S31 312, S38 549, S63 135, S69 65, S88 119, S95 444 ppm. With an unmasked 3 d window: 315, 515, 182, 10, 104, 286 ppm.",
+    "Noise: 5795 random duration-long (10.4 h) boxes off-ephemeris have std 55 ppm, and only 0.07% exceed 300 ppm. Against a constant ~235 ppm, chi2 is ~50 for 5 dof. S69 (10-65 ppm) and S88 (~110 ppm) are 3-4 sigma shallow, and S38 is ~5 sigma deep.",
+    "Predictive test: the TCE came from the S1-S65 run (events S31, S38, S63). Of the 3 later events only S95 is clearly recovered (286-444 ppm); S69 and S88 are weak or absent.",
+    "A timing search within +-2 d of each epoch finds no event shifted off the ephemeris; the best boxes sit at dt <= 0.1 d where a dip exists. The P/2 epochs covered (2.5, 3.5, 8.5) are flat: 24, -9 and -48 ppm.",
+    "Systematics: no momentum-dump or desaturation flags within one duration of any event, and no event is at a sector edge. But the deepest dip in the whole light curve (967 ppm, BTJD 3054.7, off-ephemeris) sits right before the S64 mid-sector gap, so ~1000 ppm artefacts exist here.",
+    "SAP vs PDCSAP per-event depths (local quadratic): S31 491/437, S38 746/623, S63 191/303, S69 -52/-50, S88 121/59, S95 355/348 ppm. SAP and PDCSAP agree in sign, with differences of ~60-120 ppm.",
+    "Pixels (centroid.sector_offset, Gaia proper motion): S31 10.0+-7.5\", S38 17.6+-8.5\", S63 18.4+-13.1\", S95 2.7+-5.5\". Directions scatter; the weighted mean is ~3\" +- 4\" from the target. No sign of a blend, but weak.",
+    "Neighbours (Gaia DR3): G 16.98 at 27\" (0.5% of the flux, would need a 5% eclipse), and G 14.8/15.0 at 57\" (~3%, would need 0.8%). None is in VSX. No VSX entry within 150\".",
+    "Star: SIMBAD has no variability or binarity notes (GALAH target). Gaia DR3: RUWE 0.84, NSS 0, 15 RV epochs with chi2 p 0.76 (not RV variable). Duration 0.55x a central transit and a/R* 71 are planet-compatible. Odd/even 0.27 sigma."
+  ],
+  "model": "claude-opus-5-5"
+}
