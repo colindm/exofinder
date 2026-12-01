@@ -1,0 +1,12 @@
+{
+  "verdict": "unsure",
+  "summary": "The host is WASP-166 (TOI-576), with the hot Saturn WASP-166 b at 5.44354 d. At 15.1614 d, six events without a b transit nearby give 450, 461, 303, 573, 473 and 288 ppm against their own surroundings (+-74-128), a weighted mean of 433 +- 34 ppm, chi2 7.4 for 5 dof; a seventh, 3723.45, has a b transit in its baseline. With b masked, the light curve also has off-ephemeris dips as strong or stronger (6.5 sigma at 3728.41, 5.5 at 2998.93 and 4052.57, against 4.2-4.9 for these events), BLS scores 7.7 at P against 6.9 inverted, and a 1.65 h duration requires b about 0.97.",
+  "evidence": [
+    "SPOC s0001-s0096 run: TCE 01 5.44354 d (WASP-166 b, 3008 ppm), TCE 02 729.462 d (single event at 1540.00, 559 ppm, 5.75 h), TCE 03 15.1614 d (this one: 447 ppm, 1.65 h, b 0.70 with its a/R* 52, fit SNR 7.8). SPOC rated 3 of 3 difference images good; centroid 1.7\" +- 6.0\".",
+    "Events, local quadratic (PDCSAP / SAP ppm): 1525.05 450/397, 1540.21 461/455, 2995.71 303/328, 3010.87 573/544, 3738.61 473/462, 4072.16 288/352; 3723.45 -173 (b transit at 3723.60 in its baseline); 2267.96 and 4057.00 in gaps.",
+    "The 1540.21 event is 0.2 d after TCE 02's single event (1540.00, 5.75 h), which my noise test finds at 1539.96 (5.6 sigma). Triage fold with TCEs 01 and 02 masked: 372 +- 43 ppm; odd 384, even 354; phase 0.5 at -40 ppm.",
+    "Noise test (1.65 h box, b masked, 105 d; sigma from the light curve's scatter): 28 dips above 3 sigma, 10 above 4; brightenings up to 7.4 sigma. BLS 0.3-45 d tops: 11.6 at 30.45 d; inverted light curve 14.2 at 29.93 d.",
+    "Star: Gaia DR3 5664957444179338240, G 9.26, 114 pc, Teff 5990 K, RUWE 0.98; TIC 1.25 Rsun, a/R* 21.5; a central transit would last 5.38 h. Difference images fit the target within dchi2 7.9 of the best point. ExoFOP lists no TOI at 15.16 d."
+  ],
+  "model": "claude-opus-5-5"
+}
