@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The strongest mode of this F star (Teff 7051 K) is at 3.6866 c/d (288 ppm), close to 3/P = 3.690 c/d, and the 0.813 d signal sits at that third multiple. The light curve has 267 ppm at 3/P but 30 and 3 ppm at 1/P and 2/P, where a box of my 273 ppm fold depth and 1.81 h would give 50 and 48 ppm; vet.py found that removing its wave at P leaves 0.02 of its dip depth. In my fold phase 0.5 is 297 ppm brighter, the phase scan shows a dip of SNR 22.1 at phase 0.68 and a brightening of 28.7, and BLS scores 26.6 for the light curve and 24.9 for the inverted one at P.",
+  "evidence": [
+    "SPOC s0002-s0072 TCE 01: fit SNR 7.2, 153 ppm, 1.81 h, a/R* 3.29 and b 0.38 from its own fit (TIC values give a/R* 2.5); weak secondary max MES 5.07 at 0.283 d. SPOC rated 4 of 4 difference images good; TIC centroid offset 4.1\" +- 3.3\"; ghost diagnostic 1.53 core, 0.79 halo.",
+    "Lomb-Scargle of PDCSAP (S44-S46, S72): 3.6866 c/d (288 ppm), 1.6276 (206), 3.2894 (157), 3.2331 (125), 1.7302 (111). Semi-amplitude at k/P against a 273 ppm, 1.81 h box: 30/50, 3/48, 267/45, 3/40, 8/35 ppm for k=1-5.",
+    "My fold (0.75 d running median, transits masked from the trend): 273 +- 11 ppm; per sector 246, 348, 254, 239 ppm (+-20-22); 104 single events, chi2 1646 for 103 dof. vet.py, own detrending: phase 0.5 at -315 ppm (a brightening).",
+    "BLS over 0.3-15 d: light curve 34.6 at 0.61391 d and 26.6 at the candidate period; inverted light curve 34.2 at 0.61487 d and 24.9 at the candidate period.",
+    "Star: Gaia DR3 664329190407201280, G 8.83, 186 pc, Teff 7051 K, RUWE 0.92; TIC 1.73 Rsun, 1.65 Msun. My stacked difference images fit the target within dchi2 27.5 of the best point 6\" away. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
