@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "For 1-3 Msun, a 1.2654 d orbit has a radius of 4.9-7.1 Rsun (a/R* 0.68-0.98), inside this 7.23 Rsun star (TIC). Gaia gives G 5.91 at 249 pc, absolute G about -1.1, as expected for a giant; SPOC's fitted a/R* of 2.95 would need a much denser star. SPOC found three TCEs at 1.2625, 1.2684 and 1.2654 d. The periodogram peaks at 0.7826 c/d (63 ppm), 1% below 1/P = 0.7903, and at 1/P the light curve has 31 ppm against 7 ppm for a box of the 42 ppm fold depth. Per-sector depths are 109, -27, 62, 12, 84, 7 and 25 ppm (chi2 115 for 6 dof).",
+  "evidence": [
+    "SPOC s0014-s0078 run: TCE 01 at 1.26247 d (32 ppm, 1.98 h), TCE 02 at 1.26842 d (23 ppm, 3.23 h), TCE 03 at 1.2654 d (this one: 46 ppm, 2.47 h, fit SNR 8.5; SPOC's fit gives a/R* 2.95). SPOC rated 0 of 7 of its difference images good.",
+    "Kepler's law at P = 1.2654 d: a = 4.92, 5.64, 6.20, 7.10 Rsun for 1.0, 1.5, 2.0, 3.0 Msun; TIC R* 7.23 Rsun (vet.py rstar).",
+    "Lomb-Scargle of PDCSAP (8 sectors): 0.7826 c/d (63 ppm), 1.5771 (31), 0.8143 (30), 0.7277 (25). Semi-amplitude at k/P against a 42 ppm, 2.47 h box: 31/7, 8/6, 6/6, 5/6 ppm for k = 1-4.",
+    "My fold with TCEs 01 and 02 masked (0.75 d running median, transits masked from the trend): 42 +- 3 ppm; S19 109, S44 -27, S45 62, S59 12, S71 84, S73 7, S86 25 ppm (+-6-49; S43 had no in-transit data). BLS: light curve 30.4 at 1.26954 d, 16.8 at P; inverted 32.7 at 1.26736 d.",
+    "Gaia DR3 3447260808994651008 (HIP 25291), G 5.91, 249 pc, RUWE 1.09; saturated in TESS (Tmag 5.87). ExoFOP lists no TOI or CTOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
