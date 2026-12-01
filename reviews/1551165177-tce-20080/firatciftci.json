@@ -1,0 +1,16 @@
+{
+  "verdict": "false-positive",
+  "reason": "other",
+  "summary": "Already known: this is TOI-1643.01 (PC, P=20.07952 d) on the bright co-moving companion TIC 298647682, 2.6 arcsec away and blended in the same pixels. The TCE period matches the TOI to 0.0000 d and its t0 falls exactly 56.000 TOI cycles earlier. The pipeline missed it because the TOI is filed under the neighbor's TIC id, not this one. The data cannot yet say which of the two stars hosts the dip, and that question belongs to TOI-1643's follow-up, not to a new candidate.",
+  "evidence": [
+    "TIC cone 15 arcsec: TIC 298647682 (Tmag 8.66, Gaia DR3 2125408894785068032, G 9.29) at 2.6 arcsec from the target TIC 1551165177 (Tmag 10.63, G 11.51); parallaxes 24.58 vs 24.59 mas, a physical pair",
+    "ExoFOP TIC 298647682 = TOI-1643.01, TFOPWG PC, P=20.0795217+-0.0000147 d, epoch BJD 2459815.9532, depth 1066 ppm, 1.22 h, 2.7 R_earth (spoc-s14-s60); TOI notes: two stars in pixel, variable host",
+    "ephemeris: TCE P=20.0795 d equals the TOI period; (TCE t0 1691.5 - TOI t0 2815.9532)/20.0795217 = -56.000 cycles",
+    "ExoFOP TIC 1551165177: no TOI, CTOI, or planet of its own; SPOC CROWDSAP 0.14 in every sector, so the companion supplies about 86% of the aperture light",
+    "SPOC 2-min PDCSAP, 15 sectors S14-S85: dip present in 14 of 15 sectors, mean depth 5136+-156 ppm on the target's decontaminated flux (about 720 ppm of total aperture flux, matching the TOI's ~1066 ppm on the brighter star); S85 one epoch -542+-891 ppm",
+    "odd/even 4941+-236 vs 5286+-207 ppm (1.1 sigma); no secondary at phase 0.5",
+    "vet.py centroid offset 3.5 arcsec at only 0.8 sigma and per-sector difference-image centroids that flip sign: pixels cannot separate two stars 2.6 arcsec apart",
+    "VSX lists the companion as a ROT variable, which matches the TOI note 'variable host'"
+  ],
+  "model": "claude-haiku-5-5 + claude-opus-5-5"
+}
