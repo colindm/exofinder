@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "A plausible second planet in the TOI-1215 system (a visual binary of two M dwarfs; TOI-1215.01 at 1.2124 d). The 23.0514 d dip is 656 +/- 77 ppm, positive in all 8 sectors with coverage at a consistent depth (chi2 11.1 for 7 dof), and about 8 sigma above the red-noise null. It is not an alias of TOI-1215.01, odd and even depths agree, and there is no secondary. The open caveat is the host: the near-equal companion 1.7 arcsec away shares the aperture, as it does for TOI-1215.01, so the radius depends on which M dwarf it orbits.",
+  "evidence": [
+    "ExoFOP: TIC 453260209 is TOI-1215.01 at 1.212444 d (SNR 39.8, PC). This TCE's 23.0514 d is 19.012x that period, 0.065% off an exact 19:1 ratio.",
+    "The 8 TCE epochs fall at TOI phases 0.71, 0.74, 0.11, 0.12, 0.13, 0.51, 0.53, and 0.92; none is within 0.05 phase of a TOI transit, so the 19:1 alias is excluded.",
+    "Neighbors (ExoFOP checked): TIC 842890254 (Tmag 10.55, about 1.7 arcsec, Gaia RUWE 1.74) and TIC 453260207 and 453260215 (Tmag about 15.4) have no TOI or CTOI. Target RUWE 1.31. VSX and ASAS-SN list no variable within 60 arcsec.",
+    "SPOC 2-min PDCSAP, 10 sectors (10-12, 37-39, 64-66, 93), flattened with transits masked. Box at 23.0514 d, 2.1 h: 656 +/- 77 ppm, about 8.6 sigma. Sectors 11 and 64 have no in-transit data.",
+    "Per-sector depth (ppm): S10 841, S12 641, S37 374, S38 520, S39 244, S65 817, S66 789, S93 1035. All positive; chi2 11.1 for 7 dof against one depth.",
+    "Red-noise null: 300 random phases at 23.05 d give std 81 ppm, p99 191, max 250; none reaches 656 ppm.",
+    "Blind BLS 1-40 d (SNR objective) peaks at 1.21244 d (SNR 17.6), the TOI. The 23.052 d peak is SNR 8.2. Lomb-Scargle finds no significant periodic variability (power about 1e-4).",
+    "Odd events (S38, S65) average 667 ppm and even events 687 ppm. Secondary at phase 0.5 is 14 +/- 65 ppm (0.2 sigma); phases 0.25 and 0.75 are null.",
+    "Duration 2.1 h against a 3.3 h central transit for a/R* 54 (0.52 Msun, 0.51 Rsun) implies b near 0.8 if circular; Rp about 1.4 Earth radii.",
+    "Systematics: no epoch sits on a sector edge. Nearest gap is 0.07 d from epoch 66 (others 1.4 d or more). Background ratio 0.89 to 1.06; in-transit centroid shifts under 0.001 pixel.",
+    "Blend: the companion has near-equal brightness, so the 656 ppm dip could be on either star. A 656 ppm dip moves the flux centroid about 0.001 arcsec, so vet's 0.8 arcsec, 0.2 sigma is not a location.",
+    "Not run: pixel-level difference image and TPF centroid fit (per-event SNR 2 to 5, too weak to localize); a V-shape fit; per-transit timing."
+  ],
+  "model": "claude-haiku-5-5 + claude-opus-5-5"
+}
