@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.8008 d signal on this hot star (Gaia Teff 10088 K, TIC 1.84 Rsun) is fitted by a smooth wave at frequencies 1/P and 2/P better than by a box. The strongest periodogram peak is at 1.2488 c/d, equal to 1/P, with a second at 2.4973 c/d (2/P). Fitted at k/P the light curve has 22, 14 and 1 ppm for k = 1-3, where a box of my 38 ppm fold depth and 3.77 h gives 14, 11 and 8 ppm. The 3.77 h duration is 1.6 times the 2.38 h longest central transit from TIC values, and a G 12.99 Gaia source 2.5\" away is unresolved in TESS.",
+  "evidence": [
+    "SPOC s0014-s0086 TCE 01: fit SNR 13.6, 34 ppm, 3.77 h; its own fit gives a/R* 1.18, b 0.91 (TIC values give a/R* 2.64). SPOC rated 10 of 18 difference images good; its centroid is 4.2\" +- 4.0\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (18 sectors): 1.2488 c/d (22 ppm), 2.4973 (14), 0.3369 (12); 1/P = 1.2488. Semi-amplitude at k/P measured/box, k = 1-4: 22/14, 14/11, 1/8, 2/4 ppm (nearby noise 1-3).",
+    "My fold (0.94 d running median, transits masked from the trend): 38 +- 2 ppm; per sector 1 to 67 ppm (+-9-12), chi2 58 for 17 dof; odd 34 +- 3, even 41 +- 3. BLS: light curve 14.2 at P, inverted light curve 10.8 at P.",
+    "Star: Gaia DR3 1709101185117379328 (HIP 77992), G 8.26, 225 pc, RUWE 0.95; TIC 2.4 Msun. Neighbour Gaia DR3 1709101185115909376, G 12.99 at 2.5\": an eclipse of about 0.3% on it (G band) would reproduce the 38 ppm fold depth. ExoFOP lists no TOI or CTOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
