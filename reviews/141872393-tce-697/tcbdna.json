@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.697 d signal is stellar pulsation rather than a transit. The F star (Teff 6977 K) is a gamma Dor pulsator with many modes near 1 c/d. In the Fourier spectrum the dip has only 9 ppm at 1/P, the noise level, where a box 157 ppm deep and 2 h long would give 37 ppm. Nearly all its power is at 2/P and 3/P (48 and 54 ppm), whose minima coincide at T0 in the combined data. The fold over the whole orbit has +79 ppm bumps about 3 h either side of the dip, and two sinusoids fit better than a box (dBIC -225 vs -87). The difference images place the signal on the target star.",
+  "evidence": [
+    "SPOC DV s0014-s0078 TCE 01: MES 8.0, SNR 11.5, depth 130 +- 13 ppm, 163 transits. SPOC rated all 4 scored difference images good; the centroid is 1.7\" from the TIC position (0.5 sigma) and the ghost diagnostic is 5.9, which place the source on the target star.",
+    "Star: Gaia DR3 1657682283325495936, G 9.10, 175 pc, RUWE 0.91; TIC Teff 6977 K, logg 4.22, 1.59 Rsun, inside the gamma Dor instability strip. No VSX entry within 150\" and no Gaia DR3 variability record within 30\".",
+    "Lomb-Scargle of PDCSAP (S15, S16, S22, S23, S76) shows a dense group of g modes at 0.92-1.22 c/d. The strongest, 1.0735 c/d at 211 ppm semi-amplitude, is the top peak in S15, S16, S22 and S23. 1/P = 1.4338 c/d is not among the 15 strongest peaks.",
+    "Semi-amplitude at harmonics of 1/P in raw PDCSAP: k=1 9 ppm (nearby median 8), k=2 48 (5.6), k=3 54 (5.3), k=4 13, k=5 6 ppm. A box 157 ppm deep and 2.0 h long at this period would give 37, 34, 30, 25, 19 ppm. The fundamental is at the noise level, and k=2 and k=3 exceed the box values.",
+    "The 2/P and 3/P components sit at 2.8675 and 4.3013 c/d, 8.5x and 10x the median amplitude at nearby frequencies, and both reach their minimum at T0 (0.996 and 0.023 of their own cycles). Their frequencies differ by 1.4338 c/d, which is 1/P.",
+    "After removing 25 pulsation frequencies per sector (none within 0.06 c/d of a harmonic of 1/P), a box at the ephemeris improves chi2 by 98 (depth 61 +- 6 ppm) and sinusoids at 2/P and 3/P improve it by 270 (dBIC -225 vs -87). With the sinusoids in the model the box depth drops to -3 +- 6 ppm.",
+    "The full-orbit fold has bumps on both sides of the dip: +79 +- 5 ppm at |phase| 0.12-0.22 (2.0-3.7 h from T0) in raw PDCSAP, +53 +- 5 ppm after prewhitening. Reflection peaks at phase 0.5 and ellipsoidal variation at 0.25 and 0.75, so a planet's phase curve does not put them there.",
+    "In raw PDCSAP with a 1.5 d running median removed, the dip is 71 +- 6 ppm below the orbit mean and about 150 ppm below the shoulders. That fits the larger depths vet.py (157 ppm) and SPOC (130 ppm) measured after their own detrending.",
+    "Sector depths depend on the method. After prewhitening: S15 86, S16 44, S22 69, S23 87, S76 19 ppm (+- 13), so S76 is lowest (3.6 sigma below S15); vet.py's detrending instead makes S15 deepest (300 vs 121 ppm, 5.0 sigma). The 2/P and 3/P amplitudes change by sector (20-59 and 35-62 ppm).",
+    "Per sector, the 2/P minimum comes 0.19 of its cycle (1.6 h) after T0 in S16 and the 3/P minimum 0.31 of its cycle (1.7 h) before T0 in S76; the other sectors stay within 0.13 cycle of T0. Pulsation modes near, but not exactly at, 2/P and 3/P would drift like this.",
+    "Odd/even and secondary checks show no eclipsing-binary signature (vet odd/even 0.49 sigma; DV secondary 30.6 +- 11.2 ppm, MES 3.5). Nearest Gaia DR3 neighbours: G 20.7 at 34\" and G 12.8 at 80\"."
+  ],
+  "model": "claude-opus-5-5"
+}
