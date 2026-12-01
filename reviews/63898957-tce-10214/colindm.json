@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "This is HD 5976 = TOI-261, host of two validated planets. The 10.2143 d signal is the true period of TOI-261.02, which ExoFOP lists at 13.04 d from S3 alone: that alias paired the 1402.77 transit with an unrelated S3 dip at 1389.73, and the 13.04 d epochs repeat nowhere in S30/S107. At 10.2144 d all 6 transits over 8 years show ~600 ppm flat-bottomed dips with equal odd/even depth, no secondary, a linear ephemeris, and per-pixel depth maps centred on the star. Nothing rules it out; it slipped the pipeline only because the period differs from the catalogued alias.",
+  "evidence": [
+    "SIMBAD/ExoFOP: TIC 63898957 = HD 5976 = TOI-261 (Tmag 9.04, 114 pc). TOI-261.01 (3.364 d) and 261.02 (13.039 d, S3 only, 'ambiguous period', 626 ppm, 4.9 h) are both validated planets; our signal has 571 ppm, 4.8 h and shares the 1402.77 transit.",
+    "Fold at 13.04 d: predicted S30 (2119.93, 2132.97) and S107 (4271.43, 4284.46) transits measure 95, 145, -8, -162 ppm (+-67): the catalogued period is wrong. S3 does contain an extra 623 ppm, 5.2 h dip at 1389.73 (not planet b) that produced the 13.04 d alias.",
+    "Fold at 10.2143 d: local trapezoid fits give 601, 544, 740, 473, 591, 773 ppm (+-70) for the 6 transits in S3/S30/S107; weighted mean 611 ppm, chi2 11.6/5. Odd 537 vs even 532 ppm. No momentum dumps in any transit window.",
+    "Shape: T14 4.93 h with ingress <~30 min (flat bottom, T23/T14 ~0.7), 0.98x the maximum central duration for a 1.07 Msun, 1.28 Rsun star; Rp/R* 0.025 -> 3.4 Re. Duration fits the stellar density.",
+    "Timing: linear ephemeris T0 1382.3423, P 10.21439 d, O-C of the 6 transits within 13 min (chi2 5.0/4) across 8 years: no TTVs, no sector drift.",
+    "Secondary: phase 0.5 gives -20 +- 20 ppm (3-sigma limit ~60 ppm); strongest dip at any other phase 89 +- 23 ppm (phase -0.40), consistent with red noise. No 2P modulation.",
+    "Blend: only one Gaia DR3/TIC source within 60 arcsec; nearest neighbours are Tmag 17.5 at 76 arcsec and Tmag 15.5 at 156 arcsec, TIC contamination 1e-6. Gaia RUWE 1.25, no NSS entry, no VSX/Gaia variability flag; TFOP has 5 imaging and 7 spectroscopy observations.",
+    "Pixels: per-pixel fitted transit-depth maps in S30 and S107 are PSF-shaped and centred 3.5 and 2.7 arcsec (<0.2 px) from the stellar centroid, with uniform fractional depth across the bright pixels; S3 is jitter-dominated. Flux-weighted centroid shift in transit <0.3 millipixel in all sectors.",
+    "Extra dips: a 5 h, ~900 ppm dip at 2122.17 in S30 coincides with a 10 percent background spike (systematic). The S3 1389.73 dip has flagged (manual-exclude) cadences in its egress and is either an S3 systematic or a single transit of an outer body; it does not affect the 10.21 d signal.",
+    "Literature check: Giacalone+2021 (Table 6) and the Exoplanet Archive give only 13.04 d for TOI-261.02; no published source lists the 10.21 d period."
+  ],
+  "model": "claude-fable-5-1"
+}
