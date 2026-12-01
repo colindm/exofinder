@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Against local baselines the four 169.94 d events give 427, 528 and 558 ppm (+-73-86) and -113 +- 85 ppm in S52, where the background is 938 e/s above its median. Sliding the same 12.3 h box with local baselines across all 12 sectors gives a robust scatter of 136 ppm and off-ephemeris dips of 1000-2140 ppm at 1986.33, 1692.33, 1706.43 and 1915.62, so dips this size occur elsewhere. The 12.3 h duration is 1.54 times the longest central transit at 170 d (8.0 h), and BLS peaks away from P for both the light curve (22.3 at 123.2 d, 14.8 at P) and its inverse (19.0, 10.4 at P).",
+  "evidence": [
+    "SPOC s0014-s0041 TCE 01: 509 ppm, 12.30 h, b 0.29, fit SNR 7.1, Rp 1.83 Re. SPOC rated 0 of 3 difference images good. vet.py could not measure centroids (transit not visible in the pixels).",
+    "Per event (PDCSAP / SAP ppm): 1716.22 427/268 (S15), 1886.16 528/368 (S21, 481 points before it), 2395.99 558/268 (S40), 2735.88 -113/-302 (S52, background +938 e/s, 237 points before it).",
+    "The triage fold (3.08 d running median, 12 sectors) gives only 59 +- 43 ppm, as that detrend partly removes a 12 h dip. Its phase scan finds an 868 ppm dip at phase 0.90 (SNR 14.0) and a brightening at SNR 13.2.",
+    "Star: Gaia DR3 2147430356045795072, G 11.12, 147 pc, Teff 5693 K, RUWE 0.83; TIC 0.80 Rsun, 1.00 Msun, a/R* 161. ExoFOP lists no TOI or CTOI for this star; S48-S52 postdate the SPOC run."
+  ],
+  "model": "claude-opus-5-5"
+}
