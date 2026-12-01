@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The seven epochs at 98.973 d range from -365 to 1552 ppm. Against each epoch's own out-of-transit points they give 527, 1552, -365, 477, -131, 180 and -237 ppm (+-85-88): three are negative (S21, S47, S54), and S18 is 2.9 times the next largest. In my fold, odd epochs average 429 +- 43 ppm and even epochs 48 +- 49. The 13.15 h duration is 2.0 times the 6.56 h longest central transit for this 0.67 Rsun star, and a box search scores 8.8 at P against 23.3 at 203.7 d and 10.5 for the inverted light curve at P.",
+  "evidence": [
+    "SPOC s0014-s0023 TCE 01: fit SNR 8.1, 860 ppm, 13.15 h, b 0.76; odd/even statistic 3.66. SPOC rated 0 of 2 difference images good; its centroid is 20.7\" +- 8.3\" from the TIC position.",
+    "PDCSAP, 24 sectors (3.29 d running median, transits masked from the trend): fold 263 +- 32 ppm. Single epochs in S14, S18, S21, S25, S47, S50, S54 as in the summary; vet.py's sector test, own detrending: S18 1328 ppm against 185 ppm for the rest.",
+    "My stacked difference images: depth at the target PSF 382, 2075, 245, 199, -340, 408 and 338 ppm in the same epochs; summed over them, the target fits worse by dchi2 919 than the best point, 17\" away.",
+    "Star: Gaia DR3 2160990293650131072, G 11.56, 61 pc, RUWE 0.99; TIC 0.67 Rsun, 0.63 Msun, a/R* 115. The two Gaia sources within 60\" (RP 19.09 and 19.22) would need 61% and 69% eclipses to give the 263 ppm fold. ExoFOP lists no TOI or CTOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
