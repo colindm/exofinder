@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 2.316 d dip appears in S101 and in none of S100, S102 or S103, the sectors on either side of it. At the SPOC ephemeris S101 gives 776 +- 21 ppm, while S100, S102 and S103 give -149, -3 and 15 ppm (+-20-21), chi2 1221 for 3 dof; a planet at 2.316 d should transit in all four. SPOC's TCE comes from the single-sector S101 run. The 6.16 h duration is also 1.94 times the longest central transit of this 1.78 Rsun star, and the star pulsates (4.6500 c/d, 157 ppm).",
+  "evidence": [
+    "SPOC TCE 01 from the s0101-s0101 run: fit SNR 12.9, 500 ppm, 6.16 h, b 0.15, a/R* 2.97 from its own fit. SPOC rated its one difference image good; TIC centroid offset 1.8\" +- 2.5\"; ghost diagnostic 14.55 core, -1.76 halo.",
+    "PDCSAP S100-S103 (1.54 d running median, transits masked from the trend): fold 160 +- 10 ppm; S100 -149, S101 776, S102 -3, S103 15 ppm; 38 single events, chi2 1314 for 37 dof. vet.py, own detrending: S101 638 ppm vs 0.5 ppm in the rest (8.7 sigma).",
+    "My stacked difference images: depth fitted with the target's PSF -294, 1161, 6 and 67 ppm in S100-S103; in S101 the best point is 3.4\" from the target.",
+    "Lomb-Scargle: 4.6500 c/d (157 ppm), 0.8798 (62), 0.8497 (54). BLS over 0.3-15 d: light curve 18.8 at 0.43003 d (twice the 4.65 c/d pulsation period), above 14.5 at the candidate period; inverted light curve 20.4 at 0.43016 d.",
+    "Star: Gaia DR3 5811711498827040256, G 9.26, 351 pc, RUWE 0.98; TIC 1.78 Rsun, 2.5 Msun, a/R* 5.6, central transit 3.17 h at 2.316 d. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
