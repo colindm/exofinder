@@ -1,0 +1,14 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "This signal is consistent with contamination from a known 0.641 d eclipsing binary 31\" away. VSX lists Gaia DR3 6056707943948621440 (G 15.7, type E) with P 0.64095 d, the period of TCE 01 in SPOC's search of this target, and 10.907 d is 17.02 times it. The four events grow from 708 to 2859 ppm (+-246; chi2 40 for 3 dof), a dip at phase 0.42 is about as strong as the fold (SNR 13.1 vs 13.5), and my stacked difference images fit the target worse than a point 15\" toward the binary. A box search gives 20.7 on inverted flux, against 13.5 on real flux at the candidate period.",
+  "evidence": [
+    "SPOC s0001-s0039 run: TCE 01 at 0.641035 d (746 ppm, 2.22 h, a/R* 1.45, b 0.90), TCE 02 at 10.907 d (this one: 1814 ppm, 3.37 h, fit SNR 10.7) and TCE 03 at 19.3621 d (1502 ppm, 5.88 h). TCE 02's centroid is offset 7.3\" +- 3.4\" from the TIC position; its ghost diagnostic is 5.36 core, 3.99 halo.",
+    "VSX within 60\": the target as a rotational variable (Gaia DR3 class SOLAR_LIKE), an eclipsing binary at 30.9\" (G 15.74-15.93, P 0.64095 d, E+12.7\" N+28.1\"), another at 42.2\" (G 18.9-19.2, P 0.345728 d), and a rotational variable at 59.7\".",
+    "PDCSAP S37-S38 with TCE 01 and 03 masked (0.84 d running median, transits masked from the trend): fold 1657 +- 123 ppm. Per transit: 2308.93 708, 2330.75 1376, 2341.66 1671, 2352.56 2859 ppm (+-246); S37 1042 vs S38 2267 ppm (+-174).",
+    "Phase scan of my fold: a 1443 ppm dip of SNR 13.1 at phase 0.42 and a brightening of SNR 8.0. BLS over 0.3-26 d: 13.5 at the candidate period, 14.4 at 5.45 d and 14.2 at 1.57 d on real flux, 20.7 on inverted flux.",
+    "Stacked difference images: the best common point over S37 and S38 is E+9.0\" N+12.0\"; the target fits worse than it by dchi2 45.7 (per-sector target dchi2 37.6 and 54.2, against 46.1 for that point), with S38's own best point far off (E+39\" N-49.5\").",
+    "Star: Gaia DR3 6056707943948617344, G 10.89, 127 pc, Teff 5574 K, RUWE 0.90; TIC 0.84 Rsun, 0.98 Msun. ExoFOP lists no TOI, CTOI or follow-up."
+  ],
+  "model": "claude-opus-5-5"
+}
