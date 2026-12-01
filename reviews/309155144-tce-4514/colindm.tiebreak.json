@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "Tiebreak. Looked for why the TOI team passed and found nothing: the S38 2-min signal (6 transits, 2400-3700 ppm each, none within 24 h of a momentum dump) is recovered independently 4 years later in S91 QLP data as the top BLS peak over 0.5-13 d at the same period and depth, one ephemeris spanning 319 cycles. No secondary, odd/even equal, shape fits b~0.8 on a 0.35 Rsun M dwarf with a/R* matching the catalog density. Difference images in both sectors point at the target. Unresolved: a T=16.9 star 1.4\" away could mimic it with a ~23% grazing eclipse; needs ground follow-up.",
+  "evidence": [
+    "Host: Gaia DR3 6278646358825536256, G=13.50, BP-RP=2.69, plx 23.89 mas (41.9 pc), M_G=10.4 on the single-star M-dwarf main sequence (no equal-mass companion); RUWE 1.27, NSS 0, ipd_multi_peak 0, Dup 0; SIMBAD: only Gaia reference; not in VSX; ExoFOP: no TOI/CTOI for target or 1.4\" neighbour.",
+    "S38 SPOC 2-min (CROWDSAP 0.927, p2p rms 4242 ppm): per-transit box depths 3707, 3263, 2708, 3378, 2770, 2363 ppm (+-~870 each), best-fit times within 0-9 min of ephemeris; momentum dumps at 2340.03, 2347.30, 2353.84 are >= 24 h from every transit.",
+    "S38 wide BLS 0.5-13 d: top peak P=4.5131 d (3329 ppm), second its 2P alias; nothing stronger elsewhere. Odd 3006 / even 3073 ppm. Phase-0.5 secondary -298+-327 ppm (2 h box -221+-216): none.",
+    "S91 QLP 200-s (2025, p2p rms 3751 ppm): wide BLS 0.5-13 d top peak P=4.5165 d, depth 3214 ppm; near-P search gives P=4.51601, t0=3776.641. (3776.641-2336.810)/319 = 4.51357 d = S38 period: both sectors fit one ephemeris P=4.51358 d (fixed-S38-ephemeris miss was a 37-min drift over 319 cycles).",
+    "S91 at joint ephemeris: depth 2802+-600 ppm (n=59); events 3117+-971, 1758+-904, 2777+-869, 3406+-1504 ppm, three within 6 min of prediction; odd 2667 / even 2941; secondary at 0.5: -812+-637 ppm. Box depths at other phases: std 455 (S38) / 569 (S91) ppm -> transit 6.8 and 4.9 sigma over red noise.",
+    "Shape (S38+S91 trapezoid grid): depth 3175 ppm, T14 0.90 h, T23 0.63 h (T23/T14 0.7, V-shape disfavoured by dchi2 ~15-20). k=0.056 -> b~0.82 -> a/R*~25 from the transit vs 22.9 from TIC M=0.33, R=0.35: consistent. Rp ~2.1 Re, Teq ~490 K.",
+    "S38 TPF difference image (6 transits, per-transit out-in): peak at the target pixel (2.1 sigma; neighbours 1.6-1.8), aperture depth 3061 ppm; TIC 309155151 (T13.6, 40\", 2 pix away) at -0.3 sigma; difference-image centroid 0.3 pix from the mean-image centroid.",
+    "S91 TESScut 13x13, sky-subtracted (4 transits): 3x3 aperture depth 2916 ppm; target pixel 2.3-2.7 sigma (3149 ppm of its flux); TIC 309155151 0.6 sigma, TIC 309153478 (T15.4, 48\") -0.1 sigma. Dimming on target in both sectors.",
+    "Blend budget: Gaia DR3 6278646358824221568 / TIC 1179041492, 1.4\" away, G=17.83 (dG=4.33, ~1.4% of flux), plx 0.39 mas (~2.5 kpc, M_G 5.8, BP-RP 1.81). Would need a ~23% eclipse to mimic 3153 ppm; a grazing EB there is possible and TESS pixels cannot separate 1.4\". Only remaining FP route I can see.",
+    "Why passed over: single-sector S38 TCE at SNR 9.7 with 4242 ppm per-point noise, each event ~3.5 sigma; S91 (2025) is the first confirming sector and postdates the SPOC run. Nothing on the TESS side rules this out."
+  ],
+  "model": "claude-fable-5-1"
+}
