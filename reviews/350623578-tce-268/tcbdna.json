@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.267814 d dip is the minimum of a smooth variation on the target. Lomb-Scargle has 3.7335 c/d (276 ppm) and 7.4676 c/d (247 ppm), within resolution of 1/P (3.7339) and 2/P; BLS peaks at 0.53573 d, near 2P, for both the light curve (16.0) and its inverse (18.0) and gives 2.5 at P. Fitted at k/P (transits included) the light curve has 289, 175, 4 and 27 ppm for k = 1-4, where a 493 ppm, 1.04 h box gives 153, 134, 105 and 70. The 2 d-detrended phase curve falls smoothly from +271 ppm at phase 0.33 to about -500 at phases 0.98-0.03. SPOC's TCE 02 (0.26783 d, 3.21 h) has the same period.",
+  "evidence": [
+    "The SPOC s0001-s0013 run found TCE 01 at 0.267814 d (this one: 437 ppm, 1.04 h, b 0.18, fit SNR 16.0) and TCE 02 at 0.26783 d (286 ppm, 3.21 h, fit SNR 11.5). Masking TCE 02 removed all the data, so I folded without that mask.",
+    "Fold over the 11 sectors with 2-min data, S1-S13 and S97 (0.75 d running median): 493 +- 22 ppm, sectors 369-596 ppm (chi2 12.9 for 10 dof); odd 444, even 543 (+-30); 76% of 935 events positive.",
+    "Fit with transits excluded (2 d detrend): cos(2 pi phase) -242, sin 153, cos(4 pi phase) -107, sin -75 ppm (+-15). Strongest periodogram peak near 1/P per sector: 3.7314-3.7381 c/d, 228-370 ppm semi-amplitude.",
+    "My difference images fit the target within dchi2 2.2 in 8 sectors; a G 16.74 source 2.5\" away fits worse by 11.1. Star: Gaia DR3 4768051690182381952, G 12.94, 130 pc, RUWE 1.24; TIC 0.67 Rsun. ExoFOP has no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
