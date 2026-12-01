@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Stellar pulsation, not a planet. The TCE period is exactly 3 x 0.529623 d, and that sinusoid is one of the two strongest signals in the star (36.6 ppm semi-amplitude, phase stable across four season groups). Folding at 1.5889 d gives three equal dips per cycle, so the 72 ppm dip is one of three harmonic troughs. No TOI, and no bright neighbor within 60 arcsec.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or planet. Names include HIP 33800 and NSV 3349 (VSX, F0V, no variability type). TIC Teff 7118 K, R 1.99 R_sun.",
+    "Neighbors: no TIC star within 60 arcsec with Tmag < 10.72 (target Tmag 5.72). Nearest is 13.95 arcsec away at Tmag 13.0. Gaia RUWE 0.90.",
+    "Blind BLS, 1-40 d (30-min bins): top peaks 1.1053, 1.0592, and 1.6579 d; candidate 1.5889 d ranks fourth (power 75.9). Those peaks are 2x or 3x of 0.5526 d or 0.5296 d.",
+    "Lomb-Scargle, raw: strongest peaks 1.8095 c/d (0.5526 d, 37.3 ppm semi-amplitude) and 1.8881 c/d (0.529623 d, 36.6 ppm). At the candidate 0.6294 c/d, semi-amplitude is 2.6 ppm.",
+    "Harmonic: 3 x 0.529623 d = 1.588869 d, within 0.00003 d of the candidate's 1.5889 d.",
+    "Raw fold at 1.5889 d (1-h bins): equal minima of -35, -34, and -35 ppm at -13 h, 0 h, and +13 h. The fold at 0.529623 d is sinusoidal, from +39 to -37 ppm.",
+    "Stability: 0.529623 d amplitude 37.2, 36.7, 33.8, and 37.9 ppm, phase -8, -6, -4, and -7 deg, for S1-13, S27-39, S61-69, and S87-98.",
+    "Vet-style flattened depth reproduces 72.7 ppm (vet 72.3). The dip is positive in all 43 sectors, from 27 to 125 ppm, as a pulsation predicts.",
+    "Random phases (300, flattened, 0.1-0.9 P): median -12.4, p99 22.5, max 26.2 ppm. This null misses the 3-fold alias, so the harmonic fold is the decisive test.",
+    "Odd/even (raw, local baseline): 23.3 +- 3.4 vs 19.0 +- 3.5 ppm, 0.86 sigma. Secondary at phase 0.5: -25.6 ppm (raw).",
+    "Duration 5.3 h is about 1.5x the central-transit value of 3.6 h for a/R* 3.36 (vet), a poor fit for a circular planet.",
+    "Not run: pixel difference image and centroid (the dip is too shallow for a saturated Tmag 5.7 star; vet skipped the centroid), SAP background, and quality-flag tests."
+  ],
+  "model": "claude-haiku-5-5"
+}
