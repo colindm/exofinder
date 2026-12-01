@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HD 27429 (HR 1354; Teff 6710 K) has Lomb-Scargle peaks near 1/P = 1.6959 c/d: 1.7054 (80 ppm), 1.6743 (48) and 1.7380 c/d (42), plus 5.0756 c/d (104 ppm), near 3/P. The 0.589658 d signal fits these pulsations better than a transit: at k/P the light curve has 66, 13, 69 and 2 ppm for k = 1-4, where a box of my 139 ppm fold depth and 1.47 h gives 28, 27, 24 and 21. The fold depth changes between sectors (S43 217, S44 47, S70 159 +- 7 ppm; chi2 299 for 2 dof), phase 0.5 is brighter than the baseline, and BLS at P gives the inverted light curve 34.8 against 36.7 for the original.",
+  "evidence": [
+    "SPOC s0002-s0072 TCE 01 (2-min data in S43, S44, S70): 92 ppm, 1.47 h, b 0.70; the fit has SNR 10.0 and Rp 1.80 Re. SPOC rated 1 of 3 difference images good; centroid 17.3\" +- 12.4\" from the TIC position. vet.py skipped centroids (Tmag 5.7).",
+    "My fold (0.75 d running median): 139 +- 4 ppm, odd 134, even 143 (+-6); 86% of 109 events positive, chi2 1317 for 108 dof; phase 0.5 at -134 ppm. The phase scan finds a second dip of 103 ppm at phase 0.28 (SNR 25.3) and a brightening with SNR 33.3.",
+    "Higher harmonics: 24, 30, 22 and 8 ppm at k = 5-8 against a box's 18, 14, 10 and 6. BLS 0.3-15 d tops: 44.0 at 0.59027 d; inverted light curve 41.8 at 0.59059 d.",
+    "Star: Gaia DR3 47752481485851136, G 6.01, RUWE 1.17; TIC 1.75 Rsun, 1.47 Msun. ExoFOP: 'Alopeke speckle imaging, no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
