@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 6.8 ppm dip at 0.4288 d is not stable across sectors. Per-sector depths run from -14 to +24 ppm (chi2 221 on 39 dof), with sign changes that come in runs. vet.py also finds a 14 ppm sinusoid at the same period, about twice the dip. I read this as stellar variability or detrending of a bright star, not a planet. I did not check the rotation period, pixels or the centroid (saturated star).",
+  "evidence": [
+    "vet.py: SNR 9.39, depth 6.8 ppm, 2120 transits, P 0.428846 d, duration 1.85 h, odd/even 0.12 sigma, secondary SNR -5.96 (-4.3 ppm), 0.6 Re for a 2.1 Rsun star, Tmag 6.3, centroid not checked (saturated).",
+    "vet.py stellar-wave check: sinusoid at P 14.3 ppm, 5.3x control periods, phase coherence 0.63 (threshold 0.6); 12.2 ppm peak to peak, removing it leaves 5.25 of the 6.8 ppm dip. It passes because it is under the 4x-dip rule.",
+    "vet.py sector check: worst sector 84 at -14.2 ppm vs rest 7.5 ppm, sector_sigma -4.1, ratio -1.9 (sign flip). It passes its 5-sigma rule.",
+    "Target identity: Gaia DR3 2254586873803560064, G 6.26, 0.5 arcsec from the vet position, plx 9.67 mas, pm (3.3, 29.3) mas/yr, RUWE 1.14. The fainter neighbour G 15.6 is 9.0 arcsec away.",
+    "My per-sector depths (2-min LC via vet.load, 1.85 h window, binned errors 3 to 6 ppm), 40 sectors: S17 +22.6, S19 +22.2, S59 +19.2, S77 +24.1, S41 -8.4, S48 -7.0, S49 -14.1, S84 -13.7 ppm.",
+    "Runs: S25 -3.6, S26 -3.0 ppm; S51 to S55 mostly +12 to +17 ppm; S84 to S86 -13.7, +0.3, -4.2 ppm. The sign of the dip changes in clusters of sectors, not at random.",
+    "Chi2 of the 40 per-sector depths about the weighted mean (7.0 ppm) is 220.6 on 39 dof, p about 3e-27. Binned errors may be too small, but even at 3x errors the spread is not a constant transit.",
+    "VSX (B/vsx/vsx) within 20 arcsec: no rows returned. Vet's known-EB cross-match did not reject it.",
+    "Not checked: rotation period (Lomb-Scargle on the full light curve), pixel difference images, the centroid (saturated star), momentum-dump times per sector, and the Gaia RV or NSS status of the target."
+  ],
+  "model": "claude-haiku-5-5"
+}
