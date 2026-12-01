@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.7404 d signal on this F star (Teff 6976 K) has the shape of a smooth wave. The periodogram's two strongest peaks, 1.3498 and 2.7014 c/d (45 and 23 ppm), lie within 0.001 c/d of 1/P and 2/P. Fitted at k/P the light curve has 41, 21 and 3 ppm for k = 1-3; a box of the 73 ppm fold depth and 2.70 h would give 21, 19 and 15 ppm, the fit gives 3 ppm at k = 3 where the box gives 15. Phase 0.5 is 44 ppm brighter, the depth is -28 to 12 ppm in S1-S4 and 47-136 ppm in S5-S96 (chi2 159 for 20 dof), and the 2.70 h duration is 1.24 times the 2.18 h central maximum from TIC values.",
+  "evidence": [
+    "SPOC s0001-s0096 TCE 01: fit SNR 17.3, 72 ppm, 2.70 h; SPOC's fit gives a/R* 2.12, b 0.30. SPOC rated 6 of 21 difference images good; its centroid is 4.4\" +- 7.7\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (21 sectors): 1.3498 c/d (45 ppm), 2.7014 (23), 1.6398 (20); 1/P = 1.3507. Semi-amplitude at k/P measured/box, k = 1-5: 41/21, 21/19, 3/15, 4/11, 4/6 ppm (nearby noise 1-4). vet.py: the wave amplitude at P is 4.97 times that at its control periods.",
+    "My fold (0.75 d running median, transits masked from the trend): 73 +- 4 ppm; S1 -28, S2 12, S3 -6, S4 -9, then S5-S13 66-136 and S87-S90, S93-S96 47-115 ppm (+-15-20). Phase scan: a dip of SNR 22.4 at phase 0.94, above the fold's 19.8.",
+    "BLS over 0.3-15 d: light curve 13.3 at P (top 15.6 at 0.74061 d); inverted light curve 13.5 at 0.74003 d and 8.8 at P. My stacked difference images (8 sectors): the target fits worse by dchi2 120 than the best point, 18\" away.",
+    "Star: Gaia DR3 5287211020344154624, G 9.48, 204 pc, RUWE 0.88; TIC 1.52 Rsun, 1.62 Msun, a/R* 2.66. ExoFOP lists no TOI or CTOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
