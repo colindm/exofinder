@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 2503 ppm mean depth comes from one sector. The S46 event is 8378 +/- 770 ppm, while the other four events average about 1010 ppm. Around that event the flux dips and then brightens by about 1.3 percent over 3 hours, which is not a box-shaped transit. vet.py's own sector rule would fail it (9.7 sigma, ratio 0.12), but no check reads that result. Momentum dumps and pixels were not checked.",
+  "evidence": [
+    "vet.py: SNR 10.02, depth 2503 ppm, 5 transits (4 clean), P 21.367 d, duration 1.78 h, odd/even 0.6 sigma, secondary SNR 0.96 (238 ppm), 1.3 Re for a 0.24 Rsun star, a/R* 80.8, centroid 3.4 arcsec at 1.9 sigma.",
+    "vet.py sector_depths: worst sector 46 at 8484 ppm vs rest 1011 ppm, sector_sigma 9.7, ratio 0.12. Its comment says it fails at 5 sigma and ratio below 0.25, but checks() never uses it, so the candidate was accepted.",
+    "My per-event depths (2-min flattened LC, 1.78 h window): BTJD 1536.37 (S8) 282 +/- 686; 2262.85 (S35) 1232 +/- 747; 2540.62 (S45) 838 +/- 923; 2561.99 (S46) 8378 +/- 769; 3010.69 (S62) 1695 +/- 702 ppm.",
+    "The four events other than S46 average about 1010 ppm. The S46 event sits about 8.6 sigma above that mean, using per-event errors.",
+    "Raw SPOC flux near BTJD 2561.99 (S46, median-normalised, 1-h bin means): -1 h -6626 ppm, 0 h -2265, +1 h +5421, +2 h +10614, +3 h +12988, +4 h +1653 ppm.",
+    "Out-of-transit scatter in S46 is about 6000 ppm per 2-min point. The 1-h bins at -1 h and +3 h are about 6 and 12 sigma from baseline, so this is a large excursion, not one dip.",
+    "A dip followed by a 1.3 percent brightening within 3 hours is the signature of a systematic or a flare-like feature. A planet would not brighten next to its transit.",
+    "Gaia DR3 3848859904937235840 (target, matches TIC 262713499 after proper-motion epoch shift): G 13.90, plx 32.02 mas (about 31 pc), pm (396.8, -53.3) mas/yr, RUWE 1.03.",
+    "VSX (B/vsx/vsx) within 20 arcsec: no rows returned. Vet's EB and TOI/CTOI cross-match found nothing.",
+    "Not checked: momentum-dump and scattered-light times for S46, pixel difference images, neighbouring-star light curves, and a separate flare search on this M dwarf."
+  ],
+  "model": "claude-haiku-5-5"
+}
