@@ -1,0 +1,14 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 15.23 h dip is 1.89 times the longest central transit this 0.84 Rsun star allows at 147.6 d (8.06 h), and the five events range from -266 to 569 ppm (173, 569, -266, 190, 226; +-53-56). The -266 ppm event, at 2702.74 in S51, coincides with a -327 e/s background change. My fold of all five reaches SNR 5.8, while its phase scan finds a dip of SNR 13.8 at phase 0.58; at the candidate period a box search gives 11.1 on real flux and 11.3 on inverted flux. SPOC's ghost diagnostic is 4.67 in the halo against 0.57 in the core.",
+  "evidence": [
+    "SPOC s0014-s0086 TCE 01: fit SNR 7.9, 253 ppm, 15.23 h, 5 transits. 0 of 3 difference images were good; TIC centroid offset 21.6\" +- 9.8\". Ghost diagnostic 0.57 in the core and 4.67 in the halo. Weak secondary max MES 3.1.",
+    "PDCSAP over 17 sectors (S16-S86), quality 0, 3.8 d running median with transits masked from the trend: fold 141 +- 24 ppm (SNR 5.8). Per transit: 1817.29 (S19) 173, 1964.86 (S24) 569, 2702.74 (S51) -266, 2850.31 (S56) 190, 3588.19 (S84) 226 ppm.",
+    "SAP_BKG in-transit minus out: -2, +1, -327, +86 and +115 e/s. Phase scan of my fold (box means, white-noise errors, unlike SPOC's whitened MES): a 432 ppm dip of SNR 13.8 at phase 0.58 and a brightening of SNR 9.9; phase 0.5 is 183 ppm brighter.",
+    "BLS over 0.3-443 d (plain running median): 11.1 at the candidate period on real flux, 11.3 on inverted flux; best unrelated peaks 17.7 (163.6 d, real) and 20.8 (341.8 d, inverted).",
+    "Stacked difference images: target-PSF depth 512, 284, -406, -11 and 161 ppm in S19, S24, S51, S56 and S84, with the best-fit source moving between sectors; combined, the target fits worse than the best point by dchi2 409.",
+    "Star: Gaia DR3 1426456774710674560, G 10.43, 111 pc, Teff 5585 K, RUWE 0.97; TIC 0.84 Rsun, 1.00 Msun, a/R* 140 at 147.6 d. It is not listed in VSX, Gaia variability or ExoFOP."
+  ],
+  "model": "claude-opus-5-5"
+}
