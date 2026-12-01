@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This F star (Teff 6559 K) varies at 0.4685 c/d (2.134 d, 103 ppm) with harmonics at 0.9373, 1.4051 and 1.8738 c/d, close to the 2.141 d candidate period; SPOC found another TCE at 2.1285 d, and the strongest box-search peak is at 2.1344 d. Folded at 2.141 d, a variation at 2.134 d drifts in phase between sectors, which fits the sector depths moving from 82 to 422 ppm (chi2 507 for 5 dof). A dip at phase 0.05 is nearly as strong as the fold (SNR 48.6 vs 49.3), the inverted light curve reaches 23.5, and the 8.14 h duration is 1.40 times the longest central transit of the TIC star.",
+  "evidence": [
+    "SPOC s0014-s0078 run: TCE 01 at 2.12854 d (121 ppm, 6.05 h, a/R* 2.77) and TCE 02 at 2.14106 d (this one: 115 ppm, 8.14 h, a/R* 2.11, fit SNR 10.2). For TCE 02 the ghost diagnostic is 7.93 in the core and 4.86 in the halo; the TIC centroid offset, 8.1\" +- 8.1\", is consistent with zero.",
+    "Lomb-Scargle of PDCSAP (S15-S76): 0.4685 c/d (103 ppm), 0.9373 (51), 1.8738 (50), 1.4051 (45), 0.5372 (39). vet.py: a wave at P 2.52 times the control periods, with phase coherence 0.86; removing it leaves 0.54 of the dip, just above its 0.5 cut.",
+    "My fold with TCE 01 masked (2.03 d running median, transits masked from the trend): 255 +- 5 ppm (SNR 49.3; SPOC fit 115 ppm). Per sector S15 207, S16 174, S22 364, S23 422, S49 314, S76 82 ppm (+-12-14); 50 single events, chi2 1111 for 49 dof. Phase scan brightening: SNR 27.2.",
+    "BLS over 0.3-15 d: on the light curve 29.4 at 2.13439 d and 23.9 at 2.1161 d; on the inverted light curve 23.5 at 2.13472 d.",
+    "Star: Gaia DR3 1657484714830045312, G 8.57, 218 pc, Teff 6559 K, RUWE 0.95; TIC 2.74 Rsun, 1.43 Msun, a/R* 2.9, central transit 5.81 h at this period. ExoFOP lists no TOI, CTOI or follow-up."
+  ],
+  "model": "claude-opus-5-5"
+}
