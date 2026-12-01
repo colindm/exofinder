@@ -1,0 +1,12 @@
+{
+  "verdict": "planet-like",
+  "summary": "A transit of about 1.9 Earth radii at 2.8607 d on one of two K dwarfs 1.84\" apart (Gaia G 12.29 and 12.38, parallaxes 10.50 and 10.51 mas). With flares clipped, the BLS score on PDCSAP peaks at P (17.0, against 4.1 for the inverted light curve) and the fold has a flat-bottomed box shape; in SAP the mean of 62 events is 385 ppm with 94% positive, about 740-800 ppm on either star. PDCSAP sector depths disagree more (chi2 94 for 7 dof) than SAP ones; SPOC's crowding correction differs between cycles (CROWDSAP 0.23, 0.46). Odd and even depths are 1170 and 1430 +- 110 ppm; phase 0.5 is 8 ppm.",
+  "evidence": [
+    "SPOC s0001-s0065 run: TCE 01 at 2.86075 d (this one: 1171 ppm, 1.94 h, b 0.12, fit SNR 11.7, Rp 2.15 Re from the crowding-corrected depth) and TCE 02 at 6.82746 d (1737 ppm, 2.52 h, fit SNR 12.2). SPOC rated 3 of 8 difference images good; centroid 4.1\" +- 4.2\" from the TIC position.",
+    "Flare-clipped PDCSAP (points 3 sigma high and the 30 min after them removed, TCE 02 masked): 1561 +- 93 ppm in a 1.34 h box; profile 1400-2000 ppm across the central 1.75 h, about 150 ppm outside. Median event depth per sector 628-1369 ppm.",
+    "Flare-clipped SAP per sector (ppm): S34 411, S35 690, S36 140, S37 322, S61 309, S62 578, S63 415, S64 495, +-65-88 (chi2 about 36 for 7 dof). Pair's RP flux ratio 0.52 : 0.48; FLFRCSAP 0.81-0.89.",
+    "My difference images fit both stars of the pair about equally (dchi2 9.3 and 10.7 above the best point); S61-S63 alone fit the target within dchi2 1.2. The next brightest star within 20\" (G 16.40, 15.4\") would need a 5.2% eclipse.",
+    "Star: TIC 0.64 Rsun, 0.66 Msun, contamination ratio 2.96; 1.94 h is 1.02 of the 1.90 h central maximum. Gaia Teff 4435 K for the brighter star. Flares clip 2-4% of the data per sector. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
