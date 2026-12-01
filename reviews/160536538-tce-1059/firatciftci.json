@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "summary": "Most likely the trough of this F star's own variability, not a transit. The star varies at 0.93 c/d (about 1.07 d, 185-370 ppm) in every sector, within 1% of the 1.0595 d period. In sectors 47 and 55 the same-depth dip jumps 0.36 P away from the ephemeris that fits the other seven sectors, which no transit can do but drifting spot or pulsation phases can. vet.py's sinusoid removal also leaves -0.45 of the dip. No TOI or catalogued variable is listed.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 160536538; Tmag 9.35, Teff 6873 K, R* 2.52 R_sun, RUWE 0.77 (Gaia DR3).",
+    "TIC cone within 90 arcsec: TIC 160536536 at 22 arcsec (Tmag 15.57, needs a 5.8% eclipse) and TIC 1201375157 at 4.5 arcsec (Tmag 17.3, needs 28%). No star brighter than Tmag 15.5 in range.",
+    "VSX (B/vsx/vsx) returned no entry within 60 arcsec of the target.",
+    "Unwaved SPOC PDCSAP, 9 sectors: box dip at P 1.059486 d, depth 171 +- 5 ppm (SNR 35). Blind BLS over 1 to 40 d ranks P first (SNR 34, 163 ppm).",
+    "Per-sector depth at phase 0 after removing a per-sector 3-harmonic fit: S21 211, S40 266, S41 243, S48 206, S49 131, S52 364, S53 176 ppm (SNR 9 to 25).",
+    "S47 and S55 show 17 and 25 ppm at phase 0 but 267 and 280 ppm at 0.38 d (0.36 P) away; the other seven sectors fall within 0.06 d of the ephemeris.",
+    "vet.py: removing its 136.7 ppm sinusoid at P leaves -0.45 of the 187 ppm dip (the wave accounts for all of it); worst sector S55 at 31.5 vs 209.6 ppm in the rest (-4.0 sigma)",
+    "Odd/even: 160 +- 7 vs 182 +- 7 ppm (2.2 sigma, 12% of depth). Phase 0.5: -25 +- 5 ppm, no secondary eclipse.",
+    "Duration: 4 h box fits a central transit for a 1.49 M_sun, 2.52 R_sun star at this period (about 4.1 h). Depth falls from 200 to 153 ppm as the box widens from 0.5x to 1.25x.",
+    "Red-noise null: 300 random phases give std 28 ppm, p99 49, max 66 ppm, against 171 ppm at the candidate phase.",
+    "Raw PDCSAP Lomb-Scargle: 0.93 c/d (P about 1.07 d) in every sector, 0.73 c/d also in S53 and S55, semi-amplitude 185 to 370 ppm. The box survives its removal.",
+    "Not run: ExoFOP and VSX checks on the neighbors, phase-free BLS per sector on TPFs, and a TESS-SPOC or QLP cross-check."
+  ],
+  "model": "claude-haiku-5-5 + claude-opus-5-5",
+  "reason": "stellar variability"
+}
