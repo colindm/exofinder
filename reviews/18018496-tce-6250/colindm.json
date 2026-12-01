@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "Low-SNR (~8-9 sigma) but clean 6.25 d, ~500 ppm (1.9 R_earth) signal on a quiet, single-looking K dwarf (T=10.3). It tops a blind BLS search, survives any detrending window and shows in independent FFI photometry. Odd/even match, no secondary, duration fits the stellar density, no momentum dumps, and my difference images and SPOC DV centroids put it on target. No resolved Gaia star can make it. Caveats: low SNR, 2 of 7 events weak in PDCSAP (present in SAP). I found nothing that rules it out.",
+  "evidence": [
+    "Blind BLS 0.7-15 d on SPOC 2-min PDCSAP (S22+S48, 0.5 d flatten): best peak P=6.2506 d, SDE 9.4; the same search on inverted flux tops out at SDE 5.4. SPOC DV: MES 8.25, model SNR 8.2, bootstrap FAP 3e-17.",
+    "Depth stable vs detrending: 476/503/481/517 ppm (+-65) for 0.3/0.5/1/2 d windows. Independent TESS-SPOC FFI light curves: 529+-71 ppm (S22 371+-78, S48 596+-96).",
+    "Per-event PDCSAP depths (+-160 ppm): 592, 499, 232, 148 (S22); 550, 708, 563 (S48). chi2 ~9.5 for 6 dof vs constant. SAP shows the two weak S22 events at 506/547 ppm. Epoch 2 (BTJD 1915.96) has a +116 e/s scattered-light background bump.",
+    "Odd/even: 482+-81 vs 455+-93 ppm. No dip at phase 0.5 (vet -12 ppm). Signal is in each sector alone (BLS SNR 5.4 in S22, 7.2 in S48 at 6.25 d). Per-event timing within ~0.1-0.35 h, so no drift.",
+    "Shape: SPOC fit Rp/R*=0.022 (1.95 R_earth), b=0.50, a/R*=19.7, T14=2.15 h. TIC density 1.8 rho_sun predicts a/R*=17.4 (central T14 2.8 h), consistent. SNR is too low to tell U from V shape (trapezoid fits differ by dchi2 < 7).",
+    "Systematics: no reaction-wheel desaturation flags within 0.3 d of any transit. Flux-weighted centroids shift < 0.0002 px in transit. Out-of-transit LS periodogram is flat (amp < 75 ppm), a quiet star with no rotation or pulsation to mimic dips.",
+    "Pixels (my diff images, 7 events): S22 diff centroid 13\" from OOT (bootstrap ~1 px sd); S48 7\" in the opposite direction. Diff flux peaks on the target's brightest pixels; D~k*PSF. SPOC DV diff-image offset vs TIC position 3.7+-2.8\" (1.3 sigma).",
+    "Neighbours: Gaia DR3 within 60\" has only G=21.1 (16.8\"), G=19.5 (19.7\"), T=17.4 (60\"). Each is 7+ mag fainter, so it would need an eclipse >100% to give 500 ppm. Nearest bright star T=12.8 at 126\" (6 px) is not where the diff signal is.",
+    "Catalogs: no TOI/CTOI on ExoFOP; no VSX entry within 5'; no Gaia DR3 NSS or variability classification; Gaia RUWE 0.94, RV error 0.54 km/s (no sign of a binary); TIC contamination 0.0005.",
+    "Likely why no TOI: MES 8.2 is just above threshold with only 2 sectors and 7 events. A hierarchical or bound EB under ~1\" cannot be excluded from photometry; it needs more sectors, high-resolution imaging or RVs."
+  ],
+  "model": "claude-opus-5-5"
+}
