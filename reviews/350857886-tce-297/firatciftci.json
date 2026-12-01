@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.297 d dip is the trough of a coherent sinusoid at the same period, present in all 33 SPOC sectors (2018 to 2025) with 349 to 1308 ppm amplitude. Removing that wave per sector leaves 119 ppm at P, inside the red-noise null. No TOI, CTOI, or EB pattern explains it, but a 0.7 arcsec neighbor cannot be excluded as the wave source.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 350857886 or the four neighbors with Tmag under 19.3; the nearest neighbor (TIC 737564202) is 0.7 arcsec away at Tmag 16.45 vs 14.3.",
+    "Fold at P, 30 bins over 33 sectors (529k points, 2-min SPOC): a smooth sinusoid from -731 to +644 ppm, 1375 ppm peak to peak, not a box.",
+    "Per-sector sinusoid at P (free amplitude and phase per sector): 349 to 1308 ppm in every sector, coherent across seven years.",
+    "Raw box depth at P is 778 ppm, but 300 random-phase boxes give std 413 and max 663 ppm because the wave dominates them.",
+    "After removing the per-sector sinusoid, the box depth at P is 119 ppm vs null std 63, p99 150, max 160 ppm (300 phases).",
+    "Phase-free BLS within 1 percent of P in each sector: best periods 0.294 to 0.300 d, SNR 2.9 to 4.8, so the signal is present but weak per sector.",
+    "Blind BLS 1 to 40 d on 10-min bins: top peaks at 1.43 d (SNR 10.5) and 35.06 d (SNR 9.3), none at P.",
+    "vet.py: odd/even depths differ by 1.17 sigma; secondary at phase 0.5 is -344 ppm (SNR -4.6); no EB eclipse pattern.",
+    "Target is a Teff 3292 K, R 0.487 R_sun M dwarf; P = 0.297 d implies about 83 km/s equatorial speed, plausible for an active fast rotator.",
+    "A 1.5 Earth-radius planet gives about 800 ppm here, so depth alone fits; the coherent 1.4 ppt wave and its shape are what argue against it.",
+    "Gaia DR3 RUWE 1.379 on the target; neighbor 5500377943824478848 at G 17.02 vs 15.93 could contribute roughly 12 percent of the TESS flux. VSX has no entry within 60 arcsec.",
+    "Not run: pixel difference imaging and centroid (the wave is too broad to localize), TESS-SPOC or QLP cross-check, blind BLS below 1 d, and Gaia non_single_star flag."
+  ],
+  "model": "claude-haiku-5-5"
+}
