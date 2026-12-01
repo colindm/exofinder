@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Most likely a pulsation alias, not a transit. The 7325 K star has 232 and 231 ppm pulsations at 27.5604 and 23.8658 c/d, and the 0.5444 d candidate period holds 12.99 cycles of the 23.8658 c/d mode, so the fold turns a ~1 h wave into a 282 ppm box. After prewhitening 14 frequencies, the depth at the ephemeris drops to 31.5 +- 10.5 ppm, inside the red-noise null. No TOI, CTOI, or neighbor explains it.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet; TIC Teff 7325 K, R* 1.99 Rsun, Tmag 8.21.",
+    "Gaia DR3 (VizieR I/355): RUWE 1.09, no non-single-star solution; VSX (B/vsx) has no entry within 60 arcsec.",
+    "TIC neighbors within 60 arcsec are all Tmag 16.6 or fainter (27 to 52 arcsec), so none sits under the Tmag 13.2 cut for a neighbor TOI lookup.",
+    "Lomb-Scargle on 113,816 SPOC 2-min points (sectors 10 to 100): 27.5604 c/d at 232 ppm and 23.8658 c/d at 231 ppm; 1/P = 1.837 c/d at only 10 ppm.",
+    "0.544431 d holds 12.993 cycles of the 23.8658 c/d mode and 15.005 cycles of the 27.5604 c/d mode, and the raw fold at P shows a ~1 h wave (-330 ppm near mid-transit, +300 ppm at phase +/-0.45 h), not one 22 min box.",
+    "Prewhitening 14 frequencies (2 to 50 c/d) cuts the box depth at the ephemeris from 282 ppm to 31.5 +- 10.5 ppm (SNR 3.0).",
+    "Red-noise null on residuals, 300 random phases: std 19.9 ppm, 99th percentile 57.4 ppm, max 61.6 ppm; the real residual sits inside it.",
+    "Residual depth per sector (S10, 36, 37, 63, 90, 99, 100): 70, 60, -15, 51, 46, 23, -19 ppm, each at SNR 2.5 or below, so no persistent dip.",
+    "Odd/even: raw -4.1 sigma (pulsation phase), prewhitened -2.6 sigma; phase 0.5: raw -168 +- 12 ppm (brightening), prewhitened -9 +- 10 ppm.",
+    "Blind BLS 0.2 to 2 d on 10-min bins: top peaks at 0.2095, 0.2177, 0.2514, 0.2933, 0.3771, then 0.5444 d with similar power, a comb from the pulsation rather than one orbit.",
+    "vet.py centroid: 6.2 arcsec offset at 1.1 sigma, not significant; its wave check already flagged the dip as a pulsation trough.",
+    "Not run: blind BLS over 1 to 40 d, pixel difference imaging, ASAS-SN (II/366 not on the mirror), quality-flag and sap_bkg checks, and per-neighbor ExoFOP lookups."
+  ],
+  "model": "claude-haiku-5-5"
+}
