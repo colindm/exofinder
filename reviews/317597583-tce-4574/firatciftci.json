@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "A plausible inner companion to the confirmed TOI-1630.01 (12.056 d) on the same star, not an alias of it (period ratio 2.636). With TOI-1630.01 masked, the 4.574 d dip is 142+-13 ppm and positive in all 11 SPOC sectors. It is box-shaped and 2.4 h long, as expected for this K-type dwarf's density, and about 6x the red-noise level at random phases. Odd and even depths match, and nothing shows at phase 0.5. A 1.0 R_earth planet fits. The only open alternative is a 22% eclipse on the G=17.6 neighbor 50 arcsec away, which the pixels cannot test at this depth.",
+  "evidence": [
+    "ExoFOP: TIC 317597583 = TOI-1630, host of TOI-1630.01 (CP, P=12.0557353 d, 807 ppm, 2.4 R_earth); no TOI or CTOI at 4.574 d; this is SPOC TCE -04 from the s14-s86 run",
+    "not an alias of TOI-1630.01: P ratio 12.0557/4.57378 = 2.636; masking TOI-1630.01 transits (1.5x duration) leaves the 4.574 d dip intact",
+    "SPOC 2-min PDCSAP, 11 sectors (S17-S86), quality 0, 0.75 d running-mean detrend with both signals masked: depth 142+-13 ppm overall",
+    "per sector: S17 114, S18 59, S24 114, S25 61, S52 182, S58 181, S59 237, S78 44, S79 217, S85 108, S86 236 ppm (+-36-54); all positive, chi2 ~8.5 for 10 dof after scaling to the red-noise level",
+    "red noise: 300 random-phase box depths have std 24 ppm, 99th percentile 49 ppm, max 53 ppm; the 142 ppm dip is about 6x the std",
+    "shape: 1.1 h bins at -0.5 and +0.5 h give -130 and -162 ppm, neighbors at +-1.6 h give +5 and +3 ppm; a flat 2.4 h box with no wings",
+    "duration: TIC R* 0.83 R_sun, M* 0.95 M_sun gives a/R* 13.7 and a 2.55 h central transit at 4.574 d, matching the observed 2.40 h for b~0.3",
+    "odd 149+-26 vs even 118+-17 ppm (1 sigma); vet.py secondary at phase 0.5 -20.8 ppm (no eclipse); no 4.574 d rotation signal in Lomb-Scargle; in-transit background not elevated (-2.5+-1.2 e/s)",
+    "blend: one Gaia DR3 neighbor within 60 arcsec (50 arcsec, G 17.56 vs target 9.48) would need a ~22% eclipse; in-minus-out centroid shifts 4e-5+-1.5e-4 px, too weak to exclude it; VSX and ASAS-SN have no entries",
+    "not run: pixel difference image (dip too shallow to localize); ExoFOP notes 'two stars in pixel' for TOI-1630, but lists no imaging companion"
+  ],
+  "model": "claude-haiku-5-5 + claude-opus-5-5"
+}
