@@ -1,0 +1,16 @@
+{
+  "verdict": "unsure",
+  "summary": "TESS shows an eclipse on a high-amplitude gamma Dor star but cannot say whether the eclipsing body is a planet. All 7 S39 events have a dip about 1.2% deep with sharp ingress and egress, inside pulsations that span 41-107 ppt peak to peak within a day of each event. At 1.6 Rsun the depth means about 1.7 Jupiter radii, which fits an inflated hot Jupiter or a small star. Odd events are deeper than even ones in every model I tried, which would point to an 8.53 d binary, but the pulsation baseline makes event depths scatter enough that the difference is only 1.1-1.6 sigma.",
+  "evidence": [
+    "SPOC s0039 TCE 01 has MES 25.4, DV SNR 30.6, depth 12148 +- 433 ppm over 7 transits, Rp/R* 0.107, a/R* 8.4 and b 0.61. Its fitted stellar density, 0.435 +- 0.057 solar, agrees with the TIC value of 0.389 solar. DV's search for a secondary anywhere in phase finds 544 +- 612 ppm (MES 2.9).",
+    "Star: Gaia DR3 5795723599025315456, G 11.56, Teff 7097 K, about 560 pc, RUWE 1.00, Gaia VarFlag VARIABLE and Gaia DR3 class DSCT|GDOR|SXPHE; VSX lists the same type. TIC 1.60 Rsun. ExoFOP has no TOI, CTOI, imaging or spectroscopy.",
+    "Lomb-Scargle of S39 PDCSAP: g modes at 0.93-1.24 c/d, the strongest 1.1141 c/d at 12191 ppm semi-amplitude. The 4th and 5th harmonics of 1/P (0.94 and 1.17 c/d) fall inside that group, so their amplitudes (7105 and 3570 ppm) measure the pulsation.",
+    "Away from the pulsation group, the 6th-8th harmonics of 1/P are 215, 543 and 771 ppm, against 830, 807 and 782 ppm for a 12669 ppm, 3.6 h box and a nearby noise level of 495-637 ppm. These amplitudes fall weakly short of a box.",
+    "Plotted over +-1 d, each event shows a dip with sharp edges (minutes long) inside the smooth pulsation. Depths against a local quadratic baseline, epochs 0-6: 7445, 15106, 9521, 11424, 10158, 12372 and 10840 ppm.",
+    "With the local baseline, all three odd events are deeper than all four even ones (chance 1/35). Against a 40- or 80-frequency pulsation model fit outside eclipse, odd minus even is 2932 or 3894 ppm, or 1.1-1.6 sigma with each mean's error taken from the scatter within its parity.",
+    "vet.py measured odd/even at 3.33 sigma (0.58 of the depth) with white-noise errors, under its 4 sigma cut. With the 80-frequency model, the flux at phase 0.5 of P is 26 +- 123 ppm.",
+    "The brightest Gaia DR3 source within 20\" is G 17.7 at 8.6\", 6.2 mag fainter, too faint for a 1.2% dip even with a total eclipse. SPOC's difference image (good quality, 1 sector) places the source 1.9\" from the TIC position (0.75 sigma).",
+    "A hot Jupiter of about 1.7 Rjup on a 4.27 d orbit around a 7100 K star is plausible (WASP-33 b orbits a delta Scuti star), and so is a late-M companion. Radial velocities or more TESS sectors could separate them."
+  ],
+  "model": "claude-opus-5-5"
+}
