@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "SPOC found five TCEs on this A star (Gaia Teff 9294 K, TIC 4.76 Rsun): 0.9599, 1.9198, 1.9207, 1.8819 d (this one) and 12.366 d, three of them within 0.04 d of each other. Its light curve is dominated by a 2.0836 c/d oscillation (203 ppm), and BLS finds its top peak at 0.640 d for both the light curve (50.3) and the inverted light curve (59.4), against 19.9 and 15.4 at P = 1.8819 d. At P the depth runs from -504 ppm (S56) to +504 ppm (S52) between sectors, and the 2.50 h duration is 0.29 of the 8.67 h a central transit of this star would last.",
+  "evidence": [
+    "SPOC s0014-s0060 run: TCE 01 0.959881 d (40 ppm), TCE 02 1.9198 d (61 ppm), TCE 03 1.92074 d (244 ppm, fit SNR 19.0), TCE 04 1.88186 d (this one: 105 ppm, 2.50 h, fit SNR 8.3), TCE 05 12.3659 d. SPOC rated 2 of 20 of TCE 04's difference images good.",
+    "Lomb-Scargle of PDCSAP: 2.0836 c/d (203 ppm), 1.0384 (112), 2.1299 (81), 5.7677 (53); 1/P = 0.5314. Semi-amplitude at k/P measured/box, k = 1-4: 4/21, 16/21, 2/20, 42/19 ppm.",
+    "My fold with the other four TCEs masked (0.75 d running median): 190 +- 6 ppm over the 20 sectors left after masking (nine S14-S26 sectors lost all points to the masks); per sector -504 (S56) to 504 ppm (S52), +-18-124; odd 150 +- 8, even 241 +- 9 (7 sigma apart).",
+    "Star: Gaia DR3 1704421629268883456 (HIP 78661), G 5.71, 169 pc, RUWE 1.19; saturated in TESS (Tmag 5.70), so I could not stack difference images. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
