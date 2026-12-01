@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.4404 d signal on this hot star (Gaia Teff 9320 K) is consistent with a sinusoid at the candidate period. The periodogram has a 255 ppm peak at 2.2705 c/d, equal to 1/P at the quoted precision, next to delta Scuti modes at 15.79 and 18.63 c/d (754 and 605 ppm). Fitted amplitudes at k/P are 255, 2 and 6 ppm for k = 1-3, where a box of my 365 ppm fold depth and 2.51 h predicts 158, 116 and 61 ppm. The flux at phase 0.5 is 382 ppm above the out-of-dip level, and vet.py's wave amplitude at P is 9.4 times that at its control periods.",
+  "evidence": [
+    "SPOC s0001-s0096 run: TCE 01 at 0.351093 d (150 ppm, fit SNR 10.9) and TCE 02 at 0.440424 d (this one: 193 ppm, 2.51 h, b 0.07, fit SNR 16.7). SPOC rated 18 of 19 difference images good; its centroid is 2.5\" +- 3.2\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (19 sectors): 15.7922 c/d (754 ppm), 18.6343 (605), 2.2705 (255), 17.0324 (214), 25.2441 (203); 1/P = 2.2705. Semi-amplitude at k/P measured/box, k = 1-4: 255/158, 2/116, 6/61, 4/9 ppm (nearby noise 4-11).",
+    "My fold with TCE 01 masked (0.75 d running median, transits masked from the trend): 365 +- 16 ppm; sectors 131-525 ppm (+-61-79, chi2 21 for 18 dof); odd 359 +- 22, even 370 +- 22; phase 0.5 at -382 ppm (a brightening). BLS: light curve 11.8 at P, inverted light curve 12.0 at P.",
+    "Star: Gaia DR3 5214731797956494720, G 9.54, 305 pc, RUWE 0.89; TIC 1.94 Rsun, 2.15 Msun. My difference images place the variation on the target (within dchi2 2.6 of the best point). ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
