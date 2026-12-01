@@ -1,0 +1,14 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The transits predicted at 3198.64 (S69) and 3886.00 (S95) measure -186 and -19 ppm (+-90) in clean data with steady background, so the 171.84 d period does not fit all six events. Against a local baseline the six are 455, 598, 571, -186, 286 and -19 ppm, which gives chi2 of about 65 for 5 dof against a single depth. A box search on inverted flux reaches SNR 19.3, above the 12.3 at the candidate period, and a brightening elsewhere in the fold reaches SNR 9.9 against the fold's 9.1. Dips of this size are part of the light curve's noise.",
+  "evidence": [
+    "SPOC s0001-s0065 TCE 01: fit SNR 7.7, 502 ppm, 10.35 h, DV Rp 4.31 Re. Neither of its 2 difference images passes the quality test, and the TIC centroid offset is 38\" +- 30\". The ghost diagnostic gives 5.90 in the core and 2.50 in the halo.",
+    "PDCSAP over 31 sectors (S7-S98), quality 0, with a 2.6 d running median and the transits masked from the trend: the fold of all six events is 335 +- 37 ppm (SNR 9.1).",
+    "Per transit (ppm, +-90): 2167.60 (S31) 455; 2339.44 (S38) 598; 3026.80 (S63) 571; 3198.64 (S69) -186; 3714.16 (S88) 286; 3886.00 (S95) -19. Counted from the SPOC epoch 1652.08, the odd epochs average 83 ppm and the even ones 485 ppm.",
+    "All six windows have full coverage. S69 and S95 have flat SAP_BKG through the predicted transit; S38's event sits on a scattered-light decline (background 1950 to 1500 e/s), and S63's data end about a day after it.",
+    "BLS (plain 2.6 d running median) from 0.3 to 516 d: real flux peaks at 21.4 at 408.9 d and gives 12.3 at the candidate period; inverted flux reaches 19.3 at 489.6 d. Phase scan of the fold: another dip of SNR 7.8 at phase 0.70.",
+    "Star: Gaia DR3 5481420370497952000, G 11.12, 379 pc, Teff 6051 K, RUWE 0.84; TIC 1.88 Rsun, 1.08 Msun. The 10.4 h duration is 0.56 of the 18.5 h central maximum. VSX, Gaia variability and ExoFOP (TOI, CTOI, follow-up) list nothing for it."
+  ],
+  "model": "claude-opus-5-5"
+}
