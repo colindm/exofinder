@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "With TOI-1630.01 (a confirmed planet) and SPOC's two long-period TCEs masked, the 4.574 d dip is 144 +- 12 ppm, positive in all 11 sectors and consistent across them, with matching odd/even depths, no dip at phase 0.5 and a steady ephemeris from 2019 to 2024. Stacked difference images put the source 3.4\" from the target and disfavour the bound K dwarf 40\" away by dchi2 25. They cannot separate the target from a G 16.5 M dwarf 9.8\" away, which would need a ~5% eclipse; ground-based photometry of that star at the predicted times would settle it.",
+  "evidence": [
+    "SPOC s0014-s0086 run, TCE 04 of 4: MES 8.9, DV SNR 9.7, 163 +- 18 ppm, 2.40 h, 53 transits. TCE 01 is TOI-1630.01 (TFOPWG CP, 12.0557 d, 740 ppm); TCEs 02 and 03 are two-transit signals at 1112 and 1641 d. I masked all three at 3x their durations.",
+    "PDCSAP, 11 sectors, quality 0, 0.75 d running median with the candidate's transits masked: folded depth 144 +- 12 ppm (SNR 11.9). SAP without the crowding correction gives 107 +- 14 ppm. Rp is about 1.1 Earth radii for the TIC 0.83 Rsun star.",
+    "Per sector (ppm): S17 126, S18 110, S24 117, S25 120, S52 146, S58 148, S59 200, S78 75, S79 211, S85 132, S86 137 (+-36-50); chi2 10.3 for 10 dof (p=0.42). Leaving out any one sector keeps SNR at 10.5-11.9. 2019-2020: 125 +- 18 ppm; 2022-2024: 158 +- 16 ppm.",
+    "Odd 140 +- 17 vs even 148 +- 17 ppm. The strongest dip at any other phase has SNR 3.1, and phase 0.5 is at -34 ppm. Each sector's best transit time is within 0.65 h of the linear ephemeris. 48 of 53 single transits are positive; the largest outlier is 3.3 sigma.",
+    "BLS (SNR objective) on the masked light curve over 1-10 d: the top peak is the candidate period at SNR 13.4, and the next unrelated peak is 9.9. The same search on inverted flux reaches 11.0, at 9.71 d.",
+    "For 0.95 Msun and 0.83 Rsun, a/R* is 13.7 and a central transit at 4.574 d lasts 2.58 h; SPOC's 2.40 h (0.93x) fits b near 0.3. A trapezoid fit to my fold gives depth 158 (142-174) ppm and ingress fraction 0.22 (0.13-0.30); its duration, 2.7 (2.5-2.9) h, sits at that maximum.",
+    "Control: stacked per-sector difference images of TOI-1630.01, fitted with a Gaussian PSF plus a constant on a 1.5\" sky grid, put its source 4.5\" from the target. On that fit the 9.8\" neighbour is worse than the target by dchi2 28 and the 40\" star by 169.",
+    "Same analysis for this signal, with one outlier transit dropped in each of S78 and S86: best source 3.4\" from the target (target dchi2 1.3). The bound K dwarf at 40\" (G 11.9, same parallax as the target) is worse than the target by dchi2 25 and the G 19.2 star at 23\" by 18.",
+    "Open alternative: Gaia DR3 2233225664976100992 (G 16.51, Teff 3641 K, 358 pc), 9.8\" away and the second star in the pixel noted for TOI-1630. It fits dchi2 2.0 worse than the target, about what a signal 5x shallower than the control allows.",
+    "On that M dwarf (Tmag 6.4 fainter) the dip would be a ~5% eclipse, and 2.4 h also fits a central transit of an early M dwarf at 4.57 d. Short- and long-ingress fits differ by dchi2 1.2, so the shape does not separate the two cases.",
+    "ExoFOP speckle imaging: no companion within delta 3.83 mag at 0.5\" (Gemini 'Alopeke 562 nm), 6.19 mag at 0.5\" ('Alopeke 832 nm) or 6.9 mag at 1\" (SAI 2.5 m, 880 nm). Target RUWE 0.94. No Gaia DR3 variability class within 60\"; the only VSX entry within 150\" is an RS CVn star at 122\".",
+    "The period ratio to TOI-1630.01 is 12.0557/4.57378 = 2.636, so it is not an alias of the known planet. Lissauer et al. (2012) found candidates sharing a star with another transiting planet are rarely false positives; that prior counts against a chance blend but does not test this one."
+  ],
+  "model": "claude-opus-5-5"
+}
