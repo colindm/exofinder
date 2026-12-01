@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 0.737968 d light curve of this F star (Teff 6377 K) is a double wave: its strongest periodogram peak is 2.7116 c/d (123 ppm), at 2/P = 2.7102, with 4/P also present. At k = 2 the light curve has 123 ppm where a box of the 272 ppm fold depth gives 65. There is also a dip at phase 0.5: vet.py measures 59 ppm (SNR 6.1), SPOC's secondary search gives MES 5.8 at 0.375 d after transit (phase 0.51), and my fold gives 47 ppm. A 2.3 Earth-radius planet at a/R* 2.9 would give at most about 32 ppm reflected (albedo 1) plus 5 ppm thermal at 2643 K. I read this as a close eclipsing binary.",
+  "evidence": [
+    "SPOC s0026-s0026 TCE 01: fit SNR 13.4, 212 ppm, 2.39 h, b 0.21; secondary search MES 5.78 at 0.3750 d after transit. SPOC rated 1 of 1 difference images good; its centroid is 4.9\" +- 2.5\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (S26 only): 2.7116 c/d (123 ppm), 1.3636 (57), 5.4267 (44); 1/P = 1.3551. Semi-amplitude at k/P measured/box, k = 1-4: 53/71, 123/65, 33/55, 42/43 ppm.",
+    "My fold (0.75 d running median, transits masked from the trend): 272 +- 11 ppm; odd 275 +- 16, even 268 +- 16; all 32 events positive, chi2 74 for 31 dof; phase 0.5 at 47 ppm. BLS: light curve 19.7 at P; inverted light curve 9.3 at P and 11.5 at P/2.",
+    "Star: Gaia DR3 4552825076483661312, G 8.62, 100 pc, RUWE 0.95; TIC 1.29 Rsun, 1.31 Msun. In my stacked difference images the target fits worse by dchi2 13.6 than a point 6.7\" away; neighbours within 30\" would need eclipses of 72% or more in RP. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
