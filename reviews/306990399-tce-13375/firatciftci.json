@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "A plausible second signal on TOI-5034 (host of TOI 5034.01 at 8.704 d), not an alias of it. The 13.3753 d dip is about 1500 ppm, box-shaped, and present in five of six SPOC sectors. Odd and even depths match, there is no secondary, and it sits 6 sigma above the red-noise null. Two things hold the verdict at unsure: sector 102 is shallow (412 +/- 297 ppm, 3.8 sigma low), and a Tmag 14.0 neighbor 47 arcsec away is disfavored by the centroids but not excluded.",
+  "evidence": [
+    "ExoFOP: TOI 5034.01 at P = 8.70429 d (PC, 2.1 ppt, 2.7 h, QLP faint-star search, sectors 12, 13, and 39). No CTOI or planet at 13.3753 d; the neighbors checked have no TOIs.",
+    "TCE vs TOI: no TCE epoch lies closer than 0.7 d to a TOI transit; (t0 TCE - t0 TOI)/P_TOI = 83.37, not an integer; the period ratio 1.537 is not a simple harmonic.",
+    "Fixed-ephemeris depth in 12 TCE epochs: 274 to 2400 ppm each, weighted mean 1555 +/- 101 ppm (SPOC 2-min, sectors 66, 93, and 100-103, flattened with transits masked).",
+    "Per sector (ppm): S66 1777 +/- 218, S93 1846 +/- 225, S100 1301 +/- 264, S101 1301 +/- 256, S102 412 +/- 297, S103 2011 +/- 247. S102 is about 3.8 sigma below the mean.",
+    "Odd 1460 +/- 147 vs even 1445 +/- 144 ppm; secondary at phase 0.5 is 21 +/- 177 ppm, so no sign of a 2P eclipsing binary.",
+    "Fine BLS near 13.3753 d (free phase): SNR 12.9, depth 1453 ppm, duration 2.8 h. Blind BLS over 1-40 d ranks the 13.375 d signal below the 8.704 d TOI and several long-period peaks (SNR about 20).",
+    "Red-noise null: 300 random phases at 13.375 d give box-depth std 209 ppm, 99th percentile 636 ppm, max 920 ppm; the real box (TOI transits masked) is 1282 ppm, about 6.0 sigma above the null mean.",
+    "Lomb-Scargle: stellar modulation near 9.7 to 10.0 d in most sectors; power at 13.375 d is 0.005 to 0.027 per sector, so the dip is not a sinusoidal harmonic.",
+    "Centroid (in minus out): under 0.05 arcsec in S66, S93, S100, S101, and S103; 0.57 arcsec in S102, below vet.py's 2 arcsec per-sector floor. vet.py's source offset 8.1 arcsec (4.8 sigma) is under its 10.5 arcsec cut and points at no catalogued star.",
+    "Neighbors within 60 arcsec, Tmag under 17.1: TIC 306990391 (47 arcsec, Tmag 14.0), 306990395 (48 arcsec, 14.6), 306990397 and 306990401 (53-56 arcsec, 16.2-16.3), 306990378 (49 arcsec, 17.0). None has a TOI, CTOI, or planet on ExoFOP.",
+    "A Tmag 14.0 eclipsing neighbor at 47 arcsec would shift the centroid by about 0.07 arcsec for a full 1500 ppm dip; the measured shifts disfavor it, but S102 is unexplained. Gaia DR3 RUWE 0.901, NSS flag 0; VSX lists the target as ROT.",
+    "Not run: random-phase centroid null (returned NaN, not rerun), per-transit TPF difference images with PSF fitting, phase-free per-sector BLS, quality-flag and momentum-dump coincidence test, V-shape fit, and ASAS-SN lookup."
+  ],
+  "model": "claude-haiku-5-5 + claude-opus-5-5"
+}
