@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The periodogram of this 3.19 Rsun star (HIP 79051) peaks at 0.4781 c/d (197 ppm, 2.09 d), 2.3% short of 2P = 2.14 d, with a second peak of 94 ppm at 0.9433 c/d, 1% from 1/P = 0.9335. BLS peaks near 2.1 d for both the light curve (23.0 at 2.0926 d) and the inverted light curve (23.8 at 2.1179 d), against 15.1 and 15.2 at P = 1.0713 d. At P the depth runs from -123 to 266 ppm between sectors (+-11-13, chi2 848 for 16 dof), and 60% of 345 events are positive. Gaia DR3 marks the star as non-single (NSS flag 2).",
+  "evidence": [
+    "SPOC s0014-s0086 TCE 01: fit SNR 9.9, 54 ppm, 3.45 h, b 0.50; secondary search MES 5.35 at 0.354 d after transit. SPOC rated 10 of 17 difference images good; its centroid is 6.9\" +- 7.2\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (17 sectors): 0.4781 c/d (197 ppm), 0.9433 (94), 0.3904 (64), 0.8553 (64), 1.0216 (59). Semi-amplitude at k/P measured/box, k = 1-4: 37/14, 8/13, 23/11, 13/9 ppm (nearby noise 2-13).",
+    "My fold (0.86 d running median, transits masked from the trend): 54 +- 3 ppm; per sector from -123 (S24) to 266 ppm (S50), with S15, S55, S85 and S49 at or below 0; odd 57 +- 4, even 52 +- 4; chi2 5390 for 344 dof over single events.",
+    "Star: Gaia DR3 1629694249200437120, G 8.53, 255 pc, RUWE 1.04, NSS flag 2; TIC 3.19 Rsun, 1.42 Msun; the 3.45 h duration is 0.60 of the 5.73 h central maximum. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
