@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Most likely a beat of this A/F star's pulsations, not a transit. The star has a cluster of modes at 0.947-0.967 d (Lomb-Scargle) right next to the 0.9974 d period, and the fold at P is a wave of +-100 ppm troughs and +171 ppm peaks: the 'transit' at phase 0 is only a little deeper than troughs at phases -0.38, -0.22, and +0.22. With a 0.75 d detrend, the S41+S55 dip is 91 ppm against a random-phase null with std 50 and max 71 ppm (about 1.8 sigma). In S82 the best dip near P lands 9.9 h off the ephemeris.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 436364230. TIC Teff 7146 K, logg 4.17, R* 1.71 Rsun (an A/F star).",
+    "Neighbors: brightest TIC neighbor is Tmag 12.5 at 107 arcsec; none within 60 arcsec is brighter than Tmag 12.9, and no known TOI sits on one.",
+    "S41+S55 SPOC 2-min plus S81, S82 TESS-SPOC 200 s, 0.75 d running-mean detrend: BLS near P gives 0.997440 d, 112+-8 ppm (SNR 14.8); per-sector box at that ephemeris S41 93, S55 90, S81 103, S82 68 ppm (+-8-11)",
+    "red-noise null, 300 random phases (S41+S55, same method): mean -4, std 50, p99 70, max 71 ppm vs real 91 ppm, about 1.8 sigma",
+    "30-bin fold: -101 and -124 ppm at phase 0 but also -74 at -0.38, -64 at -0.22, -76 at +0.22, and -65 at +0.45, with peaks of +171 at +0.12 and +91 at +0.35: a pulsation wave, not one box",
+    "phase-free BLS within 1% of P: S81 best 0.99737 d, 120 ppm, 0.1 h from the propagated ephemeris; S82 best 0.99937 d, 93 ppm, 9.9 h off it, which a transit cannot do",
+    "Lomb-Scargle with the dip masked (3 d detrend): peaks at 0.9570, 0.9667, 0.9474, 1.0081, and 1.0190 d (power 0.069 to 0.016); 1/P itself has 0.016. Further peaks at 4.01 and 5.01 c/d fit a gamma Dor/delta Scuti hybrid at 7146 K",
+    "vet.py: wave_ppm 364 peak to peak at P with full phase coherence; odd/even 0.33 sigma and secondary -10 ppm, as a folded pulsation would give",
+    "duration 2.41 h vs about 2.7 h for a central transit (a/R* 2.87), so shape alone does not exclude a planet",
+    "Not run: pixel difference image (Tmag 7.0 saturated), centroid, sap_bkg and momentum-dump correlation, per-epoch depths for TESS-SPOC sectors 14 and 15 (30-min cadence too sparse), and ExoFOP lookups for the 12.9 mag neighbor."
+  ],
+  "model": "claude-haiku-5-5 + claude-opus-5-5"
+}
