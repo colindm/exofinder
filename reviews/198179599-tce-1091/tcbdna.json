@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 79863 (Gaia Teff 6900 K, TIC 1.50 Rsun) varies at 0.9157 c/d with a 259 ppm semi-amplitude, plus 1.8331 and 2.7501 c/d (65 and 59 ppm), 0.0011 c/d from 1/P = 0.9168 and its multiples. Fitted at k/P the light curve has 222, 47, 51 and 10 ppm for k = 1-4, where a 161 ppm, 2.78 h box gives 34, 32, 29 and 25. The fold depth swings from -188 ppm (S85) to 343 ppm (S48) across 26 sectors (chi2 1232 for 25 dof), consistent with a variation drifting against the ephemeris with a beat of about 950 d, and BLS scores the inverted light curve 35.0 at P against 41.7. SPOC's TCE 01 is at 1.09083 d.",
+  "evidence": [
+    "SPOC s0014-s0086 run: TCE 01 1.09083 d (144 ppm, 5.99 h, b 0.99) and TCE 02 1.09081 d (this one: 130 ppm, 2.78 h, b 0.05, fit SNR 29.6). SPOC rated 17 of 26 difference images good; centroid 1.4\" +- 4.8\" from the TIC position.",
+    "Triage fold (0.75 d running median, 26 sectors): 161 +- 3 ppm; odd 159, even 163 (+-5); 80% of 523 events positive, chi2 3054 for 522 dof. Phase scan: a 178 ppm dip at phase 0.05 (SNR 52.6) and a brightening at SNR 52.7.",
+    "Sector depths (ppm, +-15-19): S14-S23 82-242, S24 82, S25 -36, S26 44, S40 218, S47-S55 152-343, S84 -8, S85 -188, S86 -59. My difference images fit the target within dchi2 1.1-26 in seven sectors.",
+    "Star: Gaia DR3 1628585323003029632, G 9.06, 162 pc, RUWE 0.93; TIC 1.53 Msun; 2.78 h is 1.12 times the 2.47 h longest central transit for this star. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
