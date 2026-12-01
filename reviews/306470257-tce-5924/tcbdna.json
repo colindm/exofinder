@@ -1,0 +1,12 @@
+{
+  "verdict": "unsure",
+  "summary": "The 5.92 d signal appears across 21 sectors and 79 transits; the pixel data do not settle which star it is on. The fold is 970 +- 82 ppm, sector depths give chi2 35 for 20 dof (p 0.02), odd and even match, phase 0.5 is flat, the 2.32 h duration fits a 0.69 Rsun star at b near 0.5, and it is the top box-search peak (8.0; inverted 7.3). My stacked difference images fit a G 16.76 star 27\" south better than the target by dchi2 12.5; that star would need a 2.2% eclipse in RP. SPOC's ghost diagnostic favours the core aperture. Ground photometry of that neighbour could test it.",
+  "evidence": [
+    "SPOC s0001-s0096 TCE 01: fit SNR 8.8, 872 ppm, 2.32 h, b 0.19. 0 of 21 difference images pass SPOC's quality test; TIC centroid offset 4.0\" +- 4.6\". Ghost diagnostic 5.74 in the core and 0.21 in the halo.",
+    "PDCSAP, S27-S96 (21 sectors), 0.75 d running median with transits masked from the trend: fold 970 +- 82 ppm (SNR 11.8). Sector depths range from -217 +- 363 (S33) to 1758 +- 330 ppm (S39); single events chi2 98 for 78 dof, 86% positive. Odd 1039 +- 117, even 906 +- 115.",
+    "Phase scan: strongest other dip SNR 4.0 at phase 0.91; phase 0.5 at -19 ppm. BLS over 0.3-18 d (plain running median): 8.0 at the candidate period, 7.0 at an unrelated 12.81 d, 7.3 on inverted flux.",
+    "Stacked difference images over 8 sectors: best point E-9.0\" N-37.5\", with the per-sector best points scattered. The target fits worse than that point by dchi2 33.6; Gaia DR3 5274176619235968640 (G 16.76, RP 16.23 vs 12.85, E-3.3\" N-27.5\") by 21.1.",
+    "Star: Gaia DR3 5274176825394436608, G 13.73, 177 pc, RUWE 1.13; TIC 0.69 Rsun, 0.65 Msun, a/R* 17.3, central transit 2.62 h; the depth gives about 2.3 Earth radii. VSX, Gaia variability and ExoFOP list nothing for it."
+  ],
+  "model": "claude-opus-5-5"
+}
