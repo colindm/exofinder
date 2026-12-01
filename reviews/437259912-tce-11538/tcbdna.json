@@ -1,0 +1,12 @@
+{
+  "verdict": "planet-like",
+  "summary": "A possible planet of about 1.2 Earth radii at 11.5377 d around an M dwarf 22.4 pc away (Gaia parallax 44.54 mas; TIC 0.38 Rsun, 0.37 Msun). All six covered events are positive in both PDCSAP (564-1150 ppm, +-168-198) and SAP (623-1229 ppm), consistent with one depth (PDCSAP chi2 6.5 for 5 dof). With flares clipped the fold is 832 +- 86 ppm in a 1.34 h box and the BLS SNR at P is 9.4; the higher BLS peaks all come from one 2455 ppm dip at 3015.20, and the other off-ephemeris dips (up to 5.8 sigma) do not repeat. My difference images fit the target within dchi2 5.2.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96): 910 ppm, 1.84 h, b 0.03 (its a/R* 49.1), fit SNR 9.1, Rp 1.15 Re. SPOC rated 2 of 3 difference images good; centroid 4.3\" +- 20.3\" from the TIC position. Triage fold (0.75 d median): 771 +- 81 ppm; S9 640, S63 872, S90 795; odd 729, even 811 (+-115).",
+    "Per event, local quadratic (PDCSAP / SAP ppm): 1549.24 727/1229, 1560.77 724/822, 3026.07 940/932, 3037.61 564/815, 3752.95 750/623, 3764.48 1150/1068; 3014.53 and 3776.02 fall in gaps. No background or centroid change above 1.2 sigma at any event.",
+    "Flare-clipped fold (points 3 sigma high and the 30 min after them removed, 4.9% of data): 902 +- 111 (0.8 h), 832 +- 86 (1.34 h), 707 +- 70 ppm (2.0 h); profile 540-1200 ppm across the central 1.5 h; BLS on the inverted light curve 5.1 at P.",
+    "Noise test (1.84 h box, 68 d): off-ephemeris dips at 3015.20 (11.8 sigma, near the start of S63's data), 3747.20 (5.8) and 3039.35 (5.7); on-ephemeris events 3.9-5.3 sigma. Phase 0.5: 202 ppm (phase-scan SNR 3.0 at 0.53).",
+    "Star: Gaia DR3 3545594119595158912, G 11.77, RUWE 1.45, 6.2\" from the epoch-2000 TIC position (proper motion); a/R* 40.6 from the TIC mass and radius, so 1.84 h is 0.85 of the 2.17 h central maximum. The nearest other Gaia source is 19\" away. ExoFOP has no TOI, CTOI, imaging or spectra."
+  ],
+  "model": "claude-opus-5-5"
+}
