@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Four predicted 183.018 d events (S5, S12, S32, S39) give 240-900 ppm at 2-8 sigma each, but the period is not unique, single sectors without transits show dips of the same size, and the strongest event sits on a scattered-light ramp. Best explained by red noise and systematics, though a blend from a 60 arcsec neighbor is not excluded.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 350764517; Gaia DR3 RUWE 1.127 and parallax 13.06 mas; no VSX rows within 60 arcsec.",
+    "Neighbor TIC 350764514 (Tmag 15.37, about 60 arcsec, Gaia G 15.8, no TOI) would need only a ~2.6% eclipse to supply the dip; not excluded.",
+    "SPOC 2-min PDCSAP, 31 sectors: events at S5 382 +- 102 ppm (3.7 sigma), S12 899 +- 137 (6.6), S32 833 +- 106 (7.9), S39 240 +- 118 (2.0); odd 570 vs even 607 ppm; vet secondary -5.5 ppm.",
+    "Scatter across the four events: chi-squared 23 for 3 dof about a common depth with white errors, so the depths are not one consistent box.",
+    "Fixed-period null: 300 random phases at 183 d give depth std 104 ppm and max SNR 7.2 (30-min bins); real phase gives 689 ppm, SNR 15.4.",
+    "Blind 40-400 d BLS: 281.3 d (SNR 17.1) beats 183.05 d (SNR 15.3), and six other peaks at SNR 14.6-15.0 sit within the same noisy events.",
+    "Blind 1-40 d BLS: best SNR 10.9 at 16.5 d, all with t0 near 1389 (start of S3); no sign of the candidate period there.",
+    "Phase-free single-sector box search (0.62 d): sectors with no transit reach 400-1400 ppm, e.g. S10 1308 ppm (SNR 9.4), S27 1387 (9.9), S94 1291 (11.1).",
+    "S12 event sits on a scattered-light ramp: background falls from about 3950 to 1460 e/s across the window, while PDCSAP shows +460 to +640 ppm before and -300 to -420 ppm at the event.",
+    "Momentum-dump cadences fall 0.35-0.8 d from the S5, S12, and S32 events, outside the transit windows; centroid in-minus-out is -0.0011 px col (sig -4.9) at S5 and +0.0030 px row (sig 5.3) at S39, on different axes.",
+    "Duration 14.9 h vs about 8 h for a central transit at this density (0.66 R_sun, 0.64 M_sun, 183 d), a 1.9x excess that needs high impact or eccentricity.",
+    "Not run: pixel-level difference imaging (per-event SNR of 2-8 leaves little for pixels); ASAS-SN and VSX (VizieR returned no rows); SAP-only detrending beyond a crude background regression."
+  ],
+  "model": "claude-haiku-5-5"
+}
