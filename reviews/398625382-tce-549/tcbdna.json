@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.548 d signal is a periodic variation of the F star; its harmonics do not match a box. At exactly 1/P the semi-amplitude is 218 ppm, twice what a 478 ppm, 1.48 h box gives (105 ppm), while at 2/P-5/P it is 25-62 ppm against 60-99 ppm for the box. Folded at this period, the flux brightens as well as dims: a box search on inverted flux gives SNR 51.2 at P, and the phase scan finds a brightening of SNR 46.0 and a dip of SNR 66.1 at phase 0.95. The depth changes between sectors (393-589 ppm, chi2 182 for 5 dof). Stacked difference images fit the target within dchi2 0.1 of the best point.",
+  "evidence": [
+    "SPOC TCE 01 from the single-sector run s0101-s0101: fit SNR 11.3, 223 ppm, 1.48 h, a/R* 2.60 from its own fit (2.21 from the TIC values), b 0.50. Its difference image is rated good, TIC centroid offset 2.6\" +- 2.5\"; ghost diagnostic 9.37 in the core and 3.50 in the halo. Weak secondary max MES 4.0.",
+    "Lomb-Scargle of PDCSAP (S10, S11, S37, S99-S101): 0.9637 c/d (262 ppm), 1.8252 (198, at 1/P = 1.8242), 1.8806 (143), 0.9329 (132), 2.1906 (126). Semi-amplitude at k/P vs a box: 218/105, 55/99, 62/88, 53/75, 25/60 ppm for k=1-5.",
+    "Fold at vet.py's refined P 0.5481981 d (0.75 d running median): 478 +- 6 ppm; per sector S10 494, S11 409, S37 414, S99 589, S100 393, S101 571 ppm (+-13-16); single events chi2 2998 for 230 dof. vet.py (outside transit): a wave at P of 298 ppm peak to peak with the same phase in every sector.",
+    "My stacked difference images fit the target within dchi2 0.1 of the best point; the M dwarf 4.4\" away (G 13.43; 4.06 mag fainter in RP, so it would need a 2.0% eclipse) fits worse by dchi2 30.",
+    "Star: Gaia DR3 6075374902576831616, G 8.46, 103 pc, Teff 6409 K, RUWE 0.84; TIC 1.42 Rsun, 1.38 Msun. VSX lists four eclipsing binaries 69-103\" away; Gaia variability and ExoFOP have no entry for the target."
+  ],
+  "model": "claude-opus-5-5"
+}
