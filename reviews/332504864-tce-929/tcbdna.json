@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 87200 (Gaia Teff 6680 K, TIC 1.79 Rsun) pulsates at about 1 c/d, and both SPOC TCEs match its pulsation frequencies. The strongest Lomb-Scargle peaks are 1.0276 c/d (114 ppm), close to 1/(0.97328 d) for TCE 02, then 1.0769 c/d (55 ppm), close to 1/P, and 2.1533 c/d (48 ppm) = 2/P for this TCE. Fitted at k/P the light curve has 49, 49, 3 and 0 ppm for k = 1-4, where a 129 ppm, 3.90 h box gives 43, 36, 27 and 17. The fold depth runs from -116 to 376 ppm between sectors (chi2 2341 for 39 dof), and the 3.90 h duration is 1.36 times the longest central transit.",
+  "evidence": [
+    "SPOC s0014-s0086 run: TCE 01 at 0.928792 d (this one: 36 ppm, 3.90 h, fit SNR 13.1) and TCE 02 at 0.97328 d (43 ppm, 3.55 h, fit SNR 11.0). SPOC rated 12 of 40 difference images good; its centroid is 3.5\" +- 3.2\" from the TIC position.",
+    "My fold over 40 sectors with TCE 02 masked (0.97 d running median, which leaves 1 c/d pulsations in; SPOC's fit gives 36 ppm): 129 +- 2 ppm; sector depths -116 (S24) to 376 ppm (S75); 70% of 457 events positive, chi2 5846 for 456 dof. Phase scan: another dip at phase 0.95 with SNR 54.3.",
+    "BLS 0.3-15 d: top 44.2 at 0.97331 d (TCE 02), 29.8 at P; inverted light curve 29.5 at 0.48662 d and 22.4 at P. Lomb-Scargle also has 0.9533 (23 ppm) and 0.9934 c/d (19 ppm).",
+    "Star: Gaia DR3 1435068184138959232, G 8.47, 141 pc, RUWE 0.88; TIC 1.79 Rsun, 1.47 Msun, a/R* 2.54, longest central duration 2.87 h. My difference images put the per-sector best points 6-47\" away in different directions. ExoFOP has no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
