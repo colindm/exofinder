@@ -1,0 +1,12 @@
+{
+  "verdict": "unsure",
+  "summary": "In S34, the only sector, all 30 events are positive and the fold is 3152 +- 132 ppm over 1.03 h. Amplitudes at 2/P to 8/P (252-393 ppm) are close to a box of that depth (245-332 ppm), and in my difference images the target fits within dchi2 10.0 of the best point. The star also varies by 6947 ppm at 0.6280 c/d (1.592 d), 1.002 times 2P (1.589 d). A synchronised binary with a 1.589 d orbit and two similar eclipses fits that; odd and even epochs differ by 2.0 sigma (3394 vs 2876 ppm), and Gaia gives no parallax. More sectors would test P against 2P.",
+  "evidence": [
+    "SPOC s0034-s0034 TCE 01: fit SNR 25.0, 4804 ppm, 1.03 h; its own fit gives a/R* 3.37, b 0.94. SPOC rated 1 of 1 difference images good; its centroid is 1.4\" +- 2.6\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (S34): 0.6280 c/d (6947 ppm), 0.5691 (2290), 0.6582 (2041), 0.6883 (1983), 1.2680 (1801); 1/P = 1.2587, 1/(2P) = 0.6293. Semi-amplitude at k/P measured/box, k = 2-8: 312/332, 276/325, 393/314, 353/300, 295/284, 281/265, 252/245 ppm.",
+    "My fold (0.75 d running median, transits masked from the trend): 3152 +- 132 ppm; odd 3394 +- 187, even 2876 +- 186; 30 of 30 events positive, chi2 49 for 29 dof; phase 0.5 at 357 ppm, strongest other dip SNR 3.4. BLS: light curve top 31.4 at 1.58965 d (2P), 27.6 at P.",
+    "My stacked difference images (S34, 30 transits): best point 2.1\" from the TIC position, target within dchi2 10.0; Gaia neighbours fit worse by 98 or more and would need eclipses of 42% or more in RP.",
+    "Star: Gaia DR3 3075979131274650240, G 13.18, no parallax or RUWE in Gaia DR3; TIC 0.69 Rsun, no mass. With my 3152 ppm fold on the TIC's 0.69 Rsun the body would be about 4.2 Earth radii (5.2 with SPOC's 4804 ppm). ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
