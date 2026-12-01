@@ -1,0 +1,18 @@
+{
+  "verdict": "unsure",
+  "summary": "A strong 126 ppm dip at 1.37327 d (BLS SNR 26) on a pulsating F subgiant (R* 2.32 R_sun). It is the star's primary TCE; the separate 1.37039 d TCE-04 and vet.py's 1.3718 d wave are weaker aliases of it. The dip is narrow (3.6 h, fits a/R* 2.54) and far above the red-noise null, and odd and even depths agree. But its depth swings from 37 to 283 ppm between sectors, and the fold carries +-50 ppm pulsation ripples, so a transit cannot be separated from pulsation beating with these data.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or planet for TIC 326479002; TIC neighbors within 60 arcsec are Tmag 17.4-18.6 vs target 8.2, far too faint to host a 126 ppm dip",
+    "SPOC 2-min PDCSAP, S2, 29, 69, 70, 92, 96, 0.75 d running-mean detrend with the dip masked: BLS over 1.365-1.382 d peaks at 1.373273 d, t0 1354.769, 126+-5 ppm, 3.6 h, SNR 26.3",
+    "same scan at TCE-04's 1.37039 d gives SNR 8.1, 47 ppm, and at the 1.3718 d wave SNR 10.5, 46 ppm: both are sidelobes of this signal, not independent",
+    "per-sector depth at the refined ephemeris (ppm, +-11-13 white): S2 84, S29 123, S69 142, S70 283, S92 101, S96 37; S70 and S96 sit 3.6 and 2 sigma from the mean even with a red-noise error of ~44 ppm per sector",
+    "red-noise null, 300 random phases: std 18 ppm and max 14 ppm (mean is negative), so the 125 ppm dip is not a noise fluctuation",
+    "zoomed fold (1.2 h bins): -133 and -147 ppm at -0.6 and +0.6 h, -79 at +1.8 h, then +42 to +46 at +-3 to 4 h and -43 to -55 at +-6 to 7.6 h: a narrow dip riding on a ~0.3 d ripple",
+    "odd 108+-7 vs even 143+-7 ppm (about 1 sigma with red noise); vet.py secondary at phase 0.5 -19.7 ppm (SNR -3.1, a brightening), mod at 2P 4.6 ppm vs 24.8 control",
+    "Lomb-Scargle with the dip masked (3 d detrend): strongest peak 0.66228 d, power 0.016; power at 1/P only 0.0005, so the dip is not a sinusoid at P",
+    "duration: TIC R* 2.32 R_sun, M* 1.45 M_sun gives a/R* 2.54 and a 4.1 h central transit; the observed 3.6 h fits b~0.5; depth implies 2.8 R_earth",
+    "vet.py: removing its 68 ppm sinusoid leaves 7.56x the dip (wave does not explain it); worst sector S96 at 27.8 vs 147.4 ppm in the rest (-3.7 sigma); centroid 23.5 arcsec at 2.3 sigma, under its cut",
+    "Not run: pixel difference image (126 ppm on a Tmag 8.2 star), pulsation prewhitening before measuring per-sector depths, and TESS-SPOC or QLP cross-checks"
+  ],
+  "model": "claude-opus-5-5"
+}
