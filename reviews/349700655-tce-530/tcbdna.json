@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.405 h dip at 0.529745 d on the delta Scuti star HIP 92500 (Gaia Teff 7540 K) is one trough of a pulsation at 17/P = 32.091 c/d (0.75 h period). With six modes (27.217, 27.270, 22.303 c/d and three weaker) fitted out per sector, the residual folded at P has 287 ppm at 17/P, minimum at phase 0; at k/P for k = 1-40 every other term is under 10 ppm except 4/P (46 ppm), as is every (k+0.5)/P. In 0.01-phase bins the profile alternates -316, +204, -255 ppm with 1/17 phase spacing, and a 0.405 h box at phase 0.5 measures 134-165 ppm brighter than its surroundings in each of the four sectors.",
+  "evidence": [
+    "SPOC s0014-s0055 TCE 01: 201 ppm, 0.40 h, b 0.10, fit SNR 9.2, Rp 2.38 Re. SPOC rated 3 of 4 difference images good; its centroid is 7.1\" +- 7.8\" from the TIC position.",
+    "Fitted semi-amplitudes per sector of the removed modes (ppm): 27.2172 c/d 275-353, 27.2695 212-316, 22.3032 144-168, 28.0468 89-125; 27.1671 and 27.3171 under 21.",
+    "Box depth (0.405 h, positive = fainter) after removing them, phase 0 / 0.25 / 0.5 / 0.75: 268 / 42 / -146 / 31 ppm; per sector at phase 0 S26 303, S40 289, S53 242, S54 226 (2-min data in these four sectors only).",
+    "The triage harmonic test (k = 1-8, before removing modes) found 45 ppm at 4/P against 14 for a box; BLS 0.3-15 d top 18.8 at 0.36745 d in both the light curve and its inverse, 6.0 at P. A central transit would last 2.09 h; 0.40 h needs b about 0.99 (SPOC's fit: b 0.10, a/R* 10.1).",
+    "The star is Gaia DR3 4518466437642215552, G 9.08, 195 pc, RUWE 0.84; TIC 1.62 Rsun, 1.69 Msun. ExoFOP has no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
