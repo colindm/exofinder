@@ -1,0 +1,12 @@
+{
+  "verdict": "planet-like",
+  "summary": "This star is TOI 4185.01 (PC; ExoFOP P 16.54142 d, 1099 ppm, 3.42 h), and TCE 03's 33.437 d does not fit its dips, which follow P = 16.53830 d, T0 = BTJD 1576.511: 8 of 9 covered epochs show 555-1277 ppm with timing residuals under 0.1 d. Only 1 of TCE 03's 5 measurable epochs falls on one. At the ExoFOP ephemeris the 9 epochs show -303 to 298 ppm, because the dips come 0.46-0.94 d later; it puts the 2023-04-30 transit at BTJD 3064.26, mine at 3064.96. The flare-clipped fold at 16.5383 d is 677 +- 60 ppm (3 h box), about 3 Earth radii for a 0.94 Rsun K star.",
+  "evidence": [
+    "SPOC s0001-s0065 run: TCE 01 at 368.9 d and TCE 02 at 363.8 d, both with T0 near 1576.5 (the first dip of the 16.538 d series), and TCE 03 at 33.4372 d (906 ppm, 2.05 h, fit SNR 7.1). SPOC rated 0 of 3 difference images good.",
+    "Strongest 3 h dip (ppm) within 1.2 d of each 16.5383 d epoch: 1576.46 1096, 1593.00 1066, 2287.72 555, 2304.29 1277, 3015.36 973, 3031.91 1067, 3759.51 967, 4090.29 1264 (+-147-187); at 4073.79 (S99/S100 edge) only 643 ppm 0.87 d off; 2320.73 falls in a gap.",
+    "TCE 03 epochs, box depth at prediction (ppm): 1593.02 1189 (on a dip), 2295.21 732 +- 283, 2328.64 553 +- 192, 3030.82 560 (the dip is 1.10 d later), 3766.44 110 +- 213; 2295.21 and 2328.64 lie 7.5-9 d from the nearest series epoch.",
+    "The flare-clipped fold at 16.5383 d gives 684 +- 74 (2 h box), 677 +- 60 (3 h) and 601 +- 56 ppm (3.4 h); phase 0.5: 18 +- 53 ppm. BLS over 0.5-20 d peaks at 16.5385 d (10.3); the inverted light curve gives 4.7 at P.",
+    "Star: Gaia DR3 5385597829059734912, G 11.31, 100 pc, Teff 4874 K, RUWE 1.08; TIC 0.94 Rsun, 0.69 Msun. ExoFOP: Zorro and HRCam imaging, a CHIRON spectrum, and an LCO-SSO 1 m light curve from 2023-04-30 covering the ExoFOP-predicted transit."
+  ],
+  "model": "claude-opus-5-5"
+}
