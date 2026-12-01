@@ -1,0 +1,12 @@
+{
+  "verdict": "unsure",
+  "summary": "The target is TOI-6704, one of two near-equal K dwarfs 1.8\" apart (G 12.38 and 12.29, parallax 10.51 and 10.50 mas) that TESS does not resolve. TOI-6704.01 (2.8607 d) and .02 (6.8275 d) are PCs, and SPOC adds TCEs at 2.3371 d and this 5.8909 d one. With the other three masked my fold is 780 +- 80 ppm (SNR 9.7) and 26 of 30 events are positive, but the 11 sector depths range from -379 to 1573 ppm (chi2 38 for 10 dof). BLS scores 8.4 at P; elsewhere the light curve reaches 13.5 and the inverted light curve 12.5. I cannot tell the signal from noise or say which star hosts it.",
+  "evidence": [
+    "SPOC s0001-s0096 run: TCE 01 2.86073 d (1016 ppm), TCE 02 6.82744 d (1258 ppm), TCE 03 2.33713 d (542 ppm, fit SNR 8.8), TCE 04 5.89093 d (this one: 947 ppm, 1.92 h, fit SNR 8.9, b 0.17). SPOC rated 1 of 11 difference images good for TCE 04.",
+    "ExoFOP: TOI-6704.01 PC 2.8607384 d and TOI-6704.02 PC 6.8275101 d, noted 'potential multi; equally bright neighbor 2 arcsec away'. Gaia resolved companion DR3 5290588754422664320 at 1.8\", PA 141.9, delta G -0.09.",
+    "My fold with TCEs 01-03 masked (0.75 d running median, transits masked from the trend): 780 +- 80 ppm; per sector S34 824, S35 -379, S62 919, S64 1304, S90 1573, others 354-748 (+-227-330); odd 891 +- 113, even 700 +- 114; 26 of 30 events positive, chi2 73 for 29 dof against one common depth.",
+    "BLS over 0.3-18 d on a plain detrend: light curve top 13.5 at 13.00 d, 8.4 at P; inverted light curve top 12.5 at 12.78 d, 5.9 at P. Sliding 1.92 h boxes find 22 dips and 18 brightenings of 4 sigma or more, most in S34-S37.",
+    "My stacked difference images (8 of the 11 sectors) fit the pair: the companion is dchi2 0.3 and the target 1.6 from the best point; other Gaia stars within 30\" fit worse by 12-45."
+  ],
+  "model": "claude-opus-5-5"
+}
