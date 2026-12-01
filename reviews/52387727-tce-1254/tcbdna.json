@@ -1,0 +1,12 @@
+{
+  "verdict": "unsure",
+  "summary": "HIP 31993 (Gaia Teff 10900 K, TIC 2.19 Rsun) varies at 3.1910 c/d with a 29 ppm semi-amplitude, matching 4/P (3.1904) within resolution, and BLS on both the light curve and its inverse peaks at P/4 = 0.3134 d. My fold at P is 47 ppm (S6 66, S7 62, S87 62, S107 -7). With a 3.191 c/d sinusoid fitted out of transit in each sector, 27 +- 4 ppm remains at phase 0 (S6 33, S7 32, S87 37, S107 1), and phases 0.25, 0.5 and 0.75 drop to -3 to 7 ppm. The residual is about 1.2 Earth radii if on the target; S107 does not show it, and difference images on this saturated star do not locate the source.",
+  "evidence": [
+    "SPOC s0001-s0096 TCE 01: 1.25374 d, 56 ppm, 1.83 h, b 0.91 (its a/R* 2.48), fit SNR 7.7, Rp 1.86 Re; centroid 9.0\" +- 7.4\" from the TIC position; vet.py skipped centroids (saturated, Tmag 7.3).",
+    "Triage fold, all usable cadences (0.75 d running median, transits masked from the trend): 40 +- 5 ppm, sector chi2 32 for 3 dof; odd 34, even 47 (+-7). Semi-amplitude at k/P measured/box, k = 1-4: 6/5, 1/5, 4/5, 19/4 ppm. BLS: top 15.1 at 0.3134 d; inverted 13.5 at 0.3137 d.",
+    "Lomb-Scargle of PDCSAP: 3.1910 c/d (29 ppm), 0.1884 (19), 0.4280 (17), 2.7922 (17); 4/P = 3.1904. Fitted 3.191 c/d amplitude per sector: S6 27, S7 30, S87 17, S107 24 ppm.",
+    "My difference images: the target fits worse than the best point by dchi2 13.3, best points scattered; target-PSF depth -2 (S6), 62 (S7), 57 (S87), -8 ppm (S107); saturation makes these unreliable. Gaia DR3 2894176154931773568 (G 13.32) at 2.1\" would need a 0.7% eclipse for 27 ppm.",
+    "Star: Gaia DR3 2894176154934739200, G 7.23, 191 pc, RUWE 1.08; TIC 2.96 Msun, a/R* 3.21; 1.83 h is 0.60 of the 3.04 h central maximum. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
