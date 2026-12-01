@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.9663 d dip looks like a sinusoidal pulsation, not a transit. The 30-bin fold is a smooth wave with a 36 ppm amplitude at P and a 12 ppm amplitude at P/2, and the dip is present in all 11 sectors. No TOI, CTOI, or known neighbor signal explains it. vet.py's own stellar-wave check also flagged it.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 284479750; the star names list only 2MASS, Gaia, TYC, UCAC4, and WISE IDs.",
+    "TIC v8.2: Teff 7896 K, R 1.91 R_sun, M 1.89 M_sun, a hot A-type star where pulsation is common. Gaia DR3 RUWE 0.852, NSS flag 0.",
+    "Blind BLS 1-40 d (10-min bins, 2-day median detrend): top peak 28.30 d, 330 ppm, SNR 13.5, carried by two epochs at -657 and -867 ppm while the others sit near 0. Not the candidate.",
+    "Lomb-Scargle top peak at 1.0348 c/d (P = 0.9664 d), the candidate period; power at P/2 and 2P is about 9x and 14x lower.",
+    "30-bin fold at P: a smooth wave from +55 to -42 ppm rather than a box. Sinusoid amplitude 35.7 ppm at P and 11.8 ppm at P/2.",
+    "Box at the candidate ephemeris: 57 ppm (out minus in) with my detrend, vs vet.py's 20.4 ppm. Red-noise null at 300 random phases: std 20 ppm, 99th percentile 35.5 ppm, max 38.5 ppm.",
+    "Per-sector in-box depth over 11 SPOC sectors: 21 to 87 ppm, all positive. Phase-free BLS near P gives best periods 0.957 to 0.972 d in every sector.",
+    "vet.py: odd/even depths differ by 1.48 sigma; secondary at phase 0.5 SNR -4.67 (negative, no eclipse); wave coherence 0.91, flagged as a pulsation trough.",
+    "Gaia DR3 within 60 arcsec: 9 sources, brightest companion G 17.8 vs target G 8.97. An eclipse of about 20 percent on it would be needed to make 57 ppm.",
+    "Not run: pixel difference imaging (dip too shallow against 586 ppm per-2-min noise), ASAS-SN and TESS-SPOC or QLP cross-checks, and follow-up of the 28.3 d blind peak beyond its two epochs."
+  ],
+  "model": "claude-haiku-5-5"
+}
