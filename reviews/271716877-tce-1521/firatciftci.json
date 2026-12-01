@@ -1,0 +1,18 @@
+{
+  "verdict": "unsure",
+  "summary": "The TCE's 1.52109 d ephemeris holds in sectors 55 and 82 (134 and 147 ppm) but fails in sector 92 (-34 ppm). A coherent solution near 1.5273 d fits all three sectors, but sector 92 is about half as deep there. A roughly 200 ppm stellar wave near the same period, and a 44.5 arcsec centroid offset toward a neighbor, leave blending and variability open.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 271716877. None of the six neighbors checked within 60 arcsec (TIC 271716872, 271716873, 271716869, 271716884, 271716876, 271716883) has a TOI.",
+    "SPOC 2-min PDCSAP, sectors 55, 82, and 92: at the TCE ephemeris (P 1.52109 d, t0 2798.11), depth is 134 +- 11 ppm (S55), 147 +- 10 ppm (S82), and -34 +- 10 ppm (S92).",
+    "Blind BLS 1-40 d (SNR objective): top peak 1.52733 d, SNR 22, 117 ppm, 7.2 h. The TCE period is one of several aliases at 1.5148 to 1.5273 d with SNR 18 to 22.",
+    "Free-phase fit at P 1.52726 d (t0 2798.065): depths 144 (S55), 159 (S82), and 74 +- 10 ppm (S92). The per-sector epochs agree within about 0.05 d, but the S92 dip is half as deep.",
+    "Red-noise null at 1.52109 d: 300 random phases give std 18 ppm and max 45 ppm, against 80 ppm at the TCE phase with the same box method. None reaches the real value.",
+    "Odd/even at 1.52109 d: 72 +- 9 vs 90 +- 8 ppm (about 1.5 sigma). At 1.52726 d: 122 vs 132 ppm. No eclipsing-binary depth difference.",
+    "Phase 0.5 at 1.52109 d: -7 +- 6 ppm. At 1.52726 d: 25 +- 6 ppm (about 4 sigma), which needs a check against the stellar wave before it can be read as a secondary.",
+    "Raw PDCSAP sinusoid at 1.52109 d: 48 ppm (S55), 209 ppm (S82), and 201 ppm (S92). A modulation near the transit period is present in two sectors and could produce troughs that mimic dips. vet.py measured a 298 ppm sinusoid at 1.5201 d, nearly 3x the 106 ppm dip.",
+    "vet.py centroid: dimming source 44.5 arcsec from the target at 2.8 sigma. Neighbor TIC 271716884 (Tmag 13.6, 40.5 arcsec) could supply a 106 ppm dip with an eclipse of about 1.4 percent.",
+    "Target: Teff 6960 K, R 2.27 R_sun, RUWE 1.04, no non-single-star flag. The vet radius of 2.6 Earth radii and the 1.2x duration fit a planet, so the star alone does not rule one out.",
+    "Not run: pixel difference image and centroid shift from target pixel files, SAP background and quality-flag correlation, red-noise null at the 1.5273 d alias, and ASAS-SN. VSX (B/vsx) returned no rows within 60 arcsec."
+  ],
+  "model": "claude-haiku-5-5"
+}
