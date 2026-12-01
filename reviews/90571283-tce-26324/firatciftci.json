@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "No TOI, CTOI, or known planet on the target or on its 57 arcsec neighbor TIC 90571290. The strongest dip is a clean, box-shaped 3.4 h event at BTJD 1797.88 (1719 ppm, SNR 10.6) that survives background and centroid checks. The later events fall steadily (804, 619, and 278 ppm, the last at SNR 1.8). Their depths disagree at chi2 near 47 for 3 dof, which a fixed planet should not produce. Pixel and neighbor-blend tests were not run, so the cause cannot be decided.",
+  "evidence": [
+    "ExoFOP TIC 90571283: no TOI, CTOI, or planet; neighbor TIC 90571290 (Tmag 12.83, 57 arcsec, 12 percent of flux) also has no TOI, and its Gaia parallax (0.97 mas) differs from the target's (8.0 mas), so it is a background star.",
+    "Blind BLS 1-40 d on flattened SPOC 2-min data: top peak 26.3236 d, SNR 11.5, depth 863 ppm, set by the single S18 event; the neighboring peaks are aliases with similar SNR.",
+    "Per-event box depths (3.4 h, flattened): S18 1719 +- 161 ppm (SNR 10.6), S42 804 +- 157 (5.1), S43 619 +- 151 (4.1), S85 278 +- 151 (1.8). S58 has no data at the predicted epoch.",
+    "Constant-depth test on those four events: mean 855 ppm, chi2 near 47 for 3 dof; the depth falls with time, which a fixed transit should not do. The S85 event lies 69 cycles out, so a small period error could also shift it partly out of the box.",
+    "Odd/even per event: epochs 0 and 26 average 1169 ppm, epochs 25 and 69 average 541 ppm; the split follows the time trend, so it is not a clean odd/even test.",
+    "Red-noise null, 300 random phase offsets at P, mean event depth: std 97 ppm, p99 203, max 249, against the real 855 ppm.",
+    "S18 event survives a regression on sap_bkg plus a linear trend (1737 ppm in transit); the scattered-light ramp does not explain the dip.",
+    "Centroid shift in transit (mom_centr1): -0.0004 +- 0.0004 pix for S18 and 0.0001 to 0.0003 pix for the other events; no centroid jump.",
+    "The S43 event sits 1.7 h after a momentum dump (BTJD 2482.22) at the edge of its in-transit window; the S18, S42, and S85 events have no dump within 0.5 d.",
+    "Per-sector sliding 3.4 h box: the S18 top dip is the candidate; the top dips in S42, S43, S58, and S85 are 1091 (at a data edge, about 20 points), 566, 499, and 365 ppm.",
+    "Lomb-Scargle on masked PDCSAP: peak power 0.010 at 5.66 d; nothing at P or its harmonics, so no pulsation or rotation at the candidate period.",
+    "Not run: pixel difference image and neighbor-centroid test, a TESS-SPOC or QLP cross-check, and a stellar-density fit beyond vet.py's duration check."
+  ],
+  "model": "claude-haiku-5-5"
+}
