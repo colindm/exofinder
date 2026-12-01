@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The strongest periodogram peak of this F star (Gaia Teff 7126 K), 2.4201 c/d (444 ppm), sits at 1/P = 2.4213 c/d for vet.py's refined period of 0.413007 d; further peaks at 2.1587, 2.0551, 6.5863 and 1.9113 c/d (381, 313, 312, 275 ppm) show a multi-mode pulsator. Fitted at k/P the light curve has 303 ppm at k = 1 and 15 ppm at k = 2, where a box of my 398 ppm fold depth and 1.42 h gives 111 and 99 ppm, which fits a sinusoid. My fold is 401 ppm brighter at phase 0.5 than outside the dip, and the depth runs from -7 ppm (S26) to 616 ppm (S16), chi2 388 for 6 dof.",
+  "evidence": [
+    "SPOC s0014-s0023 run: TCE 01 at 0.412837 d (this one: 152 ppm, 1.42 h, fit SNR 8.3; secondary search MES 6.48 at 0.164 d after transit) and TCE 02 at 9.24812 d (907 ppm). SPOC rated 4 of 6 difference images good; its centroid is 1.2\" +- 5.5\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (S14-S17, S20, S23, S26): 2.4201 (444 ppm), 2.1587 (381), 2.0551 (313), 6.5863 (312), 1.9113 c/d (275). Semi-amplitude at k/P measured/box, k = 1-4: 303/111, 15/99, 8/83, 3/62 ppm. vet.py's wave at P is 2.85 times its control periods.",
+    "My fold with TCE 02 masked (0.75 d running median, transits masked from the trend): 398 +- 10 ppm; S14 300, S15 414, S16 616, S17 570, S20 552, S23 323, S26 -7 ppm (+-24-28). BLS: light curve 45.0 at P, inverted light curve 42.3 at P.",
+    "VSX lists an RR Lyrae (RRab) star 17.5\" away, Gaia DR3 2142458815439677440 at G 20.67. It is 11.5 mag fainter than the target, and my stacked difference images fit it worse by dchi2 256 than the best point, 6.2\" from the target.",
+    "Star: Gaia DR3 2142458849799679616, G 9.19, 201 pc, RUWE 0.96; TIC 1.63 Rsun, 1.62 Msun. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
