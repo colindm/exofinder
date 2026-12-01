@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This delta Scuti star (Gaia Teff 7686 K; strongest mode 26.311 c/d, 313 ppm) also varies near the candidate period: the periodogram has 67 ppm at 2.5261 c/d, 0.2% from 1/P = 2.5320. Fitted at k/P the light curve has 55, 28 and 5 ppm for k = 1-3, where a box with the fold's 101 ppm depth and 1.62 h duration gives 33, 28 and 21 ppm: the 1/P term is 55 ppm against 33, and the 3/P term is 5 +- 6 ppm against 21. My fold is 48 ppm brighter at phase 0.5 than outside the dip, and vet.py's wave amplitude at P is 2.67 times that at its control periods.",
+  "evidence": [
+    "SPOC s0014-s0026 TCE 01: fit SNR 9.0, 91 ppm, 1.62 h, b 0.28; SPOC rated 2 of 2 difference images good; its centroid is 5.2\" +- 3.3\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (S17, S24): 26.3113 c/d (313 ppm), 26.3682 (125), 26.2544 (122), 2.5261 (67), 21.9670 (62). Semi-amplitude at k/P measured/box, k = 1-5: 55/33, 28/28, 5/21, 5/13, 3/6 ppm (nearby noise 4-13).",
+    "My fold (0.75 d running median, transits masked from the trend): 101 +- 8 ppm; S17 116, S24 88 ppm; odd 104 +- 11, even 98 +- 11; 93 of 108 events positive, chi2 355 for 107 dof. BLS: light curve 12.3 at P, inverted light curve 7.7 at P.",
+    "Star: Gaia DR3 1943794587767363712 (HIP 117231), G 7.95, 131 pc, RUWE 1.01; TIC 1.67 Rsun, 1.8 Msun; the 1.62 h duration is 0.83 of the 1.96 h central maximum. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
