@@ -1,0 +1,18 @@
+{
+  "verdict": "unsure",
+  "summary": "Re-ran vet.py: all checks pass in the fresh run (SNR 13.3, depth 50.9 ppm, 345 transits, odd/even 0.19 sigma). The stored record disagrees (SNR 11.1, depth 40.9 ppm) and flags sector 12 as carrying most of the dip (154 ppm vs 26 ppm elsewhere). A bright giant 26 arcsec away could be a blend source. Centroid and catalogs do not settle it. Pixel images not inspected.",
+  "evidence": [
+    "vet.py re-run (current MAST data, sectors 12,13,39,66,100,102,103,104): all checks PASS; SNR 13.32, depth 50.9 ppm, 345 transits, P 0.534412 d",
+    "stored record vet: SNR 11.12, depth 40.9 ppm, 343 transits, odd/even 0.49 sigma. The fresh run differs (sector list, centroid 48 arcsec vs stored 12.8), so the two runs do not agree on the numbers",
+    "stored sector check: worst sector 12, depth 154.5 ppm vs rest 26.4 ppm, sector_sigma 7.5, sector_ratio 0.17 (vet rule: fails at sigma >= 5 and ratio < 0.25). No sector line appears among the PASS checks, so I read this as unresolved",
+    "odd/even 0.19 sigma (0.042 of depth); secondary at phase 0.5 -5.7 ppm, SNR -1.49; strongest other dip phase 0.259 SNR 1.19 (noise 2.9)",
+    "stellar wave: sinusoid 18.3 ppm at P, 0.54x control periods, coherence 0.64; removing it leaves 4.61 of the 50.9 ppm dip. The vet detail text asks whether this is a pulsation trough",
+    "TIC 82 (CfA mirror): target TIC 74604874, Teff 7955 K, R 1.59 Rsun, M 1.91 Msun, DWARF (Teff in the delta Scuti / gamma Dor range)",
+    "Gaia DR3 (CfA, 5 arcsec): target Gaia 5912700542330843904, G 8.28, RUWE 0.924, NSS 0 (single star)",
+    "bright neighbour 25.6 arcsec away: Gaia 5912700542333340032, G 15.07, RUWE 0.978, at the TIC giant position (TIC 74604883: Teff 4949 K, R 7.76 Rsun). From the G magnitudes it is about 1900 ppm of the target flux, so a 50 ppm dip needs only about 2.6 percent of its light",
+    "centroid: fresh run 48 arcsec, 1.4 sigma (3 sectors); stored 12.8 arcsec, 0.3 sigma. Neither is significant and the giant sits between the two values, so the centroid cannot rule it out",
+    "VSX (CfA, 300 arcsec): no rows returned, so no catalogued variable at this position",
+    "Not checked: target pixel difference images or TESScut, a per-sector refit with the same sector list as the stored run, and the giant's light curve from its own TESS data"
+  ],
+  "model": "claude-haiku-5-5"
+}
