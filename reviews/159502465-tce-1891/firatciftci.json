@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "summary": "Not a stable transit on this delta Scuti star (HIP 80480, 1.7 ppt pulsations at 19.8 c/d). The TCE's 70 ppm, SNR 14 dip appears only with a 0.6 d detrend; a 15 d detrend leaves 26 ppm at SNR 2.9. At the fixed ephemeris, 10 of 24 sectors give a negative depth (-278 to +147 ppm), and per-sector BLS drifts between 1.875 and 1.908 d. The all-data depth of 33 ppm is only 1.8x the red-noise std, so the signal is most likely a pulsation and detrending residual.",
+  "evidence": [
+    "ExoFOP lists no TOI, CTOI, or planet for TIC 159502465 (HIP 80480). TIC stars within 60 arcsec are Tmag 12.8 or fainter, none under 10.4 (target Tmag 5.36).",
+    "VSX lists HD 149681, 3.7 arcsec away, as a delta Scuti variable at 0.0505 d. The LS peak is at 19.80 c/d, and raw flux rms is 1.7 ppt, so pulsation dominates the light curve.",
+    "Gaia DR3 RUWE 1.08 with no non-single-star solution. The nearest Gaia source, 7 arcsec away at G 16.2, would need a 70 percent eclipse to produce a 70 ppm dip.",
+    "Reproduced vet.py with a 0.61 d flatten and transits masked: 69.7 ppm, SNR 13.9, 283 transits.",
+    "Same data with a 15 d flatten (8 x P): depth 26.1 ppm, SNR 2.9. The dip depends on the detrending window.",
+    "Fixed ephemeris, per sector across 24 sectors: depths from -278 to +147 ppm, 14 positive and 10 negative. Per-sector SNR runs from -5.8 to +3.5.",
+    "Fixed ephemeris, all sectors: 33 ppm. Red-noise null from 300 random phases: std 18.2 ppm, so the real depth is about 1.8 sigma.",
+    "Vet rerun: odd/even differ by 0.97 sigma, secondary at phase 0.5 has SNR 1.44 (7.2 ppm), and 2P modulation is 10.3 ppm against 21.5 ppm controls. No EB shape at P or 2P.",
+    "Blind BLS over 1-40 d, 30-min bins, 0.1-0.3 d durations: top peak at 1.010 d (158 ppm, 2.4 h). The candidate period ranks far lower at 47 ppm, SNR 5.1.",
+    "Per-sector BLS within 1 percent of P gives 1.875 to 1.908 d, most near 1.902 to 1.905 d, so the period is not stable at 1.891 d. Its depths of 120 to 265 ppm are not trusted given pulsation noise.",
+    "Not run: pixel difference imaging and centroid (70 ppm on a saturated Tmag 5.4 star is too shallow for pixels), SAP background and quality-flag test, TESS-SPOC or QLP cross-check, per-transit depths."
+  ],
+  "model": "claude-haiku-5-5 + claude-opus-5-5",
+  "reason": "stellar variability"
+}
