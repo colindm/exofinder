@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The S94 event (BTJD 3867.90), the deepest of the three 277.94 d events, is 1116 ppm in PDCSAP but 238 ppm in SAP; it sits at the end of the sector's data with quality flag 4096 (scattered light), and its background is 1974 e-/s above its surroundings on a median of 1338. The S2 and S12 events are 490 and 375 ppm (+-88-91). Sliding 3.88 h boxes find 13 dips of 4 sigma or more in 732 days of coverage, up to 855 ppm, and neither the S2 nor the S12 event is among the ten most significant. BLS gives 11.2 at P for the inverted light curve and 10.7 for the light curve.",
+  "evidence": [
+    "SPOC s0001-s0096 TCE 01: fit SNR 8.0, 547 ppm, 3.88 h, b 0.24; SPOC rated 0 of 1 difference images good.",
+    "Per event against its own surroundings (PDCSAP vs SAP, ppm; background in minus out, e-/s): S2 1366.44 490 vs 656, -42; S12 1644.38 375 vs 292, -154; S94 3867.90 1116 vs 238, +1974 (flag 4096, no data after it).",
+    "Sliding 3.88 h box test (0.97 d running median): 64 dips and 64 brightenings of 3 sigma or more; by significance the top dips are 855 ppm (S4, 7.7 sigma), 697 (5.7), 608 (5.4), 556 (5.2), then the S94 event at 612 ppm (4.8 sigma, this baseline).",
+    "My fold: 308 +- 55 ppm (SNR 5.6). BLS over 0.3-834 d: light curve top 17.8 at 496.72 d, 10.7 at P; inverted light curve top 16.7 at 420.39 d, 11.2 at P. The 3.88 h duration is 0.35 of the 11.05 h a central transit would last (b about 0.95 with TIC values; SPOC's fit gives 0.24).",
+    "My difference images: in S12 the target-PSF depth is 59 ppm; in S2 the best point is 25.7\" from the TIC position. Star: Gaia DR3 4675744085555620096, G 10.37, 110 pc, Teff 5426 K; TIC 0.92 Rsun. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
