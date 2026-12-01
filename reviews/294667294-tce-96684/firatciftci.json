@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "A dip of about 690 ppm (SNR about 15) sits at the candidate ephemeris, but it is not stable across epochs. The sector-start and gap-adjacent transits (S5 and S8) swing from negative to above 1,900 ppm depending on the baseline model, and the three usable epochs (S1, S12, and S90) give 310 to 715 ppm. The 16 h duration is about twice what a circular orbit allows, and every single-sector box deeper than 1,000 ppm sits at a sector edge. The data cannot decide.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or planet for TIC 294667294; the star matches TIC 683946865 at the same coordinates (Tmag 10.75).",
+    "Neighbors within 60 arcsec: TIC 294667302 (Tmag 14.11, 53.4 arcsec) is the only one within 5 mag; no TOI, CTOI, or planet. A Gaia source 1.0 arcsec away (G=11.97) is not a separate TIC entry.",
+    "Gaia DR3 RUWE is 5.6 for the target and 2.4 for the 1.0 arcsec companion; VSX and ASAS-SN returned no rows. The companion is inside the SPOC aperture, so a companion eclipsing binary is not excluded.",
+    "Blind BLS, 1-40 d, 10-min bins, SNR objective: top peak 32.2266 d (SNR 11.4) is P/3 with the candidate t0. At 96.6845 d: SNR 14.8, depth 744 ppm, 12 h box.",
+    "Per-epoch depth, SPOC 2-min PDCSAP: S1 410 to 640 ppm, S12 310 to 650 ppm, S90 615 to 715 ppm across two baselines (flattened, local quadratic), errors 60 to 120 ppm.",
+    "S5 (sector start) gives -201 to 1,653 ppm and S8 (beside a data gap) gives 683 to 1,914 ppm across the two baselines, so neither epoch is measurable.",
+    "Scattered light: sap_bkg in the S5 transit window is 3.2x its out-of-transit level; S1, S8, S12, and S90 sit at 0.99 to 1.16x.",
+    "Red-noise null, 300 random phases at P: std 98 ppm, 99th percentile 265 ppm, max 518 ppm; real box 692 +/- 46 ppm, above every null phase.",
+    "Odd (epochs 1, 3, and 25) vs even (0 and 2): 710 +/- 58 vs 664 +/- 73 ppm, 0.5 sigma apart. Secondary at phase 0.5: 47 +/- 42 ppm, so the P/2 alias is excluded.",
+    "Duration: 16.1 h measured vs about 8.7 h expected for a circular orbit at 96.68 d around a 1.04 R_sun, 1 M_sun star (b=0); fitting it needs high eccentricity or a larger star.",
+    "Single-sector box search (P within 1% of 96.68 d): the deepest boxes (1,145 to 2,190 ppm, SNR 7.5 to 15.1) sit within 0.35 d of a sector edge in S3, S5, S6, S8, S10, S11, and S13.",
+    "Not run: pixel difference imaging and centroids (depth too shallow for a reliable TPF check), QLP sectors 61-69 and 97-98, and TESS-SPOC (no products)."
+  ],
+  "model": "claude-haiku-5-5"
+}
