@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The nine 64.41 d events have depths from -62 to 125 ppm, and the 20.15 h duration is twice the longest central transit this 1.84 Rsun A star allows (10.1 h). Measured singly they are 124, -15, 125, -62, 102, -8, 120, 124 and 49 ppm (+-21-25), and two of them sit on background changes of +1439 and +3344 e/s. My fold reaches 65 +- 7 ppm against vet.py's 313 ppm, and at the candidate period a box search gives 28.3 on the inverted light curve against 12.1 on the light curve. A dip at phase 0.91 (SNR 19.0) is twice as strong as the fold (SNR 9.5).",
+  "evidence": [
+    "SPOC s0014-s0086 TCE 01: fit SNR 16.9, 284 ppm, 20.15 h, a/R* 7.49 and b 0.97 from its own fit. SPOC rated 2 of 6 difference images good; TIC centroid offset 3.3\" +- 3.4\"; ghost diagnostic 9.68 core, 0.44 halo. vet.py's own centroid: 91.6\" at 2.6 sigma.",
+    "PDCSAP, 27 sectors (S15-S85), 5.0 d running median with transits masked: fold 65 +- 7 ppm. Per transit (SAP_BKG change): 1901.93 124 (-90), 1966.33 -15 (-468), 2674.80 125 (-213), 2739.21 -62 (+1439), 2803.62 102 (-173), 2868.02 -8 (-60), 3383.27 120 (+3344), 3512.09 124 (-75), 3576.49 49 (+15).",
+    "BLS over 0.3-193 d: on the light curve 17.6 at 113.3 d and 12.1 at the candidate period; on the inverted light curve 29.7 at 64.396 d and 28.3 at the candidate period. Phase scan of my fold: a 132 ppm dip of SNR 19.0 at phase 0.91.",
+    "Star: Gaia DR3 1626905436739663616, G 8.43, 239 pc, Teff 9887 K, RUWE 1.10; TIC 1.84 Rsun, 2.36 Msun, a/R* 48.9. The only Gaia source within 60\" (G 19.03 at 48.4\", 9.6 mag fainter in RP) would need a 45% eclipse for 65 ppm. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
