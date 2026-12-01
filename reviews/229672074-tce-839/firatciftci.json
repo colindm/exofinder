@@ -1,0 +1,16 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "A multiperiodic F-star pulsator (Teff 6566 K, likely gamma Doradus), not a transit. The 0.8389 d fold is a smooth sinusoid with no box: flux falls gradually over a third of the phase and peaks at +50 ppm a quarter phase away. The 'depth' swings from -465 to +622 ppm between sectors (chi2 20287 for 41 dof), and a periodogram with the transits masked shows a cluster of modes at 2.37-2.39 and 1.17-1.19 c/d, one of which sits at 1/P. A stable transit cannot flip sign in 13 of 42 sectors.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or planet for TIC 229672074; TIC Teff 6566 K, R* 1.45 R_sun, M* 1.36 M_sun; Gaia DR3 RUWE 0.94; only G~19.5 neighbors within 60 arcsec, far too faint to matter",
+    "SPOC 2-min PDCSAP, 42 sectors S14-S86 (666,744 quality-0 cadences), detrended with a 0.5 d or 2 d running mean, transits masked",
+    "fold at P=0.838906 d, 40 phase bins (2 d detrend): -67 ppm at phase 0, -38 at +-0.06, +3 at +-0.09, +50 at -0.29 and +39 at +0.16, -84 again at +0.39: a smooth wave, not a 2.5 h box",
+    "per-sector depth at the TCE ephemeris ranges -393 to +457 ppm (2 d detrend; -465 to +622 with 0.5 d), each +-8-11 ppm; 13 of 42 sectors negative (S15, S21, S49, S55, S73-75, S78, S79, S84...); chi2 20287 for 41 dof",
+    "Lomb-Scargle with transits masked, 0.3-6 c/d: 2.38222 c/d (0.41978 d), 2.37381, 1.17085, 1.19203 (= 1/P, 0.838908 d), 2.39299, and 2.38744 c/d; closely spaced g-mode-like peaks typical of a gamma Dor star",
+    "vet.py itself saw it: wave_sine_ppm 133 vs 105 ppm depth, wave_noise_ratio 3.0, worst sector S79 at -447 ppm (-8.9 sigma); vet passed it, but the sinusoid explains the dip",
+    "odd/even equal (0.05 sigma) and no secondary, as expected for a sinusoid folded at its own period",
+    "not run: pixel difference images (dip is a 100 ppm sinusoid on a pulsating host, centroid would not separate it); VSX and ASAS-SN queries returned no rows"
+  ],
+  "model": "claude-haiku-5-5 + claude-opus-5-5"
+}
