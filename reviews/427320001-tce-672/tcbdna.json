@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "1/P (1.4874 c/d) lies on a periodogram peak at 1.4880 c/d (88 ppm) in TOI-2112, an A/F star (Teff 7143 K) that ExoFOP describes as a bright pulsating host; the dominant mode is 1.3796 c/d (288 ppm). At the SPOC ephemeris the dip changes sign between years: +190, +179 and +168 ppm in S52, S57 and S58, and -145, -67, -131 and -25 ppm in S77, S78, S84 and S85 (+-9-11), as a periodic signal slightly off P would. The semi-amplitude at 1/P is 41 ppm, against 10 ppm for a box of the 34 ppm fold depth, and 2/P and 3/P are also 2.6-3 times the box values.",
+  "evidence": [
+    "The SPOC run over s0014-s0086 found four TCEs: 155.824 d (1896 ppm), 14.0108 d (672 ppm), 28.3716 d (497 ppm), and this one at 0.672305 d (52 ppm, 2.50 h, a/R* 2.14, fit SNR 9.2). ExoFOP: TOI-2112.01, .02 and .03, all PC, with the notes 'bright pulsating host' and 'variable star'.",
+    "Lomb-Scargle of PDCSAP (S52-S85): 1.3796 c/d (288 ppm), 1.4880 (88), 1.3357 (71), 1.4183 (51), 1.2833 (44). Semi-amplitude at k/P against a box of the 34 ppm fold depth: 41/10, 23/9, 21/7, 7/5 ppm for k=1-4.",
+    "Fold with the other three TCEs masked (0.75 d running median, transits masked from the trend): 34 +- 4 ppm overall, sector chi2 1478 for 6 dof; 214 single events, 51% positive, chi2 9678 for 213 dof. vet.py, with its own detrending, found S77 at -50 ppm against 94 ppm elsewhere (5.6 sigma).",
+    "BLS over 0.3-15 d: real flux peaks at 0.72485 d (71.0, the 1.3796 c/d mode), inverted flux at the same period (69.0); at the candidate period 19.7 on real and 18.6 on inverted flux.",
+    "Star: Gaia DR3 2225859933504206080, G 7.41, 86 pc, Teff 7143 K, RUWE 1.02; TIC 1.58 Rsun, 1.61 Msun. The 2.50 h duration is 1.13 times the 2.21 h central maximum at this period."
+  ],
+  "model": "claude-opus-5-5"
+}
