@@ -1,0 +1,15 @@
+{
+  "verdict": "unsure",
+  "summary": "Re-analysed S38 SPOC 2-min data (only sector with the signal), QLP S91 and S38 pixels. The 4.5135 d dip is the strongest periodic dip in S38, all 6 events have consistent ~3000 ppm depths in both PDCSAP and SAP, the difference image peaks on the target pixel, and the 0.8 h duration fits a grazing-ish transit of this 0.35 R_sun M dwarf. But it is a single-sector SNR ~8-9.7 detection, S91 is too noisy to confirm or refute it (an injected 3000 ppm copy is not recovered above noise), S11 has no usable pixels, and a G=17.8 star 1.3\" away could host a ~20% eclipse.",
+  "evidence": [
+    "S38 per-event depths (PDCSAP / SAP, ppm, ~950 ppm error each): 3664/3625, 2331/3045, 1362/3208, 4433/3323, 2721/3078, 2685/3962; consistent, no single event carries the signal.",
+    "BLS on S38 (P 0.5-8 d, 0.6-1.1 h boxes): top dip P 4.5135 d, SNR 8.4, 3056 ppm; next dip 7.5 (6.87 d); strongest inverted (brightening) peak 6.6. Real but marginal: SDE ~4.9.",
+    "QLP S91 (200 s, 4430 ppm robust scatter): best within P 4.505-4.522 d is SNR 6.5, below the median max of random windows (7.0); a 3000 ppm injection at P 4.5137 also only reaches 6.4, so S91 cannot test the signal.",
+    "S11 TESScut cutout is empty (target off usable silicon); no other sectors in SPOC/QLP/TESS-SPOC.",
+    "S38 TPF difference image (in vs local out-of-transit, 6 events): peak 4.8 sigma on the target's pixel (WCS col 6.2, row 5.0), aperture depth 3061 ppm; G=14.06 neighbour 37\" away sits at 0.7-2.0 sigma, so the 37-74\" G~14 stars are not the source.",
+    "Gaia DR3 within 90\": G=17.83 (BP-RP 1.81, plx 0.39 mas) at 1.3\" from the target (G 13.50, plx 23.9 mas, RUWE 1.27) is unresolved by TESS; at ~1.5% of the flux it would need a ~20% eclipse. Cannot be excluded with TESS data.",
+    "Shape/physics: TIC Teff 3332 K, R 0.346, M 0.33; a/R* 22.9 gives a 1.5 h central transit, 0.8 h observed needs b ~0.85; Rp ~2.1 R_E. Odd/even 0.14 sigma, no secondary (-294 ppm at phase 0.5).",
+    "Likely passed over because it is a single-sector, near-threshold detection; follow-up (ground-based photometry resolving the 1.3\" neighbour, or a future sector) is needed."
+  ],
+  "model": "claude-opus-5-5"
+}
