@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 268.8 d signal comes from scattered light rather than a transit. Four predicted epochs fall in observed sectors and three have data. The strongest event (S55) sits on the fall in background at the end of a TESS orbit, and S55's first orbit shows the same dip (-1659 vs -2226 ppm) when the background passes the same level, 13.99 d earlier (one TESS orbit). S26 is not significant against random epochs (2.1 sigma), and its brightest pixels do not dip. The S16 dip spreads outside the aperture. Difference-image sources land 11-33\" off target, in a different direction in each sector.",
+  "evidence": [
+    "SPOC DV s0014-s0086 TCE 01: MES 7.6, SNR 7.5 (threshold 7.1), 3 transits. Ghost diagnostic: core 1.14 vs halo 2.17 (flagged). Difference-image quality: 0 of 2 good. Weak secondary: MES 3.5 at a phase of 51.0 d, 1006 +- 270 ppm.",
+    "Epochs with data: 1747.91 (S16), 2016.74 (S26), 2823.22 (S55). The 3629.70 epoch (S85) falls in a gap flagged for scattered light, with no in-transit cadences; the other epochs fall in unobserved sectors.",
+    "PDCSAP depth per event, quadratic baseline over +-3 durations: S16 1042 +- 340 ppm, S26 2201 +- 544, S55 1832 +- 287. With a two-sided running-median baseline S16 drops to 507 ppm (1.5 sigma) and S26 to 1572 ppm (3.0 sigma).",
+    "In S55 the predicted ingress is 3.7 h after a 9 h interval that SPOC excluded for scattered light (QUALITY 4096), while the background falls from 1830 to 490 e/s (-2600 e/s/day). SAP is still -2074 ppm in the +4 h bin, after the predicted egress, and recovers at +6 h when the background flattens.",
+    "S55 orbit 1 has the same background descent to 490 e/s. With both orbits aligned on the time when the background passes 1092 e/s (its level at the TCE mid-time), SAP dips -1659 +- 314 ppm at t=2809.23 and -2226 +- 316 ppm at the TCE epoch 2823.22. They are 13.99 d apart, one TESS orbit.",
+    "S52 shows the same dip at t=2727.33 (-2003 +- 391 ppm), during a background decline of -1880 e/s/day. A box scan of all 27 sectors finds 36 distinct two-sided dips at SNR >= 3.5 and 9 at >= 5; windows where the background changes steeply have 1.6-2.9x the rate of >= 3 sigma dips.",
+    "Empirical null: the same TPF aperture measurement at about 200 random epochs per sector gives z = 5.0 for S55, 4.4 for S16 and 2.1 for S26, where 1.4% of random epochs are as deep, so S26 is not a detection on its own.",
+    "S26 pixels: the two brightest aperture pixels show no dip (0 +- 1013 ppm) while the six fainter aperture pixels dip 3176 ppm. A transit on the target would dim them by the same fraction.",
+    "S16 pixels: the 48 pixels around the aperture (about 12 e/s each) dim by 0.086 e/s/px (empirical z 2.8), about 4x what the target's PSF wings give at this depth. Outer aperture pixels dip 2487 ppm vs 1222 ppm in the core. Background is 8 e/s/px above trend in transit.",
+    "Difference images fitted with a Gaussian PSF plus a constant on a 2\" sky grid: best source 33\" N (S16), 25\" S (S26), 11\" SE (S55); the target is worse by dchi2 20.5, 9.1, 7.4. None of the 8 nearest Gaia DR3 stars (to 54\") fits better than the target. SPOC found 27\" N (S16) and 17\" S (S26).",
+    "Star: Gaia DR3 1421698122745427456, G 13.46, 65.6 pc, M dwarf (TIC 3499 K, 0.46 Rsun), RUWE 1.14, no Gaia NSS or variability class. VSX: ZTF J175754.83+573646.4, SR, 48.4 d, 0.04 mag in r (likely rotation). The only VSX binary within 150\" is an EW (0.26 d, r 17.8) at 101\".",
+    "The duration of 5.2 h is 0.71x the central duration for a 0.46 Rsun, 0.45 Msun star at 268.8 d, and the depth corresponds to about 2 Earth radii, so the shape alone would pass. The rejection rests on the dip repeating in S55's first orbit and on the weak S16 and S26 events, which are not PSF-shaped."
+  ],
+  "model": "claude-opus-5-5"
+}
