@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "ExoFOP, the 60-arcsec TIC neighbors, VizieR variability catalogs, and 20 SPOC sectors of PDCSAP were checked. The 82.694 d dip rests on five transits whose depths disagree (chi-squared about 84 for 4 dof): two show no dip, and the deepest sits at a sector start with no pre-transit baseline during an elevated background. Blind BLS peaks are single sector-25 excursions. Concluded systematic.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or planet entry for TIC 165555541 (star names: Gaia, 2MASS, WISE IDs only).",
+    "TIC neighbors within 60 arcsec with Tmag < 18.03: 165555539 (17.31), 165555536 (17.12), 1400850365 (18.01); none has a TOI or CTOI.",
+    "Brightest Gaia neighbor 165555539 at 24.7 arcsec, G 18.03 vs target 14.15; an eclipse of about 8% on it would explain 2250 ppm, so it is not excluded.",
+    "VizieR VSX and ASAS-SN within 60 arcsec: no catalogued variables. Gaia DR3 target RUWE 0.955, NSS 0.",
+    "Per-transit depth, local linear baseline (+/-1 d): E3 (BTJD 2007.6, S25) 364 +/- 498 ppm; E8 (2421.1, S41) 2564 +/- 410; E10 (2586.4, S47) 71 +/- 367.",
+    "Per-transit depth, continued: E11 (2669.1, S50) 4726 +/- 435 ppm; E12 (2751.8, S53) 2556 +/- 635 ppm. Chi-squared about the 2056 ppm mean is about 84 for 4 dof.",
+    "E11 has no data before ingress (sector starts 0.27 d earlier); SAP background in transit 1545 vs 1245 e/s out (+24%), centroid column shift +0.003 px.",
+    "E12 SAP background 2725 vs 2289 e/s in vs out (+19%); E8 (799 vs 797 e/s) and E10 (472 vs 472 e/s) show no background change.",
+    "Blind BLS 1-40 d (10-min bins, SNR objective): top peaks at 29.03 d (SNR 17.1) and 39.36 d (SNR 15.2) come from single events, e.g. BTJD 1983.8 in S25 at 16,437 ppm; the 82.694 d period itself is outside that search range.",
+    "duration: 8.57 h is 1.69x the 4.8 h central transit expected for this M dwarf (TIC R* 0.48, M* 0.47 R_sun/M_sun, a/R* 131), so a circular planet orbit around the target fits poorly; odd/even 0.11 sigma and secondary SNR -2.49 from vet.py",
+    "Not run: target-pixel difference image and centroid test (per-transit SNR 0.2 to 11 is too low for a reliable centroid)."
+  ],
+  "model": "claude-haiku-5-5"
+}
