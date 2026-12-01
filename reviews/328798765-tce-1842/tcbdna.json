@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.84 d signal follows a periodic variation in the light curve at 0.5416 c/d and its harmonic rather than a transit. The periodogram's strongest peaks are 1.0841 c/d (123 ppm) and 0.5416 c/d (93 ppm), next to 2/P and 1/P (1.0860 and 0.5430 c/d), and the semi-amplitude at 2/P is 96 ppm against 28 ppm for a 141 ppm, 4.77 h box. SPOC found two TCEs 0.0047 d apart (1.8464 and 1.8417 d). A box search on inverted flux gives 21.7 at P against 20.3 on real flux; sector depths range from 49 to 233 ppm, and odd and even depths differ by 61 +- 12 ppm.",
+  "evidence": [
+    "SPOC s0014-s0078 run: TCE 01 at 1.84639 d (88 ppm, 6.22 h, a/R* 1.84) and TCE 02 at 1.84169 d (this one: 79 ppm, 4.77 h, a/R* 1.64, fit SNR 7.9). For TCE 02 the ghost diagnostic is 7.38 in the core and 3.85 in the halo, and the TIC centroid offset is 8.9\" +- 6.2\".",
+    "Lomb-Scargle of PDCSAP (S19-S73): 1.0841 c/d (123 ppm), 0.5416 (93), 1.6254 (49, near three times 0.5416). Semi-amplitude at k/P vs a box: 57/30, 96/28, 35/25, 13/22, 11/18 ppm for k=1-5.",
+    "Fold with TCE 01 masked (1.19 d running median, transits masked from the trend): 141 +- 6 ppm; per sector S19 183, S20 168, S40 157, S59 49, S60 86, S73 233 ppm (+-12-21); odd 171 +- 9, even 110 +- 8. Phase scan: a brightening of SNR 22.2 and a dip of SNR 19.2 at phase 0.95.",
+    "vet.py finds a wave at P of 199 ppm peak to peak (noise ratio 1.95, just under its 2.0 cut); removing it leaves 0.71 of the dip. Its own centroid offset is 27.6\" at 2.8 sigma.",
+    "Star: Gaia DR3 1113445399334240128, G 8.63, 177 pc, Teff 6587 K, RUWE 0.98; TIC 2.16 Rsun, 1.46 Msun, a/R* 3.3, central transit 4.30 h, so the 4.77 h duration is 1.11 times the maximum. ExoFOP lists no TOI, CTOI or follow-up; VSX lists only a rotational variable 118\" away."
+  ],
+  "model": "claude-opus-5-5"
+}
