@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The TCE's 44.6 ppm mean depth comes almost entirely from sector 102: 254 +/- 13 ppm there, but about 7 +/- 5 ppm across sectors 11, 38, 64, and 101 at the same ephemeris, so it is not a stable transit. The only sector with the dip also has an in-transit background excess of 44 +/- 10 e/s (t = 4.2). No TOI, bright neighbor, or variable catalog entry explains it. The exact cause is not isolated.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet (tois and ctois empty); TIC contamination ratio 0.0026. VSX and VizieR Gaia cones (60 arcsec) returned no variable entry.",
+    "TIC cone (60 arcsec): no neighbor brighter than Tmag 13.2 (target Tmag 8.23). Gaia DR3 brightest neighbor has G 16.4 (target G 8.6); RUWE 1.14.",
+    "SPOC 2-min PDCSAP, sectors 11, 38, 64, 101, 102 (82,311 cadences). Fixed-ephemeris depth (ppm): S11 27.5 +/- 10.5, S38 -1.1 +/- 9.2, S64 11.9 +/- 9.4, S101 -9.5 +/- 10.9, S102 254.4 +/- 12.7.",
+    "Sector 102 has 39 transits at 256 +/- 11 ppm; orbit 1 gives 266 +/- 17 and orbit 2 gives 232 +/- 19 ppm. Free-phase BLS in S102 (P within 1%): P 0.58290 d, SNR 25.8.",
+    "Periodogram: S102 peak at 1.716 c/d (1/P) with power 0.019; sectors 11, 38, 64, and 101 have power at 1/P below 0.0001.",
+    "Red-noise null (300 random phases, masked flatten): S102 std 59 ppm, p99 104, max 120, against a real 254 ppm. All-sector null std 11 ppm, max 22.",
+    "Background (sap_bkg, S102): in-transit excess +44 +/- 10.5 e/s (t = 4.2) at the candidate phase. SAP dip is -21 +/- 2 e/s (t = 11.9).",
+    "Centroid (mom_centr1/2, S102): in-out shift below 0.01 sigma. This cannot detect a 250 ppm dip from a faint neighbor, so the blend question stays open.",
+    "Target pixel file (S102): aperture dip 21.3 e/s (267 ppm) of 79,500 e/s. Dip-weighted centroid is 0.7 px from the flux centroid, on the brightest pixel. Per-pixel noise is high.",
+    "Blind BLS (1 to 40 d, all sectors, 0.5 d flatten): top peaks at SNR about 6.5 (2.32 d, 11.67 d); candidate period not among the top eight.",
+    "Odd 30.3 +/- 5.9 and even 52.7 +/- 5.9 ppm (all sectors), 2.7 sigma apart, with sector 102 dominating both.",
+    "Not run: per-pixel light curves for S102, odd/even and secondary on S102 alone, and an eclipsing-binary model for the faint Gaia neighbors."
+  ],
+  "model": "claude-haiku-5-5"
+}
