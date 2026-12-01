@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The three 183.532 d events have PDCSAP depths of 511, 691 and 485 ppm (S23, S50, S84), but in the simple-aperture flux from the same pixels they are 24, 264 and -234 ppm (errors 82 to 110 ppm), so only S50 keeps a dip there. During the S50 and S84 events the background is higher than just outside them (by 391 and 334 e-/s on medians of 2563 and 1526), both events start less than a day after a data gap, and the S84 event carries quality flag 4096 (scattered light). My stacked difference images put 220 ppm on the target in S50 and -16 ppm in S84.",
+  "evidence": [
+    "SPOC s0014-s0086 TCE 01: fit SNR 7.2, 595 ppm, 12.60 h, Rp 2.60 Re, b 0.14; SPOC rated 0 of 1 difference images good and could not measure a centroid offset.",
+    "Per event, PDCSAP vs SAP depth (ppm) and in-minus-out background (e-/s): S23 511 +- 100 vs 24 +- 110, 37; S50 691 +- 87 vs 264 +- 88, 391; S84 485 +- 84 vs -234 +- 82, 334. A fourth epoch, in S16, has 39 good in-transit cadences and gives -251 +- 240 ppm.",
+    "My fold (3.15 d running median, transits masked from the trend): 558 +- 54 ppm. Phase scan: a dip of SNR 10.8 at phase 0.66 (720 ppm) against the fold's 10.3. BLS over 0.3-551 d: top 21.7 at 180.67 d, 11.1 at 183.532 d.",
+    "My stacked difference images: depth at the target PSF 220 ppm in S50 and -16 ppm in S84; the target fits worse by dchi2 384 than the best point, 16.6\" away. The Gaia sources within 60\" (G 15.8-20.8) fit worse than that point by 277-369.",
+    "Star: Gaia DR3 1654180304431156736, G 11.33, 237 pc, Teff 5775 K, RUWE 0.89; TIC 1.05 Rsun, 1.09 Msun; 12.60 h is 1.20 times the 10.53 h longest central transit. ExoFOP lists no TOI or CTOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
