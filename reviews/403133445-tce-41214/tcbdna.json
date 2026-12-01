@@ -1,0 +1,12 @@
+{
+  "verdict": "unsure",
+  "summary": "Three events at 41.214 d on this G star (Teff 6032 K, 1.02 Rsun, 65 pc) have similar depths, 256, 288 and 202 ppm (+-55) in my fold, and appear in both PDCSAP and SAP flux without background changes. I do not call it planet-like, for three reasons. Sliding 1.81 h boxes over the light curve find 8 dips and 6 brightenings of 4 sigma or more; on that scale the three events are 4.7, 4.4 and 3.7 sigma. The 1.81 h duration is 0.30 times the 5.99 h central maximum, so a planet would need b about 0.95. The inverted light curve scores higher at P (11.0) than the light curve (9.3).",
+  "evidence": [
+    "SPOC s0001-s0096 TCE 01: fit SNR 7.3, 304 ppm, 1.81 h, b 0.67, a/R* 132.8 from its own fit. SPOC rated 1 of 3 difference images good; its centroid is 20.0\" +- 7.1\" from the TIC position (2.8 sigma).",
+    "Events (BTJD; PDCSAP vs SAP depth, ppm): 1637.13 (S12) 279 vs 177; 3079.61 (S65) 204 vs 142; 3120.83 (S66) 152 vs 145 (errors 49-57). Background in minus out 0.3, -16, 55 e-/s; flux-weighted centroid shifts below 0.5 mpix (+-0.3-0.6).",
+    "Noise test on PDCSAP (0.75 d running median): 1.81 h boxes every 0.45 h, each against its own surroundings: 20 dips and 22 brightenings of 3 sigma or more. Events: 285, 260, 206 ppm (4.7, 4.4, 3.7 sigma). Others: dips 487 ppm (5.0) and 308 (4.8) in S93; brightening 685 ppm (10.1) in S65.",
+    "My fold: 248 +- 32 ppm (SNR 7.8); phase scan strongest brightening SNR 9.2. BLS over 0.3-124 d: light curve top 17.3 at 52.11 d, 9.3 at P; inverted top 17.8 at 66.07 d, 11.0 at P.",
+    "Star: Gaia DR3 5795085817863378176 (HIP 74330), G 8.37, RUWE 0.93; TIC 1.02 Rsun, 1.22 Msun, a/R* 52.6 (SPOC's fit gives 132.8). Of 39 Gaia sources within 60\", the brightest (G 15.89 at 35.0\") would need a 23% eclipse in RP. ExoFOP lists no TOI or CTOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
