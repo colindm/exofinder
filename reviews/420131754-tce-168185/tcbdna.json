@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The three 168.18 d events measure 1256 (2 sigma), 4414 and 9107 ppm (+-634-640), and in the two deeper ones the pixels place the dimming away from the target. The depth changes between sectors and the source is off-target, so a neighbour is the likely origin. In S40 my stacked difference image puts the source 2.9\" from a G 18.8 star east of the target (target dchi2 27), which would need a 34% eclipse at that sector's depth; in S84 it falls about 50\" south at the edge of my search grid (target dchi2 145). A box search gives 14.7 on inverted flux and 10.8 on real flux at this period.",
+  "evidence": [
+    "SPOC s0014-s0086 TCE 01: fit SNR 9.0, 4148 ppm, 4.75 h, 3 transits. 0 of 3 difference images good; TIC centroid offset 45.0\" +- 17.8\". Ghost diagnostic 4.01 in the core and -1.56 in the halo.",
+    "PDCSAP over 17 sectors, quality 0, 1.19 d running median with transits masked from the trend: fold 5049 +- 368 ppm. Per transit: 1903.51 (S22) 1256, 2408.07 (S40) 4414, 3585.36 (S84) 9107 ppm (+-634-640). vet.py, with its own detrending, found S84 at 7346 ppm against 2060 ppm elsewhere (7.0 sigma).",
+    "Stacked difference images (Gaussian PSF plus constant, 1.5\" grid to +-49.5\"): S22 target dchi2 4.6; S40 best source E+27.0\" N-4.5\" (target dchi2 27.3); S84 best source E-1.5\" N-49.5\" (target dchi2 144.8).",
+    "Gaia DR3 2264857858591801984, G 18.82 (RP 17.90, Teff 3699 K), lies 28.5\" from the TIC position and 2.9\" from the S40 point; it would need a 34% eclipse in RP to give that sector's 4414 ppm.",
+    "Star: Gaia DR3 2264857824232062080, G 14.22, 102 pc, Teff 3689 K, RUWE 1.00; TIC 0.44 Rsun. BLS over 0.3-505 d: 10.8 at the candidate period on real flux and 14.7 on inverted flux. VSX, Gaia variability and ExoFOP have no entry for it."
+  ],
+  "model": "claude-opus-5-5"
+}
