@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Against local baselines the three 508.18 d events on this M dwarf give 299 / 294 ppm at 1648.44 (S12), 1196 / -395 at 2156.62 (S31) and 306 / 316 at 3172.97 (S68), in PDCSAP / SAP (+-40-49). The S31 event is the last data in its sector, with a background 1780 e/s above the median; SAP shows a brightening. The S12 and S68 events match each other, but a 6.3 h box slid across all 41 sectors gives a robust scatter of 143 ppm and 96 off-ephemeris positions at 500 ppm or more, so 300 ppm dips are about 2 sigma here. BLS scores the inverted light curve higher at P (28.4) than the light curve (19.7).",
+  "evidence": [
+    "SPOC s0001-s0069 TCEs: 582.699 d (1591 ppm, 14.6 h), 508.176 d (this one: 583 ppm, 6.29 h, b 0.13, fit SNR 9.2), 3.31984 and 3.31262 d (12.8-12.9 h), 218.788 d (1327 ppm, 12.2 h), 69.1924 d (332 ppm). SPOC rated 2 of 2 difference images good.",
+    "Periods that fit the S12 and S68 events without hitting other covered data: 1524.53/n d for n = 1, 2 and 4. n = 3 (508.18 d) lands on the S31 event, and every n from 5 to 40 predicts covered epochs, which show -427 to 309 ppm (e.g. epoch 1394.4: -241 +- 45).",
+    "The scan's deepest off-ephemeris feature is a 9381 ppm dip at 2266.97 (S35). Fold at 508.18 d: 441 +- 27 ppm, carried by S31; phase 0.5 at -667 ppm. BLS top 34.6 at 1.66 d; highest inverted peak 47.7 at 742.1 d. SPOC's 583 ppm fit includes S31.",
+    "Star: Gaia DR3 4676145235500131456, G 9.65, 20 pc, Teff 3746 K, RUWE 1.10. A VSX rotational variable (G 13.60, Teff 3036 K) is 17.6\" away and would need a 1.2% eclipse. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
