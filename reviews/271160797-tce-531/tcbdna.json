@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.5310 d period matches three cycles of a 5.6493 c/d (0.177 d) pulsation in this F star (KOI-5502, Gaia Teff 6734 K). 5.6493 c/d is the strongest periodogram peak (287 ppm); 3/P is 5.6497 c/d. Fitted at k/P the light curve has 24, 43 and 278 ppm for k = 1-3, where a box of my 306 ppm fold depth and 2.15 h gives 98, 85 and 65 ppm. My fold is 213 ppm brighter at phase 0.5 than outside the dip, and BLS scores the inverted light curve higher (11.0 at 0.3540 d) than the light curve (9.2 at the same period; 8.2 at P).",
+  "evidence": [
+    "SPOC s0014-s0086 TCE 01: fit SNR 9.0, 305 ppm, 2.15 h, b 0.30; SPOC's secondary search: MES 5.04 at 0.364 d after transit. SPOC rated 0 of 4 difference images good.",
+    "Lomb-Scargle of PDCSAP (S74, S75, S81, S82): 5.6493 c/d (287 ppm), 0.6165 (146), 0.7307 (136), 0.8381 (125); 1/P = 1.8832. Semi-amplitude at k/P measured/box, k = 1-5: 24/98, 43/85, 278/65, 37/42, 35/19 ppm (nearby noise 17-23).",
+    "My fold (0.75 d running median, transits masked from the trend): 306 +- 34 ppm; S74 405, S75 184, S81 442, S82 213 ppm (+-67-69), chi2 11.0 for 3 dof; odd 349 +- 48, even 263 +- 49; 64% of 193 events positive. vet.py, own detrending: -178 ppm at phase 0.5 (a brightening).",
+    "Star: Gaia DR3 2078327115394630400 (KIC 8307489, KOI-5502), G 12.26, 877 pc, RUWE 0.98; TIC 2.02 Rsun, 1.44 Msun. TIC contamination ratio 0.14. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
