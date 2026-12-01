@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "The 187.837 d ephemeris fails: two full transits are deep (1.6 and 1.7 ppt) but the third (S83) is null, chi-square near 29 on 2 dof. The deep events are 3P = 563.5 d apart, and a 563.5 d period fits every observed epoch (a partial S14 event at 1.2 ppt, no other predicted transit in data); 281.8 d is excluded. The star also hosts TOI-2083.01 at 17.97 d, which does not explain these dips. A long-period second planet is possible, but the 4.5 h duration is short for 563 d and S55 SAP is shallower, so I cannot decide.",
+  "evidence": [
+    "ExoFOP: TOI-2083.01 on this star at P = 17.96964 d, depth 1231 ppm, 4.24 h, SNR 17.5. The TCE is not an alias: 187.837 / 17.96964 = 10.45, and the nearest TOI transit to any TCE event is 0.58 d away, against a 0.18 d duration.",
+    "Blind BLS 1-40 d on 39 SPOC 2-min sectors (30-min bins): top peak 17.96965 d, SNR 15.3, 3.6 h. The next peaks are its harmonics (8.98, 35.94, 5.99 d).",
+    "Masked re-flatten (both ephemerides masked): TOI-2083.01 has 49 events, mean 1026 +- 38 ppm. Its depth is positive in every sector with events, from 159 ppm (S74) to 1892 ppm (S55).",
+    "TCE 187.837 d, vet ephemeris: S55 1628 +- 239 ppm, S76 1728 +- 268 ppm, S83 164 +- 218 ppm, plus a partial S14 event at 923 +- 668 ppm. Chi-square about 29 on 2 dof around the mean.",
+    "Timing scan of +-1 d around the S83 epoch (3574.82): the deepest 4.5 h box is 319 ppm (at +0.72 d). No dip near 1 ppt sits at a shifted time, so the third transit is a true null.",
+    "Period test on the two deep events (S55, S76; 563.5 d apart): P = 563.5 d leaves only the S14 partial (1181 +- 585 ppm) in data; 281.8 d predicts a transit at 1978.2 that shows -95 +- 259 ppm (excluded); 187.8 d fails at S83.",
+    "Red-noise null: 300 random phases (0.1-0.9 P) at 187.837 d give depth std 94 ppm, p99 220 ppm, max 525 ppm. SNR max is 5.85, against 13.57 for the real ephemeris.",
+    "S55 event: PDCSAP depth 1702 ppm, SAP 708 ppm, 0.79 d from the sector edge. S76: PDCSAP 1754 ppm, SAP 1762 ppm. S83: PDCSAP 78 ppm, SAP -20 ppm.",
+    "sap_bkg in transit vs out: S55 402 vs 385 e/s, S76 1464 vs 1455 e/s. Centroid shifts at S55, S76, and S83 are below 0.001 px, against out-of-transit scatter of 0.002-0.003 px.",
+    "Neighbors within 60 arcsec: TIC 233634003 (Tmag 13.86, 47 arcsec) and four fainter stars, none with a TOI or CTOI on ExoFOP. The nearest VSX variable is a 0.25 d star with about 0.02 mag amplitude.",
+    "Vet shape checks: odd/even 0.7 sigma, secondary SNR -1.3 at phase 0.5, RUWE 1.087. The implied radius is 2.8 Earth radii for R* = 0.77 R_sun.",
+    "Not run: pixel-level difference imaging, a TESS-SPOC or QLP cross-check, and a per-transit fit with the TOI-2083.01 model subtracted."
+  ],
+  "model": "claude-haiku-5-5"
+}
