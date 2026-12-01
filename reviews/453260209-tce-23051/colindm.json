@@ -1,0 +1,18 @@
+{
+  "verdict": "unsure",
+  "summary": "Host is TOI-1215 (TOI-1215.01 = 1.212 d PC; vet.py dedupes by period, so this 23.05 d sibling passed). Target is a 1.7\" near-equal M-dwarf pair (34.6 pc) plus a speckle companion at 0.97\". No odd/even, secondary, wave or overlap with .01 transits; centroids favour the pair over Gaia neighbours. But per-event depths scatter (2021's 3 events ~220 ppm vs ~800 elsewhere, 3 sigma), and with empirical red noise the 8-event SNR is ~6.3, below the 7.1 threshold. Real ~2 R_E sibling or noise: these data can't decide.",
+  "evidence": [
+    "ExoFOP: TIC 453260209 = TOI-1215; TOI-1215.01 P 1.212445 d, 308 ppm, 1.03 h, TESS/TFOP PC, note 'visual binary consisting of 2 M dwarfs'. This TCE (SPOC s1-s96 TCE-02) at 23.0514 d is not a harmonic (19.012x) and not listed as a TOI.",
+    "Gaia DR3: two comoving M dwarfs G 11.42 / 11.54, plx 28.9 mas, 1.76\" apart (RUWE 1.31 / 1.74). SOAR speckle 1.73\" dI 0.1; Gemini/Zorro another source 0.97\" d832 2.6. Depth on one of the pair is ~2x: ~1200 ppm, ~2 R_E for R* 0.52.",
+    "Per-event depths (SPOC 2-min PDCSAP, 1-d flatten with transits masked, ppm): E0 S10 901, E2 S12 533, E32 S37 287, E33 S38 290, E34 S39 83, E65 S65 1040, E66 S66 640, E98 S93 867. Mean 584.",
+    "Empirical single-event noise from 546 random out-of-transit epochs with the same box: robust std 262 ppm (white estimate ~200). Fold SNR with this noise ~6.3; only 0.55% of random epochs exceed 584 ppm.",
+    "Consistency: chi2 12.0 for 7 dof vs constant depth (p~0.1), but the three consecutive 2021 events (S37-39) average 220 ppm vs 796 for the other five, 3.0 sigma apart (split chosen after looking).",
+    "Ephemeris: depth peaks at the catalogued period (584 ppm) and drops to <=304 ppm for dP = +-0.001 d; per-event timing scans give shifts within 0.7 h except the weak 2021 events (+1.4, -0.4, -3.4 h).",
+    "Sibling overlap: TOI-1215.01 transits fall 2.4-14 h from every 23-d event mid; masking them changes the depth by 2 ppm (584 -> 582). TOI-1215.01 measures 223 ppm in the same light curve.",
+    "Shape: fold in 0.25 h bins is ~350-920 ppm from -1.0 to +0.75 h, ~0 outside; 2.1 h vs 3.3 h central at a/R* 54 implies b ~0.75. vet.py: odd/even 0.03 sigma, secondary SNR 1.0, out-of-transit wave 0.3x control periods.",
+    "Pixels (8 events in TPFs, per-pixel noise from fake events): diff image barely detected (null rejected only in S66, delta chi2 11). PRF-shift fits: target 0.2, G16.2 at 13.6\" 7.0, G17.4 at 35\" 8.1, G16.2 at 42\" 0.0 delta chi2.",
+    "Centroids: vet.py 0.8\" at 0.2 sigma (3 sectors), SPOC DV dicco 5.4 +- 5.0\" and ditco 4.9 +- 5.1\": consistent with the pair and against the 42\" and 35\" stars; the 13.6\" star (would need a ~3% eclipse) is disfavoured at ~2-3 sigma.",
+    "No VSX entry within 2'. Momentum dumps 10-79 h from every event; each event has full baseline on both sides except E66 (data gap right after transit, so its baseline is one-sided)."
+  ],
+  "model": "claude-opus-5-5"
+}
