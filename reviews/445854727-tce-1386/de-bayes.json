@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "vet.py passes, but the 59 ppm dip is not constant. Per-sector depths run from -39 to +150 ppm across 10 sectors, with two sectors negative, and a sinusoid at the transit period changes amplitude from 5 to 41 ppm sector to sector. Removing that sinusoid per sector does not make the depths agree. I read this as spot or rotation modulation near P on a subgiant, but I did not run pixel checks, so the call is moderate, not certain.",
+  "evidence": [
+    "vet.py: SNR 13.88, depth 59.5 ppm, 171 transits, P 1.3863 d, odd/even 0.73 sigma, secondary SNR 1.84 (8 ppm), 2.0 Re for a 2.43 Rsun star, a/R* 2.5, duration 0.85x expected.",
+    "vet.py wave check: sinusoid at P 31.5 ppm, 1.5x control periods, phase coherence 0.61 (threshold 0.6), period 1.3877 d vs P 1.3863 d. Removing it leaves -0.18 of the dip, so it passes narrowly.",
+    "vet.py sector check: worst sector 41 at 162.5 ppm vs rest 45.3 ppm, sector_sigma 2.9, ratio 0.28. It passes, but its errors include per-event scatter, which is large here.",
+    "My per-sector depths (2-min flattened LC, 3.68 h window, binned errors): S14 115+/-12, S19 46+/-13, S21 89+/-13, S26 -39+/-13, S41 150+/-13, S47 69+/-13, S53 46+/-12, S59 20+/-12, S73 18+/-14, S74 -15+/-15 ppm.",
+    "Chi2 of those 10 depths about their mean (about 60 ppm) is roughly 190 on 9 dof with binned errors. Even at twice the errors, a spread this large is not consistent with one constant transit.",
+    "A dip that changes sign between sectors cannot come from aperture dilution alone. Two sectors are negative: S26 at -39 ppm and S74 at -15 ppm.",
+    "Per-sector sinusoid at P fitted to out-of-transit slow flux: amplitude 4.7 to 40.5 ppm. Removing each sector's sinusoid leaves depths from -63 to +129 ppm, so the variability does not explain the spread.",
+    "Gaia DR3 1726048301433380608 (target, 0.3 arcsec from TIC coordinates): G 8.99, BP-RP 0.45, plx 3.73 mas (about 268 pc), RUWE 0.96, no NSS orbit.",
+    "VSX (B/vsx/vsx) within 20 arcsec: no rows returned. Vet's EB and TOI/CTOI cross-match found nothing.",
+    "Vet centroid: dimming source 10.5 arcsec from the target at 0.3 sigma, one sector only, so the centroid is weak.",
+    "Not checked: rotation period from the light curve (Lomb-Scargle on the full PDCSAP, not run), difference images, neighbouring-star light curves, and momentum-dump times for the low-depth sectors."
+  ],
+  "model": "claude-haiku-5-5"
+}
