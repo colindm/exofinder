@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Against local baselines the 105.67 d events give 573 (S1), 340 (S13), 771 (S28), 188 (S36, partial, scattered-light flag), -225 +- 98 (S87) and 413 ppm (S94, partial, at the end of the data) in PDCSAP; S87 covers the transit and measures -225. Sliding the same 11.5 h box across all 31 sectors gives a robust scatter of 140 ppm and 58 off-ephemeris positions at 500 ppm or more, so dips the size of these events occur elsewhere too. The 11.5 h duration is 1.37 times the longest central transit at 106 d (8.4 h), and BLS scores the inverted light curve 13.4 at P against 7.7.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-39): 730 ppm, 11.55 h, b 0.96, fit SNR 7.4, Rp 3.36 Re. SPOC rated 0 of 2 difference images good; its centroid is 53.7\" +- 25.1\" from the TIC position.",
+    "SAP per event (ppm, +-95-153): 449, 286, 1041, 556, -463, 542. Epochs 1450.39 (S5), 1556.06 (S9) and 3775.14 (S90) fall in gaps.",
+    "Triage fold (2.89 d running median, a different baseline from the local fits): 361 +- 43 ppm; odd 746, even -68 (+-60-62). BLS 0.3-317 d: top 20.4 at 314.3 d; inverted light curve top 31.4 at 222.4 d.",
+    "Star: Gaia DR3 4758997010065763328, G 11.33, 192 pc, Teff 5803 K, RUWE 0.76; TIC 0.98 Rsun, 1.00 Msun, a/R* 96. My difference images do not fit any catalogued star well. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
