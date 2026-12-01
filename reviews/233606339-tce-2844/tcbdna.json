@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 2.8444 d period equals seven cycles of a 2.4612 c/d periodogram peak, one of several in this F star (Teff 6823 K). The peaks are 3.0049, 2.4612, 2.1583 and 3.8435 c/d (157, 107, 94, 93 ppm); 7/P = 2.4610 c/d, and fitted at 7/P the light curve has 83 ppm against 27 ppm for a box of my 299 ppm fold depth, while at 1/P to 3/P it has 4-13 ppm against 38-41. SPOC found six TCEs on the star at 0.6537 (twice), 1.4966, 2.8444, 7.1550 and 10.1445 d. The depth swings from -487 to 847 ppm between sectors (chi2 842 for 24 dof).",
+  "evidence": [
+    "SPOC s0014-s0086 TCE 03 (this one): 229 ppm, 4.68 h, fit SNR 11.6; SPOC's secondary search: MES 11.9 at 0.819 d after transit. SPOC rated 6 of 25 difference images good; its centroid is 6.0\" +- 3.9\" from the TIC position.",
+    "Lomb-Scargle of PDCSAP (25 sectors): 3.0049, 2.4612, 2.1583, 3.8435, 4.5891, 3.6352 c/d (157, 107, 94, 93, 86, 73 ppm). Semi-amplitude at k/P measured/box: k1 4/41, k2 13/40, k3 9/38, k7 83/27, k8 12/24 ppm (nearby noise 3-10).",
+    "My fold with the other five TCEs masked (1.17 d running median, transits masked from the trend): 299 +- 11 ppm; per sector from -487 (S86) to 847 ppm (S15), +-46-132; odd 330 +- 15, even 256 +- 16.",
+    "BLS over 0.3-15 d: light curve top 27.9 at 0.33280 d (3.0048 c/d, the 157 ppm peak), 19.9 at P; inverted light curve top 23.7 at 0.33280 d, 17.2 at P.",
+    "Star: Gaia DR3 2156683197367755008, G 8.80, 206 pc, RUWE 0.96; TIC 2.14 Rsun, 1.53 Msun. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
