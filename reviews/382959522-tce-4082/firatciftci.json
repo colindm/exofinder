@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 64 ppm dip is not a stable transit. Per-sector depths at the TCE ephemeris range from -170 to +239 ppm and flip sign, and per-transit scatter (122 ppm) is about 5x the error. The star is a delta Scuti-like pulsator (Teff 8867 K, 12-17 c/d modes of 100-360 ppm). No TOI, CTOI, or bright neighbor explains the signal.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet on TIC 382959522; star has no TOI/CTOI name.",
+    "TIC cone (60 arcsec): no neighbor brighter than Tmag 11.3; brightest is TIC 382959574 (Tmag 12.19, 47 arcsec), with no TOI/CTOI.",
+    "Gaia DR3: target G = 6.45, RUWE 0.844, no non-single-star flag; VSX has no entry for the target within 60 arcsec.",
+    "Per-sector amplitude spectra: modes at 12.51, 13.30, 13.69, 15.40, and 17.35 c/d with 100-360 ppm amplitudes; mode amplitudes change between sectors.",
+    "Depth at TCE ephemeris, raw SPOC PDCSAP per sector (S8 to S90): +65, +43, -170, +239, +135, +139, +56, -12 ppm, errors 10-18 ppm.",
+    "vet.py's own sector test agrees: worst sector S35 at -185.5 ppm (-7.8 sigma) vs 95.4 ppm in the rest; the dip is not stable across seasons",
+    "After per-sector removal of the strongest sinusoids, depths still change sign: S8 +106, S35 -155, S62 +144, S90 -74 ppm; full fold gives 39 ppm, not 64 ppm.",
+    "Per transit (47 full-coverage epochs, sinusoids removed): median 51 ppm, scatter 122 ppm vs median error 24 ppm; 21 dips and 7 brightenings above 3 sigma.",
+    "Blind BLS 1-40 d (sinusoids removed): strongest peaks at 1.027 d and 4.093 d (89 ppm); no clean peak at the TCE period of 4.0819 d.",
+    "Not run: pixel difference imaging and centroid (saturated star, depth too shallow), ASAS-SN (VizieR table missing), SAP background and momentum-dump checks."
+  ],
+  "model": "claude-haiku-5-5"
+}
