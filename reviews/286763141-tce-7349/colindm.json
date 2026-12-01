@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "L 463-104 (TOI-6284), M3V at 21 pc. The 7.349 d dip (~450 ppm, 1.9-2.1 h) is in all 8 sectors 2019-2026 including S35/36 FFI data the TCE did not use, its duration fits a central transit of a 0.47 Rsun star, there is no secondary, my pixel depth maps and SPOC DV (5/5 sectors) put it on the target, speckle shows no companion, and the star carries an independent 3.448 d transit (TOI-6284.01). The one worry, odd 510 vs even ~300-400 ppm, is 4 sigma with a global flatten but ~1 sigma with per-event baselines (SPOC: 0.65), so not robust. Nothing rules it out.",
+  "evidence": [
+    "Identity: L 463-104 = TOI-6284, M3V Teff 3548 K, 0.47 Rsun, 21.0 pc, Tmag 9.72, TIC contamination 0.021, Gaia RUWE 1.19, no NSS solution, VarFlag VARIABLE. The 7.349 d TCE is not TOI-6284.01 (3.4476 d); SPOC s1-s96 lists it as TCE 01, 'No Ephemeris Match'.",
+    "Depth per sector (SPOC 2-min, flattened): S9 523+-62, S62 406+-72, S63 287+-64, S89 471+-65, S90 402+-58, S99 514+-82 ppm; TESS-SPOC FFI S35 369+-68 (4 events), S36 534+-106 (2 events). Present in all 8 sectors over 7 years, mean 429+-27 ppm.",
+    "BLS refine P=7.349326 d, t0=1544.5087 BTJD, SNR 17.6. Broad BLS 0.8-30 d: top peak 7.3495 d (SNR 15.5); 14.698 and 3.675 d are its aliases; 3.4476 d (the TOI) is a separate peak at SNR 10.4.",
+    "Shape and duration: box 1.9 h, trapezoid T14 2.0-2.5 h; a central transit of a 0.47 Msun/0.47 Rsun star at 7.35 d lasts 2.13 h, so b ~ 0-0.4. V-shape disfavoured (dchi2 5.9). Rp/R* 0.022 -> 1.1 Re (SPOC: 1.14+-0.25 Re).",
+    "Secondary at phase 0.5: -29+-29 ppm. At 2P=14.7 d the quarter phases give 37+-40 and -94+-42 ppm. Strongest dip at any other phase SNR 2.7 (vet.py); SPOC secondary MES 2.5.",
+    "Pixels: per-pixel depth maps with local baselines scale with the star image (chi2/N 0.7-1.5 in 5 of 6 sectors); depth-map centroid minus star centroid 3.8+-1.7 arcsec combined over 6 sectors. TIC 286763148 (Tmag 15.4, 26 arcsec) and 286763137 (Tmag 15.6, 36 arcsec) sit 24-43 arcsec from the dimming.",
+    "SPOC DV s1-s96: difference images on target in 5/5 sectors, TIC offset 4.9 arcsec (1.7 sigma), ghost diagnostic -4.8 (clean), bootstrap false-alarm 2e-25, depth 468.8+-48 ppm, odd/even depth-sig 0.65 sigma.",
+    "Odd/even: a global flatten gives odd 510+-32 vs even 297+-40 ppm (4 sigma; odd deeper in all 5 seasons), but per-event quadratic baselines give 495 vs 402 ppm (medians 519/437, permutation p=0.12); vet.py 2.4 sigma, SPOC 0.65. Detrending-dependent; parities share mid-time and duration.",
+    "Systematics: nearest momentum dump to any transit 0.3-5.3 d apart, except the event at the S63 start (3014.37, excluded as a partial). No sector lacks the dip; 2-min and 10-min FFI depths agree. Random-phase control: my odd/even statistic reaches 3.4 sigma by chance 0.75% of the time on this star.",
+    "Blends: Gemini Zorro speckle 2024-03-15 shows no companion to dmag 5.5 (562 nm) / 6.9 (832 nm) at 0.5 arcsec; Gaia DR3 has nothing within 20 arcsec. Nearest G<16 stars (26-36 arcsec) would need 8-10% eclipses, excluded by the pixel maps. Only an unresolved EB with dmag > 7 within 5 arcsec is left.",
+    "The star also shows TOI-6284.01 at 3.4476 d: 223+-21 ppm in the 2-min data, present in all 6 sectors (174-279 ppm) and in S35/36 FFI, no secondary (14+-20 ppm), SPOC TCE 02 with centroid on target; two independent Earth-size transit signals on one 21 pc M dwarf.",
+    "TFOP: 6284.01 is PC with a 'low SNR' note; one LCO-SAAO 1 m run (2024-01-15) targets the 3.45 d signal only; no spectroscopy on ExoFOP. ADS returned empty pages (HTTP 202), so I could not check the four recent papers citing the star."
+  ],
+  "model": "claude-fable-5-1"
+}
