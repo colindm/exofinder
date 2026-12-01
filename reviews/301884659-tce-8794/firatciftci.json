@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 8.79 d signal is strong in sectors 42 and 44 (+205 and +397 ppm) but absent or reversed in 43 and 71 (-64 and +10 ppm), so the depth is not consistent across sectors (chi-square about 215 on 4 dof). No TOI, neighbor, or catalogued variable explains it, and the blind BLS peak sits at the candidate period, but without a stable transit this is not a planet-like signal. The specific systematic was not identified.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet for TIC 301884659; Tmag 8.69, Teff 5629 K, R* 2.55 R_sun, distance 181 pc",
+    "TIC cone, 60 arcsec: 9 neighbors, all Tmag 14.8 or fainter (target 8.69); VSX and ASAS-SN empty within 90 arcsec; Gaia RUWE 1.114",
+    "per-sector depth at candidate ephemeris: S42 +205 +/- 23 ppm, S43 -64 +/- 24, S44 +397 +/- 22, S58 +84 +/- 24, S71 +10 +/- 24",
+    "per transit (ppm): S42 +221, +270, +122; S43 -33, -43, -116; S44 +340, +471, +381; S58 +179, +104, -23; S71 -23, +59, -26 (errors 37 to 54)",
+    "red-noise null: real box 130 ppm vs 300 random phases with std 7.8, p99 9.3, max 13.7 ppm (16.7 sigma), but this white-noise null ignores the sector scatter",
+    "blind BLS 1-40 d on 30-min bins (5274 points): top peak 8.79555 d, SNR 17.0, 166 ppm, 6.0 h; other peaks are aliases with first event near 2453.2 (S42)",
+    "phase-free BLS within +-1% of P, free phase, per sector (30-min bins): S42 SNR 12.0 (240 ppm), S43 SNR 3.3 (67 ppm), S44 SNR 20.1 (390 ppm), S58 SNR 4.7, S71 SNR 3.4; S43 sits between the two strong sectors and shows nothing at any phase",
+    "Lomb-Scargle on unflattened PDCSAP: top peaks 4.36, 4.79, 5.47 d at about 30 ppm amplitude; no stellar signal at 8.8 d",
+    "centroid and background at each transit: in-transit centroid shifts under 0.0015 px with no consistent direction; S42 epoch -4 sits in 828 e/s scattered light",
+    "Gaia: a G 18.7 source at 3.8 arcsec (no TIC entry) holds about 1e-4 of the flux, too faint to make a 130-400 ppm dip even if fully eclipsed; G 15.5 at 46 arcsec is also too faint",
+    "Not run: pixel difference imaging, SIMBAD, and a full odd/even and secondary re-test beyond vet.py; the 2-min blind BLS was replaced by the 30-min binned run"
+  ],
+  "model": "claude-haiku-5-5"
+}
