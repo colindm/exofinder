@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The seven events at 106.855 d on this faint M dwarf (Tmag 12.98, point scatter 6574 ppm) range from -900 to 5362 ppm, and a box search does not single out their period. Against each epoch's own out-of-transit points they give 3358, 5362, 1939, 3656, -900, 63 and 1337 ppm (+-855-894, chi2 38 for 6 dof): the four through S53 average about 3600 ppm, the three since S73 about 170. BLS scores 5.5 at P on the light curve and 7.2 on the inverted light curve, against top peaks of 11.4 and 14.1 at unrelated periods. My fold is 2009 +- 326 ppm (SNR 6.2) against SPOC's fitted 4304 ppm.",
+  "evidence": [
+    "SPOC s0014-s0055 TCE 01: fit SNR 7.5, 4304 ppm, 2.29 h, b 0.46, Rp 2.38 Re. SPOC rated 0 of 2 difference images good; its centroid is 7.5\" +- 3.9\" from the TIC position.",
+    "Events (BTJD, ppm): 1695.63 3358 (S14, background +415 above its surroundings), 2016.20 5362 (S26), 2443.62 1939 (S41), 2764.18 3656 (S53), 3298.46 -900 (S73), 3512.17 63 (S81), 3619.03 1337 (S85). Odd 1580 +- 430, even 2514 +- 500 ppm in my fold.",
+    "BLS over 0.3-321 d: light curve top 11.4 at 246.69 d, 5.5 at P; inverted light curve top 14.1 at 274.59 d, 7.2 at P. Phase 0.5: 895 ppm; strongest other dip SNR 2.8.",
+    "My stacked difference images: the S26 event, the deepest, puts 2234 ppm on the target's PSF; its best-fitting point is 52\" away, and the target fits worse by dchi2 383. The stack of all 7 events prefers the same point.",
+    "Star: Gaia DR3 1416660847661760384, G 14.26, 58 pc, RUWE 1.23; TIC 0.35 Rsun, 0.34 Msun; the 2.29 h duration is 0.53 times the 4.32 h central maximum (b about 0.9 at TIC values, against SPOC's fitted 0.46). ExoFOP lists no TOI or CTOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
