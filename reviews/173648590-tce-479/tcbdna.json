@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The 0.479 d signal has SNR 23.7 (291 ppm) in S103 and SNR 3.3-4.7 (36-42 ppm) in S39, S66 and S93, each searched on its own with free period and phase; a planet should transit in every sector. In S103 my stacked difference image fits the target worse than a point 7.5\" southwest by dchi2 42, and SPOC's TIC centroid offset is 7.9\" +- 2.5\". The nearest Gaia star bright enough to matter (G 18.26 at 9.6\") would need a 94% eclipse in RP to give 291 ppm, and more than 100% in G, so I have not identified the source.",
+  "evidence": [
+    "SPOC TCE 01 from the single-sector run s0103-s0103: fit SNR 15.3, 284 ppm, 1.87 h, a/R* 1.25, b 0.94. SPOC rated its one difference image poor; TIC centroid offset 7.9\" +- 2.5\". The ghost diagnostic is 14.85 in the core and -0.58 in the halo.",
+    "PDCSAP at vet.py's refined ephemeris (P 0.4787228 d): S39 15 +- 10, S66 15 +- 11, S93 26 +- 11, S103 291 +- 11 ppm; chi2 453 for 3 dof about their weighted mean. vet.py's per-sector test: S103 266 ppm against 7 ppm elsewhere (14.1 sigma).",
+    "Free search in each sector (BLS, P within 1% of 0.4787 d): S39 SNR 4.4 (36 ppm), S66 4.7 (42 ppm), S93 3.3 (36 ppm), S103 23.7 (291 ppm at 0.47910 d). Over 0.3-3 d, the earlier sectors' highest peaks are 6.1-9.5, none at this period.",
+    "Stacked difference images: target-PSF depth 26, 29 and 28 ppm in S39, S66 and S93 and 399 ppm in S103; in S103 the best source is E-6.0\" N-4.5\" (target dchi2 41.6). Gaia sources at 8.9\" (G 20.5, G 20.2) and 9.6\" (G 18.26, RUWE 2.26, E-5.4\" N-8.0\") fit within dchi2 4.6 of that point.",
+    "Star: Gaia DR3 5916427371360157056, G 8.87, 152 pc, RUWE 0.98; TIC 3.01 Rsun. VSX lists a variable at 97\" and an eclipsing binary at 135\"; Gaia variability and ExoFOP have no entry for the target."
+  ],
+  "model": "claude-opus-5-5"
+}
