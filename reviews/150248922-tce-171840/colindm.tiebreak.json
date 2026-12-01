@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Re-measured every predicted event in 31 SPOC sectors with local detrending, empirical red-noise calibration, a blind BLS and per-sector difference images. The detection is carried by the S38 event, which is a scattered-light/pointing systematic (background ramp, 24 h SAP depression, dipole difference image), while S63/S69/S88 show no dimming at all. Realistic 10 h box noise is 140-210 ppm, so the fold is only ~3 sigma and a blind BLS gives SDE 2.5 at 171.84 d. No neighbour blend is needed: there is no significant astrophysical transit here.",
+  "evidence": [
+    "Per-event box depths (local quadratic detrend, PDCSAP): S31 307, S38 606, S63 114, S69 50, S88 130, S95 410 ppm. White-noise error 82 ppm each, but empirical 10.4 h box noise at random epochs is 140 ppm MAD / 214 std; P(6 random boxes average >= 270 ppm) = 0.001, i.e. ~3 sigma, not SNR 11.8.",
+    "S38 event (deepest, drives the detection) sits in a scattered-light ramp: SAP_BKG 1922 -> 1503 e/s across it (sector median 1650 vs ~1000 in other sectors). SAP shows a ~24 h depression (-350 to -1160 ppm from -11 h to +13 h); coarse-point/manual-exclude flags and a momentum dump 14 h after tc.",
+    "S38 difference image (in-transit minus linear OOT, SNR units): alternating-sign pointing dipole in the aperture (+6.3, -4.0, +3.1, -3.6) plus frame-wide positive edges; fit as PSF-shaped dimming chi2 175 for 26 px. Not a transit of the target.",
+    "S63 and S69 difference images are pure pointing dipoles (-8.4/+6.5 and +4.9/-2.1 sigma rows); aperture depths 209 ppm (1.4 sigma) and -99 ppm. S88: 76 ppm (0.6 sigma). Three of the six predicted events show no dimming.",
+    "S31 (444 ppm, 2.6 sigma) and S95 (315 ppm, 3.1 sigma) difference images are roughly PSF-like but low SNR; in S95 the PSF-scaled component is only 121 ppm and a uniform offset fits nearly as well (chi2 35 vs 31 for 23 px).",
+    "Blind BLS, 20-600 d with a 10.4 h box on the flattened 31-sector light curve: 171.84 d has SDE 2.5 and is not among the top 10 peaks; the period is not recoverable without SPOC's prior.",
+    "Excluding S38 the other five events average 202 +- 63 ppm (empirical noise): a 3 sigma residual, not a detection. Chi2 of a constant depth across six events: 33/5 dof with white noise, 11.5/5 with empirical noise.",
+    "Shape and ephemeris are otherwise unremarkable: trapezoid T14 9.8 h, T23/T14 0.98, depth 277 ppm; central T14 for M 1.1-1.3, R 1.7-1.9 Rsun is 16-18 h (b~0.8). No secondary at phase 0.5 (9 +- 48 ppm) or 0.25; odd 254 vs even 273 ppm.",
+    "Target Gaia DR3 5481420370497952000: G 11.1, RUWE 0.84, no NSS or variability flag, not in VSX, TIC contamination 0.011. All neighbours within 50 arcsec are G >= 17 (a G 17.0 star at 27 arcsec would need a 5% eclipse); G 14.8/15.0 stars at 57 arcsec. Nothing in catalogues is needed to explain it."
+  ],
+  "model": "claude-fable-5-1"
+}
