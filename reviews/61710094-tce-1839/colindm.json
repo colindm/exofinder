@@ -1,0 +1,18 @@
+{
+  "verdict": "unsure",
+  "summary": "LP 931-48, an M3.5 dwarf at 24 pc. Re-fitted 5 SPOC 2-min sectors (S1-S106). The 1.84 d, ~1 h, ~750 ppm (1.0 R_earth) transit is consistent in every sector, has a duration that fits the star's density, and shows no secondary. Pixel centroids put the source on the target, not the 12\" G=17.6 neighbour, and Gaia RVs rule out the target itself being an EB. But odd transits are deeper than even ones in all 5 sectors (2.3-3 sigma, robust to detrending), and RUWE 1.35 hints at an unresolved companion, so an EB at 2P on a faint bound companion stays open. Needs follow-up.",
+  "evidence": [
+    "SPOC 2-min PDCSAP, sectors 1/28/68/95/106, 72k points; refined P=1.838963 d; box SNR 15.4; red-noise SNR 15.3 (fake-epoch amplitude scatter 62 ppm vs 58 white)",
+    "Per-sector box depth (ppm): S1 759+-96, S28 896+-120, S68 614+-103, S95 699+-100, S106 842+-109. Consistent over 8 years; 54 transits, per-transit chi2/dof 1.49, no outlier above 3.6 sigma",
+    "Shape: trapezoid T14 ~0.95-1.25 h; flat vs V-shape chi2 differ by <1, so shape is unconstrained at this SNR. Central T14 for 0.35 R_sun/0.33 M_sun is 1.12 h (a/R*=12.6), so the duration fits a planet on the target with b~0.5",
+    "No secondary: phase 0.5 depth -87 ppm (SNR -1.9); best dip anywhere else is 115 ppm at SNR 2.5 (phase 0.34), at the noise level. Nothing at odd P/2 phases (-87 ppm)",
+    "ODD/EVEN: fixed-shape amplitudes odd 1116+-80 vs even 771+-84 ppm (3.0 sigma white, 2.9 sigma red-noise calibrated). Per-transit Welch p=0.02-0.03, Mann-Whitney p=0.005-0.017 for flatten windows 361/721/1441. Odd deeper in all 5 sectors",
+    "Free parity fits: odd T14 1.51+-0.13 h vs even 1.00+-0.11 h; timing offset 3.1+-2.6 min (phase 0.5 at 2P within errors). A hint of unequal eclipses at 2P, not conclusive",
+    "Gaia DR3 RV -15.57+-0.40 km/s from 13 epochs, rv_chisq_pvalue 0.41, NSS=0: the target is not itself a 3.7 d EB (that would give K of tens of km/s). RUWE 1.346 and ipd_frac_multi_peak 4% hint at an unresolved companion",
+    "Neighbours (Gaia, 90\"): G=19.2 at 11\" and G=17.6 at 12\" would need about 70% and 24% eclipses; all others are fainter than G=20 beyond 20\". No other star within 10\"",
+    "Difference images in all 5 SPOC TPFs, 3x3 centroids: shift toward the 12\" neighbour is -0.31+-0.17 of its offset (0.0+-0.22 without S95), against about 0.65 expected if it were the source. Diff image correlates 0.7-0.8 with the target PSF. vet.py: 3.6\" (1.5 sigma)",
+    "Stellar variability: Lomb-Scargle on PDCSAP finds no rotation/pulsation (max power 0.11, nothing near 1.84 d); only 9 4-sigma flare points clipped. Quiet star, so detrending cannot have made the dips",
+    "SIMBAD: LP 931-48 / NLTT 53613 / CNS5 5520; no variable or binary flag; not a TOI/CTOI. Not checked: archival imaging at the old position (PM 263 mas/yr) for a background star now behind it"
+  ],
+  "model": "claude-opus-5-5"
+}
