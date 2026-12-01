@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "summary": "The 17.44 d signal is two dips in Sector 1 only (BTJD 1325.75 and 1343.19) on a faint late-M dwarf (Tmag 14.3, R* 0.14 R_sun). Two dips 17.44 d apart inside one sector fix the period to 17.44 d (shorter divisors would add dips S1 does not show), so S28 and S68 must each hold one or two more events. A phase-free search within 1% of P finds nothing above the shuffled-flux null in either sector, where a 2.5% dip would stand out at about 6 sigma per event. vet.py agrees: S1 depth 26,627 ppm vs 540 ppm in the rest (8.4 sigma).",
+  "evidence": [
+    "ExoFOP: no TOI or CTOI for TIC 92733838 or for 9 of 10 TIC neighbors within 60 arcsec (one neighbor returned no page).",
+    "Brighter neighbors at 49 to 51 arcsec (TIC 92748449 Tmag 13.30, TIC 92748432 Tmag 14.03) vs target Tmag 14.33; vet.py centroid puts the dimming source 5.9 arcsec from the target (2.7 sigma).",
+    "Sector 1 events: flattened median-box depths 18.2k +- 4.0k and 33.8k +- 4.4k ppm; aperture-sum depths 13.5k +- 2.3k and 14.5k +- 2.6k ppm from the TPF.",
+    "Box depth at candidate ephemeris: S1 25.6k +- 2.5k ppm (2 events), S28 4.8k +- 2.8k (1 event), S68 0.7k +- 2.1k ppm (2 events).",
+    "Phase-free BLS (P within 1%): S28 best SNR 3.8 vs 4.0 median on shuffled flux; S68 best SNR 5.3 vs 6.3 median, its peak a single -30k ppm outlier cadence at BTJD 3168.6.",
+    "vet.py sector test: S1 26,627 ppm vs 540 ppm in S28 and S68 combined, an 8.4 sigma difference; per-event depths in S1 also differ (18.2k vs 33.8k ppm flattened)",
+    "Red-noise null at P (300 random phases): std 1.9k, 99th percentile 3.8k, max 5.6k ppm; full-data box 11.5k +- 1.4k ppm (6.1 sigma above the null mean), driven mostly by Sector 1.",
+    "Odd 14.2k +- 1.8k vs even 7.6k +- 2.3k ppm (2.3 sigma apart); secondary at phase 0.5: 1.6k +- 1.5k ppm (SNR 1.1).",
+    "Blind BLS over 1 to 40 d (SNR objective) peaks on one deep event at BTJD 1343.23 (19.6k ppm, 3.6 h), not on 17.44 d.",
+    "Duration 1.8 h vs about 1.4 h expected for a central transit at 55.7 g/cm^3; radius 1.6 Earth radii for R* 0.143 solar radii.",
+    "Event 1 is not at a sector edge; event 0 sits 0.45 d after the Sector 1 start. No momentum-dump or background flags in the event windows; sap_bkg changes -7 and +4 e/s in transit.",
+    "Not run: VizieR VSX, ASAS-SN, and Gaia RUWE checks, a Lomb-Scargle harmonic test, and TPF analysis of S28 and S68; the S1 event-1 difference image is dominated by a sector-wide gradient, so pixel centroids were unusable."
+  ],
+  "model": "claude-haiku-5-5 + claude-opus-5-5",
+  "reason": "systematic"
+}
