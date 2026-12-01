@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "Tiebreak on TIC 453260209 = TOI-1215 (two near-equal M dwarfs 1.9\" apart, unresolved by TESS; .01 is a 1.21 d PC, this 23.05 d signal is SPOC TCE-02, never promoted). I re-measured all 10 SPOC 2-min sectors with the inner planet masked, checked every event individually, SAP vs PDCSAP, aperture dependence, difference images and centroids, SPOC's DV diagnostics, Gaia neighbours and RVs. The signal is real but low SNR with heavy-tailed noise; nothing I found rules out a ~1.5 Re planet on one of the twins. Host star ambiguous, needs more sectors or ground follow-up.",
+  "evidence": [
+    "Star: TOI-1215, visual binary of 2 M dwarfs (Gaia G 11.42 + 11.54, 1.9\" apart, both plx 28.9 mas, 34.7 pc). TIC disposition SPLIT; CROWDSAP 0.52 in every sector, so PDCSAP depth already assumes the signal is on 453260209. On either twin: Rp ~1.5 Re, a/R* 54, Teq ~410 K.",
+    "8 events, all with 64 in-transit cadences; weighted depth 743+-72 ppm (PDCSAP, inner planet removed), SPOC DV 817+-104 ppm, MES 8.45, bootstrap FA 3e-17. SAP depth 356+-85 ppm = PDCSAP x CROWDSAP, consistent.",
+    "Independent BLS on flattened, inner-planet-removed data (2-60 d) returns P=23.0518 d, t0 1586.995 as the top peak; nothing stronger at other periods.",
+    "Odd 712+-88 vs even 807+-152 ppm (0.5 sigma). Phase 0.5: 8+-74 ppm (no secondary; a stellar companion is out). Strongest dip elsewhere 114 ppm. SPOC weak secondary 2.8 MES. Gaia RV scatter 0.34 and 0.47 km/s over 11-12 epochs for the two stars: no stellar-mass eclipser at 23 d on either.",
+    "Shape: binned fold is flat-bottomed, T14 1.98 h, T23/T14 0.92; a V shape is disfavoured (delta chi2 ~10). Central duration at this density 3.3 h, so 2.0 h implies b~0.8; duration factor 0.64, fine for a planet.",
+    "Per-event depths (PDCSAP) 951, 646, 366, 767, 168, 840, 1120, 1218 +-~200 ppm; chi2 22/7. With empirical noise from 500 random 2 h boxes per sector, single-event p = 0.008, 0.03, 0.39, 0.03, 0.35, 0.008, 0.01, 0.02; Fisher combined p~4e-6. S37 and S39 are noise-level, as red noise allows.",
+    "Systematics: no event within 10 h of a momentum dump; S10, S12, S65 events are >6 h from any gap and all show the dip on time. S66 and S93 events end 2 h before orbit gaps but show dip-then-recovery, not a ramp. SPOC ghost diagnostic: core 4.3 vs halo -0.2 (signal in the core aperture).",
+    "Aperture dependence (SAP-like, all events): core 2x2 332, pipeline 356, pipeline+1px ring 364 ppm; aperture half toward the 13.6\" G=16.2 neighbour 424 vs half away 423 ppm. No gradient toward any neighbour.",
+    "Pixels: difference images noise-dominated (peak pixel SNR 2-3.4, no off-target source). Bryson centroid, 4 sectors: 2.4+-3.9\" from target. SPOC multi-sector offset 4.9+-5.1\"; the accepted TOI-1215.01 shows the same 5-19\" per-sector scatter (systematics). The 13.6\" neighbour is excluded at ~3 sigma.",
+    "Blend bookkeeping: the G=16.2 star at 13.6\" would need a ~6% eclipse, the G=19.1 star at 23\" ~80%; both disfavoured by the aperture and centroid tests. The 1.9\" twin cannot be separated by TESS; a planet there has the same radius. No VSX entry within 150\"; no Gaia variability or NSS flag.",
+    "Caveats: SNR ~8 (SPOC) and ~4.5 sigma on empirical heavy-tailed noise; 2 of 8 events absent; host ambiguous between twins. This is why the TOI team probably held it. More TESS sectors or a ground-based transit would settle it."
+  ],
+  "model": "claude-fable-5-1"
+}
