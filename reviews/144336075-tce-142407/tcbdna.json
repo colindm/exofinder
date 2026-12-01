@@ -1,0 +1,14 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The dimming is centred about 65\" northwest of the target. SPOC's difference images give a TIC centroid offset of 65\" +- 22\" and a ghost diagnostic of 5.40 in the halo against 0.99 in the core; my stacked difference images put the best source 66\" northwest, with the target worse by dchi2 31.5. On the 1.43 Rsun F star the 2.35 h duration is 0.19 of the 12.1 h central maximum, which needs b near 1. The four events fold to SNR 6.4, and a dip with the same SNR (802 ppm) appears at phase 0.80.",
+  "evidence": [
+    "SPOC TCE 01 (s0001-s0096, which covers the S2, S28 and S96 events): fit SNR 8.0, 577 ppm, 2.34 h. Difference images 1 of 3 good; TIC centroid offset 65.3\" +- 21.9\". Ghost diagnostic 0.99 in the core and 5.40 in the halo. Secondary MES 3.2.",
+    "PDCSAP over S2-S106 (quality 0, 0.75 d running median, transits masked from the trend): fold 353 +- 55 ppm (SNR 6.4). Per transit: 1359.73 (S2) 422, 2071.76 (S28) 331, 3923.06 (S96) 573, 4207.87 (S105) 172 ppm (+-110).",
+    "SAP_BKG changes by +300 e/s during the S28 event and -185 e/s during the S96 event; the other two have flat background. Phase scan of the fold: a dip of 802 ppm at phase 0.80, SNR 6.4.",
+    "BLS from 0.3 to 427 d (plain running median, box SNR): 7.7 at the candidate period, 11.8 at an unrelated 102.4 d, and 13.5 on inverted flux.",
+    "My stacked difference images (4 sectors, Gaussian PSF plus constant): best source E-43.5\" N+49.5\" from the target; the target fits worse by dchi2 31.5, mostly from S2. The nearest Gaia star to that point, G 18.32 at 41.7\" (RP 17.73 vs 9.61), would need a 62% eclipse in RP.",
+    "Star: Gaia DR3 6531983286792383744, G 9.96, 220 pc, Teff 6600 K, RUWE 1.05; TIC 1.43 Rsun, 1.40 Msun, a/R* 89.8 at 142.4 d. VSX (150\") and Gaia variability (30\") list nothing; ExoFOP lists no TOI, CTOI or follow-up."
+  ],
+  "model": "claude-opus-5-5"
+}
