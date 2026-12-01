@@ -1,0 +1,13 @@
+{
+  "verdict": "planet-like",
+  "summary": "With flares clipped, BLS finds its top peak at 12.534 d (8.3) in the light curve of this M dwarf (Gaia DR3 2165790314756978432, 52 pc, TIC radius 0.31 Rsun), and the inverted light curve scores 3.4 there. All six transits are positive, four of the ten strongest 2.6 h dips anywhere in the data fall on the ephemeris, the folded dip lasts about 2 h where a central transit on this star would last 1.98 h, and my difference images fit the target. The 3332 ppm depth gives about 2.0 Earth radii. The star is a flaring rotational variable, and the six depths scatter (chi2 32 for 5 dof).",
+  "evidence": [
+    "SPOC s0014-s0086 TCE 01: 3633 ppm, 2.58 h, fit SNR 7.5; its own fit gives a/R* 21.2, b 0.90 (TIC values give a/R* 48.5). SPOC rated 0 of 3 difference images good; its centroid is 8.2\" +- 5.9\" from the TIC position.",
+    "Single transits (BTJD, ppm, +-865-888): 1713.23 2043, 1725.77 3032 (S15); 3543.24 7048, 3555.78 2315 (S82); 3568.31 606, 3580.84 1897 (S83). In my fold (all-sector baseline) odd epochs give 2415 +- 505, even 3610 +- 502 ppm; phase 0.5 at -178 ppm.",
+    "Flare-clipped fold (points 3 sigma high and the 30 min after them removed, 3.2% of data): box depth 3835 +- 527 (1.0 h), 3332 +- 372 (2.0 h), 2562 +- 318 ppm (2.76 h); folded profile in 0.5 h bins: 3253-4217 ppm from -0.75 to +0.75 h, 1087 ppm at +1.25 h.",
+    "Noise test (sliding 2.58 h boxes): 10 dips and 9 brightenings of 3 sigma or more in 94 days; the dips on the ephemeris rank 1st (4.6 sigma), 4th, 6th and 9th. Without clipping, BLS gives 7.0 at P (the light curve's top peak), and the inverted light curve reaches 11.1 at 27.19 d (flares).",
+    "My stacked difference images (S15, S82, S83): best point 6.2\" from the TIC position, target within dchi2 9.0; the G 15.30 star at 13.3\" (Teff 8660 K; would need a 1.2% eclipse in RP) fits worse by 56.2.",
+    "Star: G 14.02, Tmag 12.85, RUWE 1.09, Gaia VarFlag VARIABLE and class SOLAR_LIKE; VSX lists it as a rotational variable. TIC 0.31 Rsun, 0.29 Msun; contamination ratio 0.25. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
