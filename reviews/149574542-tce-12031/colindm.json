@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HD 39259 (A3m Am star, Teff ~7400 K, 2.2 R_sun). Folding all 26 SPOC sectors of PDCSAP flux at 12.0308 d with only a per-sector linear trend removed shows the 'transit' is the trough (~-160 ppm) of a periodic signal that is followed ~1 d later by a +270 ppm brightening, the same in years 1, 3 and 7. A transit can't make that brightening. The shape and the power at exact orbital harmonics (P/2, P/3, P/4) look like a heartbeat (eccentric binary at periastron), which is common for Am stars. The pixels and faint neighbours put the variation on the target, so this is not a blend.",
+  "evidence": [
+    "Full-orbit fold (0.02 phase bins, PDCSAP, per-sector linear detrend only): -126/-152/-159/-135 ppm at phase -0.06..0, then +169/+253/+266/+207 ppm at phase +0.06..+0.12, flat (~-30 ppm) elsewhere.",
+    "Coherent over 7 years: dip/bump extremes Y1 (S4-13) -192/+259 ppm, Y3 (S27-39) -133/+259 ppm, Y7 (S87-98) -171/+319 ppm. Same phase each year, so not spots, which would wander.",
+    "Lomb-Scargle of the PDCSAP: the strongest peaks are exactly 3.000, 2.000 and 4.000 times 1/P (4.0104, 6.0155 and 3.008 d). The signal is a non-sinusoidal periodic light variation, not a narrow box.",
+    "Flattened fold (window 3x duration) shows the residual brightening at +1.3..+1.9 durations as -50 to -67 ppm (above baseline) next to the 93 ppm dip. vet.py's wave check: 224 ppm p-p, coherence 0.92, noise ratio 1.9 (threshold 2.0, a near miss).",
+    "Per-sector box depths range from -156 (S4) to +308 ppm with about 65 ppm errors. Per-year depths are 99, 100 and 82 ppm. Odd/even 84 vs 103 ppm, consistent.",
+    "Duration 14.4 h is 1.85x the longest central transit for a 1.68 M_sun, 2.21 R_sun star, which is also hard to explain as a planet.",
+    "SIMBAD: HD 39259, spectral type A3mA7-F0 (Am). Am stars are mostly spectroscopic binaries. Gaia DR3: RUWE 0.87, NSS 0, no RV time series. No VSX entry at the target.",
+    "Neighbours: no Gaia star within 50\" brighter than G=18.7 (dG >= 9.4, <= 180 ppm of the flux), too faint for a 430 ppm peak-to-peak signal. The nearest bright one is G 15.3 at 51\" (VSX SR|M, P 723 d), at the wrong period.",
+    "Pixels (SPOC TPF S96-98, aperture sum): the bump phase is brighter by 251, 261 and 144 ppm and the dip phase dimmer by 70, 33 and 94 ppm. The |difference| centroid is within 0.7-3.7\" of the target, so the variation is in the raw pixels on the target, not a PDC artefact."
+  ],
+  "model": "claude-opus-5-5"
+}
