@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "Two-sector SPOC TCE at 6.25049 d (S22 and S48, 7 events, 2.15 h box, about 410 ppm). Found no TOI, CTOI, or planet, no variable star, and no bright neighbor. The dip is present in both sectors, all 7 events dip, odd/even and secondary tests are clean, the red-noise null sits about 10 times below the signal, and the duration fits the star. No check rules it out. Only two sectors exist, so the period has limited support. This is not a planet claim.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or confirmed planet. VizieR VSX: no variable within 60 arcsec. Gaia DR3: single star (NSS 0), RUWE 0.94, distance 114 pc.",
+    "TIC neighbors within 60 arcsec are Tmag 17.3 or fainter (target 10.3). The nearest, 19.7 arcsec away (G 19.5), holds about 0.03 percent of the flux, too little for a 408 ppm dip.",
+    "Per-sector depth: S22 311 +- 72 ppm, S48 551 +- 83 ppm (2.2 sigma apart). CROWDSAP 0.999 and 0.998, so dilution does not explain the gap.",
+    "Per-event depths (raw flux, local baseline): 7 of 7 positive, 215 to 551 ppm each, error about 145 ppm; mean 432 ppm.",
+    "Odd 433 +- 83 ppm, even 398 +- 72 ppm (0.3 sigma apart). Secondary at phase 0.5: -6 +- 55 ppm, so no secondary eclipse.",
+    "Red-noise null, 300 random phases: std 39 ppm, 99th percentile 69 ppm, max 90 ppm, versus 413 ppm real depth (about 10 times the std).",
+    "Blind BLS 1-40 d: top peak 6.25053 d (SNR 8.0); other top peaks are harmonics of it. Fine scan 6.05-6.45 d: next alias 6.22373 d at SNR 5.7.",
+    "Phase-free BLS within 1 percent of P: S22 best 6.2411 d (SNR 4.8, 361 ppm); S48 best 6.2452 d (SNR 7.0, 588 ppm).",
+    "Duration 2.15 h versus 2.75 h for a central transit at a/R* 17.35 (ratio 0.78). Radius 1.8 Earth radii for R* 0.81 Rsun.",
+    "SPOC centroid (per-event weighted): 0.13 +- 0.18 millipixels column, 0.30 +- 0.25 row (0.7 and 1.2 sigma). Consistent with an on-target dip, not decisive.",
+    "Systematics: no flagged cadences near events. SAP background in and out agrees within 1 percent at 6 of 7 events (6 percent at 1916 BTJD). Raw PDCSAP Lomb-Scargle 1-20 d: no peak above power 0.002.",
+    "Not run: pixel difference image (408 ppm at SNR 10 is too shallow to localize), V-versus-U shape fit, other sector products (SPOC, QLP, and TESS-SPOC all list only S22 and S48)."
+  ],
+  "model": "claude-haiku-5-5"
+}
