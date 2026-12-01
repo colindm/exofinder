@@ -1,0 +1,13 @@
+{
+  "verdict": "planet-like",
+  "summary": "This TCE is most likely the validated planet TOI-261.02 at a different period. ExoFOP lists TOI-261.02 at 13.0394 d, 4.92 h; this TCE is 10.2143 d, 4.80 h, and the two ephemerides share the BTJD 1402.77 transit. Against local baselines, the six 10.2143 d times give 592, 423, 532, 500, 561 and 528 ppm (+-56-67) in S3, S30 and S107. The 13.0394 d times give 667 ppm at 1389.73 in S3, then 8, 40, 11 and 9 ppm (+-55) in S30 and S107. Odd and even depths agree, the fold is 3 ppm at phase 0.5, and the dip sits on the target with no Gaia source within 60\".",
+  "evidence": [
+    "SPOC s0001-s0036 run: TCE 01 at 3.36393 d (TOI-261.01, 422 ppm) and TCE 02 at 10.2143 d (this one: 533 ppm, 4.80 h, b 0.46, fit SNR 13.1). SPOC rated 2 of 2 difference images good; its centroid is 5.8\" +- 7.2\" from the TIC position.",
+    "ExoFOP TIC 63898957 = TOI-261 (HIP 4739): TOI-261.01 CP at 3.3639254 d; TOI-261.02 CP at 13.0393586 d, epoch BJD 2458389.727185, 4.92 h, noted as 'ambiguous period; many transits; period validated as 13.04 days (S Giacalone 2020)'.",
+    "My fold with TOI-261.01 masked (1.20 d running median, transits masked from the trend): 475 +- 24 ppm; S3 437, S30 502, S107 486 ppm (+-40-45), chi2 1.4 for 2 dof; odd 472 +- 41, even 469 +- 29; 6 of 6 single transits positive, chi2 4 for 5 dof; phase 0.5 at 3 ppm.",
+    "The 667 +- 55 ppm dip at BTJD 1389.73 (S3) lies on the 13.0394 d ephemeris and on neither the 10.2143 d nor the 3.3639 d one. With the shared 1402.77 transit it gives a 13.04 d spacing inside S3, which may be how that period arose.",
+    "Geometry: TIC 1.28 Rsun, 1.07 Msun gives a/R* 15.8 and a 4.93 h central transit at 10.214 d; 4.80 h fits b about 0.3 (SPOC's fit: 0.46). I stacked difference images from S3, S30 and S107; the target fits within dchi2 1.1 of the best point.",
+    "Star: Gaia DR3 2345033662373296768, G 9.43, 114 pc, Teff 5968 K, RUWE 1.25. 'Alopeke speckle: no companion to delta 4.79 mag at 0.5\"."
+  ],
+  "model": "claude-opus-5-5"
+}
