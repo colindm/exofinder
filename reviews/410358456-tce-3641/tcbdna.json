@@ -1,0 +1,12 @@
+{
+  "verdict": "planet-like",
+  "summary": "TCE 02 at 3.641 d may be a second planet of TOI-3268, whose PC TOI-3268.01 is SPOC TCE 01 at 1.8641 d. With TCE 01 masked, my fold is 889 +- 105 ppm (SNR 8.5); the five sectors give chi2 3.3 for 4 dof, 26 of 28 events are positive, odd and even agree (990 vs 827, +-135-168), phase 0.5 is at 4 ppm, BLS peaks at P (9.0; inverted 3.8 there), and my difference images fit the target. Caveats: the 1.12 h duration needs b about 0.96 for the TIC star (SPOC's fit wants a/R* 24.3 instead), and an unresolved companion 0.8-1.2\" away could host it with a ~0.9% eclipse.",
+  "evidence": [
+    "SPOC s0001-s0096 run: TCE 01 at 1.86413 d (4330 ppm, 1.56 h, fit SNR 57.8; TOI-3268.01 PC at 1.8641295 d) and TCE 02 at 3.64103 d (this one: 1041 ppm, 1.12 h, fit SNR 8.8; its own fit gives a/R* 24.3, b 0.32). SPOC rated 0 of 5 difference images good.",
+    "My fold with TCE 01 masked (0.75 d running median, transits masked from the trend): 889 +- 105 ppm; S65 997, S66 744, S67 528, S93 1141, S94 890 ppm (+-208-282); 28 single events, 93% positive, chi2 32 for 27 dof; phase 0.5 at 4 ppm; strongest other dip SNR 2.4.",
+    "BLS over 0.3-15 d: light curve top 9.0 at 3.64101 d; inverted light curve 3.8 at P, top 10.3 at 13.77 d. Periodogram peaks (1.07-4.83 c/d, 235-287 ppm) are not at k/P.",
+    "My stacked difference images (5 sectors): best point 4.7\" from the TIC position; the target fits worse by dchi2 3.9 and the Gaia companion at 0.8\" (G 14.80) by 6.2; other Gaia stars by 10-42. ExoFOP speckle (832 nm): a companion at 1.19\", PA 353.9, 2.38 mag fainter, probably the same star.",
+    "Star: Gaia DR3 4611966432549312000, G 12.47, 273 pc, Teff 4937 K, RUWE 1.21; TIC 1.02 Rsun, 0.91 Msun, a/R* 9.46; the longest (central) transit at 3.641 d would last 2.95 h."
+  ],
+  "model": "claude-opus-5-5"
+}
