@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.197 d dip is not box-shaped and sits on a near-sinusoidal variation of this F star (Teff 6803 K). A box of the 221 ppm fold depth and 3.70 h would put 55 ppm at 1/P and 51 ppm at 2/P; the light curve has 188 ppm at 1/P and 20 +- 8 ppm at 2/P. The strongest periodogram peak, 0.8373 c/d (197 ppm, 1.194 d), sits next to 1/P = 0.8352 c/d, and vet.py measured the wave at P at 3.54 times its control periods. Single events are inconsistent (chi2 280 for 57 dof), the phase scan shows a dip of SNR 15.7 and a brightening of 14.8 against the fold's 17.0, and SPOC's secondary has MES 5.01.",
+  "evidence": [
+    "SPOC s0001-s0036 TCE 01: fit SNR 9.7, 160 ppm, 3.70 h, a/R* 2.01, b 0.69; secondary max MES 5.01 at 0.864 d. SPOC rated 3 of 3 difference images good; TIC centroid offset 6.2\" +- 6.5\"; ghost diagnostic 7.44 core, 3.98 halo.",
+    "Lomb-Scargle of PDCSAP (S31-S33): 0.8373 c/d (197 ppm), 2.5065 (59), 0.9058 (55), 0.7860 (54). Semi-amplitude at k/P against a 221 ppm, 3.70 h box: 188/55, 20/51, 59/44, 19/35, 16/25 ppm for k=1-5.",
+    "My fold (0.93 d running median, transits masked from the trend): 221 +- 13 ppm (SPOC's fit: 160 ppm); S31 246, S32 173, S33 241 ppm (+-22); 58 single events, chi2 280 for 57 dof; odd 245 +- 18, even 197 +- 18. vet.py: removing the wave leaves 0.64 of the dip.",
+    "BLS over 0.3-15 d: 13.0 at the candidate period on the light curve and 11.4 on the inverted light curve. My stacked difference images fit the target within dchi2 4.9 of the best point.",
+    "Star: Gaia DR3 4795377479006564224, G 9.97, 395 pc, Teff 6803 K, RUWE 0.85; TIC 2.57 Rsun, 1.50 Msun, a/R* 2.1. ExoFOP lists no TOI, CTOI or follow-up; VSX has only a rotational variable 108\" away."
+  ],
+  "model": "claude-opus-5-5"
+}
