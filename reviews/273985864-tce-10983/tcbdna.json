@@ -1,0 +1,12 @@
+{
+  "verdict": "unsure",
+  "summary": "Gaia DR3 4618022851832408832 (G 11.10, Teff 5417 K) sits 5.5\" from the target with the same parallax (7.45 vs 7.46 mas) and 4.5 times its RP flux: a wide pair at 134 pc. In my difference images the target fits worse than the best point by dchi2 24.9, the companion by 39.2. Of ten 10.983 d events, eight are positive and two near zero (-112, -25 ppm, +-620). The 5.33 h duration is 1.75 times the 3.04 h central maximum for the 0.66 Rsun target, and the inverted light curve's BLS top (15.4 at 30.5 d) exceeds the 11.0 at P. On the companion the dip would be about 290 ppm.",
+  "evidence": [
+    "SPOC s0001-s0069 run: TCE 01 at 10.983 d (this one: 3749 ppm, 5.33 h, b 0.95, fit SNR 11.6) and TCE 02 at 3.42394 d (1972 ppm, fit SNR 8.9). SPOC rated 1 of 6 difference images good; its centroid is 1.6\" +- 3.5\" from the TIC position.",
+    "Events (BTJD, ppm, local baseline, +-616-651): 2045.02 2511, 2056.00 1594, 2077.97 2005, 2363.53 2803, 2374.51 -112, 3099.39 1891, 3121.35 -25, 3132.34 2132, 3143.32 3180, 3165.28 2019. My fold with TCE 02 masked, all-sector baseline: 1312 +- 186 ppm (SNR 7.0).",
+    "Companion: 4.9\" E, 2.6\" S of the target; RP 10.53 against 12.18, flux ratio 0.22. A 1312 ppm dip on the target is about 289 ppm on the companion. My stacked difference images: best point 3.4\" from the TIC position, on the side away from the companion.",
+    "BLS over 0.3-33 d: light curve 11.0 at P, top 11.1 at 29.09 d; inverted light curve 6.4 at P, top 15.4 at 30.50 d. Phase scan: strongest other dip SNR 8.3 at phase 0.76 (1680 ppm).",
+    "Target: Gaia DR3 4618022851832408704, G 13.02, 134 pc, Teff 4429 K, RUWE 1.13; TIC 0.66 Rsun, 0.67 Msun, a/R* 27.6. ExoFOP lists no TOI or CTOI for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
