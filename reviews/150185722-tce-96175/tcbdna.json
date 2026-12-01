@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 96.175 d dip is seen in S4 and S7, weakly in S11, and not in S39 or S89. Against their own surroundings the five events measure 820 +- 36 (S4, BTJD 1411.37), 397 +- 30 (S7), 77 +- 33 (S11), 9 +- 32 (S39) and 11 +- 30 ppm (S89) in PDCSAP. The dominant S4 event starts 0.5 d after the sector's data begin, with quality flags set nearby. The 12.6 h duration is 1.59 times the longest central transit this 0.90 Rsun star allows at 96 d (7.9 h). BLS scores 9.8 at P, against 21.0 at 215.8 d for the light curve and 22.4 at 198.6 d for the inverted light curve.",
+  "evidence": [
+    "SPOC s0001-s0013 TCE 01: 314 ppm, 12.60 h, b 0.24, fit SNR 7.7, Rp 1.79 Re. SPOC rated 0 of 2 difference images good. vet.py could not measure centroids (transit not visible in the pixels).",
+    "SAP per event: 1049 +- 47, 528, 341, 68, -21 ppm (+-29-47). Quality flags within one duration: 136 (S4), 164 (S7), 128 (S11); none in S39 and S89.",
+    "Triage fold (3.15 d running median, 22 sectors): 165 +- 16 ppm, carried by the S4 and S7 events; odd 356, even 109 (+-18-34). In S4 and S7 my difference images put the target 534-702 dchi2 above the best-fit point.",
+    "Star: Gaia DR3 5284354248618880512, G 9.39, 59 pc, Teff 5498 K, RUWE 0.88; TIC 0.90 Rsun, 0.85 Msun, a/R* 93. ExoFOP has no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
