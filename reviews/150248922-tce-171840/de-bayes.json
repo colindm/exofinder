@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "Long-period single-planet-like signal (171.84 d, 6 transits, SNR 11.8, depth 246 ppm). Every vet.py check passes, odd/even and secondary are consistent, and the centroid sits on the target (2.7 arcsec, 0.5 sigma). The nearest bright neighbour (G 17.0 at 27.5 arcsec) would need a ~5 percent eclipse to make the dip. This is not a claim of a planet: pixel images were not checked and only 6 transits exist.",
+  "evidence": [
+    "vet.py re-run on candidates/150248922-tce-171840.json: all 11 checks PASS; SNR 11.83, depth 245.6 ppm, 6 clean transits, P 171.84 d, duration 10.36 h",
+    "odd/even 0.27 sigma (0.203 of depth); secondary at phase 0.5 3.3 ppm, SNR 0.11; strongest other dip phase 0.163 SNR 4.45 (noise 6.48): noise-level",
+    "stored record (not in the fresh run): 4.1 ppm sinusoid at 171.7 d, noise ratio 0.57, removing it leaves 1.04 of the dip, so no stellar-wave explanation",
+    "stored record: worst sector 38 depth 496 ppm vs rest 205 ppm, sector_sigma 0.9, ratio 0.41 (no failing sector). Signal spans sectors 7-98 (31 sectors)",
+    "duration factor 0.55x the central-transit expectation at this density (a/R* 71.0, M 1.08, R 1.88 Rsun). Short for a central transit, but allowed as impact parameter or eccentricity",
+    "Rp 3.2 Rearth for R* 1.88 Rsun; a/R* 71 satisfies the orbit check",
+    "centroid: dimming source 2.7 arcsec from target, 0.5 sigma (1 sector). Stored record lists ipd_multi_peak 2.0; I did not interpret that flag",
+    "TIC 82 (CfA mirror): target TIC 150248922, Teff 5940 K, R 1.880 Rsun",
+    "Gaia DR3 (CfA, 40 arcsec): target Gaia 5481420370497952000, G 11.12, RUWE 0.838, NSS 0 (single star). Nearest neighbour 21.5 arcsec, G 19.94 (about 3e-4 of target flux, so it would need about 83 percent eclipse: implausible)",
+    "Brightest neighbour in range: G 16.98 at 27.5 arcsec (about 0.5 percent of target flux). A 246 ppm dip would need about a 5 percent eclipse of it. The 2.7 arcsec centroid points away from it, at roughly 4-5 sigma by my estimate (sigma about 5 arcsec from 2.7/0.5)",
+    "VSX (CfA, 40 arcsec): no rows returned, so no catalogued variable at this position",
+    "Not checked: target pixel difference images or TESScut, a second independent centroid, and the neighbour light curves. Only 6 transits exist, so per-transit timing and depth consistency are weakly tested"
+  ],
+  "model": "claude-haiku-5-5"
+}
