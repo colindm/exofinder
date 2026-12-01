@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.019 d signal is a 0.3396 d variation folded at three times its period. Its semi-amplitude is 104 and 60 ppm at 3/P and 6/P but 7 and 3 ppm (noise level) at 1/P and 2/P, where vet.py's 238 ppm box would give 48 and 45. After prewhitening, dips of 82, 79 and 69 +- 7 ppm sit at phases 0, 1/3 and 2/3 (raw S39: 236, 232 and 258 ppm), and their size and phase change between sectors. A transit every 0.34 d would need a/R* 1.37 and could last at most 2.15 h, shorter than the observed 2.49 h. The variation comes from the A star or an unresolved G 16 star 2.9\" away.",
+  "evidence": [
+    "SPOC s0001-s0069 TCE 02 of 2: MES 7.3, DV SNR 11.4, 195 +- 21 ppm, 2.49 h, 64 transits. DV also found a 'secondary' of 160 +- 20 ppm at MES 7.4 at 0.680 d (phase 0.667) and an implied planet temperature of 8615 K, flagged at 3.3 sigma. TCE 01 is a 0.256 d, 0.48 h signal.",
+    "Star: TIC Teff 8890 K, 1.95 Rsun, 2.24 Msun, Tmag 8.18; Gaia DR3 5949024558243726080, G 8.25, RUWE 0.95. Lomb-Scargle of PDCSAP (S12, S39, S66, S104) shows delta Scuti p modes at 37.17 and 19.56 c/d and low-frequency peaks at 2.95 and 5.89 c/d.",
+    "Semi-amplitude at harmonics of 1/P in raw PDCSAP: k=1 7 ppm and k=2 3 ppm (nearby noise 7 and 4), k=3 104 ppm (13x noise), k=4 6, k=5 3, k=6 60, k=8 12 ppm. vet.py's 238 ppm box, 2.49 h long, at this period would give 48, 45, 41, 36, 30 and 24 ppm for k=1-6.",
+    "After prewhitening 30 other frequencies per sector, the box dip is 82 +- 7 ppm at phase 0, 79 +- 7 at phase 1/3 and 69 +- 7 at phase 2/3; phase 0.5 is at -35 +- 7 ppm. Phase 0 is deeper than the mean of phases 1/3 and 2/3 by 8 +- 9 ppm.",
+    "Raw PDCSAP per sector, dip at phases 0, 1/3 and 2/3 (ppm, +-13-17): S12 82/42/18, S39 236/232/258, S66 71/21/67, S104 250/271/185. A planet on a 1.019 d orbit would produce a dip only at phase 0.",
+    "After prewhitening, the phase-0 depth is 41, 168, 19 and 80 ppm (+-14-15) in S12, S39, S66 and S104; S39 and S66 differ by 7 sigma. The 3/P sinusoid has 77, 157, 103 and 135 ppm, with its minimum at 0.82, 0.98, 0.17 and 0.98 of its cycle.",
+    "In the prewhitened fold, a box alone improves chi2 by 118 (dBIC -108); sinusoids at k=1-8 improve it by 456 (dBIC -279). Adding the box to those sinusoids improves chi2 by 11 for one parameter and leaves BIC unchanged.",
+    "As a transit, a 0.3396 d period puts the orbit at a/R* 1.37 for 2.24 Msun and 1.95 Rsun. A central transit there lasts at most 2.15 h, shorter than the observed 2.49 h.",
+    "VSX lists an eclipsing binary 64\" away (Gaia DR3 5949023042111009024, G 18.7, P 0.33485 d). At 10.4 mag fainter it adds at most about 22 ppm even with its full 0.44 mag eclipse in the aperture, and its period does not match 0.33958 d.",
+    "Gaia DR3 has a G 15.98 source 2.9\" away (no BP/RP, RUWE 3.66) that TESS pixels cannot separate from the target, so the 0.34 d variability may belong to either star. SPOC's difference-image centroid is 5.2\" from the target (1.3 sigma).",
+    "vet.py's 4-harmonic fit to the fold outside transit has 210 ppm peak to peak, about twice the 104 ppm 3/P semi-amplitude, and leaves 0.21 of the dip once removed. It also found a second dip at phase 0.331 (SNR 7.7). The wave check passed because its noise ratio, 1.75, is below the 2.0 threshold."
+  ],
+  "model": "claude-opus-5-5"
+}
