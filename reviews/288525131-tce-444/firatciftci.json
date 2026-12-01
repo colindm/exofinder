@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 208 ppm box at 0.4445 d is the trough of a smooth sinusoid. The star (Teff 6923 K, G 8.1) pulses at several frequencies, and the candidate frequency sits in a cluster near 2.25 c/d. The fold is not box-shaped, the depth changes sign between sectors, and the best period drifts about 2% from sector to sector. No TOI, CTOI, or nearby eclipsing binary explains it.",
+  "evidence": [
+    "ExoFOP: no TOI, CTOI, or planet on TIC 288525131; TIC contamination ratio 0.0076.",
+    "Neighbors: no Gaia DR3 source within 60 arcsec brighter than G 16. VSX EB Gaia DR3 2296668757208224000 (P 0.30643 d) sits about 71 arcsec away and its period is not a simple ratio of 0.4445 d.",
+    "SPOC 2-min PDCSAP, 21 sectors (S14 to S86, 1980 d span), 336,375 cadences after the default quality mask.",
+    "Blind BLS 1 to 40 d (binned 10 min): top peaks at 1.3294, 1.6618, and 1.9942 d are exact 4x, 5x, and 6x multiples of 0.33236 d, so the strongest periodicity is not at 0.4445 d.",
+    "Prewhitening 0.2 to 12 c/d: 3.009 c/d at 590 ppm, then 3.30, 2.96, and 3.13 c/d at 370 to 380 ppm, plus a 2.2486 to 2.2514 c/d cluster (179, 157, 139, and 148 ppm); 2.2497 c/d (the candidate) has 175 ppm amplitude.",
+    "Fold at 0.4444977 d, 30 bins: smooth sinusoid from -201 to +128 ppm across phase, not a flat-bottomed box.",
+    "Odd and even depths 182 and 234 ppm (difference 52 ppm, 1.1 sigma per vet.py); secondary at phase 0.5 is -77 ppm (no eclipse of a companion).",
+    "Per-sector depth at the fixed ephemeris: +618 ppm (S40) and +554 (S41), but -319 (S26), -105 (S25), -73 (S52), and -153 (S58), so the sign flips.",
+    "Phase-free BLS per sector (P within 1%): every sector shows a signal at 186 to 980 ppm, with best periods spanning 0.4400 to 0.4489 d. A transit keeps its period across sectors.",
+    "Red-noise null at 300 random phases: std 104 ppm, 99th percentile 177 ppm, max 178 ppm, median -22 ppm, versus the 208 ppm real depth.",
+    "Background (sap_bkg) in-transit to out-of-transit ratio at P is 1.004, so no background-driven dip at this period.",
+    "Not run: pixel difference image and centroid (208 ppm is below the per-cadence noise of a G 8.1 star), flattening-window sensitivity, and a per-transit SNR table."
+  ],
+  "model": "claude-haiku-5-5"
+}
