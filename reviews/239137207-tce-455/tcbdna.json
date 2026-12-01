@@ -1,0 +1,13 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The star is rho Gem (HR 2852, Tmag 3.83, Teff 7003 K), and its light curve is dominated by a 0.7317 c/d oscillation (417 ppm, period 1.3667 d). SPOC's three TCEs sit near 1, 3 and 5 times that frequency: TCE 02 at 1.36645 d, TCE 03 at 0.273291 d and this TCE at 0.455309 d. Its 1/P is 2.1963 c/d; the periodogram has a 106 ppm peak at 2.1954 c/d, and fitted at exactly 1/P the light curve has 60 ppm, where a box of my 26 ppm fold depth gives 7 ppm. The depth changes sign between sectors (S60 456, S71 -321, S72 -328 ppm), and my fold is 168 ppm brighter at phase 0.5 than outside transit.",
+  "evidence": [
+    "SPOC s0014-s0060 run: TCE 01 at 0.455309 d (this one: 25 ppm, 1.50 h, fit SNR 7.5), TCE 02 at 1.36645 d (83 ppm, 5.00 h, fit SNR 9.1), TCE 03 at 0.273291 d (36 ppm, 1.01 h, fit SNR 9.7). SPOC rated 0 of 6 of its difference images good. S71 and S72 are after this run.",
+    "Lomb-Scargle of PDCSAP (8 sectors): 0.7317 c/d (417 ppm), 0.6612 (111), 2.1954 (106), 0.8023 (103). Semi-amplitude at k/P measured/box, k = 1-4: 60/7, 21/6, 3/5, 3/4 ppm.",
+    "My fold with TCEs 02 and 03 masked (0.75 d running median, transits masked from the trend): 26 +- 5 ppm; per sector S20 242, S44 92, S45 66, S46 102, S47 64, S60 456, S71 -321, S72 -328 ppm (+-13-27), chi2 2517 for 7 dof; 29% of 38 single events positive.",
+    "BLS over 0.3-15 d: light curve top 81.3 at 0.68322 d (half of 1.366 d), 26.9 at P; inverted light curve top 76.8 at 1.36654 d, 32.9 at P.",
+    "Star: Gaia DR3 892160231749198848 (rho Gem, GJ 274 A), G 4.09, 18 pc, RUWE 3.84; saturated in TESS; my own difference-image stack failed on the saturated pixels. VSX lists it as a suspected variable (NSV 17482). ExoFOP lists no TOI or CTOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
