@@ -1,0 +1,12 @@
+{
+  "verdict": "unsure",
+  "summary": "The light curve shows 104 +- 9 ppm at 4.3755 d over 34 sectors, about 1.05 Earth radii on a 0.94 Rsun G star; odd and even agree (89 vs 120 +- 13 ppm), phase 0.5 is at -2 ppm, BLS peaks at P (8.9, against 3.5 for the inverted light curve), and the 2.51 h duration is 0.90 of the central maximum. Stacked difference images over 15 sectors fit best 19.7\" away (3.0\" E, 19.5\" N); the target fits worse by dchi2 60.7 and a G 19.57 star 13.8\" away by 14.9, which would need a 37% eclipse. SPOC's 34-sector centroid sits 4.7\" +- 5.2\" from the TIC position.",
+  "evidence": [
+    "SPOC s0001-s0096 run: TCE 01 at 4.37554 d (this one: 110 ppm, 2.51 h, b 0.50, fit SNR 9.1) and TCE 02 at 1574.96 d (705 ppm, fit SNR 7.6). SPOC rated 4 of 34 difference images good; its mean centroid offset is 4.66\" +- 5.24\".",
+    "My fold with TCE 02 masked (0.75 d running median, transits masked from the trend): 104 +- 9 ppm (SNR 11.3); sectors -152 (S27) to 292 ppm (S8), +-46-70, chi2 103 for 33 dof; 73% of 178 events positive. Phase scan: strongest other dip SNR 2.9.",
+    "Stacked difference images (Gaussian PSF): S87-S90 and S93-S96 alone best at 18.2\" N; S1-S8 dominated by S4 (target-PSF depth -1184 ppm, dchi2 712), which I dropped; the 15 sectors S1-S3, S5-S8, S87-S90, S93-S96 together best at E+3.0\" N+19.5\" (target dchi2 60.7); per-sector best points scattered.",
+    "Neighbours: Gaia DR3 5495439689211512192 (G 19.57) at 7.6\" E, 11.5\" N (dchi2 14.9) would need a 36.8% eclipse in RP; Gaia DR3 5495439693506775936 (G 19.01) at 8.3\" (dchi2 37.3) a 14.1% eclipse. A seeing-limited ground transit check of these stars would test the host.",
+    "Star: Gaia DR3 5495439659148581632, G 10.42, 122 pc, Teff 5745 K; TIC 0.94 Rsun, 1.00 Msun, a/R* 12.0. ExoFOP lists no TOI, CTOI, imaging or spectra for this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
