@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "A second eclipse sits at phase 0.550 of the 5.272443 d ephemeris, so this is probably an eccentric eclipsing binary. Scanning phases 0.30-0.80 for the strongest dip finds 4658 ppm at phase 0.550 with the same 1.36 h width as the 5637 ppm primary (SNR 9.3 against 9.9). Its 11 covered epochs in the same three sectors give 2116-7545 ppm (errors 1500-1760), all positive. A secondary of 4658 ppm, 0.83 of the primary, implies two stars of similar brightness. The target's Gaia RUWE is 8.03, and a G 14.29 star of similar brightness lies 11\" away, so the binary could be either star.",
+  "evidence": [
+    "SPOC TCE 01 (S2-S72) reports 6796 ppm, 1.36 h, b 0.10, fit SNR 10.0 and Rp 7.58 Re; SPOC rated none of its 3 difference images good. The 1.36 h duration is 0.47 of the longest central transit for the TIC star (2.91 h).",
+    "Triage (S42, S43, S70) gives the primary 5637 +- 569 ppm over 10 events (chi2 10 for 9 dof), against SPOC's model depth of 6796 ppm, with odd 5817 and even 5438 ppm. On the same light curve inverted BLS power is 19.5 at 13.36 d and upright power 9.3 at the TCE period.",
+    "The target is Gaia DR3 2578219187902664576 (G 14.09, TIC Teff 5520 K, 0.91 Rsun, 596 pc). ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
