@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Thirteen Kepler quarters of this star, KIC 6021840 (497 ppm per point), folded at 26.756054 d over all phases show at most 62 ppm (1 sigma about 20 ppm), so a 1.5% dip on it is excluded; BLS over 26-27.5 d finds at most 101 ppm. In TESS (Tmag 14.9) the three events sit on background rises of 7%, 29% and 58% of the star's flux. Fitting quadratic baselines within 1.5 d of each, the PDCSAP depths are 10571, 4096 and 20150 ppm, but the SAP depths are 4571 +- 2038, -377 +- 459 and 2669 +- 442 ppm, so most of each PDCSAP dip comes from the background correction.",
+  "evidence": [
+    "SPOC TCE 01 (S14-S86) reports 15185 ppm, 9.14 h, b 0.06, fit SNR 7.7 and Rp 14.33 Re, with neither difference image rated good. The 9.14 h duration is 1.51 times the longest central transit for the TIC star (6.07 h).",
+    "Triage's own baseline gives the events 5588, 13105 and 25769 ppm (chi2 31 for 2 dof). On the TESS light curve, inverted BLS power (14.6 at 46.47 d) beats upright (12.9 at 70.30 d); at the TCE period they are 9.3 inverted and 6.5 upright.",
+    "KOI-5222.01 on this star is a Kepler candidate at 367.68 d and 700 ppm. Kepler's 4\" pixels are smaller than TESS's 21\", so a neighbour outside Kepler's aperture could still contribute part of the S81 SAP dip."
+  ],
+  "model": "claude-opus-5-5"
+}
