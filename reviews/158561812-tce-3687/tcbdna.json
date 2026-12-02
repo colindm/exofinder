@@ -1,0 +1,11 @@
+{
+  "verdict": "planet-like",
+  "summary": "This TCE recovers KOI-531.01, still a Kepler candidate in the NASA Exoplanet Archive (3.687470 d, 5058 ppm, 1.07 h, no false-positive flags; Kepler's difference-image centroid is 0.03\" from the out-of-transit one). The TESS fold gives 3711 +- 258 ppm; the ten sectors give 1576-5088 ppm (chi2 13.4 for 9 dof), all 62 events are positive, odd and even epochs give 3851 and 3574 (+-366), phase 0.5 is at -2 ppm, and other phases reach SNR 2.6. The 1.08 h duration is 0.43 of the longest central transit across the K dwarf (2.51 h), so the chord is grazing and 5 Re is a lower limit.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 5625 ppm (model depth), 1.08 h, b 0.95, fit SNR 15.5, Rp 8.07 Re; centroid 2.7\" +- 3.1\" from the TIC position; SPOC rated 0 of 10 difference images good.",
+    "My TESS PSF fits are best about 11\" west of the target, where Gaia lists no source; the target's chi2 is 71.1 above that position and the G 13.67 star 13.7\" east 175.8 above it. Kepler's centroid, on 4\" pixels, is 0.03\" from the out-of-transit centroid.",
+    "ExoFOP imaging: Robo-AO excludes companions within delta 4.5 mag at 0.35\", IRCAL delta 4.3 mag at 1\". BLS power peaks at P (15.4); the inverted light curve gives 3.7 there.",
+    "Star: KIC 10395543, Gaia DR3 2130865736637343488, G 14.36, Teff 4320 K, 254 pc, RUWE 1.03; TIC 0.77 Rsun, 0.64 Msun."
+  ],
+  "model": "claude-opus-5-5"
+}
