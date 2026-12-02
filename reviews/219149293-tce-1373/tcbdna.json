@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.372978 d signal on this F star (Gaia Teff 6750 K, TIC 1.86 Rsun, 371 pc) falls at the minimum of a variation at 1/P and 2/P: the periodogram peaks at 0.7288 c/d (83 ppm; 1/P = 0.7283) and 1.4561 c/d (75 ppm; 2/P = 1.4567). Sinusoids fitted at k/P give 82, 72, 6 and 4 ppm for k = 1-4, where a 173 ppm, 5.8 h box gives 58, 49, 37 and 22, and the k = 3 and 4 terms sit at the 7-10 ppm noise level. The fold depth varies between sectors from 65 to 299 ppm (+-28-32; chi2 60 for 5 dof), and the 5.78 h duration is 1.68 times the longest central transit (3.45 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-39): 142 ppm, 5.78 h, b 0.90 (inconsistent with that duration), fit SNR 10.4, Rp 2.55 Re; centroid 7.2\" +- 11.0\" from the TIC position; SPOC rated 3 of 6 difference images good.",
+    "Triage fold (1.45 d running median; S28, S31-S34, S38): 173 +- 12 ppm; odd 155, even 192 (+-17); 80% of 94 events positive, chi2 358 for 93 dof. Phase scan: a 181 ppm dip at phase 0.95 (SNR 15.4).",
+    "BLS 0.3-15 d: 10.5 at P for the light curve, against 11.2 at 14.10 d for its inverse.",
+    "Star: Gaia DR3 4792435254610007680, G 10.71, RUWE 1.09; TIC 1.36 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
