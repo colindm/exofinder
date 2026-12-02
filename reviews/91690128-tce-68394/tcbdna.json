@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The three 68.394 d events on HIP 27878 (Teff 5810 K, G 7.6) are no deeper than the red noise in its light curve. A 10.96 h box slid along the 7 sectors with 2-min data (local baseline over +-3 durations; robust sigma 39 ppm) gives 133, 168 and 93 ppm at the S6, S44 and S72 epochs, and 313, 293, 263, 201 and 190 ppm at times away from the ephemeris. With a quadratic baseline over +-2 d the events are 143, 249 and 214 ppm in PDCSAP but 564, 175 and 64 ppm in SAP, so the depths differ between the two flux products and between events. No method separates them from the noise.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 2-72): 161 ppm, 10.96 h, b 0.49, fit SNR 7.8, Rp 1.84 Re. SPOC rated 0 of 2 difference images good; its centroid is 6.8\" +- 2.6\" from the TIC position.",
+    "Triage fold (2.74 d running median; S6, S33, S43-S45, S71, S72): 144 +- 10 ppm; its own per-event fit gives 61, 162, 133 ppm (+-17-19); the S72 one has the background moving by 1609 e/s in triage's measure. Phase scan: a 114 ppm dip at phase 0.85 (SNR 11.4).",
+    "BLS 0.3-205 d: 11.0 at P against tops of 14.5 at 40.30 d (light curve) and 19.9 at 76.13 d (inverted).",
+    "Star: Gaia DR3 3343249895225668992, G 7.62, 55 pc, RUWE 0.99; TIC 1.06 Msun. A G 13.67 star 3.7\" away would need about a 4% eclipse. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
