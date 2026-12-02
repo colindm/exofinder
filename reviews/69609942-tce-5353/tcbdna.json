@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "LM Lup is an alpha2 CVn-type chemically peculiar variable in VSX (Gaia DR3 classifies it as a slowly pulsating B star), and the 5.352596 d TCE folds its variability, not a transit. The seven covered events run from -38270 to 34565 ppm (+-1843-2097; chi2 1184 for 6 dof), and the two sectors give -13082 (S12) and 20253 ppm (S39). BLS finds 1.86266 d both upright (42.2) and inverted (48.0), against 14.0 and 14.8 at P, probably its rotation period. The same 8.24 h box at phase 0.91 gives a dip of SNR 25.2 and elsewhere a bump of SNR 25.3, against 12.2 at the ephemeris.",
+  "evidence": [
+    "SPOC TCE 03 (sector 39): 9191 ppm, 8.24 h, b 0.99, a/R* 3.06, fit SNR 7.2, Rp 16.11 Re; SPOC's TCEs 01 and 02 at 0.413462 and 0.207092 d come from the same light curve.",
+    "Triage fold (S12, S39, events weighted by their errors): 8121 +- 667 ppm; odd 12061, even 4397. My PSF fit in S39 puts the variation on the G 6.93 target, not the G 11.27 young star 9.2\" away (1140 against 11567 above the best position in chi2).",
+    "Star: LM Lup (HIP 78756, TYC 7855-01120-1), Gaia DR3 5997809579916196608, 142 pc, RUWE 1.02. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
