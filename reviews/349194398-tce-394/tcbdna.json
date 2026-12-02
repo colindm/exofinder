@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.393912 d TCE is one of several large sinusoids in the light of this M dwarf (Gaia Teff 3410 K, G 15.37), which is blended with a G 15.72 star 2.6\" away. Sectors 97-98 show 13782 ppm at 1.9232 c/d, 9452 ppm at 2.7763 c/d and 5698 ppm at 2.5386 c/d (1/P), plus peaks at 1.8541 and 1.9922 c/d. Sinusoids at k/P give 5698, 4313, 1026 and 503 ppm for k = 1-4, where a 12218 ppm, 1.69 h box predicts 4138, 3504, 2577 and 1521, the falloff of a smooth wave. BLS finds 0.5198 d (the 1.9232 c/d peak) at 68.1 upright and 66.6 inverted. The signals are consistent with rotation of one or both M dwarfs.",
+  "evidence": [
+    "SPOC TCE 01 (sector 98): 5845 ppm, 1.69 h, b 0.85, fit SNR 9.8, Rp 8.69 Re; centroid 2.1\" +- 2.5\" from the TIC position.",
+    "Triage fold (S97, S98): 12218 +- 261 ppm; sectors 10893 and 13710 ppm; 75% of 193 events positive, chi2 4342 for 192 dof. The same box at phase 0.05 gives a dip of SNR 44.3, against 46.8 at the ephemeris.",
+    "Star: Gaia DR3 5285693866097230592, 216 pc, RUWE 1.16; TIC 0.91 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
