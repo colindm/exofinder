@@ -1,0 +1,11 @@
+{
+  "verdict": "planet-like",
+  "summary": "A 1.356 d transit-like signal of about 1.7 Re sits on a rotationally variable K dwarf 39 pc away (Teff 5000 K, 0.81 Rsun). With a 0.6 d running median, a 1.53 h box gives 352 +- 14 ppm in PDCSAP and 465 +- 17 ppm in SAP; S25 and S79 give 372 and 327 ppm, phase 0.5 is at -18 ppm, and 39 other phases have SNR spread 2.99 and maximum 5.2, against 25.3 at the transit. SPOC puts the centroid 9.6\" +- 2.6\" off, but a difference-image fit with the target PSF plus one at the G 15.31 star 20\" northeast assigns the decrement to the target: 39 +- 11 and 53 +- 32 e/s, against 14 +- 7 and -3 +- 20 e/s.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 316 ppm, 1.53 h, b 0.30, fit SNR 12.4, Rp 1.45 Re; SPOC rated 2 of 2 difference images good. Triage fold: 293 +- 15 ppm; odd 308, even 282; 93% of 27 events positive.",
+    "The G 15.31 star would need a 13.3% eclipse (from RP) and the G 16.55 star 14\" southeast a 39% one. The 1.53 h duration is 0.88 times the central maximum (1.73 h).",
+    "The CTOI at 24.76975 d (TIC 21745087.01, about 200 ppm) is a different signal from this 1.356 d TCE. The star's periodogram is dominated by 0.2577 c/d (261 ppm), near a 3.9 d rotation. SAP is deeper than PDCSAP here; both detect the dip.",
+    "The star is Gaia DR3 1310150675243348736 (G 8.71, RUWE 1.05). Gaia flags it VARIABLE, VSX lists it as ROT, and TIC gives 0.85 Msun."
+  ],
+  "model": "claude-opus-5-5"
+}
