@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.438596 d signal on this M dwarf (Teff 3360 K, 0.50 Rsun) is mainly a sinusoid at P, as from spots on a fast rotator. The periodogram's top peak is 2.2800 c/d (9602 ppm semi-amplitude), equal to 1/P, with 4.5598 (2/P) and 9.1190 c/d (4/P). Sinusoids fitted at k/P give 9599, 3262 and 519 ppm for k = 1-3, where a box of the 8987 ppm fold gives 2694, 2377 and 1898. BLS scores the inverted light curve higher at P (88.5) than the light curve (70.4), and the 1.64 h dip lasts 1.87 times the longest central transit (0.88 h). SPOC's other two TCEs (0.3290, 0.3291 d) sit near 3P/4.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S96 run; my data add S98): 13829 ppm, 1.64 h, b 0.99, fit SNR 26.8, Rp 9.96 Re; centroid 1.4\" +- 2.7\" from the TIC position.",
+    "Triage fold (S87, S88, S98): 8987 +- 159 ppm (weighted); sectors 9363, 9858, 8313 ppm; odd 9027, even 8944. Phase scan: an 11610 ppm dip at phase 0.93 (SNR 73.1).",
+    "Pixel fits place the variation at the target (target-PSF depths 8790-10519 ppm per sector). Gaia sources within 45\" are G 16.7-20.6.",
+    "Star: Gaia DR3 5551022651992069376, G 14.95, RUWE 1.09; TIC 0.50 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
