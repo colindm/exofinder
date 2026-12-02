@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "This TCE folds a short-period binary in the aperture at 1.5 times its true period. The main peaks, 676 ppm at 4.6513 c/d and 813 ppm at 9.3030 c/d, are 2 and 4 times the frequency of SPOC's TCEs 02 and 03 (0.42992 d), as from a contact or ellipsoidal binary. At this TCE's 0.644927 d they fall at 3/P and 6/P: sinusoids fitted there give 670 and 681 ppm, while k = 1 and 2 are at the noise. TIC gives a contamination ratio of 0.71, my PSF fits put the best position 41-49\" south-east in all four sectors tested, and the twelve sector depths range from 404 to 1512 ppm (chi2 594 for 11 dof).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-9): 511 ppm, 1.51 h, b 0.25, fit SNR 16.1, Rp 2.10 Re; SPOC rated 8 of 8 difference images good (centroid 0.4\" +- 2.5\"). TCEs 02 and 03 are at 0.429919 and 0.429924 d.",
+    "The triage fold over 12 sectors gives 946 +- 14 ppm; odd 913, even 978. The target's chi2 is 189 to 644 higher than at the best PSF position. SPOC's centroid (0.4\" +- 2.5\") does not match this; HRCam imaging at 1\" finds no companion within 6.8 mag.",
+    "The target is TYC 8893-01354-1 (Gaia DR3 5482161024721559552, G 10.33, 138 pc, RUWE 10.3). ExoFOP lists no TOI or CTOI entry for it."
+  ],
+  "model": "claude-opus-5-5"
+}
