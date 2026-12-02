@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 10.029771 d TCE signal comes mostly from one of eleven covered events, at t=2497.23 (S43), and my PSF fit places that event off the target. There the dip is 39772 +- 348 ppm while SAP_BKG rises by 259 e-/s, and the S43 fit puts the source at E+49.5\" N+42.0\", 65\" away, with the target 2835 worse in chi2. The other ten events range from -466 to 2721 ppm (+-348-420), mean about 610 ppm, and three of them (1811, 1504, 2721) stand above the rest, on a star VSX lists as a rotational variable (HAT 260-0001840).",
+  "evidence": [
+    "SPOC TCE 01 (S42-S43): 2103 ppm, 1.85 h, b 0.54, fit SNR 7.9, Rp 3.84 Re; centroid 92.9\" +- 53.0\" from the TIC position; SPOC rated 0 of 2 difference images good.",
+    "In the triage fold the S43 sector averages 14835 ppm and the other four sectors -418 to 2868 ppm; odd epochs give 437 +- 147 and even 8999 +- 155, the even set holding the S43 event.",
+    "BLS power peaks at 24.98 d (97.7), against 44.0 at P. SPOC's centroid offset (92.9\" +- 53.0\") points away from the target as well.",
+    "Star: Gaia DR3 66452769091505024, G 11.35, Teff 5160 K, 139 pc, RUWE 1.16; EPIC 211045933. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
