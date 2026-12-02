@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The three fully covered 26.398 d events have depths of 541 +- 344 ppm at 2308.54 (S37, on a background rise of +616 e/s), 4024 +- 300 at 4050.81 (S99) and 934 +- 300 at 4077.21 (S100), one period later (chi2 76 for 2 dof). The 5.35 h duration is 1.32 times the longest central transit for this 0.67 Rsun star (4.04 h). BLS power is 12.7 at 27.82 d and 6.3 at P, where the inverted light curve gives 4.9. The target shares its pixels with a brighter star, Gaia G 11.79 at 6.1\" (TIC contamination ratio 1.55), and in my difference images the two fit about equally (dchi2 15.7 and 15.2).",
+  "evidence": [
+    "SPOC's TCE 01, from sectors 1-65 (before the S99 and S100 events): 2189 ppm, 5.35 h, b 0.01, fit SNR 7.7, Rp 3.10 Re. SPOC's difference images were not usable.",
+    "Triage fold (1.34 d running median): 1789 +- 160 ppm; per sector S36 2769 +- 427 and S63 357 +- 776 (partial epochs), S37 541, S99 4024, S100 934 ppm; odd 1698, even 1836.",
+    "My difference images (S99, S100) put the best point 56\" away. Phase scan: a 723 ppm dip at phase 0.83 (SNR 5.3).",
+    "Target: Gaia DR3 5387292584496343680, G 12.23, 119 pc, RUWE 1.16; TIC 0.67 Rsun, 0.72 Msun. Neighbour Gaia DR3 5387292588795944192, G 11.79, Teff 4748 K. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
