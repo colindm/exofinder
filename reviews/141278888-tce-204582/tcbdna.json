@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The three 204.581548 d dips on TYC 9174-00556-1 (TIC 2.46 Rsun) are deeper in PDCSAP than in SAP at every event. With a quadratic baseline over +-1 d, PDCSAP gives 932, 607 and 794 ppm at S31, S61 and S68, SAP 202, -32 and 355 ppm, and SAP_BKG rises by 337 and 953 e-/s during the first two. A 2.33 h box slid along all 37 sectors with data (robust sigma 122 ppm, own baseline) reaches 400 ppm or more at 125 off-ephemeris positions, up to 1763 ppm, against 758 and 859 ppm at the S31 and S61 events. The duration is 0.10 of the longest central transit across the star (24.1 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96): 629 ppm, 2.32 h, b 0.42, fit SNR 9.5, Rp 6.39 Re; SPOC produced no usable difference images.",
+    "Triage fold (its own detrending): 1061 +- 53 ppm; events 1415, 687, 1003 ppm. BLS power is 11.6 at P, below its peaks at 585.32 d upright (18.0) and 347.05 d inverted (21.2), so P is not the strongest periodicity.",
+    "My summed PSF fit gave the same chi2 at the target and every Gaia position tested, so it does not localise the signal. The nearest Gaia neighbours (G 19.2-20.1 within 15\") are 10 mag fainter than the target.",
+    "Star: Gaia DR3 4650371411642608896, G 9.38, Teff 6400 K, 249 pc, RUWE 0.91; TIC 1.30 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
