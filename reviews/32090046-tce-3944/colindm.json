@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "Re-measured all 33 SPOC 2-min sectors of this Tmag 13.7 M dwarf (0.35 Rsun, 82 pc). The 1.28 ppt, 1.26 h dip at 3.94356 d is the strongest signal in a 0.5-30 d BLS search (others are its harmonics), is consistent across the three years, shows no odd/even difference or secondary, has a planet-consistent duration (b~0.5), and stacked difference images plus moment centroids put the dimming on the target, not the 33 or 37 arcsec neighbours. Caveats: SNR ~9-10 (per-year 4-6 sigma) and a Tmag 19.9 star 13 arcsec away is unresolved. Nothing rules out a 1.3 Re planet.",
+  "evidence": [
+    "Stack of 33 sectors (526k cadences, 1.03% rms per 2-min point): BLS depth 1283+-138 ppm at P=3.943564 d, SNR 9.3; trapezoid fit T14 1.26 h, T23 0.88 h, depth 1371 ppm; flat-bottomed, not V-shaped.",
+    "Duration vs star: a/R* 21 for 0.33 Msun/0.35 Rsun gives a 1.43 h central transit; the measured 1.26 h implies b~0.5. Rp/R* 0.036 -> 1.3-1.4 Re.",
+    "Odd 1068+-195 ppm vs even 1498+-195 ppm (1.6 sigma); phase-0.5 secondary -215+-138 ppm (none); strongest dip at any other phase SNR 2.4 vs noise 3.0 (vet.py).",
+    "Per-year depths agree: S1-13 1271+-243, S27-39 1489+-235, S87-96 1216+-279 ppm. 33 per-sector depths about the mean give chi2 46.5/32; weighted mean 1322+-143 ppm. 187 per-event depths: 71% negative-flux, max single-event outlier 3.8 sigma.",
+    "Wide BLS 0.5-30 d on all data: top peak 3.9436 d SNR 8.3; next peaks 7.888, 11.83, 23.66, 28.07 d (2P, 3P, 6P, 7P) with SNR 5.3-5.7. No competing period.",
+    "Per-year narrow BLS: S1-13 recovers P=3.94386 d at t0 -27 min, S27-39 P=3.94368 d at -9 min from the ephemeris; S87-96 alone (SNR 4) does not lock on but the fixed-ephemeris depth there is 4.4 sigma.",
+    "SAP depth 1280+-134 ppm equals PDCSAP 1283 ppm (CROWDSAP 0.90-0.96, TIC contamination 0.0097): no crowding-correction artefact.",
+    "Flux-weighted moment centroids, 33 sectors: in-transit shift +0.00013+-0.00008 px (column), -0.00004+-0.00008 px (row). A 1.28 ppt dip on a source 1.5 px away would move it by 0.0019 px; the source sits within ~0.25 px (5 arcsec) of the flux centroid.",
+    "Stacked in-minus-out difference images, 33 TPFs: pixels within 1 px of the target dip 1474 ppm; pixels at TIC 32090045 (Tmag 15.65, 33 arcsec) 113 ppm, at TIC 32090044 (Tmag 16.3, 37 arcsec) 226 ppm. Stacked dip centroid 2.5+-0.9 (RA), -0.9+-1.1 (Dec) arcsec from target.",
+    "Unresolved: TIC 650334314 (Tmag 19.9, 0.35% of the target flux) at 13 arcsec would need a ~35% eclipse and, being inside the aperture 0.6 px away, should shift the centroid by ~0.0008 px, 8 sigma above what is seen; disfavoured but not excluded by the pixels alone.",
+    "Catalogs: Gaia DR3 RUWE 1.095, ipd_frac_multi_peak 0, no NSS/variability flag in the record; SIMBAD lists only APOGEE RV 49.37 km/s and vsini 1.8 km/s (slow rotator), no variable-star class; no TOI/CTOI, no ExoFOP companions; no VSX/EB match (pipeline).",
+    "Why not a TOI: the signal is ~5 sigma per 13-sector year, so earlier SPOC multi-sector runs would not have reached 7.1 sigma; it only appears in the S1-96 run, so there is no evidence it was examined and rejected."
+  ],
+  "model": "claude-fable-5-1"
+}
