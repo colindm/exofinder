@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.2644635 d period matches a near-sinusoidal variation, most likely rotation of an M dwarf, and the dip is its trough. The strongest periodogram peak is 9739 ppm at 3.7859 c/d, close to 1/P (3.7812 c/d). Triage's sinusoid at 1/P is 7267 ppm, where its 9759 ppm, 1.0 h box predicts 2954. At k = 2-4 the sinusoids are 1238, 741 and 464 ppm, where the box predicts 2599 to 1424. The fold at phase 0.5 rises 9098 ppm above the baseline, mirroring the dip, and BLS power for dips peaks near 2P (0.52869 d), which is what a sinusoid produces.",
+  "evidence": [
+    "SPOC TCE 03 (S1-S36) reports 2138 ppm, 1.00 h, b 0.30, fit SNR 11.2 and Rp 2.37 Re; its TCEs 01 and 02 sit at 0.264237 and 0.264306 d, and TCE 04 at 6.82275 d.",
+    "The TIC target is an M dwarf (Teff 3080 K, 0.51 Rsun, 38.5 pc; Gaia G 12.70, RUWE 3.95). A G 13.25 star 6.0\" away is unresolved by TESS, so the variation may come from either star.",
+    "VSX lists a rotational variable 89\" away (Gaia DR3 3216729676331173504). ExoFOP lists no TOI or CTOI entry; the TIC contamination ratio is 0.54."
+  ],
+  "model": "claude-opus-5-5"
+}
