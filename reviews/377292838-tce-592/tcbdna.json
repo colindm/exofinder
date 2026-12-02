@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "My PSF fits place the 0.591731 d signal on Gaia DR3 2155563654012473856 (G 15.47), 6.6\" south of the G 14.31 target. In every sector the fit is best 4.5-6\" south of the target; summed, that star is 68.1 and the target 2635.9 above the best position in chi2. It would need a 3.8% eclipse (from RP). The light curve is an eclipsing binary's: a 13515 ppm primary, a secondary near phase 0.53 (SPOC's TCE 02, 1726 ppm, epoch offset 0.532 P), and ellipsoidal variation, with the top periodogram peak near 2/P (3.3801 c/d, 4082 ppm) above that near 1/P (3711 ppm).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 17261 ppm, 1.87 h, b 0.83, fit SNR 104.6, Rp 12.45 Re; centroid 6.5\" +- 2.5\" from the TIC position, 2.6 sigma, toward the neighbour; SPOC rated 9 of 9 difference images good.",
+    "Triage fold (nine sectors between S73 and S83): 13515 +- 103 ppm; odd 13668, even 13365; all 316 events positive. The 1.87 h duration is 1.41 times the longest central transit for the target's TIC parameters (1.32 h).",
+    "A PSF fit forced onto the target gives 9692-11587 ppm in S73-S79, which includes part of the neighbour's eclipse at 6.6\".",
+    "Target: Gaia DR3 2155563654012474368, Teff 5300 K, 575 pc, RUWE 0.97; TIC 0.83 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
