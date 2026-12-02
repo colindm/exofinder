@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.237610 d dip on HIP 32104 is one pulsation mode at five times the TCE frequency. Fitting sinusoids at k/P for k = 1-8 gives 2, 4, 3, 1, 83, 1, 2 and 2 ppm (local noise 1-2 ppm), where an 82 ppm, 0.49 h box would give 14, 13, 13, 11, 10, 9, 7 and 5 ppm. The periodogram has the same peak at 21.0429 c/d = 5/P, along with 46.5007 c/d (159 ppm) and 2.4085 c/d (118 ppm). A sinusoid at 5/P has five equal troughs per period, and the same box at phase 0.40 gives a dip of SNR 21.2, against 21.4 at the ephemeris.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 2-72): 88 ppm, 0.49 h, b 0.70, fit SNR 14.1, Rp 1.01 Re; SPOC rated none of 4 difference images good. Its TCE 02 (0.41584 d) matches the BLS peak, which is as high upright (35.9) as inverted (34.9), as a sinusoid gives.",
+    "Folding S44, S45, S71 and S72 gives 82 +- 4 ppm; per-sector depths run 75-93 ppm; odd 84, even 80. Phase 0.5 falls on a crest of the 5/P sinusoid and is 65 ppm above the baseline.",
+    "Star: HIP 32104 (TYC 1334-02419-1), Gaia DR3 3359404435457443456, G 5.20, 49 pc, RUWE 8.2; TIC 1.74 Rsun. 'Alopeke imaging detects no companion at 0.5\" down to 6.69 mag. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
