@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "On this K star (Gaia Teff 5440 K, 36 pc) the three 28.047055 d events are 511 +- 47, 465 +- 45 and 532 +- 45 ppm in PDCSAP (S42, S43, S70) and -143 +- 57, -113 +- 53 and -49 +- 35 ppm in SAP, with a quadratic baseline over +-1 d around each. With G 7.77 and a TIC contamination ratio of 0.0003, a transit should appear in SAP at nearly the same depth. The S43 event also coincides with the background rising by 3631 e/s over its 4191 e/s median, and the 2.31 h duration is 0.43 times the longest central transit (5.41 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 2-72): 425 ppm, 2.31 h, b 0.69, fit SNR 9.0, Rp 2.13 Re; SPOC rated 0 of 2 difference images good.",
+    "Triage fold (0.75 d running median; S42, S43, S70): 461 +- 27 ppm; its own per-event depths 480, 352, 510 ppm; odd 435, even 480. Phase scan: another dip of 391 ppm at phase 0.72 (SNR 12.2). BLS 0.3-84 d: 12.9 at P against 17.8 at 27.30 d.",
+    "My pixel fits prefer a position 27\" from the target (dchi2 41.5 at the target). No Gaia source within 43\" is bright enough to produce the dip.",
+    "Star: Gaia DR3 2562408107616075264, RUWE 1.03; TIC 0.97 Rsun and 0.97 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
