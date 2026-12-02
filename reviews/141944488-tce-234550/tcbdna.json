@@ -1,0 +1,10 @@
+{
+  "verdict": "unsure",
+  "summary": "Three events at P = 234.550151 d dip in PDCSAP, but SAP does not confirm them at the same depth. With a quadratic baseline, BTJD 1452.83 gives PDCSAP 266 +- 34 and SAP 196 +- 144 ppm; 2156.48 gives PDCSAP 186 +- 33 and SAP 1 +- 47, during a background rise of 782 e-/s (2% of the star); 3094.68, on a clean background, gives PDCSAP 328 +- 38 and SAP 142 +- 13. With TIC contamination at 0.003, the two should agree. The 6.93 h duration is 0.44 of the longest central transit across the 1.47 Rsun star (15.9 h), so b is near 0.9; if real, the body is about 2.5 Re.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 1-69): 292 ppm, 6.93 h, b 0.70, fit SNR 7.9, Rp 2.70 Re; SPOC did not rate its difference images good (centroid 17.8\" +- 8.3\"). Its TCE 01 is a 585.775 d signal of 381 ppm, masked here.",
+    "The triage fold (41 sectors, 1.73 d running-median detrend) gives 175 +- 27 ppm (SNR 6.5) and gave -9 ppm for the 2156.48 event. BLS peaks at 524 d.",
+    "The star is HIP 30317 (TYC 9176-00861-1, Gaia DR3 5264863755748187264, 135 pc, RUWE 1.47). ExoFOP lists no TOI or CTOI entry for it."
+  ],
+  "model": "claude-opus-5-5"
+}
