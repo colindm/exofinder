@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.263522 d signal on this late M dwarf (Gaia Teff 2930 K, 32 pc, G 15.74) is its rotational modulation, a 6.3 h sinusoid with a strong first harmonic. The periodogram's two strongest peaks are 3.7945 c/d (5657 ppm), 1/P, and 7.5891 c/d (2270 ppm), 2/P. Fitted at k/P the light curve has 5345, 2163, 68 and 285 ppm for k = 1-4, where a 9064 ppm, 1.15 h box gives 3130, 2629, 1902 and 1083. Phase 0.5 is 5104 ppm brighter than the baseline, BLS scores only 3.1 at P, and the fold depth drops from 10010-11956 ppm in S40-S47 to 2245 ppm in S60, which fits a changing spot pattern.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-60): 4234 ppm, 1.15 h, b 0.49, fit SNR 15.5; its Rp of 6.73 Re implies a larger stellar radius than the TIC's 0.14 Rsun. SPOC's difference images were not usable.",
+    "Triage fold (0.75 d running median): 9064 +- 217 ppm; S40 10010, S41 11956, S47 10189, S60 2245 ppm (+-400-483); odd 9308, even 8821; 308 of 328 events positive (94%). Phase scan: an 8459 ppm dip at phase 0.05.",
+    "BLS 0.3-15 d: light curve top 29.0 at 0.52708 d (2P); inverted light curve top 20.9 at 14.83 d, 2.6 at P. Other periodogram peaks: 3.8562 (1776 ppm), 3.7325 (1468), 0.0688 c/d (1130).",
+    "Star: Gaia DR3 1119989177146260736, RUWE 1.05; TIC 0.14 Rsun. My difference images put the variation on the target (dchi2 14.9 from the best point, 1.5\" away). ExoFOP: 'Alopeke speckle imaging; no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
