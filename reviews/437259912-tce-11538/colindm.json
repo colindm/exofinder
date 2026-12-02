@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "LP 792-16 (M3, Tmag 10.6, 22 pc). Re-measured all 6 SPOC transits (S9/S63/S90) plus a 7th epoch in QLP S100 not used by the detection: 615-1161 ppm, each 3-6 sigma, consistent (chi2 5.2/5), within 14 min of a linear ephemeris over 7 yr; odd/even and secondary consistent with zero. Difference images in all 3 sectors put the dimming on the target; the only neighbour able to host it (55 arcsec) does not dim. No dumps, flags or background changes at transits; SAP and QLP agree. Duration fits b~0.5. Caveats: low per-transit SNR, S63 edge noise, RUWE 1.45.",
+  "evidence": [
+    "Per-transit box depths (SPOC PDCSAP, flattened): S9 690+-203, 944+-226; S63 1161+-199, 782+-195; S90 615+-203, 986+-184 ppm; weighted mean 865+-82, chi2 5.2 for 5 dof. Per sector 803/967/819 ppm.",
+    "QLP S100 (Sector not in the s1-s96 TCE run): one predicted epoch covered, depth 571+-181 ppm; control boxes at 70 random times have std 186 ppm, max 363. QLP S9/S63/S90 give 664, 866, 861 ppm, matching SPOC.",
+    "Odd 769+-119 vs even 951+-113 ppm (1.1 sigma). Phase 0.5: 175+-78 ppm, same as noise at other phases (0.927: 180+-76; 0.25: -1+-76). No sign of P/2 or 2P eclipsing binary.",
+    "Timing: sliding box finds each transit within -14..+14 min of the linear ephemeris (P=11.5377 d) from 2019 to 2025. Trapezoid fit T14=1.91 h, T23/T14=0.65; central-transit duration for a/R*=40.6 is 2.2 h, so b~0.5; V vs flat not distinguishable at this SNR.",
+    "Random-time control dips of transit duration: std 219/270/228 ppm in S9/S63/S90, max 539/691/750 ppm, fraction >600 ppm 0/0.8/1.1%. Six dips >=615 ppm at one period is not a chance alignment.",
+    "Difference images (in minus out, per transit, per sector): dimming centroid 2.4 (S9), 10.9 (S63), 4.1 (S90) arcsec from the target; Monte-Carlo scatter 4-8 arcsec per axis. Aperture depths from the TPFs 931/996/747 ppm.",
+    "Neighbours (Gaia DR3 within 60 arcsec): brightest is TIC 437259910, T=16.1, 55 arcsec away (flux ratio 0.6%); others are G>=18.7 (would need >100% eclipses). In S90 the pixel on TIC 437259910 dims by 0.57+-0.15 e/s vs 5.9 e/s needed to host the signal. TIC contamination 0.0011.",
+    "Systematics: nearest momentum dump 6.4 h from any transit; no nonzero quality flags within +-1 duration; SAP background changes <2 e/s through transits; SAP depths 1017/740/880/998/477/845 ppm agree with PDCSAP within errors.",
+    "S63 red noise: a 1700 ppm 'dip' at BTJD 3015.2 is a sector-start ramp (first 1.2 h; absent in SAP, 52+-177 ppm); a 900 ppm wiggle at 3039.4 sits in the last 8 h. Both S63 transits are mid-sector and present in SAP and QLP.",
+    "Stellar: no rotation signal (LS power <0.0003, 5-95% amplitude 0.45%), no flares >5 sigma, 2-h binned rms 240-400 ppm. BLS on transit-masked residuals finds nothing periodic beyond the S63 edge events.",
+    "Catalogs: SIMBAD LP 792-16, no EB/variable flag; not in TESS EB, VSX, ASAS-SN; no TOI or Archive planet. Gaia DR3 RUWE 1.448, excess noise 0.38 mas, no multi-peak, NSS=0. A faint unresolved late-M host is not excluded but would give a ~1 h central transit, not 1.9 h.",
+    "Implied planet: 865 ppm on 0.38 Rsun gives Rp ~1.2 Re at P=11.54 d, Teq ~380 K; a/R*=40.6. Nothing checked rules the signal out; SNR 11.5 means the individual transits are marginal and confirmation needs more sectors or ground follow-up."
+  ],
+  "model": "claude-fable-5-1"
+}
