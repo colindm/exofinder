@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.64769 d signal on TYC 7611-01012-1 (Gaia Teff 6760 K, TIC 2.15 Rsun) has its largest amplitude at 2/P, as ellipsoidal or spot modulation would. The periodogram peaks at 1.2143, 0.6079 and 1.8205 c/d (199, 111 and 76 ppm), within 0.001 c/d of 2/P, 1/P and 3/P. Sinusoids fitted at k/P give 110, 199, 76, 24 and 25 ppm for k = 1-5, where a 5.53 h box of the 469 ppm fold depth predicts 127, 115, 96, 73 and 48: k = 2 exceeds the box and k = 4-5 fall well short. The same box at phase 0.05 gives SNR 41.6 against 46.6 at the fold; 5.53 h is 1.35 times the longest central transit (4.09 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-36): 185 ppm, 5.53 h, b 0.30, fit SNR 10.5, Rp 3.02 Re; centroid 6.2\" +- 3.3\" from the TIC position; SPOC rated 2 of 2 difference images good.",
+    "Folding S32 and S33 gives 469 +- 10 ppm (SPOC's fit gives 185); odd 514, even 425 (+-14 each, 4.5 sigma apart); all 30 events positive, chi2 92 for 29 dof, so the depth is not constant.",
+    "A G 12.70 star lies 1.4\" from the G 9.14 target, unresolved by TESS; my PSF fits put both 120.7 and 154.5 above a best position 8\" away in chi2, so neither is singled out.",
+    "Star: Gaia DR3 2883193786116162816, 229 pc, RUWE 0.97; TIC 1.51 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
