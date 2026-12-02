@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 12.8609 d TCE matches a 7.5-cycle alias of a large smooth variation on HIP 29124 (Teff 8360 K, TIC 1.80 Rsun). My S1-S13 fit puts the variation at 1.71471 d, with one maximum (+17060 ppm), a deep minimum (-14850 ppm) and a shallow one (-5210 ppm) per cycle; SPOC's TCEs 01 and 04 sit at half that period (0.8574 d). The TCE period is 7.5003 cycles, so its epochs alternate between phases 0.63 and 0.13 of the variation. SPOC found the TCE only in its S1-S3 run. Folded over all 34 sectors at that ephemeris, triage gets -4310 +- 248 ppm, brighter than baseline.",
+  "evidence": [
+    "SPOC TCE 03 (S1-S3) reports 1209 ppm, 0.76 h, b 0.17, fit SNR 9.5 and Rp 6.43 Re; a 0.76 h event is 0.13 of the longest central transit for the TIC star (6.01 h). SPOC's TCE 02 (24.0093 d, 3005 ppm, b 0.99) has a different period.",
+    "Triage BLS (all sectors, coarser grid) peaks at 1.71457 d with power 210.8 upright and 230.7 inverted, against 43.3 and 42.7 at the TCE period. Triage sector depths swing from +2510 (S34) to -5566 ppm (S98).",
+    "The target is Gaia DR3 5278537488513876352 (G 8.95, RUWE 1.41); the nearest Gaia neighbour is G 19.02 at 8.9\". The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
