@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HD 187123 (host of the confirmed planets HD 187123 b and c; Teff 5700 K) varies with a period of about 1.7596 d: periodogram peaks at 0.5683, 1.1365 (91 ppm, the strongest), 1.7048 and 2.2730 c/d are 1-4 times 0.5683 c/d, and BLS peaks at 1.75986 d (65.7). This TCE's ephemeris, P = 1.756466 d after vet.py's refinement, is 0.2% shorter, so the variation drifts against it, and the fold depth swings between sectors: S41 257, S54 -12, S55 37, S74 274, S75 293, S81 -100, S82 -49 ppm (+-8-9 each; chi2 2467 for 6 dof). The 4.62 h duration is 1.85 times the longest central transit (2.50 h).",
+  "evidence": [
+    "SPOC TCE 01 (S41 only): 1.75533 d, 214 ppm, 4.62 h, b 0.47, fit SNR 15.4; SPOC's DV centroid is 10.5\" +- 2.6\" from the TIC position. vet.py refined the period to 1.7564658 d and skipped its own centroid test (Tmag 7.2).",
+    "Fitted at k/P the light curve has 24, 34, 8, 29 and 20 ppm for k = 1-5, where a 101 ppm, 4.62 h box gives 22, 20, 18, 16 and 13. Triage fold (1.15 d running median, 7 sectors): 101 +- 3 ppm; odd 105, even 95 (+-4); 63% of 100 events positive.",
+    "BLS 0.3-15 d: top 65.7 at 1.75986 d, 22.6 at vet.py's P; inverted light curve top 23.8 at 0.87993 d, 10.1 at P.",
+    "Star: Gaia DR3 2047452661412980736, G 7.69, 46 pc, RUWE 0.91; TIC 1.15 Rsun, 1.04 Msun. The nearest Gaia source, G 15.20 at 3.1\", would need a 10.1% eclipse for the 101 ppm fold depth. ExoFOP lists no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
