@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Folded at 1.2602 d, the light curve is flat except for a sharp brightening over phases 0 to 0.15 (about 4.5 h), peaking at +7240 ppm in S43 and +31484 ppm in S45 (20-bin medians); the TCE sits on its rising edge. Folded on the TCE ephemeris, triage gives -294 +- 199 ppm, and inverted BLS power at P is 75.1 against 15.3 upright. The brightening adds a nearly uniform excess to every pixel of the 11x11 stamp (median +0.94 e/s per pixel in S43, +3.74 in S45), not a star-shaped profile, and in S45 SPOC's background estimate drops by 26 e/s while SAP rises by 19.8 e/s.",
+  "evidence": [
+    "SPOC TCE 01 (S42-S46) reports 3172 ppm, 2.36 h, b 0.48, fit SNR 8.7 and Rp 5.37 Re; SPOC rated both of its difference images not good. Only S43 and S45 have 2-min data here.",
+    "Triage's harmonics fall slowly from 4844 ppm at k = 1 to 596 at k = 8, as a narrow periodic feature would produce. Its box depths (positive = dimming) are 1111 ppm in S43 and -1663 ppm in S45.",
+    "The target is Gaia DR3 3343004360534341888 (G 13.56, RUWE 3.63; TIC contamination 0.17). The source of the 1.26 d period, possibly a bright variable outside the stamp, was not identified."
+  ],
+  "model": "claude-opus-5-5"
+}
