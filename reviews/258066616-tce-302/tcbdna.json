@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.301565 d signal comes from a variable M dwarf (Teff 3110 K, TIC radius 0.34 Rsun, 137 pc) whose light-curve shape changes between seasons. Folded in 20 bins, S42-S44 show one broad dip (lowest bin -8700 ppm, phases -0.15 to 0.05), while S70-S71 show two sharp dips (-32000 ppm at phase 0 and -27800 ppm near 0.6) with a +19000 ppm hump between. Triage's box depths per sector run from 4852 to 48275 ppm (chi2 915.4 for 4 dof against one depth). An eclipse would keep a fixed depth and shape; these dips change both, as complex periodic (scallop-shell) M dwarfs do.",
+  "evidence": [
+    "A per-pixel fit of the 3.316 c/d signal (with two harmonics) peaks on or next to the target pixel in all five 2-min sectors (S42-S44, S70, S71), at 0.2-0.3 e/s in S42-S44 and 0.7-0.9 e/s in S70-S71, so the change comes from the star.",
+    "SPOC TCE 01 (S2-S72) reports 24240 ppm, 0.54 h, b 0.90, fit SNR 25.6; its TCE 02 (0.301521 d, 48392 ppm) has a period within 0.015% and is probably the same variation. Triage harmonics stay large to k = 8, and its phase scan has a second dip at phase 0.61 (SNR 27.4).",
+    "The target is Gaia DR3 70088819686490496 (G 16.58, RUWE 1.46); the nearest Gaia neighbour is G 20.55 at 12.7\". The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
