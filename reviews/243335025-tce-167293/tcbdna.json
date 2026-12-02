@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The four covered 167.29 d events on this spotted M dwarf (Gaia Teff 3670 K, TIC 0.44 Rsun and 0.44 Msun, 69 pc; VSX rotational variable, Gaia VARIABLE) give 962, 847, 2503 and -1560 ppm (+-258-272) at 1759.93 (S16), 2429.10 (S41), 2596.39 (S47) and 2763.69 (S53) (chi2 about 70 for 3 dof). The 11.48 h duration is 1.98 times the longest central transit for this star at 167 d (5.79 h). Phase 0.5 is 1326 ppm brighter than the baseline, the phase scan finds a 1244 ppm dip at phase 0.71, and BLS scores the inverted light curve higher at P (10.9) than the light curve (9.3).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 1262 ppm, 11.48 h, b 0.53, fit SNR 7.2, Rp 1.64 Re. SPOC rated 0 of 4 difference images good; its centroid is 52.6\" +- 29.4\" from the TIC position.",
+    "Triage fold (2.87 d running median, 27 sectors): 747 +- 129 ppm (SNR 5.8). Background changes at the events: -9, +272, +123, +91 e/s. The fifth epoch, in S86, has almost no data. BLS at P: 9.3 light curve, 10.9 inverted.",
+    "BLS 0.3-502 d tops: 18.6 at 383.7 d (light curve), 19.7 at 465.8 d (inverted). My difference images give target-PSF depths of 776, 191, 1350 and -392 ppm.",
+    "Star: Gaia DR3 2143368661311585536, G 13.47, RUWE 1.03; A ZTF contact binary (EW) lies 112\" away. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
