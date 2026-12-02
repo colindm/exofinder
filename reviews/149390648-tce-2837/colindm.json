@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "Re-measured all 32 SPOC sectors (2018-2025), checked odd/even, secondaries at every phase, per-sector and per-year depths, duration vs stellar density, stellar variability, Gaia/TIC/SIMBAD/VSX neighbours, SPOC crowding, the DV summary, and built difference images for all 32 sectors with a joint sky-position fit. The 870 ppm, 1.3 h dip is stable over 7 years, has no secondary, and the pixels place it on the target, excluding every resolved neighbour. Nothing rules it out; caveats are SNR 9 (shape is unconstrained) and an unresolved companion EB, which TESS cannot exclude.",
+  "evidence": [
+    "Light curve: 490k 2-min cadences, 32 sectors; refined P=2.836876 d, t0=1355.101; depth 870+-96 ppm (9.1 sigma) from 5483 in-transit points; SPOC DV gives 868+-147 ppm, MES 8.2, Rp 1.04 Re, b=0.45",
+    "Odd/even: 851+-136 vs 892+-135 ppm (0.2 sigma). Phase 0.5: -163+-96 ppm (no secondary; 3-sigma limit ~130 ppm). Deepest dip elsewhere 226 ppm (2.4 sigma), brightest -241 ppm (2.5 sigma): consistent with noise",
+    "Consistency: per-year depths 680+-165 (S2-13), 997+-150 (S27-39), 920+-189 ppm (S87-96); sector chi2 50 for 31 dof; per-year BLS timing within 6-21 min of the ephemeris (errors ~15 min)",
+    "Shape/density: trapezoid fit T14 1.32 h, depth 945 ppm; max central duration for 0.33 Msun/0.35 Rsun at P is 1.29 h, so near-central; box, trapezoid and V fits indistinguishable (chi2 125/123/125 on 120 bins): shape unconstrained at this SNR",
+    "Variability: Lomb-Scargle per sector finds no period within 3% of P or P/2 in any of 32 sectors (one at 2P); amplitudes 240-810 ppm, incoherent. Flares clipped (63 points)",
+    "Catalogs: Gaia DR3 4757656533594499840, G=14.58, plx 13.52 mas, pm -68/+8 mas/yr, RUWE 1.23, ipd_multi_peak 1%, no NSS, no Gaia variability class, not in VSX; SIMBAD lists only 2MASS J05361762-6212152 (PM*), no TOI/CTOI",
+    "Neighbours within 60 arcsec: all G>=17.8 (Tmag>=17.0); nearest are G=20.3-20.7 at 15-16 arcsec and G=18.0 at 15 arcsec; CROWDSAP 0.99 in every sector, so all neighbours supply ~1% of aperture flux; SAP depth 907 ppm vs PDCSAP 870",
+    "Difference images (per-transit in minus local out, all 32 sectors, 2-min TPFs): stacked aperture dimming 886+-105 ppm (8.5 sigma); best-fit sky position E-3 N+3 arcsec from target, delta chi2 1.3 at the target, 3-sigma region within 6 arcsec",
+    "Blend test: G=18.0 star 15 arcsec W is worse by delta chi2 15.5 (one eclipse depth tied to its flux, needs 1.6%) and 42 (free amplitude); G=20.3 star 16 arcsec N worse by 38/61; all other neighbours worse by >60. Resolved blends excluded",
+    "SPOC DV diagnostics: ghost core/halo 3.98 (on target), TIC offset 2.2 arcsec (0.65 sigma), OOT offset 0.5 arcsec, bootstrap pfa 4e-17, secondary MES 2.8 (295 ppm at phase 0.156 d, insignificant); 0/17 individual difference images rated good, so SPOC's centroid was weak alone",
+    "Caveats: per-transit SNR ~0.6 so ingress/egress unmeasured; a 2P twin-EB is disfavoured by the near-central 1.3 h duration; an unresolved faint companion EB diluted by the target (needs >0.1% flux) cannot be excluded with TESS data; RV/high-resolution imaging would settle it"
+  ],
+  "model": "claude-fable-5-1"
+}
