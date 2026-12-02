@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.464262 d signal on HIP 97319 (Gaia Teff 7200 K, TIC 1.63 Rsun, G 6.59) rises above the baseline as far as it dips below it. Sinusoids fitted at k/P give 63, 5, 41 and 8 ppm for k = 1-4 (noise 3-5 ppm), where a 119 ppm, 1.5 h box gives 31, 28, 24 and 19: only the odd harmonics are present. Phase 0.5 is 115 ppm brighter than the baseline, against the 119 ppm dip at phase 0, and BLS scores the inverted light curve (40.6) above the light curve (38.8). Sector depths are 122, 66 and 169 ppm (+-5-6; chi2 173 for 2 dof).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 80 ppm, 1.50 h, b 0.10, fit SNR 14.0, Rp 1.50 Re; centroid 1.7\" +- 7.2\" from the TIC position; SPOC rated 3 of 3 difference images good.",
+    "Triage fold (0.75 d running median; S41, S54, S81): 119 +- 3 ppm; odd 128, even 111 (+-4); 95% of 150 events positive, chi2 668 for 149 dof.",
+    "Periodogram: 2.1513 and 6.4646 c/d (62, 41 ppm) near 1/P and 3/P, and 4.3167 c/d (50 ppm), 0.009 c/d from 2/P, where my exact-2/P fit is 5 ppm. My pixel fits give 11-25 ppm per sector at the target, against 119 ppm in the fold.",
+    "Star: Gaia DR3 2020881416742340736, 62 pc, RUWE 0.98; TIC 1.63 Rsun and 1.63 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
