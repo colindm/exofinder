@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The light curve of this F star (Gaia Teff 6910 K, TIC 2.37 Rsun) varies with a 0.8437 d period (P/3), and the 2.531229 d signal folds three of those cycles. The strongest periodogram peak, 1.1849 c/d (130 ppm), is within resolution of 3/P (1.1852), with further peaks at 2.3712 and 3.5560 c/d near 6/P and 9/P. Fitting at k/P gives 14, 29 and 124 ppm for k = 1-3; an 84 ppm, 9.28 h box gives 25, 22 and 18. BLS peaks near P/3 for both the light curve (10.4 at 0.84393 d) and its inverse (12.9 at 0.84360 d). The 9.28 h duration is 1.79 times the longest central transit (5.18 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-55): 120 ppm, 9.28 h, b 0.49, fit SNR 8.6, Rp 2.72 Re. SPOC rated 3 of 8 difference images good; its centroid is 16.0\" +- 5.4\" from the TIC position.",
+    "Triage fold (2.32 d running median, 8 sectors): 84 +- 11 ppm; S40 38, S41 247, S47 101, S48 133, S49 210, S52 88, S53 70, S55 -145 ppm (+-28-34); odd 95, even 71 (+-15). At 6/P the light curve has 41 ppm against 2 for the box.",
+    "BLS 0.3-15 d at P: 8.3 for the light curve, 9.0 for its inverse. Sector depths run from -145 (S55) to 247 ppm (S41), chi2 109 for 7 dof. SPOC's centroid is 16.0\" +- 5.4\" from the target, near a G 12.51 star 16.6\" away, so the variation may come from that star.",
+    "Star: Gaia DR3 1704159704983489408, G 10.61, 515 pc, RUWE 1.08; TIC 1.50 Msun; contamination ratio 0.17, with a G 12.51 star 16.6\" away. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
