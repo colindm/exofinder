@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.103832 d signal on HIP 92568 (Gaia Teff 6640 K, TIC 2.57 Rsun) matches one of the star's pulsation modes folded at three cycles: the periodogram has 2.7177 c/d (43 ppm) at 3/P = 2.7178, among stronger modes at 0.6864 (123 ppm) and 1.0690 c/d (119). Fitted at k/P the light curve has 8, 9, 41 and 12 ppm for k = 1-4, where a 55 ppm, 3.32 h box gives 13, 12, 11 and 9. Sector depths run from -17 to 211 ppm (chi2 576 for 24 sectors), 60% of 475 events are positive, and BLS peaks at 0.9355 d for both the light curve (40.2) and its inverse (40.8), against 16.9 and 18.0 at P.",
+  "evidence": [
+    "SPOC s0014-s0086 run: TCEs at 1.10383 (this one: 46 ppm, 3.32 h, b 0.30, fit SNR 10.2), 1.45694, 0.936541, 35.7708 and 74.6213 d. SPOC rated 7 of 24 difference images good; its centroid is 4.4\" +- 5.2\" from the TIC position.",
+    "Triage fold (0.83 d running median, the 35.8 and 74.6 d TCEs masked): 55 +- 2 ppm; odd 48, even 61 (+-3, 3 sigma apart); sector errors +-10-12; phase 0.5 is 44 ppm brighter than the baseline. Other periodogram peaks: 1.6488 (39 ppm), 3.7307 (36), 0.9129 c/d (31).",
+    "The 0.9355 d BLS peak (1.069 c/d) is the 1.0690 c/d mode and matches SPOC's 0.936541 d TCE; this TCE's 1/P is 0.9059 c/d.",
+    "Star: Gaia DR3 2267841280315617536, G 8.15, 174 pc, RUWE 0.90; TIC 1.48 Msun. A G 14.59 star 28.8\" away would need a 1.6% eclipse (from RP, for 55 ppm). ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
