@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Folded at 2P = 0.454966 d, the 0.227483 d dip is one minimum of a contact-binary light curve. In 20 bins the S59 light curve varies continuously, with two unequal minima, about -3240 ppm near phase 0.47 and about -2100 ppm near phase 0, and maxima near +1900 and +1260 ppm. The light curve's harmonics of 1/(2P) are 666, 1949, 68 and 762 ppm for k = 1-4, consistent with a W UMa-type binary. BLS power for dips peaks at 0.45496 d (22.5) against 2.3 at the TCE period, and the TCE's odd and even epochs differ (4067 and 3450 ppm), as unequal minima give.",
+  "evidence": [
+    "SPOC TCE 01 (S59) reports 4463 ppm, 1.01 h, b 0.99, fit SNR 23.2 and Rp 10.59 Re, with a/R* 1.33; SPOC rated its one difference image not good.",
+    "Folded at P, triage's flux at phase 0.5 sits 2140 ppm above the baseline (P and 2P folds use different phase zero points), and its strongest other dip is at phase 0.95 (SNR 28.6, against 31.1 at the ephemeris). The target's Gaia RUWE is 7.23.",
+    "The target is Gaia DR3 3456494232765890688 (G 12.99, TIC Teff 5600 K, 323 pc; TIC contamination 0.11). The triage catalog step returned no ExoFOP data."
+  ],
+  "model": "claude-opus-5-5"
+}
