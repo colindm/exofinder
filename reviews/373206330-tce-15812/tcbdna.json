@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "One of the four covered 15.812464 d epochs shows a dip, at BTJD 1460.02 in sector 5 (SAP 4604 ppm, PDCSAP 4273 ppm); the others give 214, 232 and 62 ppm (+-96-102). During that event the aperture background estimate rises by 93.1 e-/s against an out-of-event scatter of 6.9, which is 4567 ppm of the star's 20386 e-/s SAP flux. Hour by hour the dip follows the background, which peaks at +130 e-/s (6377 ppm) where the dip is deepest (6918 ppm). The background pixels brightened and the pipeline subtracted too much, so the dip follows the background.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-36): 632 ppm, 3.45 h, b 0.86, fit SNR 7.5, Rp 9.90 Re; SPOC rated its one difference image below good and reported no centroid.",
+    "Flux-weighted centroids moved -0.0004 column and -0.0010 row pixel during the event, against about 0.003 rms, and the S5 quality flags are clear.",
+    "The triage fold (1220 +- 49 ppm) is driven by this event: its own detrend gives 4002 ppm for it and 214, 232 and 62 ppm for the other epochs (S5 sector mean 2151).",
+    "Star: TYC 0682-00637-1, Gaia DR3 3293299666089424128, G 10.26, 333 pc, RUWE 1.20; TIC 3.45 Rsun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
