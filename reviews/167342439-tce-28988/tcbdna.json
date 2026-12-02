@@ -1,0 +1,11 @@
+{
+  "verdict": "planet-like",
+  "summary": "This 28.987981 d TCE on TOI-707 (Gaia Teff 5400 K, TIC 1.02 Rsun, 130 pc) is a candidate third planet in the system, between TOI 707.02 (17.48 d) and the validated TOI-707 b (52.80 d). With both of their transits masked, a 2.57 h box gives 170 +- 23 ppm in PDCSAP (SNR 7.5) and 238 +- 24 ppm in SAP; the same box at 538 other phases in PDCSAP has SNR spread 1.04 and maximum 2.7. The four observing seasons give 190, 181, 141 and 150 ppm (+-37-58), triage's odd and even folds 187 and 206 ppm, and phase 0.5 is at -28 ppm. That gives a radius of about 1.5-1.8 Re at b about 0.9.",
+  "evidence": [
+    "SPOC TCE 03 (sectors 1-96): 228 ppm, 2.57 h, b 0.90, fit SNR 7.8, Rp 1.81 Re. TCE 01 is TOI 707.01 (52.7992 d, 541 ppm) and TCE 02 TOI 707.02 (17.4757 d, 163 ppm).",
+    "37 sectors have 2-min data, in four seasons (S1-S13, S28-S39, S61-S69, S87-S98). The period ratios are 1.821 (52.80/28.99) and 1.659 (28.988/17.476).",
+    "The 2.57 h duration is 0.44 times the longest central transit (5.81 h). Faint Gaia sources 5.6-8.6\" away (G 19.3) would need 28-58% eclipses; ExoFOP has HRCam imaging to delta 7.0 mag at 1\".",
+    "Star: Gaia DR3 5280307324275126016, G 10.59, RUWE 0.86; TIC 0.94 Msun. TOI 707.01 is the validated TOI-707 b."
+  ],
+  "model": "claude-opus-5-5"
+}
