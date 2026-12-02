@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 272.380738 d TCE rests on one event at the start of S7 that appears in PDCSAP only. That epoch, BTJD 1491.70, falls 0.07 d after the sector's first cadence (1491.63). In 30-min bins over the following 4 h, SAP stays flat while the background falls from 12.9% to 1.8% of the star's flux and the column centroid drifts by 14 millipixels; PDCSAP dips by up to about 25000 ppm in those bins. The four other covered epochs (S27, S37, S87, S97) give -297, -2929, -2512 and -2050 ppm in triage, so none shows a dip. SPOC found five more TCEs on this star, all at 414-968 d with fit SNR 2.7-8.8.",
+  "evidence": [
+    "SPOC TCE 01 (searched S1-S69) reports 4141 ppm, 3.04 h, b 0.09, fit SNR 14.9 and Rp 6.08 Re; the fit averages the S7 dip with flat epochs. Difference images were not rated.",
+    "Triage's PDCSAP box over the full 3.04 h gives the S7 event 15944 +- 219 ppm; BLS power peaks at 695.59 d upright (97.9) and 631.11 d inverted (96.0), against 41.4 and 54.6 at the TCE period.",
+    "The star is TIC 167602025 (Tmag 11.28, Teff 5340 K, 0.94 Rsun, 168 pc)."
+  ],
+  "model": "claude-opus-5-5"
+}
