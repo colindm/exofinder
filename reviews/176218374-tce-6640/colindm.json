@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "HD 224762 (G8V, Tmag 9.0, 93 pc). Re-measured SPOC S29/S42/S92 PDCSAP+SAP, per-transit depths and times, odd/even, secondaries, momentum dumps, BLS residuals, neighbour catalogues and TPF difference images. All 8 transits present and consistent, nothing at phase 0.5 or P/2, no flagged cadences near any transit, and the dimming sits on the target in the two clean sectors, so no Gaia-resolved star can host it. Caveat: at SNR 12 the shape is V-ish (box disfavoured, dchi2 19), so a high-b 2 Re planet and a diluted EB around an unresolved companion both fit; needs RV/imaging.",
+  "evidence": [
+    "Catalogues: SIMBAD HD 224762 G8V, type PM* only, 8 refs, no binarity; no TOI/CTOI/ExoFOP notes. Gaia RUWE 0.94, ipd_multi_peak 0, astrometric excess noise 0, RV -23.9+-0.4 km/s (6 transits, normal error). Gaia DR3 NSS tables not checked: Gaia TAP returned 429 and both VizieR mirrors were down.",
+    "Neighbours (TIC, 2 arcmin): all 5.5+ mag fainter. Only TIC 176218377 (49 arcsec, Tmag 14.6, needs a 4.4% eclipse) and TIC 176218366 (95 arcsec, Tmag 15.6, needs 11%) could produce 264 ppm; the three stars within 25 arcsec are Tmag 19+ and would need >300%.",
+    "Difference images (per-pixel quadratic baseline per transit): S92 (4 transits) dimming = 367 ppm x the target's own image, residual chi2 1.8/21 px, source 6.0+-2.5 arcsec from the pm-corrected target; S29 8.8+-3.3 arcsec. Combined 4.3+-2.6 arcsec: on target, 49-arcsec star excluded.",
+    "S42 difference image unreliable: SAP rms 2389 ppm (790 in S29/S92), raw-pixel depth 588 ppm vs 317 in PDCSAP, and a +/-3.5 sigma dipole across the PSF core, pointing jitter correlated with the transit windows, not an off-target source. This drives the pipeline's 10.7 arcsec/2.2 sigma centroid.",
+    "Per-sector PDCSAP depth: S29 188+-56, S42 317+-56, S92 316+-40 ppm (S29 low by 1.8 sigma); SAP gives 262+-58, 470+-163, 370+-50, so the dip is not a PDC artefact.",
+    "Per-transit depths (8 events): 211, 151, 258, 319, 322, 287, 376, 351 ppm, each 1.9-5.3 sigma, all within 2 sigma of the mean; odd 317+-55 vs even 276+-32 ppm (0.65 sigma).",
+    "Timing: O-C of the 8 transits -14..+22 min (1-sigma ranges 10-20 min), consistent with a linear ephemeris; BLS on all data recovers P=6.63991 d, t0 2093.450, SNR 10.5; after masking the candidate the best residual signal is SNR 5.5 at 19.6 d (noise).",
+    "Secondaries: phase 0.5 -11+-24 ppm, phase 0.25 -35+-26, phase 0.75 -25+-21, P/2 alias -11+-24 ppm; an equal-star EB at 2P is excluded at ~10 sigma. Out-of-transit variability at P and 2P is below control periods (vet.py).",
+    "Systematics: no momentum-dump or any nonzero quality flag within 1.5 durations of any of the 8 transits; every transit has 77-78 in-transit cadences and full coverage on both sides, none at a sector edge or gap.",
+    "Shape and density: trapezoid depth 320 ppm, T14 2.84 h vs 3.79 h for a central transit of a 0.99 Msun/1.11 Rsun star (b~0.66), Rp/R* 0.018 -> 2.2 Re. T23/T14 ~0.5, ingress ~0.7 h where a 2 Re planet at b<0.9 gives ~0.1 h: box fit dchi2 +19, V fit +3. Leaves room for a grazing or diluted EB.",
+    "Nothing found that rules the signal out; a V-ish 264 ppm dip on a V=9.6 G8V at 93 pc is cheap to test with RVs (a stellar companion gives km/s) and with speckle/AO for a companion inside ~1 arcsec."
+  ],
+  "model": "claude-fable-5-1"
+}
