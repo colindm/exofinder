@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 2.273622 d TCE picks up the spot modulation of a star rotating at 3.197 d. The periodogram peaks at 0.3128 c/d (2158 ppm), and BLS finds 3.197 d upright (87.6) and inverted (62.6), against 14.4 and 11.2 at P. Folded at P, the sector depths swing from -2528 to 2605 ppm (errors 200-260 ppm), the 310 events give chi2 28417 for 309 dof, and odd and even epochs give -9 and 483 ppm (6.5 sigma apart). SPOC's fit needs an 11.52 h duration and a/R* 1.15 on a 0.56 Rsun star, an orbit just above its surface, and SPOC found five more TCEs on this star, from 73.8 to 1529.5 d.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 1-96) reports 1089 ppm, 11.52 h, b 0.97, fit SNR 10.5 and Rp 4.33 Re; SPOC rated 3 of 32 difference images good (centroid 0.7\" +- 4.4\").",
+    "The triage fold (2.88 d running median, the other five TCEs masked) gives 240 +- 38 ppm (SNR 6.3); the same box at phase 0.50 gives SNR 16.0, deeper than at the ephemeris.",
+    "The star is TIC 220411388 (Gaia DR3 4773904601031834496, Tmag 13.57). ExoFOP lists no TOI or CTOI entry for it; the Gaia neighbour query failed."
+  ],
+  "model": "claude-opus-5-5"
+}
