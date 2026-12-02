@@ -1,0 +1,10 @@
+{
+  "verdict": "planet-like",
+  "summary": "This TCE recovers TOI-6981.01 at 60.779015 d. The three covered transits give 4798, 3437 and 4501 ppm in PDCSAP and 4559, 3220 and 4093 ppm in SAP (errors 280-330 ppm). Predicted epochs at P/2, P/3 and P/4 that fall in data show no dip near 4000 ppm, and the transits sit at epochs 17, 24 and 36, so the period is not a longer multiple. Stacked, the dip is flat-bottomed and lasts about 3.1 h, 0.93 of the longest central transit across the host. The host is an M dwarf at 25.5 pc (Teff 3260 K, radius 0.30 Rsun in the TIC), so the depth gives about 2.1 Re at about a quarter of Earth's insolation.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96) reports 5184 ppm, 3.08 h, b 0.69, fit SNR 16.9 and Rp 2.28 Re; its centroid is 0.9\" +- 4.0\" from the TIC position, and SPOC rated 2 of 3 difference images good.",
+    "Triage fold: 4077 +- 192 ppm; odd 4338, even 3948; phase 0.5 shows 329 ppm and the strongest other dip reaches SNR 6.2. The TOI comment notes a missing egress in S46; my S46 window (BTJD 2559.05) has data on both sides.",
+    "Gaia neighbours (via MAST): the nearest, G 16.26 at 10\", would need an eclipse of about 9%. 'Alopeke speckle imaging excludes companions within 5.2 mag at 0.5\", though the target's RUWE of 1.50 allows a closer one. TIC contamination ratio 0.06."
+  ],
+  "model": "claude-opus-5-5"
+}
