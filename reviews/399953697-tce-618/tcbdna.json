@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "KIC 11182608 (Teff 7600 K, 2.0 Rsun) is a delta Scuti star with modes at 20.8988, 27.5229 and 23.7233 c/d (1492, 1001, 510 ppm). The 0.617739 d fold contains a mode at 7/P (11.332 c/d, 275 ppm) and leakage from the others. A 0.49 h box of the 775 ppm fold depth would put 46-52 ppm into every k/P harmonic for k = 1-8; fitted sinusoids give 33, 13, 5, 17, 11 and 5 ppm for k = 1-6 and 5 ppm for k = 8 (noise 7-15 ppm), so any box at P is under about 250 ppm. After removing 40 other modes, the box at 56 other phases gives SNRs with a standard deviation of 12.2 and a maximum of 22.2.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-55): 546 ppm, 0.49 h, b 0.90, fit SNR 9.3, Rp 5.33 Re; centroid 1.2\" +- 3.1\" from the TIC position. TCE 02 (0.239218 d, 140 ppm) was masked in my fold.",
+    "Triage fold (S40, S41, S54, S55): 775 +- 47 ppm; sectors 597-971 ppm; 75% of 133 events positive, chi2 540 for 132 dof. Phase 0.5 is 773 ppm brighter than the baseline.",
+    "My pixel fits place the variation at the target, 2.8 in chi2 above the best-fit position 2\" away. BLS power is 18.9 at P and 35.0 at 0.33499 d, and 33.8 on the inverted light curve at 0.38280 d.",
+    "Star: TYC 3550-01326-1, Gaia DR3 2131241352996910720, G 10.01, 408 pc, RUWE 0.91. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
