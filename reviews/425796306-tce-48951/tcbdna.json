@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The dips at 48.951399 d last 2.10 h, 0.06 of the longest central transit across the 6.26 Rsun TIC star (34.5 h), and two later epochs show none. With a quadratic baseline, the first three covered epochs give 322, 339 and 592 ppm in SAP (338, 338 and 682 in PDCSAP); S100 and S102 give -197 +- 82 and -169 +- 58 ppm, the latter on a clean background. Gaia neighbours within 60\" are over 10 mag fainter, so even a full eclipse of one stays well under these depths. The triage fold has bumps stronger than its dip (SNR 12.5 against 9.0), as hour-scale granulation on a giant would produce.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96) reports 624 ppm, 2.10 h, b 0.17, fit SNR 7.5 and Rp 15.47 Re; its centroid is 1.2\" +- 5.6\" from the TIC position, and SPOC rated 3 of 3 difference images good.",
+    "The triage fold (S39, S65, S66, S93, S99-S102) gives 274 +- 30 ppm; odd 225, even 300. BLS peaks at 73.06 d upright (18.3) and 108.8 d inverted (26.8), against 12.0 and 12.7 at P.",
+    "The target is Gaia DR3 5794857390021002112 (G 8.72, RUWE 0.96); its neighbours (G 19.45 or fainter) come from MAST. The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
