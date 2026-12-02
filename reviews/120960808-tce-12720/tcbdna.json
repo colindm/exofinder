@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "This TCE on Kepler-25 B (G 13.23) is most likely the transit of Kepler-25 c, a known planet of Kepler-25 (TIC 120960812, G 10.63) 8.4\" away. TOI 1237.01 (Kepler-25 c) has P = 12.72038 d, matching this TCE's 12.720363 d. Kepler-25 dominates the aperture (TIC contamination ratio 5.79), so a transit on it, normalised to Kepler-25 B's flux after crowding correction, is magnified by roughly their flux ratio (2.6 mag in G, about 11 times). Kepler-25 b (TOI 1237.02, 6.23876 d) also lands in some events, which fits the 8802/4759 ppm odd/even split and the 2364-16744 ppm scatter of the 11 events.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 10169 ppm, 3.68 h, b 0.87, fit SNR 16.4, Rp 9.43 Re; centroid 8.5\" +- 4.8\" from the TIC position, toward Kepler-25; SPOC rated 2 of 4 difference images good.",
+    "My PSF fits cannot cleanly separate the two stars: they put the target 20.8 and Kepler-25 62.8 above a best position 6\" away in chi2, likely biased by the bright star's PSF. Kepler, with 4\" pixels, placed both planets on Kepler-25.",
+    "Triage fold (S40, S41, S53, S54, S80, S81): 7282 +- 408 ppm; sectors 3441-12628 ppm (chi2 53.9 for 5 dof).",
+    "Target: Kepler-25 B, KIC 4349442, Gaia DR3 2100451630105040256, Teff 4800 K, 243 pc, RUWE 1.05. ExoFOP lists no TOI or CTOI on this TIC."
+  ],
+  "model": "claude-opus-5-5"
+}
