@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "TYC 2148-00196-1 (Gaia Teff 9020 K) is a delta Scuti star. Its strongest mode, 21.6465 c/d (1218 ppm), sits at 9/P of this 0.415827 d TCE (21.644 c/d) and at 5/P of SPOC's TCE 02 at 0.230919 d (21.653 c/d). Sinusoids fitted at k/P give 14-72 ppm for k = 1-8, below the 92-117 ppm that a 0.47 h box of the 1244 ppm fold depth predicts. The same box at phase 0.56, half an orbit away, gives a deeper dip (1268 ppm, SNR 12.5) than at the ephemeris (1244 ppm, SNR 12.2), so the fold is pulsation sampled at the TCE period.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-55): 1158 ppm, 0.47 h, b 0.50, fit SNR 9.7, Rp 5.99 Re; centroid 2.3\" +- 4.7\" from the TIC position; SPOC rated 2 of 2 difference images good.",
+    "Triage fold (S41, S54) with TCE 02 masked: 1244 +- 102 ppm; S41 1294, S54 1179 ppm; odd 1077, even 1411 (+-144); 88% of 85 events positive.",
+    "BLS power is 11.0 at P and 13.3 on the inverted light curve at 0.32338 d. PSF fits place the variation on the target, with chi2 0.9 above the best-fit position.",
+    "Star: Gaia DR3 2027941415269001984, G 11.63, 716 pc, RUWE 0.91; TIC 1.67 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
