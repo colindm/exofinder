@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The 0.351523 d signal is a near-sinusoidal variation from a source 40-48\" east-southeast of this faint M dwarf (Gaia Teff 3370 K, TIC 0.52 Rsun, Tmag 14.7). It is not on the target. The periodogram peaks at 2.8455 c/d (12535 ppm), within resolution of 1/P (2.8448), and at 2.3366 c/d (11855 ppm), close to 1/P of SPOC's other TCE at 0.428008 d; phase 0.5 is 16258 ppm brighter than the baseline. My PSF fits give a depth of -98 to -128 ppm at the target in S43, S44 and S45 and put the source at E+37.5\" to E+43.5\", N-18.0\" to N-19.5\"; summed over the three sectors the target is 2043 worse in chi2.",
+  "evidence": [
+    "SPOC TCE 02 (S42-S46): 14784 ppm, 1.26 h, b 0.86, fit SNR 13.8, Rp 7.23 Re; centroid 9.2\" +- 6.1\" from the TIC position; SPOC rated 0 of 3 difference images good. TCE 01: 0.428008 d, 20359 ppm.",
+    "Triage fold (S43-S45): 16669 +- 457 ppm; sectors 13639, 17538, 18928 (+-785-799). At k/P a 1.26 h box of the fold depth predicts 4788 and 4273 ppm for k = 1-2; the data have 12461 and 159.",
+    "The Gaia sources nearest the best position are G 19.84-21.06 and fit 960-1373 worse than it; the G 16.25 star 34.3\" away fits 1976 worse.",
+    "Target: Gaia DR3 3390904103560455424, G 16.10, 189 pc, RUWE 1.04. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
