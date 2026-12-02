@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 45.493168 d events are within this light curve's red-noise excursions, and the deepest coincides with a background rise. With a quadratic baseline over +-1 d, PDCSAP and SAP give 298/258, 435/216, 236/150, 887/953, 552/559 and -77/-128 ppm at the six covered epochs (S29, S34, S35, S39, S62, S69). The 887 ppm S39 event has SAP_BKG rising by 1253 e-/s. A 1.68 h box slid along all nine sectors with data (robust sigma 162 ppm) reaches 400 ppm or more at 122 off-ephemeris positions and 500 or more at 48. The duration is 0.08 of the longest central transit across the 3.31 Rsun star (21.3 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-65): 477 ppm, 1.68 h, b 0.10, fit SNR 7.6, Rp 7.30 Re; centroid 37.2\" +- 19.1\" from the TIC position; SPOC rated 2 of 4 difference images good.",
+    "Triage fold: 504 +- 44 ppm. In the PSF fit summed over sectors the best position is E-33.0\" N-30.0\" and the target is 107.6 higher in chi2; S39 alone contributes 119.2.",
+    "BLS power is 8.5 at P, against 19.5 at 106.09 d upright and 26.5 at 113.73 d inverted.",
+    "Star: TYC 8537-02390-1, Gaia DR3 5498528840145966464, G 9.79, 317 pc, RUWE 0.96; TIC 3.31 Rsun, 1.02 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
