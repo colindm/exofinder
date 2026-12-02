@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.3088 d signal is strictly periodic (each sector alone gives 0.30875-0.30883 d), but its depth runs from 1726 to 2919 ppm between sectors (errors 47-51 ppm; chi2 336 for 3 dof), and phase 0.5 sits 984 ppm above the baseline. A transiting planet of 3.5 Re (the 2389 ppm fold depth on 0.66 Rsun) gives no such brightening. Sinusoids at k/P give 796, 443, 649 and 319 ppm for k = 1-4 against 626, 570, 485 and 377 for a box. The K dwarf at 38 pc is a rotational variable with Gaia RUWE 5.9, so spot rotation in an unresolved binary, or a contact binary at 2P, fits better than a transit.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96): P 0.308794 d, 981 ppm, 1.00 h, b 0.10, fit SNR 15.4, Rp 2.08 Re; centroid 4.2\" +- 3.7\" from the TIC position. The triage vet refined P to 0.308583 d, which the per-sector fits do not support.",
+    "Triage fold (S29, S96, S106, S107): 2389 +- 24 ppm; odd 2424, even 2354; 97% of 256 events positive. The periodogram has 1031 ppm at 3.2370 c/d (near 1/P) and 717 ppm at 6.4774 c/d.",
+    "Star: Gaia DR3 2312002988748576640, G 11.01; TIC 0.66 Rsun. My PSF fits put the signal on the target. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
