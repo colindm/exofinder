@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "Star is TOI-669, host of confirmed TOI-669 b (3.9451 d, 841 ppm, 2.5 Re). This TCE is a separate 9.529 d signal (P ratio 2.415). With b masked, the 9.53 d dip is present in all 4 sectors (S9/35/62/89), flat-bottomed, no odd/even or secondary. Pointing-regressed difference images put the dimming on the target in every sector and combined (0 px), like the known planet's control; the two neighbours that could host it are excluded. No systematics at the transits. Nothing found that rules it out; a second sub-Neptune is plausible. Not checked: Akana Murphy 2023 text, SPOC DV report.",
+  "evidence": [
+    "SIMBAD/ExoFOP: TIC 124573851 = TOI-669, TFOPWG CP; TOI-669.01 P=3.9451359 d, 841 ppm, 2.52 Re (Akana Murphy+2023). ExoFOP lists 0 CTOIs, 0 stellar companions, 6 imaging, 17 spectroscopy entries; no 9.5 d candidate anywhere.",
+    "Candidate P=9.52925 d is not an alias of the known planet: P/Pb = 2.415. A BLS on the data with TOI-669 b masked recovers 9.5294 d as the top peak (SNR 10.5); the 4.76 d half-period alias is weaker (8.9) and phase 0.5 shows no dip (22 +- 48 ppm).",
+    "Per-transit depths (1-h box, each +-130 ppm): S9 325, 434; S35 451, 442; S62 957(partial, +-187), 578, 672; S89 697, 366. Mean 526 +- 45 ppm; scatter chi2 13.6 for 8 dof, consistent with a constant depth in all four sectors across 6 years.",
+    "Odd/even: 582 +- 70 vs 479 +- 58 ppm, 1.1 sigma apart. No secondary at phase 0.5 (22 +- 48 ppm); phase scan in 0.05 steps finds nothing beyond 3.5 sigma (max 144 +- 41 ppm at phase 0.65, same level as the +-100 ppm brightenings), so no eccentric-EB secondary.",
+    "Shape: trapezoid fit gives depth 515 ppm, T_total 2.94 h, T_flat 1.86 h (flat/total 0.63); a V-shape is worse by dchi2 10. For M=1.0, R=0.99 Rsun the central duration is 3.81 h, so 2.94 h implies b~0.64. Rp/R* 0.0227 -> 2.45 Re.",
+    "Difference images (per-pixel fit of time + pos_corr over +-3.5 durations around each transit, in minus out): PRF-shift fit S62 (0.1,0.1) px, S89 (0.0,0.0), S35 (0.3,-0.3) px = 9 arcsec at dchi2 3.7; S9 (2 transits) shows a jitter dipole. All four combined: 0.0 px shift, amplitude SNR 9.8.",
+    "Control: the same method on TOI-669 b gives 0.0-0.1 px shift in every sector (combined 0.1 px, SNR 17.5) and recovers its 827/830/703/790 ppm depth, so the method localises a ~800 ppm on-target signal; the 9.53 d signal behaves the same way.",
+    "Neighbours within 90 arcsec: only TIC 124573853 (56 arcsec, Tmag 14.5, needs 2.3% eclipse) and TIC 124573850 (44 arcsec, Tmag 16.2, needs 11%) could host it. A PRF at their positions fits 0.03-0.15 and 0.17-0.55 of the required blend amplitude per sector (+-0.1): both excluded.",
+    "Systematics: no momentum dumps within 12 h of any of the 9 covered transits, 0-1 flagged cadences within +-1 duration; the S89 n=229 event falls in a dump/gap and was not used. SPOC PDCSAP per-sector scatter 1085-1113 ppm per 2 min in all sectors.",
+    "Stellar: TIC Teff 5625 K, R 0.99 Rsun, M 1.0 Msun, d 143 pc, RUWE 0.93, ipd_multi_peak 0, contamination ratio 0.004. An RV-characterised planet host with ~10 Me mass for b argues against a stellar companion on the target producing a 500 ppm EB.",
+    "Not done: VizieR Gaia DR3 NSS/variability tables returned empty, and ADS/IOP text of Akana Murphy+2023 was unreachable, so I could not confirm whether the paper discusses a second signal; SPOC DV report for TCE-02 not read."
+  ],
+  "model": "claude-fable-5-1"
+}
