@@ -1,0 +1,10 @@
+{
+  "verdict": "unsure",
+  "summary": "The 0.348139 d signal has SNR 6.8 in a crowded aperture and cannot be assigned to the target. Sector 81 gives 9046 +- 1321 ppm, odd and even epochs 10135 and 7985 ppm (errors 1864 and 1873 ppm), and the same 1.04 h box at other phases reaches SNR 5.1. The light curve is dominated by red noise, with periodogram peaks near 4800 ppm from 0.36 to 2.4 c/d, and the aperture includes a G 12.78 star 12.1\" away that Gaia classes as a long-period variable and VSX as semiregular. SPOC also fits a 2.5127 d TCE of 37222 ppm with a 35 Re body, which suggests an eclipsing binary in the aperture.",
+  "evidence": [
+    "SPOC TCE 02 (sector 81): 12415 ppm, 1.04 h, b 0.75, fit SNR 7.6, Rp 14.19 Re; centroid 3.0\" +- 2.8\" from the TIC position.",
+    "My PSF fit does not separate the target, the G 19.91 star 1.8\" away, the G 18.70 star 8.9\" away or the G 12.78 variable: chi2 is 55.6 to 59.0 higher than at a best position 46\" away for each.",
+    "Star: Gaia DR3 2126410068846203776, G 15.47, Teff 4900 K, 1193 pc, RUWE 1.10; TIC radius 1.17 Rsun. The ExoFOP query failed; the TOI table I hold has no TOI within 30\"."
+  ],
+  "model": "claude-opus-5-5"
+}
