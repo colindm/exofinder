@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The target is V0909 Car, listed in VSX as a T Tauri and rotational variable and by Gaia's variability classifier as a young stellar object, and the 24.285734 d TCE folds that star's irregular variability. SPOC found four TCEs in the same light curve, at 24.29, 182.69, 712.2 and 783.5 d. At this ephemeris the five covered events are 4276, 521, -22, -4127 and 781 ppm (+-241-243): they scatter from a 4276 ppm dip to a 4127 ppm brightening, with chi2 far above their count. BLS power is 38.7 at P, against 103.2 at 67.58 d and 106.5 at 55.91 d on the inverted light curve.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 1-39): 4670 ppm, 3.81 h, b 0.20, fit SNR 12.0, Rp 5.67 Re; centroid 0.6\" +- 2.7\" from the TIC position.",
+    "Triage fold with the other three TCEs masked: -283 +- 103 ppm, a net brightening; odd -917 +- 137, even 452 +- 154 ppm.",
+    "The brightest Gaia neighbour within 60\", G 16.89 at 10.8\", would need a 3.6% eclipse (from RP); VSX places the T Tauri variability on the target itself (0.01\" match).",
+    "Star: TYC 8590-01193-1, Gaia DR3 5304374843544543104, G 11.60, 157 pc, Gaia VarFlag VARIABLE. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
