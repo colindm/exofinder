@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.249722 d signal matches the star's pulsation spectrum. The periodogram has peaks of 205 ppm at 0.8245 c/d and 122 ppm at 0.7702 c/d, as expected for gamma Dor g-modes, and 94 ppm at 3.1954 c/d, close to 4/P (3.2007 c/d). Sinusoids fitted at k/P give 65 ppm at k = 1 and 78 ppm at k = 4, against 29 and 20 ppm for a 129 ppm, 3.48 h box. BLS finds 0.31295 d, which is the 3.1954 c/d mode, at about the same power upright (32.4) and inverted (30.7). SPOC's second TCE lies at a nearby 1.20702 d. Sector depths range from 91 to 205 ppm (errors 10 ppm; chi2 is 87 for 3 dof).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-41) reports a 121 ppm, 3.48 h dip with b 0.27, fit SNR 10.0 and Rp 2.84 Re; its centroid is 5.8\" +- 5.0\" from the TIC position, and SPOC rated 2 of 4 difference images good.",
+    "The triage fold (S14, S15, S21, S41) gives 129 +- 5 ppm; odd 142, even 116. Of 80 events, 75% are positive, but chi2 is 1348 for 79 dof. The same box at phase 0.77 gives SNR 22.2 against 26.1 at the ephemeris.",
+    "The star is HIP 57865 (TYC 4154-01068-1, Gaia DR3 859838094584596480, Tmag 7.70). The VizieR queries failed, so I did not check neighbours; ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
