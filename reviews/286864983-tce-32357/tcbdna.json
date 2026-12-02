@@ -1,0 +1,10 @@
+{
+  "verdict": "planet-like",
+  "summary": "TOI-772.02 has a period of 32.356829 d; the TOI lists 744.2007603 d, 23 times longer. Its covered transits fall at BTJD 2313.64 (S37), 3057.85 (S64) and 3769.70 (S90), epochs 22, 45 and 67. The S37-S64 gap is 744.21 d, but the S64-S90 gap is 711.85 d, which 744.2 d cannot fit. P/2 to P/8 each predict covered epochs, and none shows a dip near 4000 ppm. With TOI-772.01 and .03 masked, those three events give 4066, 3235 and 3825 ppm in PDCSAP and 3908, 2986 and 3831 ppm in SAP, flat-bottomed and about 4.4 h long. On the K dwarf (TIC 0.82 Rsun, 135 pc) that is about 5.4 Re.",
+  "evidence": [
+    "SPOC's TCE 02, from S1 to S96, fits 4301 ppm, 4.41 h (0.88 of the longest central transit duration for the TIC star), b 0.30, SNR 18.8 and Rp 5.37 Re; its centroid is 0.7\" +- 2.5\" from the target, with 3 of 3 difference images rated good.",
+    "SPOC's other TCEs match TOI-772.01 (11.0164 d) and TOI-772.03 (2.7912 d), both PC. In the triage fold (box SNR 36.1 at the ephemeris) the strongest dip elsewhere reaches 21.8. The TOI table gives 4291 ppm and 4.31 h at BTJD 2313.643.",
+    "Gaia via MAST lists a G 17.43 star (RP 14.53) 2.5\" from the target, too close for TESS to separate; it would need an eclipse of about 13% in RP. The target's Gaia RUWE is 1.74."
+  ],
+  "model": "claude-opus-5-5"
+}
