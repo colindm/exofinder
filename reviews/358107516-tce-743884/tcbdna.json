@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The three 743.883594 d events show dips in PDCSAP and not in SAP. Fitting quadratic baselines within 1.5 d of each, with the 11.9131 d transits of TOI-2202.01 masked, PDCSAP gives 1322 +- 240, 2115 +- 117 and 4961 +- 735 ppm (S36, S63, S90), while SAP gives 291 +- 215, -227 +- 63 and -234 +- 132 ppm, and hourly SAP bins show no dip at S36, S63 or S90. The S63 and S90 events coincide with background rises of 8.6% and 3.2% of the star's flux; S36 shows no background change. Each event lies 38-122 h from the nearest TOI-2202.01 transit.",
+  "evidence": [
+    "SPOC TCE 02 (S1-S96) reports 2504 ppm, 8.17 h, b 0.21, fit SNR 9.1 and Rp 4.11 Re; SPOC rated neither of its two difference images good. SPOC's TCE 01 on this star is TOI-2202.01 (11.9131 d, 18810 ppm), listed on ExoFOP.",
+    "Triage, on PDCSAP with a 2.04 d running median, gives the events 1698 +- 263, 1352 +- 338 and 4302 +- 276 ppm, and its phase scan has another dip at SNR 19.8 against 15.0 at the ephemeris.",
+    "The star is Gaia DR3 4641274773980363520 (Tmag 12.17)."
+  ],
+  "model": "claude-opus-5-5"
+}
