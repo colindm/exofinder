@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.416381 d signal is probably the rotation of a spotted M dwarf. The periodogram peaks at 2.4017 c/d (1/P, 7268 ppm semi-amplitude), 2.4587 c/d (8369 ppm) and 4.8032 c/d (2/P). Sinusoids at k/P give 7213, 2334, 267 and 218 ppm for k = 1-4; a box of the 11354 ppm fold depth gives 3512, 3070, 2407 and 1620. The two periods (0.4164, 0.4067 d) beat every 17.5 d, and sector depths range from -6685 to 19594 ppm. The target (Teff 3270 K, 85 pc) and Gaia DR3 5221537843653900288 (G 15.62, 7.1\" away) share a parallax of 11.77 mas, so the periods likely belong to the two stars of this pair.",
+  "evidence": [
+    "SPOC TCEs on this star: 386.97 d (122863 ppm), 0.416381 d (this one: 1428 ppm, 1.61 h, b 0.54, fit SNR 10.3), 0.813479 d and 0.813162 d.",
+    "Triage fold (12 sectors): 11354 +- 87 ppm; sector chi2 8367 for 11 dof; phase 0.5 is 7188 ppm brighter. BLS power on the inverted light curve peaks at 0.4067 d (113.0). The 1.61 h duration is 1.96 times the central maximum.",
+    "TIC 0.46 Rsun, 0.45 Msun; contamination ratio 0.11. VSX lists a W UMa binary 126\" away.",
+    "Star: Gaia DR3 5221537843653900544, G 14.66, RUWE 1.13. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
