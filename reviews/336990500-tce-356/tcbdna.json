@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "My PSF fits place the 0.355773 d variation about 40\" north-east of this M dwarf (G 15.75, TIC 0.55 Rsun). In each of S43, S44 and S45 my PSF fit is best at E+18\" to +21\", N+34.5\" to +36\", where the target is 975-1883 higher in chi2, and the target-PSF depth is -67 to 269 ppm against a 20114 ppm fold depth. Gaia lists faint stars there (G 20.47 at 8.7\" from that position, G 18.56 at 13.3\", G 17.43 at 17.9\"). The periodogram has 14922 ppm at 1/P with harmonics at 2/P to 4/P, and phase 0.5 is 17269 ppm brighter than the baseline, as in a variable star.",
+  "evidence": [
+    "SPOC TCE 01 (S42-S46): 14438 ppm, 1.79 h, b 0.90, fit SNR 17.4, Rp 8.04 Re; centroid 2.5\" +- 2.5\" from the TIC position (the flux-weighted centroid of a crowded aperture shifts less than the source). SPOC also found TCEs at 0.32398 and 3.56085 d.",
+    "Triage fold (S43-S45): 20114 +- 400 ppm; sectors 15837, 18057, 26236 ppm (chi2 127 for 2 dof); odd 20334, even 19878. The box at phase 0.07 gives SNR 62.9, against 50.3 at the fold.",
+    "A sinusoid at 1/P has 14918 ppm, against 7833 for a 1.79 h box; the 1.79 h duration is 2.02 times the longest central transit across the target (0.88 h).",
+    "Target: Gaia DR3 3345714553617293440, 204 pc, RUWE 1.18; TIC contamination ratio 0.16. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
