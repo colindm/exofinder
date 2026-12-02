@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The light curve varies at twice the TCE period, so the system's period is most likely 2P = 1.226936 d, with two near-equal eclipses. Folded at 2P, S36 shows eclipses of 4170 +- 248 and 3728 +- 254 ppm. Between them, a 1319 ppm term at 1/(2P) and a 973 ppm term at 2/(2P), fitted with the eclipses masked, take the 40-bin fold from about +2000 ppm near phase 0.25 to -2000 near phase 0.9. A planet at 0.613468 d would vary at its own period, not twice it. The unmasked periodogram's top peak (1795 ppm, 0.8119 c/d) is the same signal.",
+  "evidence": [
+    "SPOC TCE 01 (S36) reports a depth of 6238 ppm, 1.57 h, b 0.98, fit SNR 18.8 and Rp 17.29 Re; triage's box fold gives 4587 +- 205 ppm, with odd 4865 and even 4294 ppm.",
+    "A Gaia star brighter than the target (G 12.62 against 12.96) lies 14.3\" away, and the TIC contamination ratio is 1.55, so the binary could be either star. The target's Gaia RUWE is 1.66.",
+    "The target is Gaia DR3 5441967694272497920 (TIC Teff 6350 K, 1.43 Rsun, 749 pc). ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
