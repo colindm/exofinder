@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.982719 d fold of TYC 8779-00200-1 (TIC 2.05 Rsun, S27 only) is a sum of sinusoids, and a box fits it poorly. The periodogram peaks at 1.0124, 5.0879 and 4.0789 c/d (764, 547 and 472 ppm), which sit at 0.995, 5.000 and 4.008 times 1/P, within the 0.04 c/d resolution of one sector. Sinusoids fitted at k/P give 739, 69, 111, 433, 547 and 231 ppm for k = 1-6, where a 3.64 h box of the 1078 ppm fold depth predicts 320, 283, 227, 160, 90 and 27: k = 2-3 are far below the box and k = 1 and 4-6 far above it. Odd and even epochs give 1324 and 826 ppm (+-75 each), 4.7 sigma apart.",
+  "evidence": [
+    "SPOC TCE 01 (S27): 1861 ppm, 3.64 h, b 0.99, fit SNR 12.0, Rp 14.15 Re; centroid 3.0\" +- 2.6\" from the TIC position.",
+    "Triage fold (S27): 1078 +- 53 ppm; 92% of 24 events positive, chi2 217 for 23 dof. The box at phase 0.05 gives SNR 16.8, against 20.3 at the fold.",
+    "The target position has chi2 37.5 higher than my best-fit PSF position, 4.7\" east; the Gaia neighbours within 12\" (G 17.94-19.25) are 122-183 higher. Phase 0.5 is 537 ppm brighter than the baseline.",
+    "Star: Gaia DR3 6641296041336005248, G 11.56, 741 pc, RUWE 1.13; TIC 1.57 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
