@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 1.138 d signal on chi Draconis (HR 6927, GJ 713 A, Tmag 3.1, saturated) does not hold a constant depth. SPOC searched only S74 (166 ppm, fit SNR 7.9). At vet.py's refined 1.1380316 d my fold gives 143 +- 9 ppm in S74, while the other 37 sectors with 2-min data give -34 to 67 ppm (+-9-11) and all 38 together 14 +- 2 ppm, with chi2 390 for 37 dof against one depth. 57% of 755 events are positive, BLS scores 6.5 at P against 5.8 for the inverted light curve, and both BLS searches peak elsewhere (14.49 and 13.07 d).",
+  "evidence": [
+    "SPOC TCE 01 (S74 only): 1.13792 d, 166 ppm, 1.39 h, b 0.10, fit SNR 7.9, Rp 1.72 Re. SPOC produced no usable difference image; my own pixel fit failed (no usable in-transit cadences after masking).",
+    "Per sector (ppm, +-9-11): S18 67, S21 33, S24 35, S25 35, S56 30, S60 65, S74 143, S80 35; the other 30 sectors -34 to 24. Odd 10, even 18 (+-2). Phase 0.5: 6 ppm.",
+    "Fitted sinusoid semi-amplitudes at k/P are 1-5 ppm for k = 1-8 (nearby noise 1-3). Periodogram peaks are 11-13 ppm at 0.19-0.70 c/d; 1/P = 0.8787 c/d.",
+    "Star: TIC 341873045, Gaia G 3.39; ExoFOP names include chi Dra, 44 Dra, HD 170153, HIP 89937, GJ 713 A and WDS J18211+7244 A; contamination ratio 1.14. VSX lists NSV 10749 (ROT:). ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
