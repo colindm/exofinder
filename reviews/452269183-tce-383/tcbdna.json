@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "I attribute the 0.383134 d dip to delta Scuti pulsation commensurate with the period. The strongest mode, 1464 ppm at 23.4919 c/d, falls at f*P = 9.001, and a 501 ppm mode at 10.4582 c/d falls at f*P = 4.007; one sector (S37, 24 d) cannot separate either from an exact harmonic of 1/P. My fold (cubic detrend) gives 1705 +- 131 ppm before prewhitening, 657 ppm after removing the top mode and 347 +- 123 ppm after removing 12 modes. That is SNR 2.8 at the ephemeris, while other phases of the same fold reach SNR 4.6. The TIC lists the host as a 7510 K star of 1.88 Rsun.",
+  "evidence": [
+    "SPOC TCE 01 (S37 only) reports 1926 ppm, 0.45 h, b 0.16, fit SNR 9.0 and Rp 8.53 Re; its centroid is 4.1\" +- 2.7\" from the TIC position, from a single difference image.",
+    "The triage fold (0.75 d median) gives 1942 +- 141 ppm before prewhitening, odd 2353 and even 1532 ppm, and its phase scan has bumps (SNR 13.4) as strong as the dip (13.8). At k = 2, 3 and 6 the harmonics are 51, 60 and 36 ppm where a box predicts 163-186.",
+    "Target Gaia DR3 5336467423331618304 has G 11.53 and RUWE 6.33. The nearest Gaia neighbours are G 20.68 at 4.3\" and G 18.48 at 4.9\". The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
