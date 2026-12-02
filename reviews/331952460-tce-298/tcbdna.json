@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.298442 d signal is a sinusoid on a hot star, and its harmonic amplitudes do not fit a transit. The periodogram's strongest peak is 232 ppm at 3.3507 c/d, at the frequency 1/P, and sinusoids fitted at k/P give 232 ppm at k = 1 (noise 10) but 3-12 ppm for k = 2-8, where a 308 ppm, 1.15 h box predicts 83, 65 and 44 ppm at k = 2-4. Phase 0.5 is 286 ppm brighter than the baseline, as the crest of the same sinusoid. TYC 1327-01005-1 has Gaia Teff 21300 K and a TIC radius of 6.72 Rsun, and it also shows modes at 16.45, 19.74 and 29.01 c/d (83-113 ppm), which fits a pulsating B star.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 42-46): 153 ppm, 1.15 h, b 0.70, fit SNR 9.6, Rp 1.34 Re; centroid 2.7\" +- 4.9\" from the TIC position. Its TCE 01 at 0.303924 d was masked here.",
+    "The triage fold (S43-S45) gives 308 +- 11 ppm, steady across sectors (chi2 3.8 for 2 dof); the same box at phase 0.95 gives SNR 30.0 against 29.1 at the ephemeris, as a smooth wave would. My PSF fits put the variation on the target (7.4 above the best position in chi2).",
+    "The star is Gaia DR3 3377173058757220224 (G 9.21, 1656 pc, RUWE 0.98). ExoFOP has no TOI or CTOI entry for it."
+  ],
+  "model": "claude-opus-5-5"
+}
