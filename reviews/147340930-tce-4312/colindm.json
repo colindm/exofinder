@@ -1,0 +1,16 @@
+{
+  "verdict": "planet-like",
+  "summary": "Real, planet-sized and already catalogued: TIC 147340930 (CD-44 6859B) has a duplicate TIC entry 941340744 (same Gaia DR3 source) hosting TOI-3351.01 (P=4.311529 d, TFOPWG PC); TOI-1992.01 on the 3.2-arcsec brighter companion at the same period was marked FP because the event is on this star. The pipeline missed it only via the TIC split. SPOC 2-min data show a flat-bottomed ~9000 ppm, 2.96 h transit (~1.3 R_Jup, b~0.7), consistent raw depth per sector, no secondary, no odd-even, no EB sign. TESS cannot split the A/B pair; on-target location rests on TFOP.",
+  "evidence": [
+    "SIMBAD/ExoFOP: target = CD-44 6859B; MAST TIC lists 941340744 as DUPLICATE of 147340930 (same Gaia DR3 5387770498399157120, 0.5 arcsec). 941340744 hosts TOI-3351.01: P=4.311529 d, depth 9820 ppm, 2.70 h, TFOPWG disposition PC (alerted 2021-06-09, SG1A 4, 2 imaging obs).",
+    "Companion TIC 147340931 (CD-44 6859A, Tmag 10.53 vs target 10.99) 3.26 arcsec away hosts TOI-1992.01 at the same period (4.3114812 d, 6360 ppm); TFOPWG set it to FP with comment 'event is actually on 941340744', i.e. on this star. No other star brighter than Tmag 18 within 16 arcsec.",
+    "SPOC 2-min PDCSAP, 4 sectors (S36, 63, 99, 100), 21 transits: trapezoid fit depth 8850 ppm, T14 2.96 h, T23/T14 0.60 (flat bottom, b~0.7); for M=1.45, R=1.43 Rsun a/R*=8.8, central-transit T14 would be 4.1 h, so duration and shape are self-consistent. Rp/R*~0.094 -> ~1.3 R_Jup (14.7 R_earth).",
+    "Per-sector PDCSAP depth 8884/8103/9695/9221 ppm (+-150) in S36/63/99/100 looks inconsistent, but raw in-aperture pixel depth is 3668/3464/3762/3471 ppm (within 4%) with CROWDSAP 0.409/0.391/0.390/0.387: the spread is the sector-dependent crowding correction, not a changing signal.",
+    "Odd/even: 9017+-111 vs 8786+-109 ppm (1.5 sigma). Secondary at phase 0.5: -76+-74 ppm (3-sigma limit ~150 ppm). Strongest dip at any other phase 0.15-0.85: 248 ppm at phase 0.20; strongest brightening -198 ppm. No 2P modulation. No eclipsing-binary signature.",
+    "Per-transit depths 7765-9429 ppm in S36, 8550-8745 ppm for fully covered transits in S63 (the two shallow ones, 6408 and 6740 ppm, have only 14 and 37 in-transit points at gaps), 8760-10077 ppm in S99/100; no transit missing where data exist.",
+    "Locally detrended difference images peak on the pixel holding the A+B pair in all 4 sectors; diff-vs-OOT centroid shifts 3.2/7.5/1.8/3.5 arcsec in random directions, nearer B than A in 3 of 4. At 0.15 px separation TESS cannot decide A vs B; TFOP ground photometry assigned it to B.",
+    "Dilution check: aperture flux is ~A+B (B fraction 0.395 from Tmag difference 0.46 mag, matching CROWDSAP ~0.40). If the event were on A instead, its depth would be ~5900 ppm, still planet-sized; either way no scenario here requires a stellar eclipser.",
+    "Not independently checked: TFOP SG1 ground light curves and imaging (not public without login); Gaia DR3 NSS/variability flags (VizieR CfA mirror returned no rows); RV follow-up (none listed on ExoFOP for TOI-3351)."
+  ],
+  "model": "claude-fable-5-1"
+}
