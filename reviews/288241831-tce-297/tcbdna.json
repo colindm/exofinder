@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.296525 d dip matches one trough of a pulsation mode near seven times the TCE frequency. TYC 4572-00347-1 (Gaia Teff 7620 K) has periodogram peaks of 1177 ppm at 23.6057 c/d, 1100 ppm at 38.0152 c/d and 787 ppm at 35.3328 c/d, and 7/P is 23.6068 c/d. A sinusoid fitted at exactly 7/P gives 671 ppm (noise 21), while every other k from 1 to 8 gives 2-16 ppm, where a 620 ppm, 0.38 h box would give 48-66 ppm. The fold depth swings between sectors from -456 to 1092 ppm (errors 76-95 ppm; chi2 565 for 11 dof), and phase 0.43 gives a dip as strong as at the ephemeris (SNR 25.7 against 25.9).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-50): 279 ppm, 0.38 h, b 0.90, fit SNR 7.3, Rp 2.72 Re; centroid 7.1\" +- 3.2\" from the TIC position. The triage vet refined P from 0.296541 to 0.296525 d.",
+    "Triage fold (12 sectors): 620 +- 24 ppm; odd 592, even 649. BLS gives 1.9 at P, with its top at 0.33889 d both upright (31.9) and inverted (33.5).",
+    "The star is TYC 4572-00347-1 (Gaia DR3 1705174210619560832, G 10.81, 420 pc, RUWE 5.3). ExoFOP lists no TOI or CTOI entry for it."
+  ],
+  "model": "claude-opus-5-5"
+}
