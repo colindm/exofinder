@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "A 310-347 ppm mode at 13.2201 c/d on HIP 90095 (Teff 7660 K, TIC 2.53 Rsun) falls at f*P = 11.001 for triage's refined period of 0.8321046 d, in both seasons (S14, S15, S18, S19 and S21, S22, S25, S26), so I attribute the dip to delta Scuti pulsation. Before prewhitening my fold (quadratic per sector) gives 279 +- 15 ppm, but other phases range from SNR -18.9 to 16.0. After removing 20 modes per season it gives 47 +- 10 ppm (SNR 4.6), inside the -6.9 to 5.1 range of the other phases, with sector depths from -152 to 189 ppm.",
+  "evidence": [
+    "The DV report shows three TCEs, all at 0.224181 d (199-424 ppm), and none at the catalogued 0.832617 d. The 0.64 h duration is 0.17 of the longest central transit for the TIC star (3.78 h).",
+    "The triage fold (0.75 d running median, same 8 sectors) gives 229 +- 24 ppm and sector depths of -121 to 448 ppm (chi2 47.7 for 7 dof); its k = 5 harmonic is 30 ppm where a box predicts 14. The strongest mode is 31.225 c/d (450-496 ppm).",
+    "The target is Gaia DR3 2149016096628271488 (G 7.61, RUWE 6.28); the nearest Gaia neighbour is G 18.81 at 20.7\". The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
