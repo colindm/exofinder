@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 0.428558 d signal on this M dwarf (Teff 3290 K, 0.42 Rsun) is an eclipse on a large continuous variation, as a close binary shows. With a 2 d running median the S103 phase curve runs from -29261 ppm at phase 0.025 to +20479 ppm at 0.725, with a broad second minimum of -12162 ppm near phase 0.43, and the ellipsoidal cos 2/P term is -6131 and -6166 ppm in odd and even cycles. The periodogram's top peak is near 2/P (4.6697 c/d, 13585 ppm), above the one near 1/P (2.3386 c/d, 10067 ppm). The dip lasts 1.45 h, 1.87 times the 0.77 h longest central transit.",
+  "evidence": [
+    "SPOC TCE 01 (S103): 25477 ppm, 1.45 h, b 0.74, fit SNR 20.2, Rp 7.35 Re; centroid 3.1\" +- 2.5\" from the TIC position.",
+    "An in/out difference image (52 epochs) peaks at S/N 19.9 in a pixel 0.8 px from the target. Triage fold: 22742 +- 565 ppm; odd 20791, even 24585 (+-788-809, 3.4 sigma apart, as unequal eclipses would give); 98% of 50 events positive.",
+    "Other periodogram peaks: 11.6676 (5339 ppm, near 5/P), 6.9963 c/d (5173 ppm, near 3/P). TIC contamination ratio 0.16; Gaia sources within 25\" are G 19.0-20.8.",
+    "Star: Gaia DR3 6197190482996178816, G 15.35, RUWE 1.13; TIC 0.42 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
