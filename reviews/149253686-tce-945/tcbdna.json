@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.944979 d fold of HIP 25889, a B star (Gaia Teff 12700 K, TIC 3.78 Rsun), picks up a sinusoid at 2/P. Sinusoids fitted at k/P give 7, 60, 2 and 1 ppm for k = 1-4, where a 3.54 h box of the 127 ppm fold depth predicts 38, 33, 27 and 19 ppm; the periodogram has a 55 ppm peak at 2.1163 c/d, against 2/P = 2.1164 c/d. The 29 sector depths range from -67 to 276 ppm (+-7-11; chi2 2749 for 28 dof), and the light curve's main variation is at 0.3276 c/d (509 ppm), where BLS also peaks (3.0526 d, 77.9 upright and 90.5 inverted, against 27.7 and 28.6 at P).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-69): 65 ppm, 3.54 h, b 0.01, fit SNR 14.3, Rp 0.85 Re; centroid 2.7\" +- 3.0\" from the TIC position; SPOC rated 16 of 20 difference images good. TCEs 02 and 03 (125.226 and 74.596 d) were masked.",
+    "Triage fold with a period refined to 0.944979 d: 127 +- 2 ppm, twice SPOC's 65; 68% of 705 events positive, chi2 30666 for 704 dof.",
+    "The fold has 21 ppm at phase 0.5 and a dip of SNR 68.0 at phase 0.05, against SNR 72.9 at the fold; odd and even epochs differ by 21 ppm (137 vs 116, +-2 each).",
+    "Star: TYC 8879-01773-1, Gaia DR3 4757924264674731648, G 7.17, 366 pc, RUWE 0.98. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
