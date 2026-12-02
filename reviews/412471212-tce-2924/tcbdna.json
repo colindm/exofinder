@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 2.924128 d signal shows ellipsoidal variation and a secondary eclipse, as in an eclipsing binary. Sector 39 has 1761 ppm at 0.6846 c/d, close to 2/P (0.6840), while the sinusoids at 1/P and 3/P are 186 and 221 ppm; a distorted star gives two maxima per orbit, and this amplitude at 2.92 d points to a companion of stellar mass. The fold shows a 593 ppm dip at phase 0.5 (SNR 10.4). Odd and even epochs give 1972 and 2480 ppm (+-80-84), 4.4 sigma apart. The source is the target or the G 11.87 star 2.3\" away; my PSF fit favours the target (chi2 8.9 against 34.8 above the best fit).",
+  "evidence": [
+    "SPOC TCE 01 (sector 39): 2460 ppm, 3.14 h, b 0.93, fit SNR 22.0, Rp 17.59 Re; centroid 1.9\" +- 2.5\" from the TIC position.",
+    "Triage fold: 2199 +- 58 ppm; the eight events run 1876-3268 ppm (+-168-169; chi2 63 for 7 dof).",
+    "Star: TYC 8349-01845-1, Gaia DR3 5925565412514180992, G 10.40, Teff 6530 K, 435 pc, RUWE 1.01; TIC 2.97 Rsun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
