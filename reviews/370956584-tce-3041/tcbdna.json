@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 3.041018 d TCE marks a minimum of a smooth, non-sinusoidal variation at period P. The periodogram peaks at 0.6558, 0.9832 and 1.3110 c/d are 2, 3 and 4 times 1/P, and sinusoids at k/P give 100, 1184, 1051 and 472 ppm for k = 1-4 where a 10.83 h box predicts 521, 465, 381 and 277. That duration is 1.96 times the longest central transit across the 2.36 Rsun star (5.52 h). Sector depths are 2235, 2087 and 1283 ppm (+-29-32; chi2 584 for 2 dof), and the same box at phase 0.05 gives SNR 110.1 against 102.4 at the ephemeris. Gaia DR3 lists the star as a double-lined spectroscopic binary.",
+  "evidence": [
+    "SPOC TCE 01 (sector 36): 1175 ppm, 10.83 h, b 0.96, a/R* 1.31 (far below what the star implies), fit SNR 7.9, Rp 9.82 Re; centroid 1.8\" +- 2.5\" from the TIC position.",
+    "Gaia DR3 SB2 orbit (VizieR I/357/tbosb2): P 0.69607 d, e 0.06, K1 82.1 km/s. That period is not a simple fraction of 3.041 d, so the TCE does not sit at the binary's orbital period; the 3.05 d variation may be rotation of one component.",
+    "Triage fold (S36-S38): 1821 +- 18 ppm; odd 1906, even 1741 (+-25; 4.7 sigma apart); phase 0.5 shows 706 ppm.",
+    "Star: TYC 9209-01716-1, Gaia DR3 5244165037042335232, G 9.82, Teff 6700 K, 313 pc, RUWE 0.94. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
