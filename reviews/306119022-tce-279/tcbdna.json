@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.279258 d TCE picks up a modulation at a nearby period. The light curve of this K dwarf (S17, S57, S84) has a 1648 ppm sinusoid at 3.5011 c/d (0.2856 d) and peaks at 7.0097 and 7.1574 c/d, and BLS finds 0.571 d (twice 0.2856 d) at 65.2 upright and 54.0 inverted, against 4.6 and 4.3 at P. That is either spot rotation at 0.2856 d or ellipsoidal variation at 0.571 d. The sector depths are 1578, 426 and 523 ppm (+-37-44; chi2 464 for 2 dof), and sinusoids at k/P give 357, 367, 9 and 185 ppm for k = 1-4 where a 1.00 h box of the 784 ppm fold depth predicts 226, 201, 164 and 119.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 494 ppm, 1.00 h, b 0.50, fit SNR 14.9, Rp 1.81 Re; centroid 1.5\" +- 3.0\" from the TIC position. Its TCE 02 at 0.279491 d (587 ppm) is the same signal at a slightly different period.",
+    "Triage fold: 784 +- 23 ppm; odd 790, even 778; 67% of 227 events positive, chi2 5736 for 226 dof. The same box at phase 0.95 gives a dip of SNR 31.6, against 33.7 at the ephemeris. My PSF fits put the variation on the target (5.8 above the best position in chi2).",
+    "Star: TYC 1736-00851-1, Gaia DR3 2860458423979097984, 55 pc, RUWE 1.62. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
