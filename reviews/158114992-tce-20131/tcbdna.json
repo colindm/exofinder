@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The TCE matches KOI-419.01 on KIC 8219673. Kepler classified that signal as a false positive: stellar-eclipse flag set, disposition score 0.0, comment DEEP_V_SHAPED. Kepler measured a period of 20.131478 d, a depth of 8243 ppm, a duration of 3.28 h and b of 1.28 (Rp 39.9 Re), which imply a grazing eclipse by a body larger than a planet. TESS finds 20.131360 d: six events in five sectors give 8282 to 12454 ppm (errors about 1840 ppm), and the fold 10096 +- 753 ppm. The 2.34 h duration is 0.39 of the longest central transit across the 1.23 Rsun TIC star (6.04 h), a grazing chord.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86) reports 12212 ppm, 2.34 h, fit SNR 14.4 and Rp 13.94 Re; its b of 0.37 does not fit the short duration. Its centroid is 1.5\" +- 2.9\" from the TIC position, and SPOC rated 1 of 4 difference images good.",
+    "Triage fold (S74, S75, S80, S81, S82): odd 10202 and even 9993 ppm (errors about 1065 ppm); phase 0.5 shows 738 ppm.",
+    "The triage catalog step failed, so these values come from MAST. The target is Gaia DR3 2105904795462211200 (G 14.49, Teff 5710 K, RUWE 1.04); the nearest neighbour is G 15.36, 9.9\" away. I did not run PSF fits."
+  ],
+  "model": "claude-opus-5-5"
+}
