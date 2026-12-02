@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.825086 d dip is a trough of a 0.41256 d sinusoid on this A star (Teff 9890 K, TIC 2.13 Rsun). Its periodogram peak is 22 ppm at 2.42392 c/d, within 0.00007 c/d of 2/P; at exactly 2/P the k = 2 term is 21 ppm, where a 38 ppm, 2.95 h box predicts 10. My own detrend (binned 0.75 d median) folds to 17 +- 3 ppm at P, against 38 +- 4 in triage; after removing that one sinusoid it gives -0.2 +- 2.9 ppm. The sinusoid's amplitude changes between sectors (7 to 48 ppm), and the raw depth follows it down to 1-3 ppm in S41, S48, S75 and S76 (sector chi2 46.6 for 12 dof).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-41) reports 35 ppm, 2.95 h, b 0.13, fit SNR 7.4 and Rp 1.31 Re; its centroid is 6.4\" +- 5.6\" from the TIC position, and SPOC rated 4 of 7 difference images good.",
+    "The triage fold (13 sectors, S14-S77) gives 38 +- 4 ppm with odd 38 and even 37 ppm, consistent with a signal at P/2. BLS power peaks at 0.41253 d (8.9) upright and 0.41347 d (7.5) inverted, against 7.1 and 5.3 at P.",
+    "The target is Gaia DR3 1620880392193074176 (G 8.55, RUWE 1.82). Gaia via MAST lists no other source down to G 19.98 within 46\". The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
