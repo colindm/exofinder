@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This second TCE on TOI-2813 (TOI 2813.01 at 4.5655 d masked) folds at 0.250054 d on a pulsating star. The star (Gaia Teff 7690 K) has pulsation peaks at 36.5119, 20.0000 and 29.8836 c/d (1038, 873 and 688 ppm), and 5/P is 19.996 c/d. Sinusoids fitted at k/P give 19, 51, 52, 57, 735, 98, 539 and 20 ppm for k = 1-8, where a 0.36 h box of the 1202 ppm fold depth predicts 143, 140, 136, 131, 124, 115, 106 and 95: k = 5 and 7 exceed it and the other six fall below it. BLS finds its best period at 0.30000 d, with equal power upright and inverted.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 1-96): 1020 ppm, 0.36 h, b 0.50, fit SNR 8.0, Rp 4.73 Re; centroid 2.2\" +- 4.2\" from the TIC position; SPOC rated 0 of 4 difference images good.",
+    "Triage fold (S61, S62, S88, S89): 1202 +- 104 ppm; odd 1230, even 1173 (+-147); 70% of 370 events positive. Phase 0.5 is 824 ppm brighter than the baseline. A box at phase 0.42 gives SNR 10.7, against 11.6 at the fold.",
+    "My summed PSF fit is best at E+3.0\" N-12.0\", where the target's delta-chi2 is 63.0 (TIC contamination ratio 0.63, a coincidence of digits); SPOC's centroid (2.2\" +- 4.2\") is looser.",
+    "Star: TOI-2813, Gaia DR3 5537926025404714112, G 12.69, 886 pc, RUWE 0.98; TIC 1.40 Rsun. HRCam: delta 5.2 mag at 1\"."
+  ],
+  "model": "claude-opus-5-5"
+}
