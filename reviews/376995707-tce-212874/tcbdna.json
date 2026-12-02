@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The four 212.87412 d events on this M dwarf (Teff 3810 K, 0.61 Rsun, 44 pc) have different depths, and PDCSAP and SAP give different depths for each. With a quadratic baseline over +-1.5 d they are 415, 949, 263 and 95 ppm in PDCSAP (S15, S47, S54, S86) but 473, 206, 58 and 72 ppm in SAP; only S15 gives similar depths in both, and during the S54 event the background rises by 728 e/s. A 6.23 h box slid along all 25 sectors (baseline over +-3 durations; robust sigma 155 ppm) gives 366, 833, 344 and 23 ppm at the epochs, while 79 off-ephemeris positions reach 500 ppm or more, up to 2417 ppm.",
+  "evidence": [
+    "SPOC TCE 01 (S14-S55 run; the S86 epoch is newer): 624 ppm, 6.23 h, b 0.20, fit SNR 7.9, Rp 1.55 Re; odd/even statistic 2.0; SPOC rated 0 of 3 difference images good.",
+    "Triage fold (1.56 d running median): 557 +- 46 ppm; events 670, 1100, 422, 22 ppm (+-93); even epochs 0 and 4 give 883, odd epochs 5 and 9 give 222 (+-66). BLS SNR over 0.3-639 d: 14.5 at P against 24.8 at 367.52 d.",
+    "Pixel fits give target-PSF depths of 387 and 246 ppm in S15 and S47 and -163 and -116 ppm in S54 and S86.",
+    "Star: Gaia DR3 2155450369954819456, G 11.03, RUWE 0.90; TIC 0.60 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
