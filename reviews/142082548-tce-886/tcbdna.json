@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.885823 d signal on TYC 9185-00577-1 (G 8.95, TIC 2.49 Rsun) varies smoothly at P and P/2. The periodogram peaks at 1.1293 and 2.2580 c/d (76 and 56 ppm), against 1/P = 1.1289 and 2/P = 2.2578 c/d. Sinusoids fitted at k/P give 74, 56, 6, 5 and 6 ppm for k = 1-5, where a 2.99 h box of the 144 ppm fold depth predicts 39, 35, 30, 22 and 15: k = 1-2 exceed the box and k = 3-5 fall to about 2 times the 3 ppm noise. The twelve sector depths range from 76 to 239 ppm (chi2 155 for 11 dof). Gaia's RUWE 9.5 and non-single-star solution fit ellipsoidal variation in a binary.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-13): 57 ppm, 2.99 h, b 0.25, fit SNR 9.9, Rp 1.27 Re; centroid 8.2\" +- 6.6\" from the TIC position; SPOC rated 4 of 12 difference images good.",
+    "Triage fold (S1-S13, no S5): 144 +- 4 ppm; odd 137, even 152 (+-6); 84% of 285 events positive, chi2 1397 for 284 dof. The box at phase 0.05 gives SNR 34.5, against 34.1 at the fold.",
+    "BLS power is 24.6 at P; on the inverted light curve it reaches 19.3 at 0.44294 d, near P/2. Gaia neighbours within 30\" are G 18.7-20.9.",
+    "Star: Gaia DR3 5266400735564881792, Teff 6730 K, 188 pc; TIC 1.58 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
