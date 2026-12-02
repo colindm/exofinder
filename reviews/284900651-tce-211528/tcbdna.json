@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The three 211.528 d events on this M dwarf (Gaia Teff 3570 K, TIC 0.45 Rsun, Tmag 13.2) are no deeper than its red noise. A 12.6 h box slid along all 20 sectors (local baseline over +-3 durations; robust sigma 749 ppm) finds 737 positions away from the ephemeris at 500 ppm or deeper, up to 8503 ppm, while the scan gives 2419, 1519 and 4547 ppm at the three epochs. The S55 event is 2711 ppm in PDCSAP but -3198 ppm (a brightening) in SAP against the same local baseline. The 12.61 h duration is also 1.97 times the longest central transit of this star at 211.5 d (6.40 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 2618 ppm, 12.61 h, b 0.01, fit SNR 7.6, Rp 2.30 Re. SPOC rated 0 of 2 difference images good; its centroid is 13.2\" +- 11.2\" from the TIC position.",
+    "Per-event depths, PDCSAP / SAP, quadratic baseline over +-2 d: S24 1948 / 1757, S47 2398 / 1621, S55 2711 / -3198 ppm. The triage phase-fold scan, a separate method, has an 8509 ppm dip at phase 0.58 (SNR 18.6), deeper than the 3327 ppm fold.",
+    "BLS 0.3-635 d: 13.3 at P against tops of 16.9 at 368.40 d (light curve) and 19.1 at 239.13 d (inverted).",
+    "Star: Gaia DR3 1420758109022846080, G 14.35, 95 pc, RUWE 1.16; TIC 0.44 Msun. Nearest Gaia source: G 20.66 at 32.6\". ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
