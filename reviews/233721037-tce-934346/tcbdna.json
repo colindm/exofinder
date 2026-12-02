@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "This 934.345665 d TCE on TOI-2090 (Gaia Teff 6290 K, TIC 2.12 Rsun, 203 pc) has its epoch (BTJD 1781.87) at phase 0.29 of the ephemeris of TOI 2090.01 (230.92 d), so it is a separate signal. Triage measures 15 +- 48 ppm in S17, 339 +- 46 ppm in S51 and 720 +- 53 ppm in S86, and the S86 event coincides with the background rising by 6435 e/s. The 6.49 h duration is 0.19 times the longest central transit (34.65 h), so b would be about 1.0 (SPOC fits 0.93), and BLS power at P (15.9) is below its peak at 349.86 d (21.2).",
+  "evidence": [
+    "SPOC TCE 02 (sectors 14-86): 343 ppm, 6.49 h, b 0.93, fit SNR 7.8, Rp 4.63 Re; centroid 11.1\" +- 7.8\" from the TIC position. TCE 01 (1922.02 d, 403 ppm, 11.08 h) was masked in my fold.",
+    "Triage fold (38 sectors): 344 +- 28 ppm; odd epoch (1) 339, even epochs (0, 2) 349. ExoFOP notes for TOI 2090.01: first transit near a momentum dump; possible additional transit in S56.",
+    "Pixel fits give dchi2 of 109-172 at every Gaia position. Each Gaia source within 45\" (G 17.8-20.8) would need an eclipse of at least 77% (from RP).",
+    "Star: Gaia DR3 2256655639288088192, G 9.16, RUWE 0.93; TIC 1.28 Msun. ExoFOP lists NESSI and ShARCS imaging and 3 spectra."
+  ],
+  "model": "claude-opus-5-5"
+}
