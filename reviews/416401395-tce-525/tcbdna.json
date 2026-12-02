@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.5246 d signal on the hot pulsating star HIP 94288 (Teff 10950 K; delta Scuti modes at 34.244, 29.578 and 36.604 c/d, 2040-2584 ppm) fits a sinusoid at P better than a box. Fitted at k/P the light curve has 257, 33, 9 and 6 ppm for k = 1-4, where a 386 ppm, 2.0 h box gives 118, 103, 82 and 56, and phase 0.5 is 322 ppm brighter than the baseline. The fold depth varies from -36 to 1077 ppm across 39 sectors, and BLS peaks at 0.40571 d for both the light curve (36.1) and its inverse (36.8), against 24.4 and 22.8 at P. SPOC's TCE 01 at 0.262831 d is within 0.0005 d of P/2 (0.2623).",
+  "evidence": [
+    "SPOC s0014-s0086 run: TCE 01 0.262831 d (236 ppm, 1.03 h, fit SNR 22.0) and TCE 02 0.5246 d (this one: SPOC fit 160 ppm, below my 386 ppm fold, which keeps the sinusoid; 2.00 h, b 0.10, fit SNR 7.4). SPOC rated 26 of 39 difference images good; its centroid is 1.0\" +- 2.8\" from the TIC position.",
+    "Triage fold (0.75 d running median, 39 sectors): 386 +- 17 ppm; odd 376, even 397 (+-24); 65% of 1645 events positive. Sector depths include S16 846, S40 1077, S24 117, S78 93 ppm (+-94-125).",
+    "The phase scan finds a second dip of 393 ppm at phase 0.06 (SNR 23.3). 1/P = 1.9062 c/d.",
+    "Star: Gaia DR3 2143126803113233024, G 8.33, 200 pc, RUWE 0.96; TIC 1.95 Msun. My difference images fit the target within dchi2 1.7-62 per sector. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
