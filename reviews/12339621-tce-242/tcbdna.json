@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.242479 d fold of 13 Vul (HIP 97886, G 4.63) is a pulsation mode seen through the fold. The periodogram's strongest peaks are 20.6094 and 20.6648 c/d (158 and 116 ppm); 5/P for this TCE is 20.620 c/d, and SPOC's TCE 02 at 0.339604 d has 7/P = 20.612 c/d, so both TCE periods land on the same pulsation (the peaks are 0.01-0.05 c/d from 5/P). Sinusoids fitted at k/P give 1-5 ppm for k = 1-4 and 6-8, where a 0.50 h box of the 131 ppm fold depth predicts 9-22 ppm, and 145 ppm at k = 5. A box scan finds SNR 29.2 at phase 0.61, against 29.8 at the ephemeris.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-55): 66 ppm, 0.50 h, b 0.31, fit SNR 7.8, Rp 0.85 Re; centroid 12.9\" +- 4.8\" from the TIC position; SPOC rated 0 of 3 difference images good.",
+    "Triage fold with TCE 02 masked: 131 +- 4 ppm against SPOC's 66; the four sectors give 101-162 ppm (chi2 30.4 for 3 dof); phase 0.5 is 126 ppm brighter than the baseline. BLS power is 2.8 at P and 26.1 at 0.33974 d.",
+    "Gaia DR3 1828386961103698560 (G 7.37) lies 1.0\" from the target and is unresolved by TESS; VSX's entry (13 Vul A, variable) matches the target's position to 0.06\".",
+    "The target is Gaia DR3 1828386961117254272, at 104 pc, with RUWE 0.76. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
