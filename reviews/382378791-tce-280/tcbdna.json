@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.279855 d TCE period is the 6.7 h rotation period of this young M star (G 16.05, 124 pc), which VSX and Gaia's variability classifier both list as a young stellar object. The S31 periodogram's top peak is 3.5730 c/d at 14743 ppm semi-amplitude, against 1/P = 3.5733 c/d. A sinusoid fitted at 1/P has 14741 ppm, while a 1.24 h box of the 21943 ppm fold depth would give 7645 ppm there, and phase 0.5 is 13473 ppm brighter than the baseline. SPOC's second TCE, at 0.280138 d, is within 0.1% of P. BLS scores 3.6 at P and 28.6 at 2P (0.55970 d).",
+  "evidence": [
+    "SPOC TCE 01 (S31): 11365 ppm, 1.24 h, b 0.82, fit SNR 15.4, Rp 5.04 Re; centroid 2.1\" +- 2.5\" from the TIC position.",
+    "Triage fold (S31): 21943 +- 489 ppm; odd 21893, even 21985; all 81 events positive. The box at phase 0.95 gives SNR 46.4, against 44.9 at the fold.",
+    "In my PSF fits the best position is 3\" from the target, with the target's chi2 130.5 above it and the G 16.26 star 41.6\" away 3827.5 above. The 1.24 h duration is 1.83 times the longest central transit (0.68 h).",
+    "Star: Gaia DR3 5185527703969411584, RUWE 1.37, Gaia VarFlag VARIABLE; TIC 0.42 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
