@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This 1.45694 d TCE matches the strongest pulsation mode of HIP 92568 (Gaia Teff 6640 K, TIC 2.57 Rsun), whose 1.104 d TCE I reviewed earlier: 0.6864 c/d (123 ppm) equals 1/P. Fitted at k/P the light curve has 121, 11, 8 and 4 ppm for k = 1-4, where a 144 ppm, 4.80 h box gives 38, 35, 29 and 23, the pattern of a sinusoid at P. The fold depth varies from 89 to 208 ppm across 24 sectors (chi2 247 for 23 dof), and BLS peaks at 0.9355 d (1.0690 c/d, the star's second-strongest periodogram peak) for both the light curve (53.9) and its inverse (54.3), against 39.8 and 32.6 at P.",
+  "evidence": [
+    "SPOC s0014-s0086 run: five TCEs, at 1.10383, 1.45694 (TCE 02, this one: SPOC fit 75 ppm, below my 144 ppm fold, which keeps the sinusoid; 4.80 h, b 0.90, fit SNR 12.6), 0.936541, 35.7708 and 74.6213 d. SPOC rated 10 of 24 difference images good for TCE 02.",
+    "Triage fold (24 sectors): 144 +- 2 ppm; odd 148, even 140 (+-3); 79% of 357 events positive, chi2 6666 for 356 dof. Sector depths include S15 208, S20 89, S50 190, S48 95 ppm (+-10-12).",
+    "Other periodogram peaks: 1.0690 (119 ppm), 2.7177 (43), 1.6488 (39), 3.7307 (36), 0.9129 c/d (31). 1/P = 0.6864 c/d.",
+    "Star: Gaia DR3 2267841280315617536, G 8.15, 174 pc, RUWE 0.90; TIC 1.48 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
