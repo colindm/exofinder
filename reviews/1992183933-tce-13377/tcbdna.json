@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "A 13.377356 d dip appears in both flux products, on either the target or a companion of similar brightness. The target (TIC 0.62 Rsun, G 13.56) has Gaia DR3 6786961957421022592 (G 13.39) 3.7\" away at a similar parallax (7.53 against 7.86 mas), so the pair is probably bound; TESS blends them (TIC contamination ratio 1.55). With flares clipped, a 1.86 h box gives 4339 +- 629 ppm in PDCSAP (SNR 6.9) and 982 +- 236 ppm in SAP (SNR 4.2); at 342 other phases the box reaches SNR 3.7 and 2.7. The companion's RUWE of 5.69 suggests it is itself an unresolved binary, which could host an EB.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-69): 7793 ppm, 1.86 h, b 0.95, fit SNR 7.5, Rp 7.56 Re; centroid 12.2\" +- 5.6\" from the TIC position. Triage: events 3731, 3281, 7002 ppm (+-1121-1380); odd 4489, even 3731.",
+    "PDCSAP removes the companion's share of the flux, which deepens the dip relative to SAP. My S28 pixel fits are worse than the best position by dchi2 8.8 at the target and 6.4 at the companion (lower is better); 3.7\" is under a fifth of a TESS pixel.",
+    "BLS power over 0.3-40 d is 5.8 at P and 9.3 at 12.30 d. The 1.86 h duration is 0.59 times the target's central maximum (3.13 h).",
+    "Target: Gaia DR3 6786961957421022848, RUWE 1.00; TIC 0.62 Rsun and 0.62 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
