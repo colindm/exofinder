@@ -1,0 +1,11 @@
+{
+  "verdict": "planet-like",
+  "summary": "This G dwarf (Teff 5650 K, 1.11 Rsun, 93 pc, G 9.47) shows a transit-like 6.64 d signal of about 2.1 Re. A 2.59 h box at SPOC's ephemeris gives 307 +- 25 ppm in PDCSAP (SNR 12.4) and 341 +- 27 ppm in SAP; at 120 other phases in PDCSAP it has SNR spread 1.46, maximum 2.5; phase 0.5 is 3 ppm. All eight events are positive in both flux products (203-384 ppm PDCSAP, 228-445 SAP), and the four consecutive epochs 258-261 in S92 each show the dip, so the period is P and not 2P. Pixel fits put the source on the target; for TIC's density the 2.59 h duration needs b about 0.76 (SPOC fit 0.32).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-92): 6.63995 d, 331 ppm, 2.59 h, b 0.32, fit SNR 9.4, Rp 2.04 Re; centroid 5.5\" +- 4.2\" from the TIC position; SPOC rated 2 of 3 difference images good.",
+    "Pixel fits (S29, S42, S92): dchi2 1.8 at the target against 21-38 for every Gaia source within 50\" (all G 19.6-21.6 except a G 15.12 star at 49.1\", which would need a 4.8% eclipse from RP).",
+    "Triage fold: 298 +- 27 ppm; sectors 217, 422, 276 ppm (chi2 7.8 for 2 dof); odd 219 +- 54, even 325 +- 31. BLS over 0.3-20 d peaks at P (power 10.5). Triage's own phase scan, with different detrending, finds other dips only up to SNR 4.1.",
+    "Star: Gaia DR3 2440981479419088384, RUWE 0.94; TIC 0.99 Msun. ExoFOP lists no TOI, CTOI, imaging or spectra."
+  ],
+  "model": "claude-opus-5-5"
+}
