@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "TIC 122441694 is KOI-554 (KIC 5443837); the TESS signal is Kepler candidate KOI-554.01 (Kepler ephemeris propagated 1452 orbits lands 27 min from the TESS t0). Kepler Q1-Q17 shows a 211+/-6 ppm ellipsoidal (cos 2phi) modulation at 36 sigma, implying a companion of tens of Jupiter masses; Santerne+2012 SOPHIE RVs give ~80 Mjup and Lillo-Box+2016 reject the planet from the modulations. Kepler difference-image centroid 0.14+/-0.07 arcsec puts the eclipse on the target. Clean transit (odd/even, no secondary) but a brown dwarf / very-low-mass star, not a planet.",
+  "evidence": [
+    "Identity: SIMBAD cross-match puts KOI-554 (KIC 5443837) at 0.0 arcsec. Kepler DR25: KOI-554.01 CANDIDATE, score 1.00, no FP flags, P=3.65849707 d, depth 4398 ppm, 369 transits, SNR 47, b=0.91, Rp/R*=0.073, Rp=14.6 Re; never a TOI so the pipeline did not drop it.",
+    "Ephemeris: Kepler t0 (BKJD 170.54381) + 1452 x 3.65849707 d = BTJD 3315.682, 27 min from the candidate t0 3315.7. TESS per-sector best t0 shifts -24 to +39 min. Same signal on the same star 10 years later.",
+    "Kepler Q1-Q17 PDCSAP fold (my own flattening, transits masked): depth 4377+/-39 ppm, odd 4329+/-56 vs even 4426+/-56 ppm, per-quarter depths 3926-4738 ppm with no trend. Transit is 2.6 h, V-shaped (grazing b~0.9), consistent across 4 years.",
+    "Kepler out-of-transit harmonics: cos(2 phi) = -211+/-6 ppm (36 sigma), minima at both conjunctions, maxima at quadrature: ellipsoidal variation. With a/R*=6.3, alpha~1.3 this needs q~0.04, M2~45 Mjup; a 1 Mjup planet gives ~5 ppm. Phase scan: -270 ppm at 0.25/0.75, +200 ppm at 0.5.",
+    "Kepler sin(phi) = 20+/-5 ppm, cos(phi) = -10+/-6 ppm (beaming/reflection level). Secondary at phase 0.5: 244+/-32 ppm before, 33+/-32 ppm after removing the ellipsoidal term: no thermal secondary, as expected for a cool substellar companion. No other dips: |phase scan| < 300 ppm everywhere.",
+    "Literature: Santerne et al. 2012 (A&A 545, A76, SOPHIE) list KOI-554.01 as a transiting brown dwarf of ~80 Mjup (Diaz et al. in prep) and exclude it from the planet count. Lillo-Box et al. 2016 (A&A 592, A32) find a very-low-mass companion from Kepler modulations and reject the planet.",
+    "TESS S74/75/80/82 SPOC 2-min at the Kepler ephemeris: depths 2438, 6208, 2216, 6986 ppm (+/-1200 each), combined 4445+/-619 ppm; rms 16-19 ppt per 2-min point on this Tmag 14.05 star. The vet.py S80 half-depth (2173 vs 4394 ppm) is a 1.7 sigma noise excursion, not a real change.",
+    "TESS cannot see the modulation: cos(2 phi) -127+/-101 ppm, secondary -460+/-576 ppm, odd/even per sector differ by up to 4500 ppm but with 1700 ppm errors. All consistent with Kepler.",
+    "Pixels: TESS difference images (3x3 around target) put the dimming 6-13 arcsec (+/-3-5) from the target in all 4 sectors; cannot separate the Tmag 15.7 neighbour TIC 122441690 at 5.7 arcsec. Kepler DR25 difference-image centroid 0.14+/-0.07 arcsec (PRF), 0.38+/-0.10 (flux-weighted): on KOI-554.",
+    "Stellar density: Kepler a/R*=6.33 gives 0.25 rho_sun vs 0.185 from TIC (1.06 Msun, 1.79 Rsun); consistent given b=0.91. Shape alone does not discriminate planet from grazing low-mass companion; the ellipsoidal amplitude does.",
+    "Catalogs: not in the Kepler EB catalog (Villanova); Gaia DR3 RUWE 0.998, ipd_multi_peak 0 (from vet). VizieR cfa mirror returned empty for KIC, Gaia DR3 and VSX cone searches, so VSX/Gaia variability flags were skipped; SIMBAD lists no variable type."
+  ],
+  "model": "claude-fable-5-1"
+}
