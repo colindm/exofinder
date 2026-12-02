@@ -1,0 +1,10 @@
+{
+  "verdict": "unsure",
+  "summary": "The 3.440348 d signal repeats cleanly and is V-shaped, so a grazing planet and a grazing eclipsing binary both fit. All 28 events are positive (chi2 27 for 27 dof), odd and even give 463 and 400 ppm, the secondary is 5 ppm, and the phase scan finds no other dip above SNR 2.6. A trapezoid fit to the stack prefers T14 3.1 h with a 15% flat part (60% is worse by dchi2 7) and 548 ppm at centre. A short, V-shaped transit is the grazing signature: 3.1 h is half the 6.22 h central maximum for the TIC subgiant (Teff 6790 K, logg 3.79, 2.55 Rsun), whose Gaia RUWE is 3.90.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S96) fits 456 ppm, 2.15 h, b 0.23, SNR 10.2 and Rp 5.62 Re, a non-grazing box whose a/R* 12.17 would need a star about 23 times denser than the TIC one. Its centroid lies 7.3\" +- 5.0\" from the TIC position.",
+    "My PSF-grid fit over the 2-min sectors (S34, S35, S36, S89) prefers the target to each Gaia neighbour fitted (dchi2 42.5 from the best spot, against 71.8 or more), but the best spot moves between sectors. Sector depths range from 295 to 568 ppm (chi2 10.5 for 3 dof).",
+    "The target is TYC 8157-00979-1 (Gaia DR3 5514831195977368320, G 11.19, 475 pc). The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
