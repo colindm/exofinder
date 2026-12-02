@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The difference-image signal at 1.092383 d is centred on Gaia DR3 6807311370734257536 (G 16.88), 74\" southwest of the target. In S28 (18 epochs, in-transit minus the adjacent 2.4 h each side) the S/N peaks at 90 in the stamp pixel at column 10, row 7, about 4 px from the target, which contains that star (column 9.7, row 6.8). The target's own pixel has S/N -0.7; other aperture pixels reach 3-5 from the PSF wing. A pixel-level fit gives -15 ppm at the target and puts the best source 12\" from the G 16.88 star, which would need an eclipse of about 9.5% for the 559 ppm PDCSAP depth.",
+  "evidence": [
+    "SPOC TCE 01 (S28 only): 660 ppm, 1.44 h, b 0.68, fit SNR 9.9, Rp 3.30 Re. SPOC rated 0 of 1 difference images good.",
+    "Light curve: PDCSAP fold 559 +- 50 ppm, SAP 458 +- 54 ppm; 18 events all positive; odd 583, even 583. The moment centroid moves -0.00031 +- 0.00010 px in column during transit.",
+    "A G 15.36 star 52\" west (column 9.1, row 5.2) has S/N 9.5 in its pixel; the G 16.88 star's pixel, far from the target's light, has 90.",
+    "Target: Gaia DR3 6807311409389239680, G 11.32, with no Gaia parallax (two-parameter solution); TIC 1.2 Rsun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
