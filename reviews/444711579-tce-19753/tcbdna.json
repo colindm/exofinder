@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "The 19.7531 d dip repeats in the three covered events, but the data do not show which star it is on. With a quadratic baseline the events give SAP 489, 474 and 487 ppm (PDCSAP 575-605), and the epochs at P/2 give 3 and -82 ppm, so the period is 19.7531 d. The 12.78 h duration is 0.78 of the longest central transit across the 4.63 Rsun target (16.4 h); on it the depth means about 11 Re. The field is a crowded bulge field (TIC contamination ratio 0.37), a G 8.12 star 10.1\" away would need only a 0.2% eclipse, and SPOC's centroid is 12.6\" +- 6.9\" from the target.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-92; S39, S91 and S92 hold the events): 871 ppm, 12.78 h, b 0.99, fit SNR 22.5, Rp 20.67 Re; SPOC rated 3 of 3 difference images good. Its grazing fit conflicts with the duration ratio, which implies b near 0.6.",
+    "Triage fold: 452 +- 10 ppm; odd 412 +- 18 (one event), even 473 +- 13; phase 0.5 -57 ppm; the same box at other phases reaches SNR 7.9 against 44.1.",
+    "In my PSF fits, summed over S39, S91 and S92, the best position is 36\" from the target and the per-sector best positions are scattered; the target sits 1225 and the G 8.12 star 1281 above that position in chi2.",
+    "Star: HIP 87381 (TYC 7378-00303-1), Gaia DR3 4056340704108946176, G 6.69, 258 pc, RUWE 0.71. ExoFOP lists no TOI or CTOI and no imaging."
+  ],
+  "model": "claude-opus-5-5"
+}
