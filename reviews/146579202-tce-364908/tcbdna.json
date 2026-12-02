@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "At the covered epochs of the 364.91 d (one-year) period, local baselines give 284 / 535 ppm (PDCSAP / SAP) at 1375.96 (S2), 74 / 77 at 3200.50 (S69) and 164 / 160 at 3930.31 (S96), +-32-34: the epoch depths differ by up to 210 ppm in PDCSAP. Of the other two, 2105.77 (S29) shows an 868 ppm brightening right after a transit of SPOC's TCE 01 (72.01 d) 0.18 d earlier, and 2470.68 (S42) has 50 in-transit points at the end of the data with a background 3080 e/s above the median. A 4.42 h box slid over the light curve finds off-ephemeris dips of 474-520 ppm.",
+  "evidence": [
+    "SPOC s0001-s0046 run: TCE 01 72.0125 d (1612 ppm, 3.16 h, b 0.99, fit SNR 23.1) and TCE 02 364.908 d (this one: 640 ppm, 4.42 h, b 0.95, fit SNR 13.1). SPOC produced no usable difference images for TCE 02.",
+    "TCE 01 transits at 1385.46 + n x 72.0125 d; n = 10 falls at 2105.585, where my S29 scan finds a 1340 ppm dip (2105.52) before the brightening. Triage fold with TCE 01 masked: 302 +- 19 ppm; odd 231, even 427 (+-24-31).",
+    "Box scan over the 7 two-minute sectors (S2, S29, S42, S69, S70, S92, S96): robust scatter 57 ppm; off-ephemeris dips of 520 (S2), 507 (S70), 474 ppm (S92). BLS: 10.5 at P, inverted 14.0 at P. 4.42 h is 0.21 of the 21.1 h central maximum.",
+    "Star: Gaia DR3 2404453293666453120, G 8.45, 127 pc, Teff 6465 K, RUWE 1.04; TIC 1.80 Rsun, 1.35 Msun. Difference images fit the target in S69 (dchi2 0.3) but not in S2 (68). ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
