@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 1.851996 d events are V-shaped, and their duration exceeds the 2.38 h maximum for a central transit of the TIC star (1.14 Rsun, 1.24 Msun). Stacked with local quadratic baselines, they fit a trapezoid with T14 4.3 h, a flat part of 0.9 h and 1293 ppm at centre; SPOC's own fit gives 3.55 h, also too long. A V shape implies a grazing, shorter chord, and an eclipse of 4.3 h needs a star of about 0.17 times the TIC density. The target's Gaia RUWE of 4.34 suggests an unresolved companion, which could host the eclipses. The 2.38 h limit and the 0.17 use the TIC stellar parameters.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S65) reports 949 ppm, 3.55 h, b 0.10, fit SNR 10.5 and Rp 3.57 Re; its central b disagrees with the V-shaped stack. Its centroid is 5.8\" +- 2.9\" from the TIC position.",
+    "Local-baseline depths: odd 692 +- 73 and even 898 +- 69 ppm overall (2.1 sigma apart), equal in S64 (960, 995). In S63 three odd epochs (9, 11, 13) read -382 to -30 ppm. A 3.2 d spot rotation (1623 ppm at 0.3112 c/d) runs through both sectors.",
+    "The target is Gaia DR3 5257932430148598016 (G 11.95, Teff 6300 K, 306 pc in the TIC). The nearest neighbour, G 16.93 at 4.4\", would need an eclipse of 9-13%. The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
