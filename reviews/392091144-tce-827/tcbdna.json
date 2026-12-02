@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.827232 d signal on HIP 39233 (Gaia Teff 7180 K, TIC 2.86 Rsun) is mostly a sinusoid at P with a smaller 2/P term. The periodogram's top peak is 1.2091 c/d (41 ppm), and 1/P = 1.2089. Sinusoids fitted at k/P give 33, 13, 2 and 3 ppm for k = 1-4 (noise 4-6 ppm), where a 46 ppm, 2.98 h box gives 13, 12, 10 and 7: the k = 1 term is 2.5 times the box's, and the k = 3 and 4 terms that a 3 h transit needs are at the noise level. The 46 ppm dip sits at the minimum of the k = 1 and 2 terms together (33 + 13 ppm).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 2-72): 48 ppm, 2.98 h, b 0.70, fit SNR 8.2, Rp 2.14 Re; centroid 7.1\" +- 4.4\" from the TIC position; SPOC rated 4 of 7 difference images good.",
+    "Triage fold (0.75 d running median; S20, S44-S47, S71, S72): 46 +- 5 ppm; those seven sectors give 39-82 ppm; odd 43, even 49 (+-7); 72% of 187 events positive, chi2 709 for 186 dof.",
+    "Other periodogram peaks: 0.7634 (26 ppm), 0.3018 (24), 0.6055 (21), 0.9916 (21), 1.1605 c/d (21). BLS 0.3-15 d: 9.0 at P for the light curve, 4.1 for its inverse.",
+    "Star: Gaia DR3 877227180216014592, G 8.79, 295 pc, RUWE 0.90; TIC 1.67 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
