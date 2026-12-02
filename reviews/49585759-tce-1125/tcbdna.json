@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The S91 periodogram's top peak is 0.8893 c/d at 17481 ppm, against 1/P = 0.8889 c/d for this 1.125001 d TCE, on a young M star (EPIC 204143627; TIC radius 0.51 Rsun; a YSO in Gaia's variability classifier). Sidelobes sit at 0.8311 and 0.9472 c/d (12054 and 8603 ppm). A sinusoid fitted at 1/P has 17471 ppm, while a 1.07 h box of the 11063 ppm fold depth would give 874 ppm there; at k = 2-8 the light curve has 471-1884 ppm against 738-867 for the box. The 1.1% dip repeats each rotation, as a feature of spot modulation would.",
+  "evidence": [
+    "SPOC TCE 01 (S91): 10992 ppm, 1.07 h, b 0.03, fit SNR 7.5, Rp 5.32 Re; centroid 6.3\" +- 3.0\" from the TIC position; SPOC rated 0 of 1 difference images good.",
+    "Triage fold (S91): 11063 +- 1135 ppm; odd 9842 +- 1557, even 12873 +- 1660; 13 events, 3317-16442 ppm (+-4071-4183). The point scatter is 21602 ppm.",
+    "In my pixel fits the target is 98.0 above the best position (E-24.0\" N+13.5\") in chi2 and the G 19.84 star 7.8\" away is 87.4 above it. BLS power is 12.1 at P and 12.2 on the inverted light curve.",
+    "Star: Gaia DR3 6050333112920811776, G 15.63, 138 pc, RUWE 1.04, Gaia VarFlag VARIABLE. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
