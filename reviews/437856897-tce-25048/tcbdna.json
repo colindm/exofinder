@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "A 25.04761 d dip in the TOI-4603 light curve (TOI-4603 b at 7.2456 d masked) appears at all four covered events in PDCSAP, but SAP gives much less at two of them. With a quadratic baseline over +-1 d, PDCSAP gives 364, 312, 294 and 354 ppm (S44, S45, S71, S72) and SAP 127, 317, 307 and 77 ppm. A flare-clipped box gives 305 +- 42 ppm at this ephemeris; at 825 other phases the SNR has a spread of 1.68 and a maximum of 4.8. The 1.45 h duration is 0.11 of the longest central transit across the 2.68 Rsun star (13.5 h), which implies a grazing chord; SPOC's b 0.33 does not fit it.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 2-72): 393 ppm, 1.45 h, b 0.33, fit SNR 7.1, Rp 5.45 Re; centroid 8.3\" +- 5.8\" from the TIC position; SPOC rated 2 of 4 difference images good. TCE 01 is TOI-4603 b.",
+    "The background flux changes by +154 and -76 e-/s at the S44 and S72 events, where SAP and PDCSAP differ, and by +1 and +54 at the other two. The S43 epoch has no data.",
+    "ExoFOP high-resolution imaging (HRCam, Speckle Polarimeter, PHARO) excludes companions brighter than delta 6.2-6.9 mag at 0.5-1\". In my pixel fits the target's chi2 is 10.9 above the best position, which does not discriminate.",
+    "Star: HD 245134, Gaia DR3 3402980516507429888, G 9.08, Teff 6190 K, 224 pc, RUWE 1.00; TIC 1.18 Msun."
+  ],
+  "model": "claude-opus-5-5"
+}
