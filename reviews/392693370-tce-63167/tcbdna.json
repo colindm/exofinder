@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 63.1674 d dip is clear in PDCSAP at all four covered events but mostly absent in the uncorrected SAP flux. With a quadratic baseline over +-2 d, PDCSAP gives 251, 593, 497 and 248 ppm and SAP 15 +- 70, 61 +- 33, -134 +- 33 and 237 +- 102 ppm; only the last agrees. The S66 and S94 events sit on background changes of +6894 and -13087 ppm of the star's flux. With TIC contamination at 0.0008 and SAP and PDCSAP disagreeing at three of four events, I attribute the dip to the PDC correction. The 9.59 h duration is 1.18 times the longest central transit across the 0.96 Rsun star.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96) reports 421 ppm, 9.59 h, b 0.69, fit SNR 7.3 and Rp 2.10 Re; SPOC rated neither difference image good. Its TCE 02 (0.443952 d, 68 ppm) is a separate weak signal. Events: BTJD 1669.93, 3122.78, 3880.79, 4133.46.",
+    "The triage fold (2.4 d running median, a different baseline) gives 376 +- 19 ppm, odd and even epochs 266 and 707 ppm, and the fold's own event depths run from -178 to 678 ppm.",
+    "The star is TYC 9482-00121-1 (Gaia DR3 6354671987249126784, Tmag 8.65). ExoFOP lists no TOI or CTOI; the Gaia neighbour query failed."
+  ],
+  "model": "claude-opus-5-5"
+}
