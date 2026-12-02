@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "TYC 4652-00782-1 (Gaia Teff 7630 K) has delta Scuti modes at 36.3716, 22.0717, 21.9042 and 29.8233 c/d (619-859 ppm) and a 541 ppm peak at 2.4471 c/d, near 1/P = 2.4524 c/d for this 0.407762 d TCE. Sinusoids fitted at k/P give 421, 10, 7, 69, 29, 56, 6 and 279 ppm for k = 1-8, where a 0.50 h box of the 1176 ppm fold depth predicts 120, 118, 116, 112, 108, 102, 96 and 90: k = 2, 3 and 7 are 6-10 ppm and k = 5 is 29, far below a box; k = 1 and 8 are far above. The box at phase 0.89 gives SNR 21.7 against 27.2 at the fold, and phase 0.5 is 459 ppm brighter than the baseline.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 14-55): 712 ppm, 0.50 h, b 0.10, fit SNR 7.8, Rp 4.05 Re; centroid 0.6\" +- 2.7\" from the TIC position; SPOC rated 4 of 4 difference images good. TCE 01 (0.247444 d) was masked.",
+    "Triage fold (S40, S47, S52, S53): 1176 +- 43 ppm; sectors 927-1356 ppm (chi2 15.2 for 3 dof); odd 1073, even 1276 (+-61-62); 82% of 180 events positive.",
+    "In my PSF fits the target position's chi2 is 6.4 above the best position, 1.5\" away, so the variation is on the target. The 0.50 h duration is 0.29 of the longest central transit (1.70 h).",
+    "Star: Gaia DR3 2302454078155909632, G 9.99, 278 pc, RUWE 0.83; TIC 1.46 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
