@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 0.316407 d signal is half the period (2P = 0.632814 d) of a binary light curve. Fitted at k/(2P), the S55 light curve has 11, 266, 19 and 151 ppm for k = 1-4: only even harmonics, as for a contact or ellipsoidal binary with equal minima. Box depths at phases 0 and 0.5 of 2P are 453 and 425 ppm (+-29). The likely source is the G 15.34 star 2.6\" away, about 0.35% of the flux, where the 266 ppm term is a 7.6% semi-amplitude, in the W UMa range. On the target, an ellipsoidal amplitude of q (R*/a)^3 with a/R* about 2.7 needs a companion of roughly 5 Jupiter masses.",
+  "evidence": [
+    "SPOC TCE 01 (S55): 288 ppm, 0.52 h, b 0.51, fit SNR 10.1, Rp 2.04 Re; centroid 9.3\" +- 2.6\" from the TIC position. TCE 02 is at 0.211025 d (206 ppm), near 2P/3, where my k = 3 term is only 19 ppm.",
+    "Triage: periodogram 3.1615 c/d (245 ppm; 1/P = 3.1605) and 6.3213 c/d (162 ppm); k/P amplitudes 244, 162, 3, 39 ppm against 55, 54, 52, 49 for a 405 ppm, 0.52 h box. The 0.52 h duration is 0.34 times the longest central transit (1.52 h).",
+    "My pixel fits are worse than the best position by dchi2 9.5 at the target and 8.2 at the 2.6\" neighbour, so they do not separate the two.",
+    "Star: Gaia DR3 6912828654088398336, G 9.19, Teff 5850 K, 92 pc, RUWE 1.07; TIC 1.16 Rsun, 1.03 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
