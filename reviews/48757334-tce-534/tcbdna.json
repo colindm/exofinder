@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.534004 d TCE period matches the 12.8 h rotation of this young star (G 15.57, 141 pc), which VSX and Gaia's variability classifier list as a young stellar object. The S91 periodogram's top peaks are 1.8745 and 3.7445 c/d (9265 and 8148 ppm), against 1/P = 1.8726 and 2/P = 3.7453 c/d. Sinusoids fitted at k/P give 9225, 8140, 4898 and 4899 ppm for k = 1-4, against 3855, 3551, 3078 and 2478 for a 1.63 h box of the 15574 ppm fold depth. The same box at phase 0.81 gives SNR 27.5 against 29.0 at the ephemeris, and a brightening at other phases reaches SNR 46.1, above the dip's.",
+  "evidence": [
+    "SPOC TCE 01 (S91): 15114 ppm, 1.63 h, b 0.81, fit SNR 13.3, Rp 8.38 Re; centroid 0.6\" +- 2.6\" from the TIC position.",
+    "Triage fold (S91): 15574 +- 538 ppm; odd 15388, even 15753; all 33 events have positive depth. The 1.63 h duration is 1.51 times the longest central transit (1.08 h).",
+    "BLS power at P is 31.2 upright and 42.8 inverted. My PSF fit gives -464 ppm at the target; the best position is 52\" NW, and the target and nearby stars all have chi2 1477-1503 higher.",
+    "Star: Gaia DR3 6243321799012143232, RUWE 1.21, Gaia VarFlag VARIABLE; TIC 0.61 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
