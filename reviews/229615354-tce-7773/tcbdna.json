@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 7.773266 d fold of this G star (Teff 5710 K, 0.94 Rsun) has a second dip at phase 0.46: 459 +- 64 ppm against 684 +- 63 ppm (1.33 h box). The phase-0.46 dip is positive in 9 of the 10 sectors, odd and even epochs give 461 and 456 ppm, and no other phase of 385 scanned exceeds SNR 5.8, against 7.2 here (4 times the null spread). A second eclipse two thirds as deep as the first and offset from phase 0.5 fits an eccentric eclipsing binary; a 2.7-2.9 Re planet's occultation would be a few ppm. The 1.33 h duration, 0.40 times the 3.32 h central maximum, is typical of grazing eclipses.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-26): 778 ppm, 1.33 h, b 0.79, fit SNR 8.1, Rp 2.89 Re. SPOC rated 0 of 10 difference images good; its centroid is 10.3\" +- 8.2\" from the TIC position.",
+    "Phase 0 per event (28 events, 2-min data): 93% positive, chi2 45 for 27 dof, odd 697 +- 83, even 666 +- 96. At phase 0.46, 75% of events are positive, chi2 73 for 27 dof. The null scan's SNR spread of 1.77 indicates red noise.",
+    "My pixel fits prefer the target (dchi2 7.9 from the best point, 9\" away) over each Gaia neighbour within 36\" (13.9-25.8). Those neighbours, G 17.8-20.2, would need eclipses of 13% or more (from RP, for the 583 ppm triage fold).",
+    "Star: Gaia DR3 2268698207893611008, G 11.73, 246 pc, RUWE 1.06; TIC 1.06 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
