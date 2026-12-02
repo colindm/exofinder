@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.976823 d TCE picks up a variation near twice its period. The periodogram has peaks at 0.5097 c/d (117 ppm) and 1.0198 c/d (126), a signal near 1.96 d and its first harmonic, 0.4% off 2P; SPOC's TCE 02 lies at 1.96142 d. BLS finds 1.96144 d as the top upright period (26.8) and 0.98072 d as the top inverted one (29.7), against 15.5 and 16.7 at P. The fold depth changes sign between sectors, from -141 to 191 ppm (+-16-21; chi2 1064 for 31 dof), and the sinusoid at 3/P is 46 ppm (noise 2) where a box predicts 14. Rotation or gamma Dor-type variability of the F star fits both.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-39): 67 ppm, 3.46 h, b 0.60, fit SNR 12.9, Rp 1.77 Re; centroid 2.3\" +- 3.8\" from the TIC position.",
+    "Triage fold (the 32 sectors with 2-min data): weighted mean 65 +- 3 ppm; odd 63, even 67; 62% of 727 events positive, chi2 4062 for 726 dof. The 3.46 h duration is 1.04 times the longest central transit across the 2.03 Rsun star (3.32 h).",
+    "Star: TYC 9173-00718-1, Gaia DR3 4652792192651907200, G 9.66, Teff 6950 K, 260 pc, RUWE 1.57. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
