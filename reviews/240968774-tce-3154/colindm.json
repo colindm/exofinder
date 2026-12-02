@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "TIC 240968774 is LP 151-22 = TOI-1467 (37 pc M2V, confirmed 5.971 d planet b); this 3.154 d TCE-02 is not in ExoFOP. With planet b masked and four 120 s SPOC sectors detrended separately, the dip is recovered by BLS as the top peak (only harmonics behind it), is consistent across sectors, odd/even and single transits, has no secondary, avoids momentum dumps, and its 1.1 h duration fits a 1.2 Re body on this star. Centroid is marginal (10 arcsec, 3 sigma) but points at no catalogued star; the one neighbour able to blend is excluded at 4 sigma. SNR ~10 is low; nothing rules it out.",
+  "evidence": [
+    "Identity: SIMBAD LP 151-22 = TOI-1467 (M2V, Tmag 10.6, 37 pc); ExoFOP lists only TOI-1467.01 (P 5.971 d, 1437 ppm, CP). Gaia VarFlag VARIABLE, VSX type ROT (no period), RUWE 1.47, NSS 0, ipd_multi_peak 0. Period ratio 5.971/3.154 = 1.89, not a harmonic or alias of planet b.",
+    "PDCSAP, planet b masked, per-sector flatten (0.75 d): depth 456 +- 52 ppm (8.8 sigma formal); S17/S18/S58/S85 = 360/523/489/398 ppm (+-87-112). Planet b control in the same reduction: 1244/1236/1280/920 ppm, so S85 is shallow for both.",
+    "BLS on residuals 1-15 d: top peak 3.15411 d, SNR 10.5, 620 ppm, t0 1767.451; next peaks 6.308, 9.462, 12.617 d (2x,3x,4x harmonics), then 2.4998 d at SNR 6.8. No competing period.",
+    "Odd/even 382 +- 68 vs 540 +- 80 ppm (1.5 sigma); 2P fold same. Secondary at phase 0.5: -68 +- 49 ppm. 23 individual transits: 20 positive, mean ~470 ppm, max 966 +- 255 ppm, none dominates.",
+    "Null test: 1938 random (P, t0) trials at 2.5-4 d give depth scatter 69 ppm, max 248 ppm; 500 random phases at P give max 150 ppm. Signal is 6.6 sigma empirically, 0 trials reach it.",
+    "Shape: binned fold shows a ~1.1 h dip of 450-600 ppm; trapezoid fit depth 579 ppm, T14 1.8 h, ingress 0.74 h (half-depth width 1.08 h). Max central T14 for 0.49 Msun/0.49 Rsun at 3.154 d is 1.70 h; duration implies b ~0.7. Rp/R* 0.024 -> 1.1-1.3 Re.",
+    "Systematics: no momentum-dump cadence within 4.9 h of any transit centre (S17 9.3 h, S18 4.9 h, S58 8.2 h, S85 26.8 h). Lomb-Scargle of raw PDCSAP peaks at 12-13.5 d with power 0.01-0.03; nothing at 3.15 d or its harmonics.",
+    "Pixels: raw in-aperture depth 504/707/458/189 ppm (S17/S18/S58/S85); difference images show no pixel above 4 sigma except S58, where the dimming peaks one pixel north of the target. SAP S85 depth 187 ppm matches the TPF and planet b is also shallow there, so a sector effect, not a vanishing signal.",
+    "Centroid (centroid.py per sector): S17 (-3.5 E, +2.6 N) +- 9.3 arcsec, S18 (-3.1, +6.1) +- 4.2, S58 (-19.7, +13.2) +- 6.7, S85 undetected; weighted (-7, +7) +- 3.3 = 10.3 arcsec at 3.1 sigma from the target, at the method's floor for a 500 ppm dip. No Gaia star within 15 arcsec of that spot.",
+    "Blend budget from Gaia DR3 within 60 arcsec: only TIC 240968773 (G 17.4, 17.2 arcsec W, dG 5.8) could produce 500 ppm with a <=15 percent eclipse; it lies 4 sigma from the centroid solution. Every other neighbour would need a >50 percent eclipse or is G>19 at >40 arcsec.",
+    "Literature: Mistry+2024 (VaTEST III), Polanski+2024, Crossfield+2025 report only planet b; no published rotation period or second signal found. A 3.15 d signal at 5 percent inside 2:1 with planet b is dynamically plausible."
+  ],
+  "model": "claude-fable-5-1"
+}
