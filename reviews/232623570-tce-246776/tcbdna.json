@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 246.78 d events on this M dwarf (TIC 0.27 Rsun, 63 pc) show pixel shifts and are smaller than off-ephemeris dips. Against local baselines they give 2294, 5270 and 7447 ppm in PDCSAP at 1723.25 (S15), 1970.03 (S24) and 2710.35 (S51); the S15 event has a background rise of 390 e/s and a 16.5 +- 0.8 mpix column-centroid shift, and the S51 one a -4.9 +- 0.6 mpix shift and 11853 ppm in SAP. A 5.4 h box slid over all 27 sectors gives a robust scatter of 1589 ppm and off-ephemeris dips of 30229, 28158 and 23405 ppm. BLS on the inverted light curve has its top at 246.32 d (16.9), next to P.",
+  "evidence": [
+    "SPOC s0014-s0055 run: TCE 01 753.168 d (single event at 1916.32, 7778 ppm, 7.94 h) and TCE 02 246.776 d (this one: 10473 ppm, 5.44 h, b 0.77, fit SNR 8.6). SPOC's difference images were unusable.",
+    "Triage fold with TCE 01 masked (1.36 d running median, a longer baseline than the local fits): 10289 +- 674 ppm; per event S15 12376, S24 6878, S51 12761 ppm. A fourth epoch (S86) has almost no data. Phase scan: a 3573 ppm dip at phase 0.40.",
+    "BLS 0.3-740 d: light curve top 17.9 at 575.9 d, 10.0 at P; inverted 10.9 at P. My difference images fit the target worse than points 30-47\" west by dchi2 152 (S24) and 326 (S51).",
+    "Star: Gaia DR3 1418577567011799808, G 15.19, RUWE 1.18, no TOI or CTOI on ExoFOP; TIC 0.24 Msun; 5.44 h is 1.10 times the 4.95 h central maximum."
+  ],
+  "model": "claude-opus-5-5"
+}
