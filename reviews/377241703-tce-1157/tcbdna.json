@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "In S92 my pixel fit puts the source of the 1.157401 d dip at E+4.5\" N+1.5\" of this F star (Gaia Teff 6530 K, TIC 1.85 Rsun, 374 pc), whose aperture is crowded (TIC contamination ratio 0.57): the target is worse by dchi2 21.4 (lower is better). The nearest catalogued star to that position is a G 20.43 one at E+2.6\" N+4.4\" (dchi2 7.6). The difference-image centroid (18 epochs) is 0.35 +- 0.15 px from the target. The 1.51 h duration is 0.43 times the longest central transit, so the dip is grazing; on the target its 1062 ppm would need a body larger than 6.6 Re.",
+  "evidence": [
+    "SPOC TCE 01 in S92 reports 1710 ppm, 1.51 h, b 0.99, fit SNR 15.0 and Rp 12.42 Re; centroid 4.0\" +- 2.7\" from the TIC position. Triage found 18 events, 94% positive; odd 1052, even 1067 (+-105).",
+    "Gaia DR3 4085889082620497792 (G 17.81, 4.2\" west, parallax 2.80 mas against the target's 2.67) is probably bound; it fits worse (dchi2 44.3) and would need a 12.9% eclipse from RP; the G 20.43 star would need about 57% from RP.",
+    "ExoFOP: 'Alopeke and Zorro imaging to delta 4.5-6.9 mag at 0.5\" and one spectrum; the star is also EPIC 218711655. VSX lists an ellipsoidal variable 80\" away.",
+    "The target is Gaia DR3 4085889082626856448 (G 11.30, RUWE 0.93; TIC 1.12 Msun)."
+  ],
+  "model": "claude-opus-5-5"
+}
