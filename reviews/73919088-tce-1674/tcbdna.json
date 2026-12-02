@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "This M dwarf (Gaia Teff 3660 K, 94 pc) is an eclipsing binary with a 3.348658 d orbit, twice the TCE period. The nine S91 events alternate: even epochs give 7275, 6119, 4551 and 6460 ppm and odd epochs 3831, 3468, 2915, 3566 and 3206 ppm (+-858-890). Folded at 2P with a 6 h local baseline they are 6513 +- 393 and 3501 +- 352 ppm: the deeper dip is the primary eclipse, the shallower the secondary. The 3008 ppm sinusoid at 0.5973 c/d, which ASAS-SN reads as rotation, sits at 1/P = 2/P_orb (P the TCE period), where ellipsoidal variation of a close binary appears.",
+  "evidence": [
+    "SPOC TCE 01 (S91): 7151 ppm, 0.94 h, b 0.91, fit SNR 15.2, Rp 6.18 Re; centroid 1.7\" +- 2.8\" from the TIC position; SPOC's odd/even statistic is 3.78.",
+    "Triage fold at P (S91): 4617 +- 288 ppm; odd 3396 +- 387, even 6145 +- 431. A sinusoid fitted at 1/P has 3008 ppm, against 217 for a 0.94 h box.",
+    "In PSF fits the target position's chi2 is 1.9 above the best position, 1.5\" away; Gaia neighbours within 15\" (G 17.59-20.90) fit worse and would need eclipses of tens of percent or more.",
+    "Star: Gaia DR3 4126453051553241216, G 13.26, RUWE 1.13, Gaia VarFlag VARIABLE; TIC 0.61 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
