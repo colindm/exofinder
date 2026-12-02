@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "The 4.833514 d dip has a transit shape, and its depth changes between apertures in a crowded field. Sinusoids at k/P for k = 2-8 give 411-646 ppm against 388-411 for a box, odd and even epochs give 8841 and 8471 ppm, phase 0.5 shows 395 ppm, and the 2.77 h duration is 0.83 of the longest central transit across the 1.04 Rsun K star. The SPOC centroid is 0.4\" +- 2.6\" from the target, and the aperture holds only 46-61% target light (CROWDSAP). SAP depth divided by CROWDSAP gives about 4500 ppm in S97 against 7100-12500 in S104-S107, a spread that does not fit a transit on the target.",
+  "evidence": [
+    "SPOC TCE 01 (sector 107): 14602 ppm, 2.77 h, b 0.61, fit SNR 20.8, Rp 13.14 Re; SPOC rated its one difference image good.",
+    "The triage fold (S97, S104-S107) gives 8641 +- 198 ppm with sectors 4276-12108 ppm (chi2 264 for 4 dof); my own per-event PDCSAP means are 3589, 11985, 8833, 10413 and 11084 ppm. SPOC's single-sector fit is deeper.",
+    "The PSF fits give no usable position: the target and every other Gaia star within 60\", including the G 10.71 star 43.2\" away, are about 2725 higher in chi2 than a best position 42\" away where no star is listed.",
+    "Star: Gaia DR3 4952839776170905472, G 13.52, 474 pc, RUWE 1.03; TIC contamination ratio 0.32. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
