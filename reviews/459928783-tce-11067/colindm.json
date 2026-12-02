@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "Re-measured TIC 459928783 (K dwarf, 0.74 Rsun, 113 pc, 1-2% rotational variability at 10.1-10.6 d) in SPOC 2-min data (S14/20/26/47) plus 7 TESS-SPOC FFI sectors (S40-S79) the TCE never used. Transit at P=11.0668 d recurs in all 11 sectors over 5 years: 21 transits, 867+-62 ppm, no odd/even split once red noise is included, no secondary, difference images put the dimming on the target with no neighbour lit up, depth independent of aperture. Shape fits a 2.2 Re planet at b~0.6-0.7; grazing-EB shape not formally excluded (red noise). Nothing found that rules it out.",
+  "evidence": [
+    "Catalogs: Gaia DR3 1147889215982690432, SOLAR_LIKE variable, VSX ROT (0.03 mag); RUWE 1.12, no NSS entry, Gaia RV 25 epochs chi2 p=0.78 (not RV variable); SIMBAD no literature; ExoFOP no TOI. Nearest neighbours 27 arcsec (T~16.8) and 40 arcsec (T16.7), both ~0.4% of target flux.",
+    "Star rotates at 10.1-10.6 d with 1-2% amplitude (all 4 2-min sectors), close to P=11.07 d; but the dip is a sharp 2.6 h event, not a rotation residual.",
+    "FFI sectors S40,53,59,60,73,74,79 (not in the SPOC run) all show the transit at the TCE ephemeris: per-transit depths 500-1200 ppm, t0 drift < 1 h over 5 years.",
+    "21 transits across 11 sectors, each measured with a local quadratic and errors from the null distribution of the same sector: weighted mean 867+-62 ppm, chi2 20.8 for 20 dof (consistent depth).",
+    "Odd/even with those errors: odd 852+-84 vs even 886+-93 ppm (0.3 sigma). A naive flatten+white-noise fold gave 438 vs 1079, but that came from two low-SNR 2-min events in S14/S20 where red noise is 450-780 ppm per transit.",
+    "Secondary at phase 0.5: -142+-41 ppm (none). 2P fold phases 0.25/0.75: -236+-57, -35+-60 ppm. vet.py's phase-0.84 dip is 174+-86 ppm over 12 epochs with per-epoch values from -392 to +1632: noise, not an eccentric secondary.",
+    "Difference images (out-in, per-transit linear detrend) in S14/20/26/47: centroid 3.6+-3.1 arcsec from the target (per sector 4.3+-6.0, 6.4+-6.8, 5.2+-7.4, 0.3+-5.4); PRF-scaled residual at the 27 and 40 arcsec neighbours < 2.1 sigma in every sector.",
+    "Depth vs aperture radius 1/1.5/2/3 px (3-29 px): S20 1267/1048/992/1013, S47 1022/972/985/1011, S14 959/959/909/747, S26 822/1054/1268/1268 ppm: no trend that points to a neighbour.",
+    "Combined fold (2-min + FFI, 15-min bins): trapezoid depth 733 ppm, T14 2.62 h, ingress 0.29 h (11% of T14); Rp/Rs 0.027 -> 2.2 Re. Max central T14 for a/Rs=26.3 is 3.3 h, so b~0.6-0.7. V-shape chi2 125 vs trapezoid 119 (60 dof): grazing not formally excluded.",
+    "No quality-flagged cadences or gaps within 0.4 d of any 2-min transit; momentum dumps do not coincide.",
+    "Caveats: depths in the 2-min S14/S20 odd events are individually consistent with zero (red noise 450-780 ppm); 2-min fold depth 860+-76 vs FFI-only 602+-64 ppm (2.6 sigma apart). Ground-based follow-up for a 2.2 Re candidate around an active T=10.8 K dwarf would be worthwhile."
+  ],
+  "model": "claude-fable-5-1"
+}
