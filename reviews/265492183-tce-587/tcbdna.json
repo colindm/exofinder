@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "A dip of 118-135 ppm at 0.587258 d is present in both sectors (S1 124, S27 118 ppm, +-21-22). I do not call it a transit on this G dwarf, given red noise, an odd/even split and an over-long duration. With a 0.75 d running median, PDCSAP gives 135 +- 13 ppm (SNR 10.5), while the same 2.12 h box at other phases reaches SNR 7.2 with a spread of 3.7. Alternate events differ: 101 vs 168 ppm (+-18) with my detrending, 185 vs 59 (+-22) in the triage fold. The best-fit 2.12 h duration is 1.25 times the longest central transit across a 1.07 Rsun star (1.70 h), though a 1.5 h box still gives SNR 8.9.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-36; S1 and S27 have 2-min data here): 126 ppm, 2.12 h, b 0.90, fit SNR 7.7, Rp 1.40 Re; its a/R* of 1.36 is half the 2.70 the TIC mass and radius give. SPOC rated both difference images below good.",
+    "k/P sinusoids give 54, 40, 25, 20 ppm for k = 1-4 against 35, 31, 26, 18 for a box (noise ~10), so the shape is box-like apart from extra power at k = 1; the strongest periodogram peak is 57 ppm at 1.714 c/d, near 1/P (1.703).",
+    "A signal this weak is too faint for my PSF fits to localise: the target is 43.2 and the Gaia G 16.68 star 14\" away 39.7 above the best position in chi2, only 3.5 apart. That star would need a 3.4% eclipse.",
+    "Star: TYC 9107-01127-1, Gaia DR3 6403337608845924864, Teff 5580 K, 123 pc, RUWE 1.47. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
