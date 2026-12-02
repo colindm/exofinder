@@ -1,0 +1,18 @@
+{
+ "verdict": "planet-like",
+ "summary": "Bright active K dwarf (BD+31 2962, Tmag 8.15, 38 pc, ROSAT source, Gaia SOLAR_LIKE rotator). Re-measured the 1.356 d dip in SPOC 2-min S25 and S79 with per-transit baselines; tested sector consistency, odd/even, secondaries, a sinusoid at P, duration vs stellar density, and difference images with a PRF-shift test against TIC neighbours. Signal is real, on one ephemeris 4 years apart, no secondary, pixels favour the target over the 14-19 arcsec neighbours. Soft caveats only: 2 sigma odd/even and a weak 6 arcsec centroid wobble that flips between sectors.",
+ "evidence": [
+  "Trapezoid fit, 27 transits, per-transit linear baselines: depth 329+-30 ppm (bootstrap), T14 1.65+-0.24 h, T12 unconstrained (0.18+-0.23 h); S25 355 ppm vs S79 313 ppm; mid-time offsets +1.8 and -2.4 min, so one ephemeris holds over 1083 cycles. SAP flux gives 409 ppm, within noise.",
+  "Independent BLS per sector: S25 top peak P=1.3564 d, SNR 15.8, depth 317 ppm (aliases at 2P and P/2 weaker); S79 at P SNR 12.4 behind long-period red-noise peaks. Rotation (LS) 4.9 d in S25, 3.9 d in S79 with ~2000 ppm semi-amplitude, not a harmonic of 1.356 d.",
+  "Out-of-transit flattened flux: sinusoid at P 4 ppm, at 2P 9 ppm, control periods median 6 ppm, max 11 ppm. The dip is not the trough of a stellar wave despite vet.py's 'wave' numbers on raw flux.",
+  "Secondary at phase 0.5: 6+-22 ppm (S25), 40+-21 ppm (S79). Strongest dip elsewhere (vet.py) 53 ppm at phase 0.72, SNR 2.6, below noise. No sign of P/2 or 2P eclipses.",
+  "Odd/even with shared shape: odd 389+-43 ppm (12), even 282+-31 ppm (15), difference 107+-53 ppm = 2.0 sigma. Per-transit depths scatter 156 ppm around 329 (range -95 to 631), consistent with red noise from the spot modulation.",
+  "Duration vs star: a/R* 6.0 for 0.85 Msun, 0.81 Rsun gives max central T14 1.75 h; observed 1.65+-0.24 h implies b~0.35. Rp/R* 0.018, Rp ~1.6 Rearth; implied density consistent with the TIC star.",
+  "Difference images (per-pixel detrended, 15 and 12 transits): brightest dimming pixel is the target's peak pixel in both sectors. PRF-shift chi2: S79 best source 2 arcsec from target (dchi2 0.5, 1 sigma radius 8 arcsec); S25 best 25 arcsec S, no star there, on-target dchi2 15: spot residuals.",
+  "Neighbours: TIC 21745089 (Tmag 16.0, 14 arcsec) needs 36-50 pct eclipses, disfavoured by dchi2 +14 and +13 in S25/S79; TIC 21745084 (Tmag 14.8, 19 arcsec) needs 12-17 pct, dchi2 +5 and +8. Stars beyond 50 arcsec dchi2 +5 to +30. Per-pixel depths (+-450 ppm) too noisy for an independent centroid.",
+  "No Gaia DR3 source within 14 arcsec of the target; faintest nearby Gaia sources (G 20 at 21-30 arcsec) are far too faint to host 240 ppm. RUWE 1.05, ipd_multi_peak 0, no NSS entry, Gaia DR2 RV -30.3+-0.3 km/s with normal error, arguing against a stellar-mass companion on the target at 2.7 d.",
+  "Catalogs: SIMBAD BD+31 2962, PM*, G8, ROSAT 1RXS J170542.5+310653; VSX type ROT from Gaia DR3 (G 8.70-8.74); Gaia vclassre SOLAR_LIKE. Not an EB in TESS EB/VSX. ExoFOP: no TOI; one community CTOI (2025-11-26) at 24.77 d, 200+-100 ppm, not an alias of 1.356 d and unrelated to this signal.",
+  "Not done: ADS abstracts for the 4 SIMBAD references returned empty pages; Gaia DR3 main-table columns (vbroad, var flag) timed out on VizieR; ExoFOP has 0 imaging and 0 spectroscopy. A bound faint companion within ~1 arcsec hosting an EB cannot be excluded from TESS pixels alone."
+ ],
+ "model": "claude-fable-5-1"
+}
