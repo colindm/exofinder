@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The four 733.82229 d events on XY Crt (HIP 55890) are eclipses, deeper than a planet on either star of this unresolved pair could produce: the G 9.70 target and a G 8.62 star (Teff 8870 K) 0.8\" away. With a quadratic baseline over +-1.5 d they are 12197-15857 ppm in SAP (mean 1.42%) and 17130-23006 ppm in PDCSAP, and they fall 2.9-6.7 d into their sectors, not at a fixed instrumental time. The target gives 27% of the pair's G-band light, so 1.42% is a 5.3% eclipse of it (a body of about 0.47 Rsun on TIC's 2.03 Rsun) or a 1.9% eclipse of the brighter star (14% of its radius).",
+  "evidence": [
+    "SPOC TCE 03 (sectors 2-72, first three events): 7178 ppm, 6.20 h, b 0.03, fit SNR 8.6, Rp 17.74 Re; centroid 0.7\" +- 2.5\" from the TIC position. Its other TCEs (0.3076, 15.57, 369.0 d) are weak (fit SNR 0.2-5.5).",
+    "Triage fold (S9, S36, S63, S90): 21560 +- 538 ppm; odd 22399, even 20723 (+-761). The 6.20 h duration is 0.23 of the longest central transit at 733.8 d (26.8 h), so the period may be a submultiple of it.",
+    "VSX lists XY Crt as a rapidly oscillating Ap star; BLS peaks at 1.45593 d upright and inverted (77.6, 67.2), the star's rotation range.",
+    "Target: Gaia DR3 3591124140185223552, 219 pc, RUWE 0.99; TIC 2.03 Rsun, contamination ratio 0.45. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
