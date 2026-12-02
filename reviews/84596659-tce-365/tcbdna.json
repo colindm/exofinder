@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "TYC 2100-02021-1 (G 9.78) has modes at 35.6178, 14.9067 and 30.7367 c/d (549-810 ppm), and the 0.365041 d signal has its power at a few multiples of 1/P. A 0.40 h box of the 651 ppm fold depth has 59, 58, 57, 56, 54, 52, 50 and 47 ppm at k = 1-8; the light curve has 110, 149, 15, 24, 9, 14, 221 and 22 ppm, so k = 3-6 are at the noise level and k = 7 (19.18 c/d) is 4.4 times the box's. After 30 other modes are removed the dip is 401 +- 35 ppm, but the same box at 40 other phases still has an SNR standard deviation of 4.2.",
+  "evidence": [
+    "SPOC TCE 01 (S40): 837 ppm, 0.40 h, b 0.08, fit SNR 9.3, Rp 5.65 Re; centroid 2.0\" +- 2.6\" from the TIC position; SPOC rated 0 of 1 difference images good.",
+    "Triage fold (S40): 651 +- 54 ppm; odd 710, even 591 (+-76); 69% of 75 events positive, chi2 399 for 74 dof. Phase 0.5 is 376 ppm brighter than the baseline.",
+    "Before prewhitening the box at other phases had an SNR spread of 6.61 and a maximum of 13.8. Pixel fits put the variation on the target (dchi2 0.7); Gaia sources within 25\" are G 17.3-20.5.",
+    "Star: Gaia DR3 4579865400306113536 (no parallax; two-parameter solution), RP 9.55. ExoFOP has no TOI or CTOI entry for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
