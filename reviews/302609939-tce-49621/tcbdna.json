@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "The 49.62 d signal on this M dwarf (TIC 0.51 Rsun, 49 pc) is in the data, but the data do not show which star it comes from. With a quadratic baseline over +-1 d at the predicted times the events are 1152, 1860 and 613 ppm in PDCSAP (+-210-240), and 1131 positions away from the events reach at most 794 ppm. Gaia DR3 3397179664962371456, 5.2\" away (G 16.57), has a parallax of 19.92 mas against the target's 20.21, consistent with a bound companion TESS does not resolve. The one odd event (S45) is the shallowest, which also fits an eclipsing binary at 99.24 d on the companion.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-46): 1489 ppm, 3.08 h, b 0.49, fit SNR 9.0, Rp 2.04 Re; odd/even statistic 3.9. SPOC rated 0 of 3 difference images good; its centroid is 11.9\" +- 12.8\" from the TIC position.",
+    "Per event (S6, S43, S45), SAP gives 1863, 1851 and 627 ppm; chi2 about 17 for 2 dof on the PDCSAP depths. A 1228 ppm dip is excluded at P/2 (2504.7: 81 +- 210) and P/3 (1470.9: -568 +- 240). Moment centroids move by under 0.0005 px.",
+    "My pixel fits are worse than the best position by dchi2 5.1 at the target and 14.5 at the companion, a weak preference for the target. The companion would need a 4.8% eclipse (from RP, for the 1228 ppm fold). The 3.08 h duration fits the target (b about 0.74).",
+    "Target: Gaia DR3 3397179664957978752, G 12.19, RUWE 1.13; TIC 0.51 Msun. Companion: BP-RP 3.45, RUWE 1.18. ExoFOP lists no TOI or CTOI for the target."
+  ],
+  "model": "claude-opus-5-5"
+}
