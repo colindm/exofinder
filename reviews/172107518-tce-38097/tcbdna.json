@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The three 38.09673 d events on this K dwarf (Gaia Teff 4580 K, TIC 0.72 Rsun, 27 pc) depend on how the baseline is drawn. Triage's running median gives 1189, -56 and 359 ppm (+-86) in S20, S43 and S44; a 1.8 h box with a local baseline over +-3 durations gives 1045, 1012 and 226 ppm, and in that scan (robust sigma 161 ppm) 162 off-ephemeris positions reach 500 ppm or more, up to 4040 ppm. Triage's phase scan finds an 827 ppm dip at phase 0.25 (SNR 13.4), deeper than the 497 ppm fold at phase 0, and BLS tops at 96.17 d (58.5, against 29.1 at P).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-78): 850 ppm, 1.80 h, b 0.35, fit SNR 10.9, Rp 2.10 Re; odd/even statistic 2.7; centroid 57\" +- 30\" from the TIC position; SPOC rated 0 of 3 difference images good.",
+    "Triage fold (S20, S43-S45, S60, S73): 497 +- 50 ppm; odd 359, even 567. The 1.80 h duration is 0.37 times the longest central transit (4.86 h).",
+    "Pixel fits in S43 give a target-PSF depth of -1003 ppm, with dchi2 near 4400 at each Gaia position fitted.",
+    "Star: Gaia DR3 941763766826062592, G 8.73, RUWE 0.99; TIC 0.74 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
