@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The 0.406565 d signal in the aperture of this faint M dwarf (Teff 3390 K, 0.53 Rsun, Tmag 14.65; TIC contamination ratio 0.42) comes from off the target, and its harmonics match a close binary. The S107 periodogram peaks near 2/P, 1/P, 3/P and 4/P (4.9178, 2.4619, 7.3828, 9.8377 c/d at 2345-4242 ppm), strongest near 2/P. The 1.82 h duration is 2.04 times the longest transit across the target (0.89 h). My pixel fit puts the source at E+1.5\" N-15.0\", 135 lower in chi2 than at the target. Neighbours at 22-26\" (G 14.12, 14.55) would need 0.4-0.5% eclipses (from RP).",
+  "evidence": [
+    "SPOC TCE 01 (S107): 9908 ppm, 1.82 h, b 0.59, fit SNR 11.9, Rp 5.55 Re;",
+    "Triage fold (S107): 10061 +- 648 ppm; odd 10210, even 9907 (+-901-931); 98% of 46 events positive. Phase 0.5 is 2232 ppm brighter than the baseline. Sinusoids fitted at exactly k/P: 3718, 4231, 2594, 2343 ppm against 3539, 2950, 2099, 1149 for a box.",
+    "Gaia lists no source at the best-fit position; the listed neighbours are 253-333 above the best fit in chi2. SPOC's centroid is 1.8\" +- 2.7\" off. VSX lists an eclipsing binary 87.7\" away.",
+    "Target: Gaia DR3 2892311589371604480, G 15.95, 212 pc, RUWE 1.03. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
