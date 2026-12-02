@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "The 7.581204 d dip lasts 0.89 h; a central transit across the 2.50 Rsun star at this period would last 8.3 h. The fold gives 137 +- 11 ppm, the seven sectors 109-177 ppm (chi2 6.3 for 6 dof), 23 of 24 events are positive, and the same box at other phases reaches SNR 4.3 at most. At a ratio of 0.11, either b is about 0.99 or the host is a smaller star, and HIP 109727's Gaia RUWE of 3.5 points to an unresolved companion. Odd and even epochs give 161 and 112 ppm (+-15 each, 2.3 sigma apart), and phase 0.5 shows 33 ppm.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 144 ppm, 0.89 h, b 0.90, fit SNR 9.0, Rp 3.46 Re; SPOC rated 4 of 7 difference images good (centroid 2.9\" +- 5.9\").",
+    "Gaia stars within 30\" are G 17.3 or fainter (over 10 mag below the target), so each would need an eclipse deeper than 100%. My PSF fits do not localise the signal; per-sector best positions scatter by up to 30\".",
+    "On the target the depth implies about 3.2 Re; on a smaller companion the body would be larger by the ratio of the stellar radii and the dilution.",
+    "Star: HIP 109727 (TYC 3614-00300-1), Gaia DR3 1975936576834123904, 86 pc. ExoFOP lists no TOI or CTOI and no imaging."
+  ],
+  "model": "claude-opus-5-5"
+}
