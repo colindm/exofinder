@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "GJ 774 A (V375 Pav, M dwarf, 12.9 pc); GJ 774 B is 17.6 arcsec away at the same distance. Dip present in all 4 sectors (2019-2025) at 290-460 ppm, 23 transits, odd/even equal, no secondary, no stellar wave at P. Host is ambiguous between A and B, but both are M dwarfs and the implied radius is 0.8 Re (A) or 0.9 Re (B); SPOC difference images and the depth in B's own aperture favour A. Faint neighbours (Tmag 16-20, 31+ arcsec) are excluded by the centroid. Low SNR (MES 7.9) and a 3.7 sigma joint centroid flag likely kept it off the TOI list; nothing rules out a planet.",
+  "evidence": [
+    "Target is GJ 774 A = V375 Pav (BY Dra variable, HIP 98811), 12.86 pc, TIC R 0.372 Rsun. Companion GJ 774 B = TIC 351339273 at 17.6 arcsec, Tmag 10.39, R 0.248 Rsun, same parallax (77.9 vs 77.8 mas) and proper motion. Neither is a TOI or CTOI.",
+    "PDCSAP depth per sector (own running-median detrend): S13 332+-65, S27 291+-70, S67 458+-66, S94 449+-63 ppm; all 390+-33 ppm. 23 per-transit depths range 36-783 ppm with errors ~150 ppm, no single event carries the signal.",
+    "Odd 405+-48 vs even 369+-45 ppm. Phase 0.5: -6+-37 ppm; phase 0.25: 20+-36; phase 0.75: -77+-32. BLS at P/2 and 2P show only the diluted P signal. SPOC: secondary MES 2.0, 59+-39 ppm.",
+    "No stellar wave at P: Lomb-Scargle power at 4.225 d is 0.001-0.010 per sector; best periods 7.2, 11.6, 3.7, 9.4 d, all weak. Flare/BY Dra variability is not folding into the dip.",
+    "Shape unconstrained at this SNR: trapezoid fits give T14 1.15-1.65 h for ingress fractions 0.05-0.5 with delta chi2 5.9 (V slightly preferred). SPOC fit b=0.90+-0.26, Rp/R* 0.0216, Rp 0.88+-0.21 Re.",
+    "Duration: 1.3-1.6 h vs 1.53 h maximum central transit on A (a/R* 21) fits; on B (a/R* 27, 0.22 Msun) the maximum is 1.20 h, slightly short, so the duration mildly favours A.",
+    "SPOC DV (s0001-s0096 run): MES 7.9, SNR 10.2, 24 transits, depth 405+-50 ppm; difference-image centroid 5.0 arcsec from A (0.98 sigma, robust mean), joint 10.8 arcsec (3.71 sigma); B at 17.6 arcsec lies outside the joint error circle.",
+    "Own flux-weighted centroid shift test (MOM_CENTR, per-transit linear detrend) puts the source 0.80+-0.31 of the way from A to B (chi2 23.6 on A vs 17.1 on B, 8 dof), but sectors disagree beyond their errors (S27 favours A, S67/S94 favour B).",
+    "Depth in B's own SPOC aperture over 7 sectors (S13/27/67/101-104, CROWDSAP 0.33-0.54) fits A as host (chi2 6.7, 7 dof) better than B (chi2 20.3): if on B the SAP dip there should be 400-630 ppm, observed 227, 37, 452, 198, -184, 16, 23 ppm (+-130-350).",
+    "Either host gives a planet-sized body: on A, 390 ppm -> 0.80 Re; on B, SAP 290 ppm / 0.249 flux fraction = 1165 ppm -> 0.92 Re. No secondary and equal odd/even at these depths leave no room for a stellar companion on either star.",
+    "Faint neighbours: TIC 351339268 (Tmag 17.3, 31 arcsec NW) would need a 50 percent eclipse and a 1.5 px centroid shift; TIC 351339275 (Tmag 16.2, 57 arcsec E) an 18 percent eclipse at 2.7 px. SPOC and own centroids stay within ~11 arcsec of A, so these are excluded.",
+    "Caveats: SNR is marginal (MES 7.9, own SNR ~12) and the host star (A or B) is not settled; Gaia RUWE 1.37 (A) and 1.91 (B) hint at unresolved companions. The 3.7 sigma joint centroid flag plus low MES is the probable reason the TOI team passed on it."
+  ],
+  "model": "claude-fable-5-1"
+}
