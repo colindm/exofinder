@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.081239 d TCE period lies on the weaker of two rotation signals from an unresolved pair of red stars (Gaia G 15.12 and 15.07, 0.9\" apart, 107 pc). The periodogram peaks at 1.0548 and 0.9263 c/d (13351 and 10532 ppm semi-amplitude), and 0.9263 c/d is within 0.0014 c/d of 1/P = 0.9249. A sinusoid fitted at 1/P has 10187 ppm, while a 1.51 h box of the 5311 ppm fold depth would give 615 ppm there; phase 0.5 is 3757 ppm brighter than the baseline. The S10, S37 and S38 depths are 9907, 2996 and 3484 ppm (+-517-569; chi2 95 for 2 dof), which fits spot patterns changing between sectors.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-39): 7871 ppm, 1.51 h, b 0.90, fit SNR 15.7, Rp 10.45 Re; centroid 2.1\" +- 2.8\" from the TIC position; SPOC rated 1 of 3 difference images good. TCE 02 (380.54 d) was masked.",
+    "Triage fold (S10, S37, S38): 5311 +- 316 ppm; odd 5268, even 5344; 83% of 64 events positive, chi2 364 for 63 dof. BLS peaks at 0.94946 d upright (37.2) and 0.95035 d inverted (40.1), against 27.8 and 23.0 at P.",
+    "My PSF fits place the variation on the pair; TESS pixels do not separate stars 0.9\" apart.",
+    "The TIC star matches Gaia DR3 5232128786336834688, with RUWE 1.50. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
