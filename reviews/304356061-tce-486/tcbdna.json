@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 0.486381 d signal fits a contact or ellipsoidal binary at 2P = 0.97276 d, located nearer the G 10.56 star 8.3\" from the TIC position than the TIC star. The S37 light curve is dominated by a 3935 ppm sinusoid at 2.0560 c/d (1/P); at k = 2-4 the sinusoids are 241-285 ppm where a 6027 ppm box predicts 650-1787, and phase 0.5 is 5497 ppm brighter than the baseline. Alternate minima give 5595 and 6466 ppm (+-111 each), 5.5 sigma apart. My PSF fit is best 6.7\" from the TIC star; in chi2 the G 10.56 star sits 1268 above that position and the TIC star 4555.",
+  "evidence": [
+    "SPOC TCE 01 (sector 37): 1828 ppm, 2.23 h, b 0.98, a/R* 1.21, fit SNR 13.9; difference-image centroid 7.8\" +- 2.5\" from the TIC position. Its TCE 02 at 0.324261 d is 2P/3.",
+    "The triage fold gives 6027 +- 79 ppm, and all 50 events are positive (chi2 86 for 49 dof). TIC gives a contamination ratio of 1.13.",
+    "TIC star: TYC 8623-00144-1, Gaia DR3 5340454183756668160, G 10.20, Gaia Teff 7730 K; no TOI or CTOI on ExoFOP. Neighbour: Gaia DR3 5340454183756666880, G 10.56, RUWE 4.35."
+  ],
+  "model": "claude-opus-5-5"
+}
