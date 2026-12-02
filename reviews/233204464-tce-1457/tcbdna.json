@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.457377 d signal on this F star (Gaia Teff 6870 K, TIC 2.21 Rsun) is a variation at 1/P, and the dip is its low point. The periodogram's top peak, 0.6862 c/d (68 ppm), equals 1/P, with peaks near 2/P (1.3734) and 3/P (2.0581 c/d). Binned in phase, the light curve runs from +79 ppm at 0.475 to -107 at 0.925 and -153 at 0.025, so the dip is about 0.25 of the orbit (8.7 h) wide, against SPOC's 5.03 h. Out of transit the cos 1/P term is -41 ppm; a planet of about 3 Re at a/R* 2.8 could reflect under about 10 ppm. Sector depths range from -76 to 354 ppm (chi2 96 for 18 dof).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 137 ppm, 5.03 h, b 0.70, fit SNR 12.1, Rp 2.77 Re. SPOC rated 4 of 19 difference images good. TCE 02 (316.361 d) was masked in my fold.",
+    "Triage fold (19 sectors): 152 +- 10 ppm; odd 161, even 143 (+-14-15); 74% of 276 events positive, chi2 1042 for 275 dof. k/P amplitudes 67, 24, 29 ppm against 42, 38, 31 for a box.",
+    "BLS 0.3-15 d: 8.1 at P for the light curve; the inverted light curve peaks at 1.45629 d (9.3). The 5.03 h duration is 1.24 times the longest central transit (4.06 h), which SPOC's b 0.70 cannot give.",
+    "Star: Gaia DR3 1638807620046572160, G 11.35, RUWE 0.75; TIC 1.5 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
