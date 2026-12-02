@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 1.341601 d events alternate in depth, as eclipses of a binary at 2P = 2.6832 d would. In sector 56 (the only one with data), odd events give 447 +- 30 ppm and even events 661 +- 27 ppm, a 5.3 sigma difference. The 4.45 h duration is 1.57 times the longest central transit on a 1.34 d orbit across the 1.55 Rsun target (2.84 h), and SPOC's fit needs b 0.99 with a/R* 1.22, against the 3.65 the TIC mass and radius give. SPOC's difference-image centroid lies 8.0\" +- 2.5\" from the TIC position, so the binary may be a neighbour; my PSF fits favour a position 12.8\" away with no Gaia star on it.",
+  "evidence": [
+    "SPOC TCE 01 (sector 56): 569 ppm, 4.45 h, b 0.99, a/R* 1.22, fit SNR 13.5, Rp 5.73 Re; SPOC rated its one difference image good.",
+    "Triage fold: 563 +- 20 ppm (SNR 28.0); all 18 events positive, chi2 128 for 17 dof; phase 0.5 is 228 ppm brighter than the baseline.",
+    "PSF fits: the target and every Gaia star within 33\" sit 260-311 above the best position (E-4.5\" N+12\") in chi2, so none of them matches it well.",
+    "Star: TYC 2225-00221-1, Gaia DR3 1883634774692195584, G 9.85, 202 pc, RUWE 2.93, flagged as an astrometric binary (NSS 1). ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
