@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 1.647432 d dips alternate in depth, so the signal is most likely an eclipsing binary at 2P (3.2949 d). Triage's odd and even epochs differ by 4.7 sigma (743 +- 32 against 536 +- 31 ppm), and my fold at 2P (2-h bins, so shallower) shows minima of about -615 and -487 ppm with unequal maxima near +290 and +240 ppm. With the dips masked, a 152 ppm sinusoid at 1/P remains. The longest central transit for the TIC star (Teff 6820 K, 1.96 Rsun) is 3.75 h, and each dip lasts 6.19 h, 1.65 times that; sector depths rise from 415 to 915 ppm (chi2 77.2 for 6 dof).",
+  "evidence": [
+    "SPOC TCE 01 (S14-S55) reports 409 ppm, 6.19 h, b 0.10, fit SNR 16.1, Rp 4.07 Re and a/R* 2.15; its centroid is 6.9\" +- 3.3\" from the TIC position, and SPOC rated all 7 difference images good.",
+    "The triage fold (S47-S53, 1.55 d running median) gives 631 +- 22 ppm; its unmasked periodogram's top peaks are 224 ppm at 0.6069 c/d and 148 ppm at 1.2131 c/d, at 1/P and 2/P.",
+    "The target is TYC 3908-01595-1 (Gaia DR3 2149059832278156672, G 11.70, RUWE 1.95, 676 pc); the nearest Gaia neighbour is G 15.36 at 41.8\". ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
