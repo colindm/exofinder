@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The star pulsates, with periodogram peaks between 18 and 32 c/d of 1210-1817 ppm, and two of those modes fall on harmonics of the 0.919159 d period: 18.4955 c/d is 17.000/P (1591 ppm) and 20.6704 c/d is 18.999/P (1486 ppm). A 0.46 h box at the ephemeris samples their coinciding troughs. A 2698 ppm, 0.46 h dip would put 108-113 ppm into each sinusoid at k/P for k = 1-8; the measured values are 7-39 ppm (local noise 5-26), well below that. The same box at phase 0.53 gives a dip of SNR 28.5 against 32.7 at the ephemeris, and phase 0.5 is 2238 ppm brighter than the baseline.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 14-50): 1061 ppm, 0.46 h, b 0.90, fit SNR 7.1, Rp 6.13 Re; SPOC rated 2 of 6 difference images good (centroid 4.3\" +- 4.4\"). Its other TCEs are at 1.12372, 0.227599 and 12.7622 d.",
+    "Triage fold (11 sectors, vet-refined P 0.919159 d): 2698 +- 82 ppm; odd 2586, even 2799 (+-114-119). BLS peaks at 0.34145 d both upright (28.5) and inverted (29.6), as pulsations give.",
+    "Star: TYC 4224-01109-1, Gaia DR3 2255193323183610240, G 11.34, 580 pc, RUWE 0.88; TIC 1.64 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
