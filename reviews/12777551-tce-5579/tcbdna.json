@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The three 5.578563 d events in sector 91 do not repeat: they are 2711, 16807 and 28 ppm (+-673-679; chi2 358 for 2 dof), so the fold rests on one deep dip at BTJD 3792.00. The star, EPIC 204105333 (Gaia Teff 3680 K, 140 pc), is classified as a young stellar object by Gaia DR3 and is a VSX variable. Inverted BLS peaks at 75.0 (8.44 d) against 23.4 for the upright search, and the box at P gives 45.4 inverted against 16.6 upright. On a young M star with one isolated dip and stronger brightenings, I read this as dipper-type or flare-driven variability.",
+  "evidence": [
+    "SPOC TCE 02 (the 5.578563 d signal, sector 91): 8303 ppm, 2.27 h, b 0.01, fit SNR 9.8, Rp 9.11 Re; SPOC rated its one difference image below good. Its TCE 01 (14.3714 d, 13728 ppm, 1.26 h) was masked here.",
+    "Triage fold: 6547 +- 376 ppm. Phase 0.5 is 8140 ppm brighter than the baseline.",
+    "My PSF fits give chi2 values within 0.1 of each other for every Gaia star within 21\", so they do not place the dip.",
+    "Star: Gaia DR3 6236346909562823680, G 13.46, RUWE 1.28; TIC 1.01 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
