@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 27204 (NSV 2630; Gaia Teff 29200 K, TIC 7.89 Rsun, G 5.11) is a hot, variable B star, and SPOC found three TCEs on it at 0.585761, 1.17032 and 1.17202 d. The fold at this 0.585761 d period changes sign between sectors: -80, 70, -74, 109, 187, 57, 3 and -45 ppm in S5, S6, S32, S33, S87, S98, S107 and S108 (+-5-15; chi2 759 for 7 dof), and odd and even epochs give 78 and 10 ppm (+-4). The periodogram has 0.8489, 1.7056 and 2.5642 c/d (87, 74 and 55 ppm), with 1.7056 close to 1/P = 1.7072, so the fold is consistent with the star's variability beating against the ephemeris.",
+  "evidence": [
+    "SPOC TCE 02 (the 0.585761 d one; S1-S96 run, my fold adds S98-S108): 71 ppm, 1.50 h, b 0.10, fit SNR 10.6, Rp 0.85 Re (SPOC's own stellar radius); centroid 8.7\" +- 14.1\" from the TIC position; SPOC rated 0 of 5 difference images good.",
+    "Triage fold (8 sectors; the 1.17 d TCEs masked): 44 +- 3 ppm; 56% of 172 events positive, chi2 4108 for 171 dof. BLS power is 44.4 at 1.177 d for the light curve and 41.0 at 1.170 d for its inverse.",
+    "Gaia sources within 60\" are G 16.3-20.5 and would need eclipses of 35% or more (from RP, for the 44 ppm fold). My pixel fits give target-PSF depths of -9 to 41 ppm by sector.",
+    "Star: Gaia DR3 2901155648586891648, 587 pc, RUWE 1.25. ExoFOP has no TOI or CTOI entry for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
