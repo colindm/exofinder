@@ -1,0 +1,18 @@
+{
+  "verdict": "unsure",
+  "summary": "Re-ran vet.py (all 12 checks pass; SNR 35.5, 151 transits, P 1.02533 d). Odd/even match, 2P flat, no strong secondary. But an out-of-transit sinusoid at exactly the transit period is strong (71 ppm, 5.4x control, coherence 1.0) and the sector depths differ at 3.2 sigma. A stellar signal at the transit period is not ruled out. Centroid and pixels not checked (saturated). Cannot decide.",
+  "evidence": [
+    "vet.py re-run: all 12 checks PASS. SNR 35.5, depth 51.5 ppm, 151 transits (140 clean), duration 3.64 h (1.2x longest central), a/R* 2.66, Rp 1.7 Earth radii.",
+    "Odd/even: depths differ by 0.41 sigma (0.071 of depth). Out-of-transit at 2P: 7.0 ppm vs 37.3 ppm control (passes).",
+    "Phase-0.5 secondary: 8.4 ppm, SNR 5.7, implied albedo 0.75. Strongest other dip at phase 0.481: 10.7 ppm, SNR 7.3 vs noise 5.9 (albedo 0.97). Passes but is near 0.5, a weak second dip.",
+    "Stellar wave at P: sinusoid 71.1 ppm, 63.9 ppm peak to peak, 5.43x control periods, phase coherence 1.0. Passes the vet rule (remaining dip 1.33x), but it is significant and as big as the dip.",
+    "Orbit-phase profile (vet, 200 bins): -69 ppm at phase -0.02 and +31 ppm at phase 0.29. The broad hump away from transit is consistent with the 71 ppm sinusoid (my reading, not a fit).",
+    "Per-sector (vet): worst sector 21 at 74.0 ppm vs 44.5 ppm in the rest (1.7x), sector_sigma 3.2.",
+    "VSX (B/vsx/vsx, 30 arcsec): no catalogued variable in the cone.",
+    "Gaia DR3 (I/355/gaiadr3, 60 arcsec): target source 1058588633919989248, G 6.398, BP-RP -0.036, RUWE 1.160, NSS 0, GSP-Phot Teff 10561 K. TIC82 gives Teff 10251 K, R 2.221 Rsun.",
+    "Only other Gaia source within 60 arcsec: G 20.43, about 2.4e-6 of the target flux. It cannot supply a 51 ppm dip, so a faint blend is ruled out.",
+    "Hot A-type star (Teff about 10,000 K, Tmag 6.4). The 1.025 d period is in a range where rotation or pulsation could mimic a transit, but I did not test the period against the star's rotation.",
+    "Not checked: light curves, per-transit timing, difference images, centroid (vet skipped: saturated, Tmag 6.4), neighbours beyond 60 arcsec."
+  ],
+  "model": "claude-haiku-5-5"
+}
