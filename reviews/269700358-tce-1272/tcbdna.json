@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 1.271642 d dips alternate in depth: odd epochs give 79 ppm and even epochs 46 ppm (+-5 each), a 4.7 sigma difference, as primary and secondary eclipses of a binary at 2P = 2.5433 d would. The 4.65 h duration is 1.44 times the longest central transit across the 1.85 Rsun target at 1.27 d (3.23 h), and the ten sectors with data (S15-S26) scatter from 3 to 93 ppm (+-10-12; chi2 52.9 for 9 dof). Gaia DR3 gives a RUWE of 51.6, which suggests an unresolved companion, whose light would dilute eclipses to tens of ppm.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-26): 37 ppm, 4.65 h, b 0.10, fit SNR 7.9, Rp 1.17 Re; SPOC rated 1 of 10 difference images good (centroid 13.5\" +- 5.5\"). Its b 0.10 fit cannot match the 4.65 h duration on this star.",
+    "Triage fold: 63 +- 4 ppm (SNR 17.7); 68% of 174 events positive, chi2 817 for 173 dof. Phase 0.5 shows -33 ppm. At 1/P a sinusoid fits 38 ppm (noise 4), where a box predicts 18.",
+    "My PSF fits cannot localise a signal of this size; a Gaia star within 30\" could produce it only with eclipses of 5% or more.",
+    "Star: TYC 4446-01444-1, Gaia DR3 2249895738722148352, G 8.59, 162 pc. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
