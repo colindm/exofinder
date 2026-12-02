@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "TYC 9416-00531-1 (G 9.48) pulsates, with modes at 18.7358, 5.4784, 15.5445 and 6.1798 c/d (318, 311, 270 and 219 ppm), and one of them, 5.4784 c/d, sits at 3/P = 5.4785 for this 0.5476 d TCE. Sinusoids fitted at k/P give 197, 32 and 309 ppm for k = 1-3, where a 540 ppm, 2.0 h box gives 158, 140 and 114: the k = 3 term is 2.7 times the box's, and k = 2 is 32 ppm (noise 22) where a transit needs 140. Phase 0.5 is 571 ppm brighter than the baseline, and the periodogram also has 1.8247 c/d (209 ppm) near 1/P = 1.8261.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 1-96): 309 ppm, 2.00 h, b 0.10, fit SNR 9.0, Rp 3.86 Re; centroid 1.8\" +- 2.7\" from the TIC position. TCE 01 is at 0.26685 d (391 ppm, 0.55 h) and was masked in my fold.",
+    "Triage fold (S39, S66, S93): 540 +- 15 ppm; sectors 582, 551, 478 ppm; odd 477, even 601 (+-20-21); 88% of 85 events positive, chi2 1029 for 84 dof.",
+    "BLS power on both the light curve and its inverse peaks at P (39.1 and 37.4). Gaia lists no parallax for the star (two-parameter solution); neighbours within 33\" are G 16.0-20.8.",
+    "Star: Gaia DR3 5836837401100512640, RP 8.82. ExoFOP has no TOI or CTOI entry for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
