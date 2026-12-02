@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "In this crowded aperture (TIC contamination ratio 0.44) my PSF fits place the 4.560747 d dip at E-4.5\" N+12.0\", 12.8\" from the target and 4.8\" from Gaia DR3 5258079184923730560 (G 16.26, 15.8\" from the target), which VSX and Gaia's classifier list as an eclipsing binary; summed over S36, S37, S63 and S64 the target is 309.4 higher in chi2. That star would need an eclipse of about 13% to give the 885 ppm fold depth. Gaia's eclipsing-binary model gives it 7.874 d, which does not match; it may be an alias. Odd and even epochs give 1035 and 738 ppm (+-52 each), 4.0 sigma apart.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-65): 984 ppm, 3.43 h, b 0.70, fit SNR 18.1, Rp 6.51 Re; centroid 69.1\" +- 33.0\" from the TIC position; SPOC rated 3 of 4 difference images good.",
+    "Triage fold: 885 +- 36 ppm; sectors S36 832, S37 1316, S63 727, S64 632 ppm (+-72-73; chi2 52.1 for 3 dof, so the depth varies between sectors); all 24 events positive.",
+    "A second Gaia eclipsing binary lies 20.3\" from the target but 33\" from the best PSF position. The G 15.60 star 2.1\" from the target fits worse than the target (333.3).",
+    "Target: TYC 8611-02141-1, Gaia DR3 5258078429011690240, G 10.81, Teff 6460 K, 388 pc, RUWE 1.01. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
