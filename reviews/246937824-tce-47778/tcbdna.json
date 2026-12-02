@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Four epochs of this 47.778 d TCE have 2-min data, and against a local quadratic baseline they give 283, 76, 359 and 126 ppm in PDCSAP (S42, S58, S70, S85) but 273, 86, 60 and -32 ppm in SAP. Only S42 has a dip in both; the S70 one is PDCSAP-only and falls in the last 0.3 d of the sector. A 7.3 h box slid along the whole light curve (robust sigma 52 ppm) finds dips of 454, 355, 318 and 283 ppm away from the ephemeris, deeper than the 253 ppm the same scan gives at S42. The S42 depth is matched by dips off the ephemeris, and the SAP depths at the other three epochs differ from it.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 2-72): 221 ppm, 7.32 h, b 0.17, fit SNR 8.6, Rp 2.57 Re. SPOC rated 0 of 2 difference images good; its centroid is 65.7\" +- 35.6\" from the TIC position.",
+    "Triage fold (S42, S43, S58, S70, S71, S85): 163 +- 17 ppm; odd 108 +- 34, even 177 +- 20 (S42, S70, S85 are even epochs). BLS 0.3-143 d: 8.4 at P against tops of 17.7 at 38.05 d (light curve) and 11.0 at 80.74 d (inverted).",
+    "My pixel fits put the best source at a different place in each sector (E-49.5 N-21, E+15 N+21, E+13.5 N+22.5, E-6 N-21 arcsec), with no Gaia source at the first.",
+    "Star: Gaia DR3 100814912641205760, G 8.57, 159 pc, RUWE 1.17; TIC 1.67 Rsun, 1.72 Msun. Nearest Gaia source: G 16.04 at 43.1\". ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
