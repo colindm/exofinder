@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "TYC 8707-01177-1 (Gaia Teff 7160 K) shows S38/S39 periodogram peaks at 5.2514, 15.5567 and 2.2852 c/d (709, 672 and 477 ppm), and the 15.5567 c/d mode sits at 9.001/P for this 0.578585 d TCE. Sinusoids fitted at k/P give 124, 48, 129, 222, 35, 19, 3 and 11 ppm for k = 1-8, where a 0.78 h box of the 847 ppm fold depth predicts 95, 94, 91, 88, 84, 79, 73 and 67: k = 5-8 are 35, 19, 3 and 11 against 15-17 ppm noise, and k = 4 is 2.5 times the box. SPOC also found TCEs at 0.257088 and 0.257112 d on this star. BLS peaks at 0.3809 d, slightly stronger inverted (24.9) than upright (23.8).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-39): 635 ppm, 0.78 h, b 0.74, fit SNR 7.4, Rp 5.37 Re; centroid 1.4\" +- 3.6\" from the TIC position; SPOC rated 2 of 2 difference images good.",
+    "Triage fold (S38, S39): 847 +- 47 ppm; S38 767, S39 924; odd 884, even 810 (+-67); 76% of 90 events positive, chi2 586 for 89 dof, so event depths scatter well beyond their errors. The box at phase 0.77 gives SNR 13.8, against 17.9 at the fold.",
+    "PSF fits locate the variation at the target position (chi2 0.3 above the best-fit position, 1.5\" away). The 0.78 h duration is 0.28 of the longest central transit (2.74 h).",
+    "Star: Gaia DR3 5882842926137214592, G 10.87, 385 pc, RUWE 1.01; TIC 1.97 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
