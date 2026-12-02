@@ -1,0 +1,18 @@
+{
+  "verdict": "unsure",
+  "summary": "Re-measured all 10 sectors (SPOC S18-25, TESS-SPOC S52-86, QLP cross-check). The dips are real and persist 2019-2024, but the filed ephemeris is wrong: at P=32.32 d every covered phase-0.5 epoch also dips, and 14 events fit one ephemeris at P=16.1608 d (1.6 h rms) with a flat ~5 h transit matching a central crossing at that period (Rp ~2.6 Re). Odd/even 397+-29 vs 280+-38 ppm (2.4 sigma) plus Gaia RUWE 1.79 and 63 pct ipd multi-peak (unresolved companion) leave a diluted EB at 32.32 d open; difference images cannot localize a 400 ppm dip. Planet at 16.16 d or blended EB: undecided.",
+  "evidence": [
+    "Per-event depth at the TCE ephemeris (SPOC 2-min): S18 219+-131, S19 342+-67, S24 453+-92 (in 411 scattered-light-flagged cadences), S25 446+-77 ppm. No momentum dump within 1.4 d of any event.",
+    "Later sectors at the TCE ephemeris (P=32.3009) show nothing: stacked -134+-15 ppm over S52/58/59/85/86. But a linear fit to the 4 old events gives P=32.3217+-0.0049 d, so later transits were predicted only to +-3-6 h.",
+    "Out-of-sample test: at the refit P=32.3217 the 5 later TESS-SPOC sectors stacked show 344-430 ppm at the predicted phase, deeper than 99.9 pct of other phases (QLP: 95.5 pct). All 8 well-covered events fit P=32.32207 d with 1.7 h timing rms; later-only depth 432+-34 ppm.",
+    "Phase 0.5 of that ephemeris dips too: 6 of 6 covered half-epochs (S19, S52, S58, S59, S78, S85) show 139-510 ppm, stacked 315 ppm, deeper than 99.4 pct of other phases (next deepest 216). Phases 0.25/0.75: -10+-37 and -34+-29 ppm. Only one half-epoch was covered in S18-25, so SPOC could not see it.",
+    "14 events (8 primaries + 6 half-epochs) fit one linear ephemeris at P=16.16079 d, T0=1804.78, timing rms 1.6 h. Folded 1-h bins: flat bottom -414 to -478 ppm over 5 h, T14 ~5-6 h; central-transit duration at P=16.16 d for 1.14 Msun/1.19 Rsun is 5.2 h (6.6 h at 32.3 d). Depth ~400 ppm -> Rp ~2.6 Re.",
+    "Odd/even at P=16.16 (fixed ephemeris, 10 sectors): even 397+-29 ppm (n=8), odd 280+-38 ppm (n=6): 2.4 sigma apart; 1.4 sigma if the suspect S18 event is dropped. Consistent with equal depths, also with a 32.3-d EB with unequal eclipses.",
+    "Difference images (SPOC TPFs, refit times): S19/S24/S25 show no pixel above 2.4 sigma, so the ~400 ppm dip cannot be localized; S18 dimming peaks at the frame edge 85 arcsec away (7 sigma), so that 695 ppm event looks systematic. centroid.py at the refit ephemeris: 5.0 arcsec, 1.1 sigma, 4 sectors.",
+    "Neighbours (TIC via MAST): target Tmag 9.83, CROWDSAP 0.96-0.99; nearest TIC 274954710 Tmag 16.0 at 17.6 arcsec needs a 10-25 pct eclipse for 400 ppm; all else within 45 arcsec is Tmag >17. Gaia DR3 RUWE 1.787, ipd_frac_multi_peak 63 pct: unresolved companion within 1 arcsec, diluted EB not...",
+    "SIMBAD (CfA): TYC 4307-659-1, type PM*, no literature, Gaia DR2 RV 23.07+-0.66 km/s. Not in TESS EB/VSX per pipeline. VizieR CfA Gaia DR3/NSS/VSX queries returned errors and the Gaia TAP was rate-limited (429), so NSS flags and RV scatter were not checked.",
+    "SPOC DV: TCE-02 model SNR 8.4, MES 8.4, max single event 6.2; difference-image centroid 7.4+-15.8 arcsec (not significant). TCE-01 on the same star (P=1.535 d, 182 ppm) folds to 194+-13 ppm in S18-25 but 53+-11 ppm in later sectors, so it is not a stable signal.",
+    "Phase-0 secondary at 32.32 d (i.e. the half-epochs) is the main open question: if P=16.16 d this is a ~2.6 Re planet-like signal with nothing against it; if P=32.32 d it is an EB with 400/280 ppm eclipses. Depth ratio 1.4+-0.2 and the Gaia multi-peak flag cannot separate the two."
+  ],
+  "model": "claude-fable-5-1"
+}
