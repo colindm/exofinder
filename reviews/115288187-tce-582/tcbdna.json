@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "I attribute the 0.582149 d dip to a pulsation mode at 5/P on HIP 81879 (Teff 7080 K, TIC radius 1.78 Rsun). In all six sectors (S24, S25, S51, S52, S78, S79) a 564-643 ppm mode sits at 8.591-8.595 c/d, f*P = 5.001-5.003. Triage's k = 5 term is 528 ppm where a 176 ppm, 1.15 h box predicts 22, while its k = 1-4 terms are 13-32 ppm. Removing 12 modes per sector takes my sector folds (other TCEs unmasked) from 91-487 ppm to between -135 and 58 ppm (errors 23-31), while the other phases of those folds reach SNR 2.2 to 7.5. SPOC found five TCEs on this star, at 0.218-0.582 d.",
+  "evidence": [
+    "SPOC TCE 03 (S14-S86) reports 873 ppm, 1.15 h, b 0.50, fit SNR 11.5 and Rp 5.50 Re; SPOC rated all six of its difference images good (centroid 2.7\" +- 3.1\"), consistent with the signal coming from the target star.",
+    "Triage, with SPOC's other TCEs at 0.218-0.437 d masked, gives 176 +- 35 ppm with sector depths of -546 to 441 ppm (chi2 66.8 for 5 dof). BLS power peaks at 0.34553 d (38.7 upright, 42.3 inverted), against 15.1 and 17.5 at P.",
+    "The target is HIP 81879 (Gaia DR3 1357330306873869312, G 8.29, RUWE 11.73, 139 pc); the nearest Gaia neighbour is G 16.08 at 10.8\". The triage catalog step returned no ExoFOP data."
+  ],
+  "model": "claude-opus-5-5"
+}
