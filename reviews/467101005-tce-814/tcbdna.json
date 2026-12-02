@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "I attribute most of the 0.813772 d dip to a pulsation mode at 3/P on TYC 8959-00900-1. In each of six sectors a 381-681 ppm sinusoid sits at 3.681-3.691 c/d (3/P = 3.6866). Triage's k = 3 term is 565 ppm where its 605 ppm, 3.03 h box predicts 128, while k = 1 and 2 are 86 and 163 ppm against 180 and 159. After removing 10 modes per sector, my sector folds drop from 249-628 ppm to 25, 131, 28, 182, 310 and 44 ppm (errors 55-67; S37 to S100); other phases reach SNR 1.3 to 4.5. The mean residual, about 120 ppm, compares with SPOC's 817 ppm, and only S99 (310 ppm) stands out.",
+  "evidence": [
+    "SPOC TCE 02 (S1-S96) reports 817 ppm, 3.03 h, b 0.10, fit SNR 11.0 and Rp 2.89 Re, with a/R* 2.18; SPOC rated none of its 4 difference images good. SPOC found four more TCEs on this star, from 2.77 to 12.48 d.",
+    "Triage (0.76 d running-median detrend) gives sector depths of 138-826 ppm (chi2 46.5 for 5 dof), and its periodogram's top peak is 565 ppm at 3.6865 c/d.",
+    "The target is Gaia DR3 5337193547666431104 (G 11.50, RUWE 0.87, 2640 pc in the TIC), with a G 16.44 star 2.2\" away. The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
