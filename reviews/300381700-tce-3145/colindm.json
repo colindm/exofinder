@@ -1,0 +1,15 @@
+{
+  "verdict": "planet-like",
+  "summary": "Host is TOI-7387 (TIC 300381700), but the TOI is the 9.09 d / 6000 ppm TCE-01; this 3.145 d / ~1050 ppm signal is TCE-02, a possible second body. Checked 7 years of data (SPOC 2-min S87-98 plus QLP S1-98): the dip is present at the same ephemeris in every TESS year with consistent depth, no odd/even difference, no secondary at phase 0.5, difference images put the dimming on the target in all three sectors tested, the only plausible blend star (Tmag 14.0, 33 arcsec) shows no dip in its own pixels, and a limb-darkened fit allows a 5 Re planet at the TIC density. Nothing found rules it out.",
+  "evidence": [
+    "Catalogs: SIMBAD/ExoFOP list the star as TOI-7387 for TCE-01 (P=9.0857 d, 6003 ppm, 12.3 Re, PC); no VSX/Gaia variability flag, Gaia NSS=0, RUWE 1.20; Gaia RV 10.2+-1.4 agrees with GALAH 9.56+-0.20 km/s, so no stellar-mass companion on either period.",
+    "Depth by year at the TCE ephemeris (QLP, TCE-01 masked): 909+-60 ppm (S1-13, 2018-19), 861+-62 (S27-39), 1057+-71 (S61-69), 1053+-58 (S87-98); SPOC 2-min 1095+-52 ppm. Per-year transit times within 13 min of the ephemeris over 2300 d.",
+    "Odd/even: SPOC 1031+-74 vs 1159+-72 ppm, QLP 1090+-49 vs 884+-46 (opposite sign), no consistent difference. Secondary at phase 0.5: -112+-52 ppm (SPOC), -43+-34 (QLP). Record's strongest other dip 78 ppm at SNR 2.8; BLS top peak 3.1452 d, the rest are its aliases.",
+    "Per-sector SPOC PDCSAP depth 755-1373 ppm (S93 and S98 shallowest in both SPOC and QLP, S97 deepest); SAP 840-1290 ppm, CROWDSAP 0.88-0.96. 37 of 69 individual SPOC transits detected above 3 sigma, weighted mean 1101 ppm; no transit falls on a momentum dump apart from a few cadences in S96-98.",
+    "Difference images (in minus out, S87/S93/S97 TPFs): dimming peaks on the target's brightest pixel; diff-image centroid 9.7, 1.9 and 2.8 arcsec from the target (under half a 21 arcsec pixel); per-pixel depth 1000-1600 ppm on the target pixels. SPOC DV multi-sector centroid offset 1.6+-3.0 arcsec.",
+    "Blends within 1 arcmin: only TIC 300381697 (Tmag 14.0, 33.5 arcsec NE) could host it, with a 0.46 pct eclipse; all others are 5+ mag fainter (need 13-70 pct eclipses). A 3x3 pixel aperture on TIC 300381697 gives -42+-442, -89+-396, 1222+-427 ppm in S87/93/97 (a blend there would give ~2600 ppm).",
+    "Shape: limb-darkened fit to the SPOC fold prefers a grazing V (b~1, a/R*~2) but the TIC-density solution (a/R*=6.6, b=0.37, Rp/R*=0.031, T14=3.5 h, Rp=4.8 Re) is only dchi2=2.6 worse (~1.6 sigma); a/R*>=7.5 excluded at dchi2=11.5. Duration 3.9 h vs 3.75 h max for a central transit at TIC density.",
+    "Caveats: the 3.145 d signal is only recovered in the S1-96 multi-sector SPOC run (SNR 17), per-transit depth scatter is 1.8x the formal errors (chi2 230/68), and a grazing geometry is not excluded; but a grazing EB on the target is not supported by the Gaia RV scatter or the flat phase-0.5 flux."
+  ],
+  "model": "claude-fable-5-1"
+}
