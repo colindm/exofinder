@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The 0.868314 d dip comes from Gaia DR3 869552378600266112 (G 18.41), 9.3\" from the target, which VSX lists as an eclipsing binary (type E) and Gaia's variability classifier as ECL. My pixel fits in S71 and S72 put the best position 1.5\" (S71) and 3.0\" (S72) east and 9.0\" south of the target, and summed over both sectors that star fits with dchi2 0.0 against 235.6 at the target (lower is better). SPOC's own centroid is 9.3\" +- 2.6\" from the TIC position, 3.6 sigma. From RP the binary needs an eclipse of about 25.7% to give the 3008 ppm fold depth.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 2-72): 4726 ppm, 2.16 h, b 0.99, fit SNR 25.4, Rp 13.70 Re; SPOC rated 2 of 2 difference images good.",
+    "Triage fold (S71, S72): 3008 +- 134 ppm; sectors 3238 and 2788 ppm; odd 2838, even 3194 (+-188-190); all 49 events positive. The k/P harmonics follow a box, the expected shape for an eclipse.",
+    "Other Gaia sources fit worse, including the G 20.20 star 2.7\" away (dchi2 358.7) and the G 20.99 star 14.0\" away (608.6).",
+    "Target: Gaia DR3 869552378599991296, G 13.38, Teff 5730 K, 621 pc, RUWE 0.99; TIC 1.18 Rsun, 1.01 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
