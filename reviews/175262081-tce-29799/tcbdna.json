@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 29.799203 d TCE depends on the S45 event, which is 3200 ppm in PDCSAP but 438 ppm in SAP. With a quadratic baseline over +-0.8 d, PDCSAP gives 3200, 989 and 577 ppm at the S45, S46 and S72 events, and SAP gives 438, 952 and 525 ppm; SAP_BKG rises by 274 e-/s during the S45 event. With a light 0.4 d running median and 5-sigma clipping, the same 1.17 h box at the ephemeris gives SNR 3.5 in PDCSAP and 5.2 in SAP. Of 1224 other phases, 129 score higher in PDCSAP (spread 2.96) and 22 in SAP (spread 2.73). The 1.17 h box is 0.17 of the longest central transit (6.71 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 2-72): 1132 ppm, 1.16 h, b 0.69, fit SNR 7.5, Rp 4.60 Re; centroid 99.6\" +- 46.5\" from the TIC position; SPOC rated 1 of 2 difference images good.",
+    "Triage (different detrending) gives a 1375 +- 126 ppm fold and events of 3406, 259, 850 ppm; by epoch parity S45 is even (3406) and S46+S72 odd (554). BLS power is 11.2 at P and 25.7 at 66.52 d.",
+    "Gaia DR3 661310996630005248 (G 14.19, 25.5\" away) is an RS CVn variable in VSX and Gaia; my PSF fits for S46 and S72 do not separate it from the target (76.2 vs 77.0 above the best position in chi2).",
+    "Star: EPIC 211971871, Gaia DR3 661311752544249088, Teff 6170 K, 184 pc, RUWE 1.09; TIC 1.28 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
