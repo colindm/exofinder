@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "HIP 96780, a Tmag 9.7 K/G dwarf at 83 pc. Re-measured the 15.96 d, 1.5 h dip in all 23 TESS sectors (7 SPOC 2-min + 16 TESS-SPOC FFI, 2019-2024): it persists at 12.7 sigma with a refined P=15.95865 d, has equal odd/even depths, no secondary, and a per-star fit to the in-minus-out difference images over 22 sectors puts the dimming on the target and excludes the only viable blend host (Tmag 12.1 star 43 arcsec away). The duration implies b~0.9 and the FFI depth is somewhat shallower than the 2-min depth, both tolerable. Nothing found that rules it out; a Rp~1.5-1.8 Re candidate.",
+  "evidence": [
+    "Catalogs: target is HIP 96780 / BD+79 642 (SIMBAD PM*, no variability or EB class), Gaia plx 12.04 mas, RUWE 0.84, ipd_multi_peak 0, RV -29.7 (Gaia) vs -29.87 km/s (Latham 2002): no sign of a stellar companion. No TOI/CTOI on ExoFOP.",
+    "Neighbours (MAST TIC, VizieR mirrors down): nearest Gaia source 28 arcsec (G 18.4); only TIC 235941359 (Tmag 12.1, 43 arcsec) could blend, needing a >2000 ppm eclipse. Tmag 9.1 giant at 66 arcsec (80 Rsun) cannot make a 1.5 h eclipse.",
+    "Sector consistency: 7 original 2-min sectors 451+-43 ppm; 16 later FFI sectors (S40-S86) show nothing at the catalog period but 231+-33 ppm (7.1 sigma) at P=15.9585; joint best P=15.95865, t0=1780.360: 349+-27 ppm, 12.7 sigma over 30 covered events, 20 of 30 positive at >1 sigma, none below -1.",
+    "Null test: the same period/t0 grid search on the FFI data at 40 random phases gives max 5.0 sigma (median 2.8), so the 7.1 sigma recovery is not a search artefact.",
+    "Pixels: Gaussian-per-star fit to in-minus-out difference images, inverse-variance stacked over 22 sectors: target 410+-73 ppm (5.6 sigma), TIC 235941359 15+-153 ppm (blend needs >2000 ppm, excluded), giant TIC 235941349 -99+-73 ppm. Absolute dimming 1.8+-0.3 e/s on target, 0.0+-0.1 on neighbour.",
+    "Neighbour TIC 235941359's own QLP light curve shows 2517+-428 ppm at the ephemeris, but QLP de-dilutes its aperture (which is dominated by leaked light from the 10x brighter target), so this is the target's dip amplified, consistent with the pixel fit.",
+    "Shape (all 23 sectors, trapezoid): depth 470+-46 ppm, T14 1.65+-0.15 h, T12/T14 0.34+-0.1. Max central duration for 0.97 Msun, 0.74 Rsun is 3.4 h, so b~0.9 (circular); Rp/R* 0.019-0.022 gives Rp 1.5-1.8 Re; not grazing (needs b>0.98).",
+    "Odd/even 310+-35 vs 331+-35 ppm (per-epoch local medians). Secondary at phase 0.5: -65+-30 ppm. Strongest dip at any other phase 3.6 sigma (91 ppm at phase 0.87): no eccentric secondary, no half-period EB.",
+    "Mild concern: box depth 444+-43 ppm in 2-min sectors vs 259+-30 in FFI sectors (3.5 sigma), but trapezoid fits give 591+-73 vs 454+-66 (1.4 sigma); CROWDSAP 0.82-0.96 in all sectors, so not a crowding-correction effect. Treated as noise plus a slightly shorter event in the FFI fold.",
+    "Systematics: per-event timing offsets +0 to +50 min with no trend; the two deepest single dips (S58 2898.49, S74 3312.89, ~2700 ppm) are off-ephemeris, appear simultaneously in the neighbour's light curve or sit at a flagged gap (quality 32/128): common-mode systematics, not transits.",
+    "SPOC DV (s14-s26): MES 7.5, SNR 8.4, fitted a/R* 75.8 (needs b~0.5 at that density; vs a/R* 36 from TIC), difference-image centroid 28+-21 arcsec (1.3 sigma): the TCE was probably never promoted for low SNR, not for a specific red flag."
+  ],
+  "model": "claude-fable-5-1"
+}
