@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "This 541.136 d TCE on Kepler-102 (Teff 4800 K, 0.73 Rsun) has three events, and dips of the same size occur off the ephemeris. A 16.15 h box slid along 12 sectors (local baseline over +-3 durations; robust sigma 191 ppm) gives 905, 431 and 1079 ppm at the S14, S54 and S74 epochs, while 37 positions away from the ephemeris reach 500 ppm or more, up to 6720 ppm, including 1600 ppm one day after the S14 event. With a quadratic baseline over +-2 d the events are 851, 448 and 767 ppm in PDCSAP but 711, 14 and 441 ppm in SAP. The 16.15 h duration is 1.38 times the central maximum (11.73 h).",
+  "evidence": [
+    "SPOC TCE 02 (sectors 14-78): 870 ppm, 16.15 h, b 0.36 (a duration b 0.36 cannot give here), fit SNR 8.0, Rp 2.17 Re. TCE 01 (16.1458 d, 811 ppm) is Kepler-102 e (TOI 6005.01, KP) and was masked in my fold.",
+    "ExoFOP lists Kepler-102 b-f (5.29-27.45 d) and KOI 82.06 (22.41 d), with Kepler depths down to 41.5 +- 2.9 ppm (b). Four years of Kepler data cover two or three transits of an 870 ppm, 541 d planet.",
+    "Triage fold (4.04 d running median): 842 +- 52 ppm; events 1013, 159, 1293 ppm (+-86-94); the S74 event has the background up by 977 e/s in triage's measure.",
+    "Star: Gaia DR3 2119583201145735808, G 11.47, 108 pc, RUWE 0.81; TIC 0.78 Msun. Imaging on ExoFOP: AstraLux (delta 7.3 mag at 1\") and NIRC2 (delta 8 mag at 1\")."
+  ],
+  "model": "claude-opus-5-5"
+}
