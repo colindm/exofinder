@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The TCE period of 1.288943 d is half the orbital period of an eclipsing binary, HIP 97967. Odd and even events at P give 1558 and 661 ppm (errors 42-43 ppm), a 15 sigma difference, so the true period is 2P = 2.577886 d with a primary and a shallower secondary eclipse. Folded at P, the three sectors give 849, 1324 and 1093 ppm (errors 49-60 ppm). Gaia neighbours within 60\" (queried through MAST) are G 18.1 or fainter, over 11 mag below the G 6.47 target, so none of them can produce a 0.1-0.16% dip, and the eclipses are on HIP 97967. The star also pulsates, with 888 ppm at 5.7339 c/d.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-92) reports 1144 ppm, 2.92 h, b 0.98, fit SNR 10.5 and Rp 9.68 Re; its centroid is 23.1\" +- 13.0\" from the TIC position, and SPOC rated 1 of 3 difference images good.",
+    "The triage fold at P (S54, S81, S92) gives 1115 +- 30 ppm, and its 43 events scatter far beyond their errors (chi2 742 for 42 dof), partly from the odd/even alternation. Phase 0.5 at P shows -45 ppm: the secondary falls on alternate events, not at phase 0.5.",
+    "The target is HIP 97967 (TYC 5725-03092-1, Gaia DR3 4195355188960090624, Tmag 6.51, Teff 11100 K, 133 pc, RUWE 0.98). ExoFOP lists no TOI or CTOI; the triage catalog step failed."
+  ],
+  "model": "claude-opus-5-5"
+}
