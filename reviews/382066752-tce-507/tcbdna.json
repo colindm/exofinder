@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.507045 d signal on this F star (Gaia Teff 7180 K, TIC 1.85 Rsun) is part of a periodic variation of the whole light curve. Periodogram peaks at 1.9722, 3.9448 and 5.9177 c/d lie at 1/P, 2/P and 3/P within 0.001 c/d. With the dip window excluded, a 2 d-detrended fit has terms of -34 and -28 ppm at 1/P and -51 and -27 ppm at 2/P (+-5), and the binned phase curve dips broadly from phase 0.88 to 0.23, about 4.3 h against the 1.69 h box, with brightenings of 98 and 53 ppm at phases 0.48 and 0.78. Sector depths range from 72 to 236 ppm (chi2 53 for 7 dof).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-13): 106 ppm, 1.69 h, b 0.50, fit SNR 12.3, Rp 2.12 Re. SPOC rated 5 of 8 difference images good; its centroid is 2.3\" +- 4.8\" from the TIC position.",
+    "Triage fold (0.75 d running median, 8 sectors): 166 +- 8 ppm; S4 72, S5 131, S6 236, S7 227, S9 207, S10 194, S12 107, S13 143 ppm (+-20-24); odd 163, even 168 (+-11); phase 0.5 is 111 ppm brighter than the baseline.",
+    "At k/P (dip included): 77, 38, 32, 9 ppm for k = 1-4 against 45, 40, 34, 26 for a box of the 166 ppm fold depth (SPOC's fit: 106 ppm). BLS 0.3-15 d: 20.3 at P for the light curve, 14.5 for its inverse.",
+    "Star: Gaia DR3 4763558673354080896, G 9.96, 326 pc, RUWE 1.09; TIC 1.65 Msun. My difference images put the best point 3-35\" from the target in different directions. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
