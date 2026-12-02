@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The target is ASAS J053816-6923.5, a VSX variable in the LMC direction (TIC contamination ratio 1.04). BLS on its light curve peaks at 1.18142 d both upright (170.1) and inverted (161.6), against 20.6 at this TCE's 57.777527 d. The 14 covered events run from -35508 to 37907 ppm (+-2004-2211): ten dips, nine of them deeper than the 10408 ppm fold depth, and four brightenings. SPOC found six TCEs on this star, at 57.78, 111.94, 133.25, 149.37, 151.81 and 168.46 d, with depths of 2451-11300 ppm. A fast variation of this size, sampled at long periods, gives TCEs like these.",
+  "evidence": [
+    "SPOC TCE 03, the 57.78 d one (sectors 1-9): 10587 ppm, 7.08 h, b 0.01, fit SNR 12.3, Rp 7.95 Re; centroid 2.0\" +- 2.5\" from the TIC position.",
+    "Fold with the other five TCEs masked: 10408 +- 540 ppm; the box at phase 0.06 gives 17624 ppm (SNR 37.0, against 19.3 at the fold), and phase 0.5 is 8080 ppm brighter.",
+    "The point scatter is 27067 ppm. VSX lists an RRc star 15.4\" away and a Be/S Dor/WR-class star 37.6\" away.",
+    "Star: Gaia DR3 4657651793560005632, G 11.38, RUWE 0.77; TIC 0.73 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
