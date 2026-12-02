@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.760207 d TCE period matches a smooth periodic variation: the periodogram has 156 ppm at 1.3152 c/d (near 1/P, 1.3154) and 77 ppm at 2.6300 c/d (near 2/P), and sinusoids at k/P give 156, 76, 25 and 3 ppm for k = 1-4, where a 299 ppm, 2.66 h box predicts 84, 76, 62 and 46. Power falls off after k = 2, where a transit keeps it. The same box placed at phase 0.95 gives SNR 20.5 against 23.3 at the ephemeris. The modulation could be rotation of this F star or reflection/ellipsoidal light from a close companion; Gaia flags the star as an astrometric binary (RUWE 4.3).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 42-46): 149 ppm, 2.66 h, b 0.62, fit SNR 9.6, Rp 3.24 Re; centroid 5.0\" +- 2.8\" from the TIC position.",
+    "Folding S43-S45 gives 299 +- 13 ppm (SPOC fits 149); sectors 272-328 ppm; odd 321, even 277 (+-18); phase 0.5 is 136 ppm brighter than the baseline. My PSF fits are best 0.9 in chi2 from the target position in S43 and 4.7-5.1 in S44-S45.",
+    "Star: TYC 2390-00434-1, Gaia DR3 3447334953011895168, G 10.16, Teff 6940 K, 367 pc; TIC 2.50 Rsun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
