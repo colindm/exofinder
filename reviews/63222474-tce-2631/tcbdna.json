@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Only sector 56 shows the 2.630667 d dip, and SPOC detected it there. With my 0.75 d running median, S56 gives 136 +- 9 ppm, while S15, S16, S76, S82 and S83 give 14, -12, -12, 15 and 22 ppm (+-9-14). A period fitted to one sector can drift by hours over the 150-420 cycles to the other sectors, so I searched every phase in each of them at this period: the strongest dips reach SNR 1.9-3.4. A 136 ppm transit would have SNR 10-15 there. A fine scan from 2.6290 to 2.6325 d with free epoch across all six sectors peaks at SNR 8.8 (2.63012 d), and the S56 data account for that peak.",
+  "evidence": [
+    "SPOC TCE 01 in sector 56 fits 144 ppm, 2.62 h, b 0.24, fit SNR 9.1 and Rp 1.22 Re; centroid 3.2\" +- 2.5\" from the TIC position.",
+    "The triage fold, with its own detrending, gives 36 +- 5 ppm across six sectors, carried by S56 (163 ppm) against S15 33, S16 -20, S76 -45, S82 29 and S83 29 ppm (+-11-13; chi2 216 for 5 dof).",
+    "Star: HIP 105290 (TYC 3597-01243-1), Gaia DR3 2165078243535669888, G 7.55, 86 pc, RUWE 5.8. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
