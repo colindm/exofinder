@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.67888 d signal on HIP 42668 (Gaia Teff 6520 K, TIC 1.25 Rsun), a gamma Dor-type pulsator (1.4807, 1.4333 and 1.3730 c/d at up to 303 ppm), changes depth between its two sectors and has an asymmetric shape. With those modes fitted out, the box depth is 658 ppm in S34 and 317 ppm in S35 (+-~16). The 2 d-detrended phase curve, in 0.05 bins, rises to +245 ppm at phase 0.82, then falls through a rounded minimum of -542 ppm at phase 0.03 that spans phases 0.93-0.13, wider than the 2.33 h box; excluding the dip, it has a sin(2 pi phase) term of -117 and a cos(4 pi phase) term of -107 ppm (+-7).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-36): 156 ppm, 2.33 h, b 0.88, fit SNR 7.4, Rp 1.77 Re. SPOC rated 2 of 2 difference images good; its centroid is 3.5\" +- 2.7\" from the TIC position.",
+    "Fold of the 0.75 d running-median light curve (S34, S35), before removing the modes: 453 +- 12 ppm; odd 471, even 435 (+-16-17); 89% of 62 events positive, chi2 781 for 61 dof, which the depth change between sectors accounts for. Periodogram peaks also at 2.9456 and 4.4199 c/d (near 2/P and 3/P).",
+    "BLS 0.3-15 d: 33.8 at P for the light curve, 23.1 for its inverse. The 2.33 h duration is 1.31 times the 1.78 h longest central transit (TIC 1.49 Msun).",
+    "Star: Gaia DR3 5647161573606737920, G 9.12, 137 pc, RUWE 0.98. My difference images put the dip on the target in S35 (dchi2 1.4). A G 13.80 star 24.6\" away would need about a 3% eclipse (from RP) to make the 453 ppm dip. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
