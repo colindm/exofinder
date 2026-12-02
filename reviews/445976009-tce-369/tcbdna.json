@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.369201 d fold has SNR 9.7, and the same light curve, from a crowded, pulsating aperture (TIC contamination ratio 6.48), gives dips of similar strength elsewhere. The S36-S37 periodogram peaks at 24.3742, 17.7278, 19.4317 and 27.0818 c/d (1115, 1049, 728 and 711 ppm). The fold gives 1305 +- 134 ppm, while a scan of other phases finds a dip of SNR 10.0 at phase 0.11, and BLS peaks at 0.4513 d both upright (13.1) and inverted (14.0). A 0.46 h box of 1305 ppm would put 101-136 ppm into each k/P harmonic for k = 1-8; the data have 13-93 ppm, below it at every k.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-39): 1514 ppm, 0.46 h, b 0.70, fit SNR 7.5, Rp 7.16 Re; centroid 4.4\" +- 7.4\" from the TIC position; SPOC rated 0 of 2 difference images good.",
+    "Triage: S36 1145 +- 194, S37 1453 +- 186 ppm; odd 1211, even 1401; 78% of 125 events positive, chi2 198 for 124 dof. 0.46 h is 0.24 of the longest central transit (1.91 h).",
+    "My PSF fits give 96 and 19 ppm at the target in S36 and S37 (the aperture holds 6.5 times the target's flux in other stars); a signal at the target improves chi2 over no signal by only 8.4 and 0.2.",
+    "Target: TYC 8598-00445-1, Gaia DR3 5308608341280680576, G 11.51, 628 pc, RUWE 0.88. VSX lists a DSCT/GDOR star 79\" away. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
