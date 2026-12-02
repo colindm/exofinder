@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.407401 d dip on the pulsating hot star HIP 60609 (Gaia Teff 10830 K; modes at 28.225, 28.522 and 36.783 c/d) lies at the minimum of a smooth variation that weakens over the years. With six modes fitted out per sector the box depth is 446, 383, 419, 263, 203 and 35 ppm in S15, S21, S22, S41, S48 and S75. With the transit window excluded, a 2 d-detrended fit still has cos(2 pi phase) -120 and cos(4 pi phase) -95 ppm (+-19), minimum at phase 0. In the 0.75 d-detrended residual the k/P amplitudes are 160, 81, 15 and 14 ppm for k = 1-4, where a 317 ppm box gives 116, 95, 65 and 32.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-78): 181 ppm, 1.90 h, b 0.30, fit SNR 9.8, Rp 2.53 Re. SPOC rated 6 of 6 difference images good; its centroid is 3.0\" +- 2.9\" from the TIC position.",
+    "Removed modes (c/d) and per-sector semi-amplitudes: 28.2251 1582-2432 ppm, 28.5219 1606-1984, 36.7827 295-2105, 26.8071 522-858, 15.2138 710-771, 28.1613 8-58. The residual also has 252 ppm at 13/P = 31.91 c/d.",
+    "BLS 0.3-15 d: top 18.2 for the light curve and 18.5 for its inverse, both at 0.31880 d; BLS power at P is 13.4 and 7.0. Triage fold (0.75 d running median): 317 +- 24 ppm; odd 277, even 357 (+-33-34); phase 0.5 is 145 ppm brighter.",
+    "Star: Gaia DR3 1581225165307320192, G 8.36, 178 pc, RUWE 1.05; TIC 1.81 Rsun, 1.91 Msun. My difference images put the dip within 6\" of the target. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
