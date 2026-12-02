@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The dip sits on Gaia DR3 5715106208188210688 (G 15.40), 9.7\" from the G 11.54 target. In the S61 in/out difference image, the two pixels on the neighbour's row lose 4670 and 3320 ppm of their flux, while the target's brightest pixels lose 640-790 ppm; a two-PSF fit gives 10-18 e/s on the neighbour and -1 to -6 e/s on the target. My PSF-grid fit agrees (the neighbour's position is dchi2 4.5 above the best fit, the target's 30.4), and so does SPOC's centroid, 7.7\" +- 2.7\" off target. At 3.86 mag fainter, the neighbour needs an eclipse of about 8%.",
+  "evidence": [
+    "SPOC TCE 01 (S61 only) reports 1886 ppm, 2.53 h, b 0.25, fit SNR 12.4 and Rp 8.13 Re. The triage fold gives 2349 +- 137 ppm over four events (2139-2637 ppm), odd 2174 and even 2448 ppm.",
+    "QLP S88 (FFI) shows a 2279 +- 318 ppm dip at 6.1885 d (BLS SNR 7.2), but 21 h earlier than the S61 ephemeris predicts; matching it 118 cycles later needs P near 6.1811 d. The S61 event times alone give 6.1838 +- 0.001 d.",
+    "The TIC contamination ratio is 0.19. ExoFOP lists no TOI or CTOI entry. The Gaia neighbours were taken from MAST."
+  ],
+  "model": "claude-opus-5-5"
+}
