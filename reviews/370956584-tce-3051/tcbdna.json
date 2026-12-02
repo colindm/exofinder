@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The S36-S38 light curve folded at 3.0507 d varies continuously, and the TCE dip is its deepest point. In 40 bins it shows humps near +1880 and +1790 ppm either side of a -2630 ppm minimum at phase 0, then a broad trough near -800 ppm over phases 0.35-0.55. Triage's sinusoid amplitude at 1/P is 109 ppm, where a 3634 ppm, 8.0 h box predicts 780; at 2/P to 4/P they are 1234, 1182 and 584 ppm. The 8.0 h width is 1.45 times the longest central transit for the TIC star (Teff 6700 K, 2.36 Rsun). SPOC's own fit gives only 460 ppm, as a box fitted to this shape after detrending would.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S39) reports 460 ppm, 8.01 h, b 0.43, fit SNR 9.4 and Rp 5.27 Re. Triage's sector depths differ (3516-3798 ppm, chi2 64.3 for 2 dof), and its pixel fit puts the signal on the target.",
+    "Gaia DR3 lists an SB1 orbit for the target (P 0.696067 d, K1 82.1 km/s, e 0.06), but TESS shows only 18 ppm at that period. VSX lists an eclipsing binary 99\" away (ASASSN-V J094223.83-683244.4).",
+    "The target is TYC 9209-01716-1 (Gaia DR3 5244165037042335232, G 9.82, RUWE 0.94, 313 pc). ExoFOP lists no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
