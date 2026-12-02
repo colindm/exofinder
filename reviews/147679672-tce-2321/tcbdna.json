@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 2.320514 d TCE on TYC 4165-00515-1 (Gaia Teff 6610 K, TIC 2.04 Rsun) shows a variation with its power at 2/P (period near 1.16 d). The periodogram peaks at 0.8649 and 1.7256 c/d (71 and 70 ppm), near 2/P = 0.8618 and 4/P; sinusoids fitted at k/P give 9, 55, 17 and 33 ppm for k = 1-4, against 18, 17, 15 and 13 for a 6.24 h, 83 ppm box. BLS peaks at 1.16266 d upright (13.6) and 1.15622 d inverted (15.3), against 7.9 and 7.6 at P. The five sector depths are 249, 185, -88, -90 and 180 ppm (+-17-22; chi2 339 for 4 dof), and odd/even epochs differ by 5 sigma (45/126 ppm).",
+  "evidence": [
+    "SPOC TCE 01 (fitted on S14-S19 only): 162 ppm, 6.24 h, b 0.66, fit SNR 7.6, Rp 2.77 Re; centroid 8.7\" +- 3.5\" from the TIC position; SPOC rated 2 of 2 difference images good.",
+    "Triage fold (S14, S15, S21, S48, S75): 83 +- 8 ppm; 69% of 48 events positive, chi2 827 for 47 dof. The 6.24 h duration is 1.43 times the longest central transit (4.37 h).",
+    "My summed PSF fit is best 26\" west of the target; the target fit has chi2 higher by 174.9, and in S21 and S48 its PSF depth is negative (-312 and -117 ppm).",
+    "Star: Gaia DR3 1583777028716128384, G 9.42, 244 pc, RUWE 1.96. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
