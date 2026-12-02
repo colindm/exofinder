@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 7.359232 d dips on HIP 112751 (Gaia Teff 7180 K, TIC 2.66 Rsun) are seen in S56 and not in S16 or S83. With a quadratic baseline over +-1.3 d, the four S56 events give 640/704, 644/622, 1006/1017 and 640/619 ppm (PDCSAP/SAP), while the four S16 events give -541/-1599, 233/272, -178/-204 and 205/217 ppm and the three S83 events 158/-95, -148/-85 and 268/233 ppm. A transit at this period would also appear in S16 and S83. BLS peaks at 0.33689 d upright (16.0) and 0.33663 d inverted (15.9), against 6.8 and 5.9 at P, so the star varies on short timescales.",
+  "evidence": [
+    "SPOC TCE 01 (S56): 1035 ppm, 7.90 h, b 0.99 (at odds with a 7.90 h duration), fit SNR 10.5, Rp 13.45 Re; centroid 3.4\" +- 2.5\" from the TIC position.",
+    "Triage fold (S16, S56, S83; its own detrending): 411 +- 53 ppm; sectors 232, 813, 99 ppm (+-86-101; chi2 35.1 for 2 dof). A box at phase 0.42 gives SNR 7.9, against 7.7 at the fold.",
+    "My PSF fits put the S56 dip on the target (1102 ppm there) and find 86 and -188 ppm at the target in S16 and S83.",
+    "Star: TYC 3219-00376-1, Gaia DR3 1929514921016846208, G 8.29, 204 pc, RUWE 1.08; TIC 1.60 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
