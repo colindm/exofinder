@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "This candidate's 7.85323 d ephemeris rests on one eclipse at BTJD 1746.05 in S16, 12486 ppm deep in SAP (12378 PDCSAP) and about 5 h long; at its predicted times in S57 the depths are 36-73 ppm (+-35). Gaia DR3 gives HIP 115601 a single-lined spectroscopic orbit: P 57.2591 d, e 0.569, K1 12.13 km/s, mass function 0.0059 Msun, so with TIC's 1.45 Msun primary the companion is at least 0.26 Msun. That orbit predicts a conjunction at BTJD 1745.63 +- 0.43, 0.42 d from the eclipse, and none in S57. An M dwarf of about 0.27 Rsun would eclipse up to 1.7% of the 2.08 Rsun F star.",
+  "evidence": [
+    "SPOC TCE 01, from sector 16 alone: P 9.48189 d, 768 ppm, 4.36 h, fit SNR 8.8; centroid 3.0\" +- 2.5\" from the TIC position. One eclipse does not fix a period, so both 9.48 d and 7.85 d are unconstrained.",
+    "The Gaia SB1 solution (VizieR I/357/tbosb1) has Tperi BTJD 372.30 +- 0.16 and omega 114.1 deg. The conjunction at true anomaly 90 - omega falls at 1745.63; S57 (BTJD 2853.35-2882.12) lies between the predicted 2833.55 and 2890.81.",
+    "At that conjunction the orbital speed is 1.85 times the circular value, so a central transit would last about 7.4 h; the ~5 h eclipse implies a moderate impact parameter, which also makes it shallower than 1.7%.",
+    "Star: TYC 3238-01007-1, Gaia DR3 1924423357547458304, G 7.84, Teff 6450 K, 123 pc. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
