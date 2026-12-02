@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.217042 d dip is consistent with a pulsation mode at three times the TCE frequency. The periodogram's strongest peak is 173 ppm at 13.8230 c/d, within 0.001 c/d of 3/P (13.8222), and a sinusoid fitted at exactly 3/P gives 172 ppm (noise 14). At every other k from 1 to 8 the fitted sinusoid is 6-29 ppm, near its local noise. A 3/P wave has three equal troughs per period; the fold samples one, and the same box at phase 0.35, near the next trough, gives a 156 ppm dip (SNR 7.1 against 10.0 at the ephemeris). The star is hot (Gaia Teff 9630 K), like delta Scuti pulsators.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-36): 251 ppm, 0.49 h, b 0.43, fit SNR 10.1, Rp 3.58 Re; centroid 5.2\" +- 6.4\" from the TIC position.",
+    "The triage fold of S33 and S34 gives 221 +- 22 ppm, with sector depths of 200 and 242 ppm; odd 203, even 238. BLS power is 1.9 at P, with its top at 0.43412 d (2P).",
+    "The star is TYC 5399-00298-1 (Gaia DR3 3047117878765526144, G 10.21, RUWE 12.3, so likely an unresolved binary). ExoFOP lists no TOI or CTOI entry for it."
+  ],
+  "model": "claude-opus-5-5"
+}
