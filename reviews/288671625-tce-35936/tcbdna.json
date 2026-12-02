@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "other",
+  "summary": "The 35.935716 d signal is a periastron brightening of an eccentric binary (a heartbeat star). In 6 h bins of the normalized flux around each of the four covered epochs (S47, S50, S51, S53), SAP and PDCSAP show the same shape: -516 to -872 ppm in the 6 h before the ephemeris, then +1980 to +2276 ppm in the 6 h after, falling back to within a few hundred ppm of baseline a day later. The TCE fits the dip half of that shape. BLS on the inverted light curve has its strongest peak at P (power 61.6), from the brightening, and the in-window depths (574 to 1049 ppm) depend on the baseline used.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-55): 499 ppm, 8.46 h, b 0.38, fit SNR 9.3, Rp 6.41 Re; centroid 3.9\" +- 2.8\" from the TIC position; SPOC rated all 4 difference images good.",
+    "Folding eight sectors gives 736 +- 30 ppm; odd 794, even 577. The shape recurs with the same timing at all four epochs and in both flux types, which a background or detrending artefact would not be expected to do.",
+    "The star is TYC 4587-00346-1 (Gaia DR3 2293636441577304192, G 9.96, 396 pc, RUWE 0.84). ExoFOP lists no TOI or CTOI entry for it."
+  ],
+  "model": "claude-opus-5-5"
+}
