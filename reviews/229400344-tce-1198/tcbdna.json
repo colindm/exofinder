@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The 1.198338 d dip appears in all 10 sectors (271 +- 7 ppm, 93% of 185 events positive), but its shape resembles an eclipsing binary's and it lasts longer than a transit of the target can. With the dip window excluded, the light curve detrended with a 2 d filter has 2/P terms of sin 60 and cos -53 ppm (+-4), and in 0.05 bins the dip runs from phase 0.85 to 0.10, about 7 h, against the 4.49 h box. The 4.49 h duration is 1.18 times the longest central transit for this 2.16 Rsun F star (3.81 h). A G 14.68 Gaia source 2.0\" away, unresolved by TESS, would need a 2.0% eclipse (from RP).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-55; 2-min data in S40, S47-S55): 180 ppm, 4.49 h, b 0.31, fit SNR 18.4, Rp 2.99 Re. SPOC rated 10 of 10 difference images good; its 3.2\" centroid uncertainty is larger than the 2.0\" separation.",
+    "Triage fold (1.12 d running median): S40 287, S47 292, S48 365, S49 275, S50 302, S51 297, S52 309, S53 224, S54 232, S55 179 ppm (+-19-24; chi2 60 for 9 dof); odd 288, even 252 (+-9, 2.8 sigma apart); phase 0.5 117 ppm brighter.",
+    "Periodogram: 0.8345 (125 ppm), 1.6690 (77) and 2.5037 c/d (59) at 1/P, 2/P and 3/P. BLS 0.3-15 d: 29.5 at P; inverted light curve 14.2 at P, top 19.9 at P/2.",
+    "Target: Gaia DR3 2240228278436964224, G 9.86, 311 pc, Teff 6560 K; TIC 1.42 Msun. The 2.0\" source, Gaia DR3 2240228282734710656, has no Gaia colour, parallax 3.66 mas (target about 3.2) and RUWE 2.98, so it may be a bound companion. ExoFOP lists no TOI, CTOI or imaging."
+  ],
+  "model": "claude-opus-5-5"
+}
