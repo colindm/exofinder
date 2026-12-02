@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "A 31.403636 d dip is detected on this faint M dwarf (Gaia Teff 3350 K, TIC 0.36 Rsun, Tmag 15.1) at SNR 9.7: a flare-clipped 4.93 h box gives 18678 +- 1929 ppm, and at 302 other phases the SNR reaches 3.8 at most (spread 1.34). With a quadratic baseline over +-1 d the S43, S44 and S70 events are 33453, 18804 and 15413 ppm in PDCSAP and 27273, 11006 and 10322 ppm in SAP (+-2134-4119), so S43 is about twice the others in both. The 4.93 h duration is 1.68 times the longest central transit (2.93 h). Scaled to the M dwarf, the depth gives 5-6 Re.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 2-72): 20848 ppm, 4.93 h, b 0.07, fit SNR 7.5, Rp 5.25 Re; centroid 18.2\" +- 14.6\" from the TIC position; SPOC rated 0 of 3 difference images good.",
+    "In my summed PSF fit the best position is E-21.0\" N-9.0\", with no Gaia source within 15\" of it, and the target's chi2 is 82.2 higher (worse); S70 alone puts the best fit near the target. On a G 16.5 star I do not treat this as decisive.",
+    "The brightest Gaia neighbours within 60\" (G 17.30 at 55.6\", G 18.34 at 35.1\") would need 9.4% and 17.3% eclipses to give SPOC's depth, using RP fluxes.",
+    "Star: Gaia DR3 65210389673469312, G 16.52, 143 pc, RUWE 1.27; TIC 0.35 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
