@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "A 5.098583 d dip of about 1.5% recurs on this faint M dwarf (Gaia Teff 3520 K, TIC 0.35 Rsun, G 16.55). The five S83 events are 20740, 13440, 14971, 18752 and 7085 ppm (+-4837-4838; chi2 5 for 4 dof), the fold gives 15000 +- 2163 ppm (SNR 6.9), and the same box at other phases reaches SNR 3.1 at most. The 3.10 h duration is 1.97 times the longest central transit for a star of 0.35 Rsun and 0.34 Msun (1.57 h), so the eclipsed star is likely larger than the target, or the orbit eccentric. Phase 0.5 shows 4648 ppm, about 2 sigma. If the target is the host, the fold depth gives about 4.7 Re.",
+  "evidence": [
+    "SPOC TCE 01 (S83): 19461 ppm, 3.10 h, b 0.05, fit SNR 7.9, Rp 4.97 Re; SPOC rated 0 of 1 difference images good.",
+    "Triage: odd 16096 +- 3420, even 14272 +- 2793 ppm. BLS power is 7.0 at P and 7.4 at 5.105 d; on the inverted light curve 3.3 at P and 5.7 at 5.478 d. SPOC's depth (19461 ppm) is deeper than the fold.",
+    "My PSF fit is best at a point 7.5\" from the target with no Gaia source there; the target's chi2 is 12.2 above that point and the G 18.73 M dwarf 13.1\" away 17.4 above it. That star would need a 13.3% eclipse (from RP).",
+    "Star: Gaia DR3 2869810702382376320, 202 pc, RUWE 1.01. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
