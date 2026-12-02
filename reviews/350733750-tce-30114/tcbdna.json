@@ -1,0 +1,11 @@
+{
+  "verdict": "planet-like",
+  "summary": "A possible 1.8 Earth-radius planet (from 1008 ppm) on a 30.114 d orbit around a spotted M dwarf 69 pc away (VSX rotational variable; TIC 0.53 Rsun). With flares clipped, all 14 covered events are positive in both PDCSAP and SAP (event means 1008 and 1015 ppm), and the per-event depths (161-2171 ppm, +-472) fit one depth (chi2 about 18 for 13 dof). BLS on the flare-clipped PDCSAP over 1-90 d peaks at 30.1143 d (8.8) while the inverted light curve gives 4.0 there, and a box at 500 other phases scatters by 166 ppm against 1013 ppm at phase 0. On TIC parameters, 1.57 h implies b about 0.94.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 1353 ppm, 1.57 h, b 0.01 with its a/R* 151.8, fit SNR 9.1, Rp 1.94 Re. SPOC rated 0 of 14 difference images good; its centroid is 5.0\" +- 6.6\" from the TIC position.",
+    "Triage fold (0.75 d running median, 18 sectors): 1099 +- 126 ppm (SNR 8.7); odd 1418, even 900 (+-157-209, 2.5 sigma apart); phase 0.5 at -339 ppm. In SAP the same 500-phase test gives 1008 ppm at phase 0 against a scatter of 198 (largest 851).",
+    "My difference images (7 sectors) fit the target within dchi2 4.2 of the best point; target-PSF depths 443-2053 ppm. The nearest bright neighbour, G 16.16 at 56.9\", would need a 3.4% eclipse (from RP, for 1099 ppm).",
+    "Star: Gaia DR3 2294906583666460672, G 12.86, 69 pc, RUWE 1.06, Gaia VARIABLE (SOLAR_LIKE); a/R* 61.8 from the TIC mass and radius, so 1.57 h is 0.42 of the 3.72 h central maximum. ExoFOP lists no TOI, CTOI, imaging or spectra for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
