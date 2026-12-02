@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "In my pixel fits summed over seven sectors the 0.535219 d dip fits Gaia DR3 5289616786143121664 (G 17.69), 14.2\" southwest of this A/F star, with dchi2 3.1 from the best position, against 92.3 at the target and 122-125 at the G 15.20 and G 13.02 neighbours; the best position in S1, S4, S8 and S9 lies 14-24\" west or southwest. Odd and even epochs give 166 and 116 ppm (+-7 white noise; about 3 sigma apart after scaling by the event scatter), consistent with unequal eclipses of a binary at 2P = 1.0704 d. On the G 17.69 star the 141 ppm fold needs an eclipse of about 27% (from RP).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-13): 147 ppm, 2.72 h, b 0.97, fit SNR 22.0, Rp 2.43 Re; odd/even statistic 2.1; centroid 6.0\" +- 6.0\" from the TIC position.",
+    "Triage fold (S1, S4, S7-S11): 141 +- 5 ppm; sectors 89-176 ppm (chi2 25 for 6 dof); 84% of 270 events positive, chi2 758 for 269 dof. The 2.72 h duration is 1.10 times the target's central maximum (2.48 h).",
+    "The target pulsates (18.748 and 17.070 c/d) and has 56 ppm at 1/P = 1.8684 c/d; k/P amplitudes 55, 35, 54, 23 ppm against 55, 44, 27, 10 for a box.",
+    "Target: Gaia DR3 5289616820506485632, G 9.18, 225 pc, RUWE 0.94; TIC 1.88 Rsun, 1.68 Msun. The G 17.69 star has parallax 0.16 mas. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
