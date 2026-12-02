@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "Checked Gaia/TIC neighbours, SPOC crowding keywords, raw SAP vs PDCSAP depth per sector, odd/even, secondaries, per-transit depths and timing, trapezoid vs V shape, and difference images in 4 sectors. The target is a 1.8 arcsec twin K-dwarf pair (WDS 08160-5920) that TIC 8.2 lists three times, so the PDCSAP depth is a crowding artefact (x4.2 in S34-37, x2.2 in S61-64). The raw dip is a steady 423 ppm in all 8 sectors over 2 years, flat-bottomed, with the duration of a central K-dwarf transit, no secondary, and sits on the pair. Nothing rules it out; host (A or B) unresolved, Rp ~2.0 Re.",
+  "evidence": [
+    "Gaia DR3: two sources 1.8 arcsec apart, G=12.29 and 12.38, same parallax 10.50/10.51 mas and PM (-77,+34); known pair WDS 08160-5920 (KPP3742). Both RUWE 1.02/1.10, NSS 0, no Gaia variability flag; no VSX, ASAS-SN, TESS-EB or CTOI/TOI entries (ExoFOP: 0 TOIs, 0 CTOIs).",
+    "TIC 8.2 carries the companion as both DUPLICATE (806647332) and SPLIT (342449055), Rcont 2.96: SPOC CROWDSAP 0.23 in S34-37 but 0.46 in S61-64, so PDCSAP depth is inflated 4.2x then 2.2x. The vet.py 1210 ppm / 2.4 Re and the S36 excess (2410 ppm PDC) are crowding artefacts.",
+    "Raw SAP depth per sector (ppm): S34 305, S35 516, S36 334, S37 465, S61 339, S62 580, S63 436, S64 413, each +-80; all 8 sectors 423+-29 ppm (SNR 14.6). Year-3 and year-5 depths agree (343 vs 400 ppm).",
+    "Timing: box mid-time per sector within -17 to +14 min of one linear ephemeris across 2 years (63 epochs 2021-2023), so the period is stable to a few seconds and the signal is not a drifting systematic.",
+    "Shape (SAP fold): trapezoid depth 421+-32 ppm, T14 1.74+-0.09 h, ingress 8+-5 min; flat bottom beats a V-shape by dchi2 10.3. A central transit of a 0.64 Rsun, 0.66 Msun K dwarf predicts T14 1.89 h (a/R* 11.5), so the duration fits either twin as host.",
+    "Secondary at phase 0.5: -20+-29 ppm (none); strongest dip at any other phase SNR 3.1 (89 ppm at phase 0.80), comparable to the strongest bump (-113 ppm). Odd 483+-40 vs even 361+-41 ppm, 2.1 sigma, no clear alternation.",
+    "Per-transit SAP depths scatter with reduced chi2 2.6 vs ~1.0 at 8 of 9 control phases (one control 6.0): mildly more than white noise, consistent with red noise on a 12th-mag blended target; no transit vanishes in any sector.",
+    "Difference images (per-transit linear detrend, in minus out): S62 dip centroid 1.0 arcsec from A, 2.9 from B, 14.9 from the Tmag 15.6 neighbour TIC 342449058 (+-3.7 arcsec bootstrap); S63 and S34 agree within their 3-16 arcsec errors; S36 unusable (scattered-light gradient). The dip is on the pair.",
+    "Blend budget: a 423 ppm dip in the aperture needs a source brighter than G~20.5 even at 100% eclipse; Gaia lists none within 5 arcsec besides A and B. A star 4-5 mag fainter at 15-25 arcsec would need a 3-10% eclipse and is disfavoured by the S62 centroid.",
+    "If the host gets half the pair light: depth ~840 ppm, k 0.029, Rp ~2.0 Re, predicted ingress 3 min for b=0 (observed 8+-5). A grazing EB would be V-shaped and a non-grazing stellar companion would eclipse >1%; neither fits. A bound faint EB on A or B cannot be excluded, nor which twin hosts it."
+  ],
+  "model": "claude-fable-5-1"
+}
