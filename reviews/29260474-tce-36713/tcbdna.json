@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "The 36.713056 d dip appears at all three epochs in SAP, and a bound companion that TESS cannot separate could be its source. With a quadratic baseline over +-1 d the events are 215, 235 and 183 ppm in SAP (S1, S27, S68); PDCSAP gives 279, 272 and 784, the S68 value appearing only in PDCSAP. Gaia DR3 6794663211738384384 (G 10.92, RUWE 2.2) lies 1.5\" from HIP 102963 (Teff 6180 K, 1.73 Rsun) at parallax 17.08 mas, matching the target's 58 pc, and would need about a 1.3% eclipse. The 3.04 h duration is 0.31 times the central maximum (9.91 h), so a transit of either star would be grazing.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-69): 360 ppm, 3.04 h, b 0.60, fit SNR 13.3, Rp 3.46 Re; centroid 92.7\" +- 48.3\" from the TIC position; SPOC rated 0 of 2 difference images good. TCE 02 (88.8771 d, 275 ppm) was masked in my fold.",
+    "A 3.04 h box slid along the four sectors with data (S1, S27, S68, S95) (robust sigma 46 ppm) gives 527 and 454 ppm at the S1 and S27 epochs; its deepest off-ephemeris values are 438 and 436 ppm, three in S1 within 0.7 d of the event.",
+    "Triage fold: 390 +- 16 ppm; odd 257, even 475 (+-20-25); SPOC's b 0.60 does not fit the short duration. BLS power over 0.3-110 d is 11.1 at P and 20.3 at 66.19 d.",
+    "Target: Gaia DR3 6794663207443285888, G 7.02, RUWE 1.01; TIC 1.17 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
