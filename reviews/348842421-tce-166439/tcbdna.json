@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This G star (Gaia Teff 5570 K, TIC 0.97 Rsun, 175 pc) varies with a 5.91 d period at 6849 ppm semi-amplitude, with further peaks at 6.31, 5.58 and 2.95 d (half the 5.91 d; 1528-1864 ppm), and BLS power on both the light curve and its inverse peaks at 5.90-5.91 d (66.9 and 68.2). The four 166.439257 d events (epochs 0, 5, 9, 10) measure 1090, -2017, 2428 and 2943 ppm (+-175-188) in triage; they change sign between epochs, and the modulation under them is 1.4% peak to peak. Triage's phase scan finds a 2251 ppm dip at phase 0.10 (SNR 33.4), deeper than the 986 ppm fold at phase 0.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-65): 4100 ppm, 9.46 h, b 0.99, fit SNR 13.2, Rp 10.57 Re; SPOC rated 0 of 1 difference images good.",
+    "Triage fold (2.37 d running median; 35 sectors): 986 +- 88 ppm; odd -89, even 2069. The light curve's point scatter is 7393 ppm.",
+    "A G 12.30 star 17.0\" away contributes to the aperture (TIC contamination ratio 0.33); VSX lists an eclipsing binary 58.7\" away and an RR Lyrae 66.4\" away.",
+    "Star: Gaia DR3 5496677090765757056, G 11.31, RUWE 0.81; TIC 0.96 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
