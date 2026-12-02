@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "This 0.345691 d TCE is the signal of TOI-2218.01 on TIC 348995212, the G 11.94 star 6.6\" away, seen in the shared aperture (TIC contamination ratio 0.82). TOI-2218.01 has the same period (0.3456911 d), and TFOPWG lists it as an ambiguous planet candidate: 'V-shaped; small a/Rs; possibly EB'. My PSF fits put the source 4.5-7.5\" east of this target in all seven sectors fitted; summed, the neighbour is 39.3 above the best position in chi2 and this target 355.9. Odd and even epochs give 1898 and 2083 ppm (+-24 each), 5.4 sigma apart, which points to an eclipsing binary at 2P (0.691382 d).",
+  "evidence": [
+    "SPOC TCE 01 (29 sectors between S1 and S96): 2471 ppm, 0.55 h, b 0.50, fit SNR 133.9, Rp 6.85 Re; centroid 8.3\" +- 2.5\" from the TIC position (3.3 sigma), toward the pair's other star; SPOC rated 29 of 29 difference images good.",
+    "Triage fold (29 sectors): 1990 +- 17 ppm; sector depths 1796-2196 ppm (chi2 28.9 for 28 dof); all 1800 events positive. Sinusoids at k/P follow the amplitudes a box predicts.",
+    "With the two stars at RP 11.31 and 11.48, the neighbour carries 46% of their flux and would need a 0.43% eclipse. The 0.55 h duration is 0.34 of the longest central transit for this target's TIC parameters (1.63 h).",
+    "Target: Gaia DR3 5285592504869495040, G 11.74, Teff 6400 K, 393 pc, RUWE 0.90."
+  ],
+  "model": "claude-opus-5-5"
+}
