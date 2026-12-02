@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "VSX lists this M dwarf (Gaia Teff 3460 K, TIC 0.65 Rsun, 124 pc) as a rotational variable and Gaia classifies it as a YSO. The three 11.274739 d events measure 27396, -1238 and -12594 ppm (+-689-693) in triage, ranging from +27396 to -12594 ppm, and the sector folds give 13063 ppm in S65 and -6675 ppm in S91. BLS power on the inverted light curve is 136.5 at 28.37 d and 68.6 at P = 11.27 d. The 3.99 h duration is 1.29 times the longest central transit (3.09 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-92): 18072 ppm, 3.99 h, b 0.97, fit SNR 18.8, Rp 13.58 Re; centroid 114\" +- 47\" from the TIC position.",
+    "Triage fold (1.00 d running median; S65, S91): 5165 +- 376 ppm; the phase scan finds a 4533 ppm dip at phase 0.16 (SNR 14.6). The vet.py variability amplitude is 20916 ppm.",
+    "Gaia neighbours within 21\" are G 19.0-21.0 and would need eclipses of 80% or more (from RP); a G 17.30 star lies at 21.8\".",
+    "Star: Gaia DR3 6209197287409304320, G 13.96, RUWE 1.29, Gaia VarFlag VARIABLE; TIC 0.63 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
