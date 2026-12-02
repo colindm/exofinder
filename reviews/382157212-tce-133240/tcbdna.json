@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 133.24 d events coincide with a fast spot rotation. The star (TYC 8526-00210-1, Teff 5100 K, 175 pc) varies at 0.839-0.840 d with 18500-33150 ppm amplitude per sector. With +-1 d quadratic baselines the three covered events give 38381, 26483 and 8570 ppm raw; after a four-harmonic rotation fit is removed per sector they give 5019 +- 277 (S10), -1365 +- 176 (S30, a brightening) and -467 +- 240 ppm (S35). Only S10 still dips, so no dip repeats at 133.24 d. The S10 dip may be a residual of evolving spots or a single unrelated event.",
+  "evidence": [
+    "SPOC TCE 02 (searched S1-S39) reports 12610 ppm, 4.79 h, b 0.01, fit SNR 14.8 and Rp 11.78 Re. Its TCE 01 (201.132 d, 8353 ppm) is a separate detection on the same light curve.",
+    "Triage BLS power peaks at 0.83961 d (248.1 upright, 241.1 inverted) against 23.6 and 28.3 at the TCE period, and its phase scan has bumps at SNR 39.7, above the fold's own SNR of 28.7.",
+    "Gaia via MAST lists a G 13.23 star 17.0\" away with RUWE 15.4; the target is G 11.45 (RUWE 0.83). TIC contamination ratio 0.19. ExoFOP lists no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
