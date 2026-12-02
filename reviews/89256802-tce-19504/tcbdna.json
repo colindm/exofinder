@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "This is the second TCE on TOI-457 (M dwarf, Tmag 13.7); TOI 457.01 is its 1.176 d v-shaped signal. With TOI 457.01's eclipses masked, a 4.80 h box with a quadratic baseline over +-1 d has a robust sigma of 3318 ppm in PDCSAP; 98 of 1532 positions off this TCE's ephemeris reach 5000 ppm (18 reach 9000). The five epochs of this 19.503651 d TCE give 9044, -3751, 5630, 3181 and 151 ppm (white-noise errors +-1150; chi2 73 for 4 dof). Off-ephemeris positions reach the same sizes, and the five epochs disagree with each other. The 4.80 h duration is 1.54 times the longest central transit (3.12 h).",
+  "evidence": [
+    "SPOC TCE 02 (sectors 1-36): 19.5037 d, 12899 ppm, 4.80 h, b 0.39, fit SNR 8.2, Rp 5.94 Re. TCE 01 is 1.17598 d, 14881 ppm, 0.99 h (TOI 457.01, PC, \"v-shaped\").",
+    "Triage fold (S4, S31, S106-S108; TOI 457.01 masked): 2227 +- 492 ppm (SNR 4.5); odd 1663, even 2666. BLS 0.3-59 d: 5.7 at P against 16.2 at 2.3627 d; on the inverted light curve, 43.9 at 43.63 d.",
+    "In SAP the same scan has a robust sigma of 2727 ppm and an off-ephemeris maximum of 37658 ppm; the S4 epoch at BTJD 1433.1 changes from 8673 to -2159 ppm when the box moves by 0.05 d.",
+    "Star: Gaia DR3 5082415572235378816, G 15.62, 125 pc, RUWE 1.04. Gaia lists a G 16.05 source 0.9\" away. ExoFOP has Zorro speckle imaging with contrast limits of delta mag 4.9-5.2 at 0.5\"."
+  ],
+  "model": "claude-opus-5-5"
+}
