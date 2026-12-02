@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.52531 d dip on this delta Scuti A star (Teff 7440 K; modes 20.598, 26.769, 34.343 c/d) is the low point of a broad periodic wave rather than a box. With six modes fitted out the dip stays at 122 ppm (SPOC's fit before removal: 81 ppm) in all four sectors (103-136 ppm), but with the transit window excluded a 2 d-detrended fit has cos(2 pi phase) -35, sin -34 and cos(4 pi phase) -46 ppm (+-8), and the binned phase curve runs from -153 ppm at phase 0.08 to +48 at 0.58. In the 0.75 d-detrended residual the k/P terms are 80, 25 and 13 ppm (k = 1-3); a 122 ppm box gives 40, 34 and 24.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-92): 81 ppm, 2.33 h, b 0.50, fit SNR 10.5, Rp 1.48 Re. SPOC rated 0 of 4 difference images good; its centroid is 7.1\" +- 12.2\" from the TIC position.",
+    "Box depth after mode removal at phases 0, 0.25, 0.5, 0.75: 122, 34, -76, -89 ppm. The residual also has 35 ppm at 11/P. Noise at half-integer multiples of 1/P: median 4, max 9 ppm.",
+    "BLS 0.3-15 d: light curve top 14.1 at 0.48578 d, 9.7 at P; inverted top 14.2 at 0.58242 d, 7.7 at P. The 2.33 h duration is 1.19 times the 1.96 h longest central transit.",
+    "Star: Gaia DR3 6040704827039124096, G 8.47, 143 pc, RUWE 0.92; TIC 1.56 Rsun, 1.79 Msun. A G 15.39 star 9.8\" away would need a 4.4% eclipse (from RP, for SPOC's 81 ppm). ExoFOP lists no TOI or CTOI; 2-min data in S12, S38, S65, S91."
+  ],
+  "model": "claude-opus-5-5"
+}
