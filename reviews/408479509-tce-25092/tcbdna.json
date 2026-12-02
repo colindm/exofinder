@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This M dwarf 21 pc away (Gaia Teff 3230 K, TIC 0.48 Rsun; Gaia flags it VARIABLE and VSX lists it as HAT-293-0001589) varies on a period near 0.80 d: BLS on both the light curve and its inverse peaks at 0.799-0.801 d (power 96.5 and 107.7), and the light curve's point scatter is 15383 ppm. SPOC found five TCEs on it, at 7.78, 22.34, 25.09, 36.94 and 723.5 d. The four epochs of this 25.091522 d one measure 19672, -18629, 10843 and 11304 ppm (+-1286-1326; chi2 502 for 3 dof), so they sample the variation at random phases and do not repeat a transit.",
+  "evidence": [
+    "SPOC TCE 03 (S14-S41 run; my data add S55 and S82): 7337 ppm, 5.64 h, b 0.01, fit SNR 10.4, Rp 4.15 Re; the bootstrap false-alarm test was not computed (-1).",
+    "Triage fold (S14, S15, S41, S55, S82; the other four TCEs masked): 6569 +- 602 ppm; weighted odd and even folds -10099 and 13637 ppm. The 5.64 h duration is 1.73 times the longest central transit (3.26 h).",
+    "The pixel fits locate the variation on the target. Gaia sources within 30\" are G 16.8-20.8, against G 10.80 for the target.",
+    "Star: Gaia DR3 1843206728575513472, G 10.80, RUWE 0.93; TIC 0.48 Rsun and 0.48 Msun. ExoFOP has no TOI or CTOI entry for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
