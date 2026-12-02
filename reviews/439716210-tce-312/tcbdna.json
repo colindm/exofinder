@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The dip repeats every 0.31191 d (7.5 h), is V-shaped, and the star shows signs of an unresolved companion, so a grazing eclipsing binary fits better than a planet. With a 1894 ppm sinusoid at 8.7716 c/d removed, my S81 stack fits a 0.74 h trapezoid with a 15% flat part and 12950 ppm at centre; flat parts of 40% and 70% fit worse by dchi2 80 and 293. The target's Gaia RUWE is 8.09, and an 8.77 c/d pulsation is not expected from a 5360 K dwarf (the TIC radius is 0.74 Rsun). A planet would need about 9 Re at 7.5 h, deep in the Neptune desert.",
+  "evidence": [
+    "SPOC TCE 01 (S81) reports 11467 ppm, 0.71 h, b 0.95, fit SNR 51.9 and Rp 11.37 Re; its centroid is 0.4\" +- 2.5\" from the TIC position. My PSF fit's best position is 3.4\" from the target, which fits worse by dchi2 153; every Gaia neighbour fits worse by 1000 or more.",
+    "The triage found 65 events with odd and even depths of 7819 and 7454 ppm (+-185), a secondary depth of 36 ppm, and harmonics above a box's prediction at k = 6-8 (1159, 922, 858 against 790, 602, 415 ppm), as expected for a V-shaped eclipse.",
+    "The target is Gaia DR3 4197037132512991616 (G 12.71, 242 pc; TIC contamination 0.24). ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
