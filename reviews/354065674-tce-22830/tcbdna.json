@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The four 22.829692 d events on HIP 94751 (Gaia Teff 5940 K, G 6.9, 56 pc) are no deeper than dips elsewhere in its light curve. A 2.64 h box slid along the five sectors (local baseline over +-3 durations; robust sigma 47 ppm) gives 178, 151, 91 and 264 ppm at the four epochs and 357, 342, 287 and 278 ppm at times away from the ephemeris. The fourth event (S81) falls in a background surge of +4966 e/s on a 7263 e/s median, and with a quadratic baseline over +-1 d the events are 207, 114, 56 and 261 ppm in PDCSAP but 434, 130, 50 and 186 ppm in SAP.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 180 ppm, 2.64 h, b 0.30, fit SNR 9.2, Rp 2.50 Re. SPOC rated 0 of 3 difference images good; its centroid is 78.9\" +- 42.6\" from the TIC position.",
+    "Triage fold (0.75 d running median; S14, S40, S54, S80, S81): 156 +- 14 ppm; odd 78 +- 27, even 177 +- 16 (about 3 sigma apart). The 2.64 h duration is 0.31 times the longest central transit (8.57 h), which needs b about 0.95.",
+    "BLS 0.3-68 d: 8.8 at P against tops of 13.4 at 66.86 d (light curve) and 10.1 at 67.57 d (inverted). In S81 my pixel fit puts the best source 51\" from the target.",
+    "Star: Gaia DR3 4515383166527921152, G 6.90, RUWE 0.91; TIC 1.82 Rsun, 1.31 Msun, contamination ratio 1.02. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
