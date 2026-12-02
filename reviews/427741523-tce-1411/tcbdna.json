@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Folded at 1.411105 d, the light curve shows two minima per cycle of similar depth, so the dip at the ephemeris is one of them. In 40 bins (error about 1300 ppm each) the curve falls to about -8500 ppm at phase 0 and -10700 ppm at phase 0.5, each minimum about 0.15 in phase wide, with maxima near +3500 ppm. A single sinusoid at 2/P (7569 ppm) leaves the same rms residual as four harmonics (43778 against 43686 ppm). This is rotation of the M dwarf (TIC Teff 3260 K) near 0.705 d or an equal-minimum binary near 1.41 d; neither reading is a transiting planet.",
+  "evidence": [
+    "SPOC TCE 02 (S42-S46) reports 6986 ppm, 5.42 h, b 0.01, fit SNR 8.7 and Rp 8.36 Re (that radius implies a star near 0.9 Rsun). SPOC's TCE 01, at 1.40774 d and 9085 ppm, is probably the same variation.",
+    "Triage (S43 and S44, 39344 ppm per point) measures 9730 ppm at phase 0.5 against 7430 at the ephemeris, and a k = 2 term of 6871 ppm where a box predicts 1996 ppm. BLS power peaks at 0.70328 d for dips; the Lomb-Scargle peak is 8240 ppm at 1.4229 c/d.",
+    "Gaia, queried through MAST, shows the target (G 16.36, RUWE 1.47) with a G 17.60 source 1.3\" away, unresolved by TESS. ExoFOP was not checked (connection reset)."
+  ],
+  "model": "claude-opus-5-5"
+}
