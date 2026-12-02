@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "KIC 5244687 (Gaia Teff 7340 K) is a hybrid pulsator, with peaks at 2.7029, 2.6362, 2.7769, 19.6068 and 20.7155 c/d (652-842 ppm). The 0.386027 d fold picks up the 20.7155 c/d mode at 8/P (20.724 c/d). Sinusoids fitted at k/P give 184, 31, 269, 10, 7, 16, 7 and 480 ppm for k = 1-8, where a 0.51 h box of the 997 ppm fold depth predicts 108, 107, 104, 101, 96, 91, 85 and 78: k = 2 and 4-7 fall far below the box (noise 9-25 ppm) and k = 1, 3 and 8 far above. SPOC found two more TCEs on this star (0.965349 and 0.356971 d), and the archive's KOI table has no entry for KIC 5244687.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 14-55): 719 ppm, 0.51 h, b 0.90, fit SNR 9.4, Rp 4.93 Re; centroid 3.3\" +- 2.6\" from the TIC position; SPOC rated 3 of 3 difference images good.",
+    "Triage fold (S40, S53, S54) with TCEs 01 and 03 masked: 997 +- 46 ppm; sectors 1154, 1209, 629 ppm (chi2 32.1 for 2 dof); 76% of 156 events positive.",
+    "BLS power is 17.0 at P, 26.1 at 0.37895 d upright and 24.7 at 0.35702 d inverted. The box at phase 0.62 gives SNR 18.2, against 21.7 at the fold.",
+    "Star: TYC 3109-00238-1, Gaia DR3 2110180894961683072, G 9.98, 302 pc, RUWE 0.93; TIC 1.61 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
