@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.834772 d signal on TYC 1325-01888-1, a giant (G 8.03, 595 pc, TIC 5.32 Rsun), looks like a smooth variation near 1/P: the periodogram's top peak is 1.2033 c/d (55 ppm), against 1/P = 1.1979 c/d. A planet on a 0.83 d orbit would have a/R* of 0.70-0.88 for a 1-2 Msun star, which puts it inside the star. Sinusoids fitted at k/P give 43, 19, 8 and 3 ppm for k = 1-4, where a 3.26 h box of the 57 ppm fold depth predicts 18, 15, 12 and 8 ppm: k = 1 is 2.4 times the box and k = 3-4 fall below it. The same box at phase 0.94 gives 57 ppm and SNR 12.2, as large as at the ephemeris.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 2-72): 45 ppm, 3.26 h, b 0.90, fit SNR 7.4, Rp 0.78 Re; centroid 9.0\" +- 3.4\" from the TIC position; SPOC rated 4 of 4 difference images good.",
+    "Triage fold: 57 +- 5 ppm; S43, S44, S45, S72 give 76, 39, 102, 62 ppm (+-9-10); 80% of 112 events positive, chi2 420 for 111 dof, so the depth is not constant from event to event.",
+    "BLS power is 9.9 at P and 13.0 at 0.83558 d; the inverted light curve reaches 13.4 at 0.82946 d. In my PSF fits the target's chi2 is 67.9 above the best position.",
+    "Star: Gaia DR3 3423662506322134400, RUWE 1.00. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
