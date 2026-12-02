@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 236.098 d events sit within the variability of the host, a subgiant (Teff 5600 K, logg 3.77, TIC radius 2.15 Rsun) whose 30-point-smoothed PDCSAP flux varies by 6000-43000 ppm peak-to-peak within each sector. With a +-2.5 d quadratic baseline, PDCSAP gives depths (positive = dimming) of -536 ppm in S1, 2498 ppm in S62, where the background drops by 6542 ppm of the star's flux, and -93 ppm in S88; the S36 event is too near a sector edge to fit. Triage's depths (4432, 9091, 6290, -7 ppm) use a 4.1 d running median, and that fold has bumps at SNR 99.6, its strongest other dip at 46.1.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S69) reports 1117 ppm, 16.40 h, b 0.94, fit SNR 7.3 and Rp 8.75 Re, with a centroid 8.7\" +- 2.5\" from the TIC position from one difference image.",
+    "BLS on the triage light curve peaks at 8.98852 d upright (76.9) and at 138.4126 d inverted (107.5), against 28.9 and 73.5 at the TCE period.",
+    "The target is Gaia DR3 5477571598767630336 (G 9.66, RUWE 0.98); the nearest Gaia neighbour is G 18.65 at 18.4\". The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
