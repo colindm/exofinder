@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.325601 d TCE period matches the 7.8 h rotation of this young M star (Teff 3370 K, 153 pc), which VSX and Gaia's variability classifier list as a young stellar object. The S103 periodogram's top peak is 3.0709 c/d at 13913 ppm semi-amplitude, against 1/P = 3.0712 c/d, and a second peak near 2/P at 6.1448 c/d (6407 ppm). A sinusoid fitted at 1/P has 13911 ppm, while a 1.15 h box of the 28260 ppm fold depth would give 8005 ppm there, and phase 0.5 is 13659 ppm brighter than the baseline. SPOC's second TCE, at 0.3261 d, is within 0.2% of P.",
+  "evidence": [
+    "SPOC TCE 01 (S103): 21649 ppm, 1.15 h, b 0.94, fit SNR 26.9, Rp 12.65 Re; centroid 3.5\" +- 2.5\" from the TIC position.",
+    "Triage fold (S103): 28260 +- 443 ppm; odd 28071, even 28447; all 65 events have positive depth. The box at phase 0.95 gives SNR 60.1, against 63.8 at the fold. The 1.15 h duration is 1.28 times the longest central transit (0.90 h).",
+    "My PSF fit gives -591 ppm at the target; the best position is 49\" NE, and the target and stars within 12\" have chi2 about 6434 higher.",
+    "Star: Gaia DR3 6009995742152335232, G 15.12, RUWE 1.16, Gaia VarFlag VARIABLE; TIC 0.59 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
