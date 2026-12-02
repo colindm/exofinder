@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 4.737304 d fold of HIP 111132 (Gaia Teff 9420 K, RUWE 5.7) shows periodic variation that does not match a transit. Sinusoids fitted at k/P give 182, 288, 109, 53, 93 and 186 ppm for k = 1-6, where a 4.51 h box of the 443 ppm fold depth predicts 30-35 ppm at each, and periodogram peaks at 0.4222 and 1.2666 c/d sit at 2/P and 6/P. BLS on the inverted light curve peaks at P (69.7); the upright search peaks at 2.05298 d (85.1, SPOC's TCE 01). SPOC found four TCEs here (2.05298, 2.36871, 4.7373 and 204.867 d). The seven sector depths range from 327 to 565 ppm (+-19-26; chi2 148 for 6 dof).",
+  "evidence": [
+    "SPOC TCE 03, the 4.7373 d one (sectors 14-86): depth 205 ppm, 4.51 h, b 0.10, fit SNR 9.9, Rp 3.13 Re; centroid 1.4\" +- 3.3\" from the TIC position; SPOC rated all 7 difference images good.",
+    "Fold at 4.737304 d with the 204.867 d TCE masked: 443 +- 8 ppm; odd 450, even 437; all 35 events positive but chi2 644 for 34 dof, so they disagree. The strongest bump at other phases is as significant as the fold (SNR 55.8).",
+    "Gaia's classifier lists an eclipsing binary 17.4\" away and a DSCT/GDOR star 19.8\" away; in S56 and S57 my PSF fits are best 15-17\" from the target, so either may add to the light curve.",
+    "Star: TYC 3628-03098-1, Gaia DR3 1987808794147480320, G 8.25, 211 pc; TIC 2.11 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
