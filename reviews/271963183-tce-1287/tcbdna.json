@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The target is KOI-4341 (KIC 6792908), whose only Kepler candidate is KOI-4341.01 at 10.778 d and 91 ppm (NASA Exoplanet Archive). Kepler's four years of photometry flagged no candidate at 1.287352 d, where a 783 ppm, 3.6 h dip on this star would have been easy to detect. The TESS signal is therefore most likely from another star within TESS's aperture (TIC contamination ratio 0.24). My summed PSF fit is best at E-9.0\" N-27.0\", 28\" from the target, whose chi2 is 37.0 higher. Odd and even epochs give 523 and 1053 ppm (+-118 each), 3.2 sigma apart.",
+  "evidence": [
+    "SPOC TCE 01 (S74-S82): 781 ppm, 3.61 h, b 0.50, fit SNR 9.0, Rp 5.36 Re; centroid 0.6\" +- 8.3\" from the TIC position; SPOC rated 0 of 4 difference images good.",
+    "Triage fold (S74, S75, S81, S82): 783 +- 83 ppm; sectors 433-1205 ppm (chi2 11.0 for 3 dof); 74% of 78 events positive. A sinusoid fitted at 1/P has 450 ppm, where a box of the fold depth predicts 179.",
+    "A G 17.65 Gaia source lies 3.4\" from the best PSF position, 26.4\" from the target; from the G-band flux ratio it would need about a 5% eclipse to give 783 ppm in the blend.",
+    "Star: Gaia DR3 2077123120108624000, G 13.12, Teff 6770 K, 1138 pc, RUWE 0.97; TIC 1.83 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
