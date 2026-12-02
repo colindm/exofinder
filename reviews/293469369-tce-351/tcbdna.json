@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.350783 d signal on HIP 8454, a delta Scuti star (strongest modes 26.194, 22.824, 24.341, 19.620 c/d, 185-293 ppm), is a smooth variation at P whose fold lacks a 1 h transit's harmonics. With six modes (also 18.932 and 14.791 c/d) fitted out per sector, the fold has k/P amplitudes of 56, 30, 23, 2, 6 and 3 ppm for k = 1-6 (noise 2-4 ppm), where a 104 ppm, 1.0 h box gives 24, 22, 20, 17, 13 and 9. The k = 4 term is 2 ppm against 17 for the box, so the fold shows no sharp ingress or egress. The fold is also asymmetric: phase 0.25 is 86 ppm above the mean, phase 0.75 at it.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-46): 126 ppm, 1.00 h, b 0.30, fit SNR 12.4, Rp 1.87 Re; centroid 2.7\" +- 6.4\" from the TIC position. My pixel fits favour the target (dchi2 3.1 against 31.7 and 34.3 for the neighbours at 25.5\" and 49.1\").",
+    "Triage fold (S30, S42, S43): 101 +- 8 ppm; sectors 74, 111, 121 ppm (chi2 7.2 for 2 dof); odd 111, even 92 (+-11). After prewhitening: 104 +- 5 ppm; sectors 82, 144, 90 ppm. The 1.00 h duration is 0.54 times the longest central transit (1.84 h).",
+    "Star: Gaia DR3 2511126198101765376, G 7.33, 94 pc, RUWE 1.04; TIC 1.61 Rsun, 1.78 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
