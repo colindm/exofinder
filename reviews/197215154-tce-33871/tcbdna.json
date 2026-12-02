@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "A 33.871123 d dip of about 1.2% is present in this field; the data do not show whether it is on the target M dwarf (Teff 3480 K, TIC 0.44 Rsun, Tmag 14.6). With flares clipped, a 5.42 h box gives 11873 +- 1275 ppm in PDCSAP (SNR 9.3) and 12790 +- 1248 in SAP (SNR 10.2), and at 295 other phases it reaches SNR 3.2 and 3.0. The 5.42 h duration exceeds the longest circular-orbit central transit across this star (3.42 h) by 1.58 times. My summed pixel fit is best at E+13.5\" N-7.5\"; the G 19.07 and G 20.87 stars about 10\" away fit with dchi2 19.3, the target 35.6.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 2-72): 12725 ppm, 5.42 h, b 0.30, fit SNR 7.1, Rp 5.02 Re; centroid 6.8\" +- 29.0\" from the TIC position; SPOC rated 0 of 3 difference images good.",
+    "Triage: events 16007, 11551, 6872 ppm (+-2410-2551) in S45, S46, S72; odd epoch (1) 11551, even epochs (0, 22) 13341 weighted. The light curve's point scatter is 28487 ppm.",
+    "From RP, the G 19.07 star would need a 21.4% eclipse. On the target, 1.2% means about 5.2 Re. BLS power over 0.3-102 d is 7.6 at P and 17.0 at 52.36 d.",
+    "Star: Gaia DR3 685747814353991296, G 15.84, 174 pc, RUWE 1.06; TIC 0.43 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
