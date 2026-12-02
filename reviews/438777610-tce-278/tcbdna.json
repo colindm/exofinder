@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.277553 d dip lasts 1.01 h, 1.8 times the longest central transit across the 0.31 Rsun M dwarf (0.56 h), and most of its power is in the first two harmonics. The periodogram has 604 ppm at 3.6070 c/d and 651 ppm at 7.2057 c/d, near 1/P and 2/P, and sinusoids at k/P give 577, 636, 269 and 219 ppm for k = 1-4 against 516, 459, 372 and 267 for a 1773 ppm box. BLS power is 2.3 at P, with its top at 0.5551 d (2P). The star (52 pc) has Gaia RUWE 9.2, which fits an unresolved binary, and spot rotation of an M dwarf in the system at about 0.277 d fits these features.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-39): 1406 ppm, 1.01 h, b 0.90, a/R* 1.45, fit SNR 8.6, Rp 1.37 Re; SPOC rated both difference images below good (centroid 4.6\" +- 2.6\").",
+    "Triage fold (S11, S38): 1773 +- 138 ppm; odd 1570 and even 1976 (errors 195 ppm). Gaia classes the G 19.8 star 10.1\" away as an eclipsing binary at 0.80601 d; 3P is 0.8327 d, so its eclipses drift through this ephemeris and are not the source.",
+    "The star is Gaia DR3 6067397907041420544 (G 14.15). ExoFOP has no TOI or CTOI entry for it."
+  ],
+  "model": "claude-opus-5-5"
+}
