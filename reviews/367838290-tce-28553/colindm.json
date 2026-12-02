@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "Isolated Tmag 10.8 F subgiant; nearest neighbour (10.5 arcsec, 7.6 mag fainter) would need a 74 pct eclipse, and difference images plus centroids put the S40 and S53 dips on target. But of the 4 transits claimed at 28.55 d only those two are real: S54 and S55 are scattered-light/post-gap artefacts, and the 5 epochs in S47-S51 fall in multi-day gaps. Two on-target 12.7 h dips 371.19 d apart cannot fix the period (28.55, 124, 186 or 371 d survive), depths differ 3.3 sigma, and the light curve makes unrelated 900 ppm halo dips (S50). Nothing rules out a 7-8 Re planet; nothing fixes the ephemeris.",
+  "evidence": [
+    "Target TIC 367838290: Tmag 10.79, Teff 6854 K, logg 3.82, R 2.49 Rsun, M 1.48 Msun, 644 pc, TIC contamination 0.003. Nearest Gaia/TIC neighbour 10.5 arcsec away at Tmag 18.4 (flux ratio 0.0009, needs a 74 pct eclipse); next at 47 arcsec, Tmag 16.2 (needs 9.5 pct).",
+    "Epoch coverage (SPOC 2-min, 9 sectors): predicted transits in S47, S48, S49, S50, S51 all fall inside 3-8 day data gaps (e.g. S48 gap 2621.6-2628.0 vs epoch 2623.2); S55 epoch 2823.05 starts 0.7 h after the gap 2821.7-2823.0. Only S40, S53, S54 are testable.",
+    "Per-event fits with linear baseline: S40 961+-82 ppm, T14 12.7+-0.3 h, tc 2394.749; S53 583+-82 ppm, T14 12.8+-0.4 h, tc 2765.939. Depths differ by 3.3 sigma; durations agree. S54: PDC 454+-115 ppm but SAP 1097 ppm; S55: PDC 1390, SAP -54 ppm (post-gap ramp).",
+    "Difference images (TPF, out minus in): S40 and S53 show a PSF-shaped dimming on the target pixel, diff centroid 3-5 arcsec from target at low SNR; moment centroids shift <10 mas in transit. Core (3 brightest px) vs halo depth: S40 942 vs 857 ppm, S53 622 vs 697 ppm, i.e. uniform = stellar.",
+    "S54 event is not stellar: its difference image is a left-right scattered-light gradient, core 398 ppm vs halo 1901 ppm, background 5700 e/s (3.7x S40). It is the only event that selects 28.55 d over the long aliases.",
+    "Alias scan P=371.19/n, n=4-40: every n except 13 has a fully covered empty epoch (within +-230 ppm of zero where 700 ppm expected), so 28.55 d is the only short alias; but n=1,2,3 (371.2, 185.6, 123.7 d) are untested, their other epochs miss data by 1 day. 12.7 h at P>=124 d needs b~0.8-0.9.",
+    "SPOC DV history: s14-s50 run found the S40 dip paired with a 900 ppm dip at BTJD 2687.8 (S50) as a 293 d TCE with ghost diagnostic 0.84 (flagged); s14-s55 run re-paired S40 with S53 at 28.553 d (MES 10.4, depth 635 ppm, 4 transits, OOT centroid offset 32 arcsec at 1.3 sigma, ghost 4.1).",
+    "S40, S50, S53 dips share no period: their only common alias 19.54 d is excluded by empty covered epochs at 2414.3, 2590.1, 2648.7, 2746.4 (all within +-230 ppm of zero). The S50 dip is halo-dominated (core 538 vs halo 1480 ppm): this light curve makes 900 ppm 12 h dips from scattered light alone.",
+    "Systematics: no momentum dump or pointing flag within 1.5 durations of the S40 or S53 events (dumps at 2397.56 and 2762.94 are >1.3 d away). Backgrounds at the S40/S53 events 1570/1540 e/s vs 1530/1410 nearby: unremarkable.",
+    "Shape: trapezoid on S40+S53 gives depth 770-840 ppm; V-shape fits better than a box by dchi2 13 but with 1560 ppm per-point scatter and red noise this does not discriminate. Depth 665-800 ppm -> Rp/R* 0.026-0.029, 7-8 Re; a/R* 18 at 28.55 d makes 12.7 h a central transit (1.02x).",
+    "vet.py: odd/even 0.71 sigma, secondary SNR 0.87 (25 ppm), strongest other dip SNR 7.2 at phase 0.912, red-noise brightening SNR 16 vs transit 24.5, worst sector S54 at 242 ppm vs 868 elsewhere, centroid 7.5 arcsec at 3.1 sigma over 3 sectors (which include the S54 systematic).",
+    "Catalogues: Gaia DR3 RUWE 0.90, ipd_multi_peak 0; not in TESS EB or VSX (pipeline pre-check). Gaia DR3 NSS/variability tables could not be queried (ESA TAP 429, VizieR CfA timeout), so an RV orbit is unchecked."
+  ],
+  "model": "claude-fable-5-1"
+}
