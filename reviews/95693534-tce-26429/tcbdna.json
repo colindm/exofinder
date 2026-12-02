@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 39835 (G 8.04, TIC 2.92 Rsun) varies on a 1.2575 d timescale, and SPOC found four TCEs on it (13.87, 26.43, 52.84 and 64.49 d); the first three are within 0.03 cycles of whole multiples of 1.2575 d. BLS peaks at 1.25750 d both upright (101.9) and inverted (102.3), against 24.5 and 18.9 at P. The four covered events are 6107, 3995, 7542 and -3135 ppm (+-192-226; chi2 1651 for 3 dof), and the three dips coincide with SAP_BKG rises of 1378, 385 and 1199 e-/s. The S72 event (-3135 ppm) is a brightening. The 3.69 h duration is 0.26 of the longest central transit (14.3 h).",
+  "evidence": [
+    "SPOC TCE 02 (sectors 2-72): 775 ppm, 3.69 h, b 0.96, fit SNR 11.9, Rp 10.03 Re; centroid 3.2\" +- 2.5\" from the TIC position; SPOC rated 1 of 3 difference images good.",
+    "With the other three TCEs masked, the triage fold gives 2758 +- 96 ppm, with odd epochs at 295 and even at 5079 (+-134-138). The box at phase 0.93 gives SNR 28.8, against 28.7 at the fold.",
+    "My PSF fits put both the S45 dip and the S72 brightening on the target; a G 12.77 star 3.7\" away fits worse (37.4 above the best position in chi2).",
+    "The star is TYC 1931-00485-1, Gaia DR3 681156288156359296, Teff 6420 K, 169 pc, RUWE 0.93, Gaia non-single-star flag 2. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
