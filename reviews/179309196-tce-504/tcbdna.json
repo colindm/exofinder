@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "A 0.504386 d orbit around the TIC star would lie inside it. The star is hot (Gaia Teff 12640 K, G 12.40) in the crowded LMC field, with a TIC radius of 7.62 Rsun; for 3-8 Msun the semi-major axis is 3.9-5.3 Rsun (a/R* 0.5-0.7), and SPOC's fit needs a/R* 1.73. Gaia lists G 18.2-19.3 stars 3.2-5.4\" away that would need eclipses of only 3.5-10% in RP light, and VSX has eclipsing binaries 29-56\" away. The fold depth varies between sectors from -403 to 798 ppm (chi2 82.6 for 30 dof), as a faint neighbour's signal in changing apertures would.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 1-96): 373 ppm, 1.28 h, b 0.90, a/R* 1.73, fit SNR 10.7, Rp 2.25 Re; SPOC rated none of 29 difference images good (centroid 8.0\" +- 5.2\"). Its TCE 01 is a pair of events 675.149 d apart.",
+    "Triage fold (31 sectors, TCE 01 masked): 347 +- 27 ppm; odd 314, even 381; 61% of 1461 events positive. The light curve also carries 625 ppm at 0.7334 c/d with harmonics, from a 1.36 d variable in the aperture.",
+    "The star is Gaia DR3 4658169040724573952 (RUWE 0.92), with no usable Gaia distance. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
