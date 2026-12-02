@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "The 0.235204 d (5.645 h) dip sits on the target pixels of TYC 0067-00270-1 (Teff 6140 K, TIC 1.16 Rsun, 1.33 Msun), and the data do not separate a planet from a diluted eclipsing binary at 2P. Folded at 2P the alternate dips are 1074 and 899 ppm (+-52 each), 2.4 sigma apart. The profile is V-shaped (1273 ppm in the central quarter, 647 in the outer quarter), and 0.51 h is 0.39 of the longest central transit for TIC's parameters (1.29 h), implying b about 0.94 where SPOC fits 0.07. On the target it would be about 4 Re, and at 5.6 h it needs at least about 5 g/cc to stay outside the Roche limit.",
+  "evidence": [
+    "SPOC TCE 01 (S31): 1014 ppm, 0.51 h, b 0.07, fit SNR 24.2, Rp 3.79 Re; centroid 2.5\" +- 2.6\" from the TIC position; SPOC rated 1 of 1 difference images good. ExoFOP lists no TOI or CTOI for this star.",
+    "Triage fold (S31): 998 +- 39 ppm; 99% of 96 events positive, chi2 115 for 95 dof. k/P amplitudes follow a 0.51 h box to k = 8. BLS power peaks at 0.47028 d, within resolution of 2P (0.47041 d).",
+    "Out of eclipse at 2P the cos and sin terms at 1/(2P) and 1/P are all within 18 +- 17 ppm of zero; a stellar companion this close to the target would give an ellipsoidal signal well above that.",
+    "In my pixel fits the target is 9.2 above the best position in chi2 and the G 17.35 star 11.4\" away is 70.3 above it; that star would need a 19.1% eclipse (from RP)."
+  ],
+  "model": "claude-opus-5-5"
+}
