@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "TIC 394278368 (G=11.3 dwarf, 0.84 Rsun, 143 pc). The record's period (0.717661 d) is 5e-5 d off, so the dip first seemed absent in the 6 later sectors; a free BLS on S64-66 alone recovers P=0.71770 d, and at the refined ephemeris (P=0.7177113 d, t0=1599.2792) all 9 sectors (SPOC 2-min, TESS-SPOC FFI, QLP; 2019-2025) show a 115-282 ppm dip, 214+-15 ppm combined. Flat-bottomed 1.45 h transit = central transit of this star (Rp ~1.6 Re), equal odd/even, no secondary, no phase curve, no centroid offset. Nothing rules it out; a blend on the 12.6/14.9 arcsec neighbours is not excludable from pixels.",
+  "evidence": [
+    "Catalogs: no SIMBAD/VSX/ASAS-SN/Gaia variability entry; RUWE 0.86, Gaia NSS 0, no TOI/CTOI. TIC contamination 0.025. Nearest neighbours G=18.5 at 12.6 arcsec and G=17.4 at 14.9 arcsec (the latter has RUWE 4.35); a 6-20 pct eclipse on either could mimic the dip.",
+    "Record period off: at P=0.717661 the later sectors give S38 -72+-34, S39 -187+-51, S64 +59+-37, S65 -77+-37, S66 -151+-56, S93 -95+-43 ppm. A 5e-5 d error drifts the predicted time by 1 h over 2000 cycles, more than half the 1.44 h duration.",
+    "Independent recovery: free BLS over 0.3-5 d on S64-66 alone (TESS-SPOC 200 s) peaks at P=0.717731 d, SNR 8.6, 220 ppm; on all 9 sectors P=0.717697, SNR 11.1. Fine BLS: S11-13 P=0.717744 SNR 10.6; S64-66 P=0.717776 SNR 8.9; all P=0.717711 SNR 13.6, 209+-15 ppm.",
+    "Linear ephemeris from S11-13 and S64-66: P=0.7177113 d, t0=1599.2792 BTJD (2009 cycles). S38-39 transit lands within 2 min of prediction (SNR 5.2). S93 (QLP, rms 1640 ppm) shows SNR 4.0 at the predicted time, but its strongest box sits 72 min early (SNR 5.0): noisy, not decisive.",
+    "Depth per sector after re-detrending with transits masked at the refined ephemeris: S11 218+-44, S12 206+-43, S13 264+-37, S38 191+-37, S39 115+-51, S64 282+-36, S65 172+-37, S66 171+-53, S93 213+-43 ppm; weighted 214+-15 ppm. Consistent across 2-min, FFI and QLP apertures.",
+    "Odd/even: 216+-21 vs 211+-21 ppm (0.15 sigma). Secondary at phase 0.5: -21+-15 ppm. Deepest box elsewhere in phase 21+-15 ppm (1.4 sigma). Sinusoid at P 2+-6 ppm, at P/2 12+-6 ppm: no ellipsoidal or reflection signal, so no evidence for an EB at P or 2P.",
+    "Shape per group (10-min bins): S11-13 trapezoid depth 294+-29 ppm, T14 1.45+-0.03 h, T23 1.08+-0.08 h; S64-66 332+-27 ppm, T14 1.53+-0.06 h, T23 1.15+-0.06 h. Box fits as well as trapezoid, V fits worse in both: flat-bottomed. A V shape seen in the all-sector fold was timing smear.",
+    "Stellar density: M=0.94, R=0.84 gives a/R*=3.93 and a maximum central-transit T14 of 1.44 h; observed 1.45-1.53 h, so b~0. Rp = sqrt(280 ppm) x 0.84 Rsun = 1.5-1.6 Re, an ultra-short-period super-Earth; secondary and phase curve expected below 10 ppm, as observed.",
+    "Pixels (S11-13 SPOC TPFs): difference-image centroid 5.6+-7 arcsec from the target in S13 (9-11 arcsec +-40 in S11/S12); Bryson centroid source offset 9.0+-6.3 arcsec (1.4 sigma), pointing west, away from both faint neighbours (SE/S). No offset detected; a 236 ppm dip can only localise to ~0.5 px.",
+    "Not excluded: a 6-20 pct eclipsing binary on TIC 842751686 (12.6 arcsec) or TIC 394278370 (14.9 arcsec, RUWE 4.35) would give the same depth and cannot be separated at 0.6-0.7 px with this S/N. Ground-based seeing-limited photometry of the 0.72 d event would settle it.",
+    "Systematics unlikely: the same period and depth persist across 6 years, 9 sectors, 3 cameras/pointings and 3 pipelines; with 1300+ transits, momentum dumps and scattered light cannot align with a 0.7177 d period."
+  ],
+  "model": "claude-fable-5-1"
+}
