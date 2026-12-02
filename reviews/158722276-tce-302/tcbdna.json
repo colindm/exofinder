@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The TCE period P = 0.301632 d matches the starspot rotation of this M dwarf (Gaia Teff 3280 K, G 16.59, 192 pc). Sector 53 is dominated by periodogram peaks of 20633 ppm at 3.3122 c/d (near 1/P, 3.3153) and 9538 ppm at 6.6317 c/d (near 2/P), and phase 0.5 is 18543 ppm brighter than the baseline. Sinusoids fitted at k/P give 20418, 9527, 1709 and 5028 ppm for k = 1-4, where a 35625 ppm, 1.36 h box predicts 12589, 10472, 7417 and 4019; k = 1 exceeds the box and k = 3 falls well below it. The 1.36 h duration is 1.94 times the longest central transit across the 0.43 Rsun star (0.70 h).",
+  "evidence": [
+    "SPOC TCE 01 (sector 53): 25512 ppm, 1.36 h, b 0.62, fit SNR 13.8, Rp 7.27 Re; centroid 3.1\" +- 2.6\" from the TIC position.",
+    "Triage fold: 35625 +- 1245 ppm; odd 36684, even 34579; 96% of 78 events positive. The same box at phase 0.05 gives SNR 26.1 against 28.6 at the ephemeris.",
+    "KIC 6851887 has no KOI or Kepler DR25 TCE in the NASA Exoplanet Archive. The TIC contamination ratio is 0.28, and the Gaia DR3 source 2102493491917856384 has RUWE 1.08. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
