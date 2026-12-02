@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The periodogram peaks at 0.8657, 1.7306 and 2.5998 c/d (184, 335 and 159 ppm) lie within 0.003 c/d of 1, 2 and 3 times 1/P (0.8666), so the 1.153899 d TCE sits on the star's rotational modulation. BLS finds 0.57784 d (1/1.7306 c/d, near P/2) as high upright (116.6) as inverted (117.2). Sector depths run from -441 to 930 ppm (+-17-24; chi2 8198 for 18 dof), positive in S2-S8 and S87-S89, negative in S10-S12 and S93, consistent with evolving spots. Sinusoids fitted at exactly k/P give 163, 54, 160 and 2-7 ppm for k = 1, 2, 3 and 4-8; a box of the 331 ppm fold depth predicts 87, 79, 67 and 5-52.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96): 93 ppm, 3.74 h, b 0.50, fit SNR 9.1, Rp 1.57 Re; centroid 3.7\" +- 3.4\" from the TIC position. Its TCEs 02-04 at 1.7335-1.7338 d are three times the 0.578 d BLS period.",
+    "Triage fold (19 sectors): 331 +- 5 ppm; odd 333, even 329; 70% of 359 events positive, chi2 12885 for 358 dof. The same box gives a dip of SNR 63.2 at phase 0.05 and a bump of SNR 66.3 at another phase, against 71.8 at the ephemeris.",
+    "Star: TYC 9201-00225-1, Gaia DR3 5269225136120875776, G 9.66, 342 pc, RUWE 2.45. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
