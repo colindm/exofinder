@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 26.501290 d TCE mostly picks up the star's rotation. This M dwarf at 22.6 pc (Teff 3260 K, TIC radius 0.29 Rsun) varies at 0.9724 d with a 7829 ppm semi-amplitude, and BLS finds that period upright (71.6) and inverted (84.5), against 14.5 and 13.9 at the TCE period. After I fit the rotation (three harmonics plus a quadratic, 5-day pieces, events masked) and subtract it, the three covered events give 1096 +- 354, 860 +- 536 and 504 +- 395 ppm, a weighted 838 +- 237 ppm (3.5 sigma) against the fold's 5641. That residual would be about 0.9 Re; three events in this noise do not establish it.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 14-86) reports 5865 ppm, 2.53 h, b 0.81, fit SNR 9.5 and Rp 2.47 Re; its centroid is 0.8\" +- 3.0\" from the TIC position. SPOC's TCE 01 (87.8824 d, 5490 ppm) was masked here.",
+    "Triage fold (0.75 d running median): 5641 +- 355 ppm; phase 0.5 is 5049 ppm brighter, and a dip of SNR 13.7 sits at phase 0.48, both rotation residue. Around each event the flux changes by over 1% within 2 h, with no flat bottom.",
+    "From MAST (the triage catalog step failed): the target is Gaia DR3 102535064223209216 (G 12.71, RUWE 1.49); the nearest other Gaia star is G 18.50 at 44\". ExoFOP was not reached."
+  ],
+  "model": "claude-opus-5-5"
+}
