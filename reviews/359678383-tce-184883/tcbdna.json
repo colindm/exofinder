@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The target is V0411 Dra, a delta Scuti star in VSX (G 8.62), and this 184.883474 d TCE is one of six that SPOC found in its variability (0.400841, 0.692456, 0.692463, 3.05724, 4.33721 and 184.883 d). BLS peaks at 0.46166 d both upright (39.7) and inverted (38.3), against 12.6 and 11.4 at P. The five covered events are 2179, 400, 1510, 2388 and 1557 ppm (+-286-312); the first and third carry SAP_BKG shifts of -825 and +1342 e-/s. The same 2.55 h box at phase 0.94 gives SNR 10.2 against 12.9 at the ephemeris, and the duration is 0.16 of the longest central transit across the star (15.8 h).",
+  "evidence": [
+    "SPOC TCE 04 (sectors 14-86): 1627 ppm, 2.55 h, b 0.88, fit SNR 9.5, Rp 8.22 Re; centroid 1.7\" +- 3.2\" from the TIC position; SPOC rated 5 of 5 difference images good.",
+    "Triage fold with the 3.057 and 4.337 d TCEs masked: 1683 +- 130 ppm. My PSF fits for the S14 and S21 events are best within 8-12\" of the target, with the target 6.5-11.9 above the best position in chi2.",
+    "Every Gaia neighbour within 60\" is G 17.74 or fainter, 9 mag below the target, too faint to produce a 1600 ppm dip even if fully eclipsed.",
+    "Star: TYC 3926-00025-1, Gaia DR3 2154061102653413248, 178 pc, RUWE 1.01; TIC 1.81 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
