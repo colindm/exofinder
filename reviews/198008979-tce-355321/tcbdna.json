@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The three 355.32 d events on HIP 18802 (53 pc), a period close to one year, are shallower in PDCSAP than off-ephemeris dips in the same sectors. Against local baselines they give 225, 136 and 110 ppm in PDCSAP and 410, 98 and 112 ppm in SAP (+-24-37), the first with quality flags 676 and the second on a background change of -395 e/s. Sliding the same 5.6 h box over the nine 2-min sectors gives a robust scatter of 39 ppm and PDCSAP dips of 468 and 380 ppm (S4) and 415 ppm (S30) away from the ephemeris. BLS power at P is 15.6 for the inverted light curve and 10.0 for the original.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96): 163 ppm, 5.58 h, b 0.76, fit SNR 7.7, Rp 1.56 Re. SPOC rated 1 of 3 difference images good; its centroid is 4.4\" +- 8.5\" from the TIC position.",
+    "Event epochs 1430.45 (S4), 2141.09 (S30), 3917.70 (S96); 3207.06 (S69) falls in a gap. Periods that fit the first two (710.64/n) put other covered epochs at -58 to 77 ppm (+-23-27) for most n up to 12.",
+    "Triage fold (1.39 d running median, 9 sectors; a different baseline from the local fits): 264 +- 15 ppm; odd 239, even 284. BLS 0.3-1066 d tops: 16.0 at 128.1 d, inverted 19.9 at 109.6 d. 5.58 h is 0.39 of the 14.3 h central maximum.",
+    "Star: Gaia DR3 4682867168555426944, G 8.03, Teff 5759 K, RUWE 1.07; TIC 1.13 Rsun, 1.04 Msun; ExoFOP has no TOI or CTOI entry for it. In S4 my difference images put the best point 30\" from the target."
+  ],
+  "model": "claude-opus-5-5"
+}
