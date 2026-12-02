@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Of the five predicted epochs of this 150.542 d TCE with 2-min data, only the S50 one (BTJD 2665.61) shows a dip: box depths -420, 2121, 99, -296 and -121 ppm (+-85-106; positive is a dip). During it the SAP background rises by 2627 e/s above its 2098 e/s median, and a plain in/out mean gives 1916 ppm in PDCSAP but 240 ppm in SAP, so most of the dip is in the background correction. The other four epochs are flat or brighter, and the 2.96 h duration is 0.26 times the 11.35 h central transit that SPOC's b 0.12 implies for this G star.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-60): 150.542 d, 925 ppm, 2.96 h, b 0.12, fit SNR 10.4, Rp 3.75 Re. TCE 02 (1035.7 d, 557 ppm, fit SNR 4.9) was masked in my fold.",
+    "Triage fold (34 sectors): 223 +- 40 ppm; odd -98, even 469 (+-53-60; S50 is an even epoch). BLS 0.3-452 d: 10.0 at P against tops of 24.3 at 206.24 d (light curve) and 20.0 at 273.27 d (inverted).",
+    "S50 event in the moment centroids: shifts of -0.0013 and 0.0017 px against an out-of-event scatter of 0.003-0.004 px; 13 cadences in the window are quality-flagged.",
+    "Star: Gaia DR3 1439982343984052096, G 9.37, Teff 5940 K, 111 pc, RUWE 1.02; TIC 1.21 Rsun, 1.09 Msun. A G 10.60 star 8.0\" away contaminates the aperture (ratio 0.34). ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
