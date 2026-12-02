@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The aperture of this faint M dwarf (Tmag 15.45, Teff 3470 K, TIC 0.36 Rsun, 193 pc) shows the 174.125918 d dips, but my pixel fits put little of them at the target's PSF. Triage measures 13668, 42382 and 11483 ppm (+-4080-4322) in S60, S73 and S79; the target-PSF depth there is -1034, -111 and 2332 ppm. The three fitted best positions do not locate a source. The 6.53 h duration is 1.25 times the longest central transit across this star (5.23 h), and even epochs (0, 2) give 31619 ppm against 11483 for odd epoch 3.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 22584 ppm, 6.53 h, b 0.04, fit SNR 7.4, Rp 5.39 Re; centroid 11.8\" +- 7.8\" from the TIC position; SPOC rated 0 of 3 difference images good.",
+    "Triage fold (S59, S60, S73, S79, S86): 25568 +- 2369 ppm; point scatter 52883 ppm. BLS power over 0.3-376 d: 5.8 at 174.13 d against 10.5 at 156.76 d.",
+    "Gaia neighbours within 50\": G 17.38 at 6.9\" (needs 7.3% from RP), G 17.90 at 44.5\" (13.3%), G 15.04 at 49.3\" (1.0%).",
+    "Star: Gaia DR3 499805657770178816, G 16.67, RUWE 1.09; TIC 0.34 Msun. The ExoFOP query failed (HTTP 502); my copy of the ExoFOP TOI table lists no TOI within 30\"."
+  ],
+  "model": "claude-opus-5-5"
+}
