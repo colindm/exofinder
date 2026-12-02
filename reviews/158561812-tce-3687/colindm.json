@@ -1,0 +1,19 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "TIC 158561812 is KOI-531 (KIC 10395543); the 3.6875 d signal is Kepler candidate KOI-531.01, never a TOI only because it predates TESS. I re-measured TESS S40-S82 and Kepler Q1-Q17: consistent depth, no odd/even difference, no secondary, grazing V shape (b=0.92). Photometry alone cannot kill it, but published follow-up does: GTC multi-band transits (Colon+2015) are wavelength dependent and SOPHIE spectra (Santerne+2016) show RV rms 280 m/s with the bisector correlated with RV (rho=0.70), the signature of a blended (contaminating) eclipsing binary. False positive by blend.",
+  "evidence": [
+    "Identity: SIMBAD puts KOI-531 / KIC 10395543 at 0.0 arcsec. NASA Exoplanet Archive KOI-531.01: P=3.687470 d, depth 5058 ppm, Rp 5.8 Re, MES 336, 363 transits, b=0.919, Rp/R*=0.087, a/R*=15.4, disposition CANDIDATE (score 1.0), never validated because the fit is grazing.",
+    "Santerne et al. 2016 (A&A 587, A64, App. A.12), 5 SOPHIE HE epochs: RV rms 280 m/s, bisector rms 306 m/s, FWHM rms 351 m/s vs median errors 64/115/160 m/s; bisector correlated with RV (Spearman 0.70+-0.25). Classified CEB, contaminating eclipsing binary: 'clearly not a transiting planet'.",
+    "Colon, Morehead & Ford 2015 (MNRAS 452, 3001): GTC multi-band transit photometry of KOI-531.01 finds it 'likely a false positive' (wavelength-dependent depth); Santerne+2016 state their RVs confirm this.",
+    "Kepler EB catalog (Kirk+2016, Villanova) lists KIC 10395543: P=3.6874702 d, primary depth 0.45%, no secondary, morph 0.09 (detached); SIMBAD object type EB*.",
+    "Kepler Q1-Q17 PDCSAP (64791 LC points, 17 quarters): centre depth 4355+-14 ppm; odd 4365+-21 vs even 4344+-19 ppm (0.7 sigma); secondary at phase 0.5 -20+-17 ppm (3-sigma limit ~50 ppm, <1% of primary, excludes any M-dwarf companion eclipsing the target itself); no other-phase dip above 0.7 sigma.",
+    "Kepler DR25 difference-image centroid offset 0.03+-0.07 arcsec (0.82+-0.08 from the KIC position): the dimming is on KOI-531 itself, ruling out TIC 158561810 (Tmag 13.23, 13.6 arcsec away, brighter than the target) and the Tmag 19.5 stars at 9-10 arcsec. The blend is unresolved or bound.",
+    "TESS SPOC 120 s, 10 sectors, 62 transits: central depth per sector 3636-6795 ppm (errors 900-1400 ppm), all consistent with the mean 4931+-337 ppm; S41 = 3744+-897 is not an outlier. Odd 4972+-478 vs even 4894+-474 ppm; secondary at 0.5 = 317+-338 ppm; strongest other-phase dip 1.7 sigma.",
+    "TESS shape: binned fold bottoms at -5970 ppm at mid-transit, total duration ~1.2 h; trapezoid fit ingress/total 0.47 (a pure V fits as well as a trapezoid, chi2 0.94082 vs 0.94077). Grazing agrees with Kepler b=0.92; 1.07 h is 0.54x the 1.97 h central duration for a 0.64 Msun, 0.77 Rsun star.",
+    "TESS difference images S40/S54/S81: dimming peak in the target's pixel, centroid 1.3/7.1/4.9 arcsec from the target vs 13/11.5/17 arcsec from the Tmag 13.23 neighbour; both stars share one 21 arcsec pixel so TESS alone cannot split them. CROWDSAP 0.43-0.57: half the aperture light is the neighbour.",
+    "Gaia DR3: RUWE 1.03, ipd_multi_peak 0, parallax 3.94 mas (254 pc), M0V (Muirhead+2012), APOGEE RV -2.29 km/s. No astrometric sign of the companion; a faint bound EB contributing <5% of the flux is consistent with all of this and with the SOPHIE line-profile variations.",
+    "Skipped: VizieR CfA returned errors for Furlan+2017 AO imaging and Gaia variability tables; I did not re-derive an FPP. Without the literature the photometry alone would have been 'planet-like' with a grazing caveat."
+  ],
+  "model": "claude-fable-5-1"
+}
