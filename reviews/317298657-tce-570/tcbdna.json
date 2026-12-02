@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Folded at 0.569889 d, the light curve of this A star (Teff 8840 K, TIC 1.65 Rsun) is a smooth two-harmonic variation, and the dip is its minimum: in 20 bins, a broad trough from phase 0.8 to 0.15 reaching -191 ppm. In triage, sinusoids at k/P give 70 and 80 ppm for k = 1 and 2, but 3 and 9 ppm for k = 3 and 4, where a 195 ppm, 2.51 h box predicts 41 and 23. On my own detrend the 1/P and 2/P terms fit at 107 and 71 ppm; removing them takes my fold from 150 +- 12 to 5 +- 12 ppm, and every other phase of that fold then lies within 1 sigma.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S39) reports 145 ppm, 2.51 h, b 0.01, fit SNR 8.7 and Rp 2.06 Re; the 2.51 h duration is 1.27 times the longest central transit for the TIC stellar radius (1.97 h).",
+    "The triage fold (S27, S38, S39) gives 195 +- 15 ppm, odd 205 and even 185 ppm, and sector depths 136, 248 and 192 ppm (chi2 8.7 for 2 dof). The periodogram's top peaks are 3.5126 and 1.7553 c/d, at 2/P and 1/P.",
+    "The target is Gaia DR3 5189519412216122496 (G 10.42, RUWE 3.11); the nearest Gaia neighbour is G 19.62 at 16.2\". The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
