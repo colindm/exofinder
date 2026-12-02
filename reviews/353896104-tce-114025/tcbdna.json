@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "PDCSAP shows the three 114.025282 d dips; SAP does not. With a quadratic baseline over +-1.2 d, PDCSAP gives 3117, 5738 and 2175 ppm at the S16, S20 and S24 events, while SAP gives 128, 25 and 327 ppm, and SAP_BKG changes by less than 15 e-/s at each. Off the ephemeris, a 5.24 h box slid along the 15 PDCSAP sectors (robust sigma 706 ppm) finds deeper dips, from 8425 to 13855 ppm in S18, S20, S23 and S26. The events also disagree with each other: 5633 and 2070 ppm in the triage fold (+-234-269), about 10 sigma apart.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 7608 ppm, 5.24 h, b 0.99, fit SNR 11.6, Rp 12.14 Re; centroid 2.9\" +- 3.4\" from the TIC position; SPOC rated 1 of 2 difference images good.",
+    "Triage fold: 3704 +- 142 ppm, about half SPOC's fitted depth; triage events 3069, 5633, 2070 ppm. My PSF fit for the S20 event gives -1377 ppm (no dip) at the target.",
+    "BLS power is 26.6 at 114.03 d, against 39.4 at 129.80 d upright and 55.8 at 211.30 d inverted.",
+    "Star: TYC 3915-00832-1, Gaia DR3 2152585519392750592, G 11.99, Teff 5460 K, 212 pc, RUWE 1.05; TIC 0.82 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
