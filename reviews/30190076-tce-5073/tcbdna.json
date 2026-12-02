@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The 5.072956 d signal comes from a fainter star about 15\" west of the target. It recurs in all 29 2-min sectors (local-baseline depths 496-2292 ppm in PDCSAP, 636-1704 in SAP). Of my eight per-sector PSF fits, four (S39, S93, S94, S97) place the source 13.5-16.5\" west, within 2\" of Gaia DR3 4655362021932161536 (G 17.20, 14.7\" from the target); summed over all eight the target fits worse by dchi2 189. At 4.73 mag fainter than the G 12.47 target, that star would need an eclipse depth of about 10.6%, which eclipsing binaries can have. The target lies toward the LMC, where the field is crowded.",
+  "evidence": [
+    "SPOC TCE 02 (S1-S96) reports 1239 ppm, 3.76 h, b 0.10, fit SNR 16.7 and Rp 3.56 Re; SPOC rated none of its 27 difference images good, and its centroid is 11.9\" +- 5.3\" from the TIC position.",
+    "The triage fold (0.94 d running-median detrend) gives 1356 +- 41 ppm, sector depths of 24-2345 ppm, and odd and even depths of 1473 and 1231 ppm; its BLS also finds a separate 0.8255 d periodicity in the aperture.",
+    "The target is Gaia DR3 4655361957497456128 (G 12.47, RUWE 1.02) at RA 73.67, Dec -69.44. PDC's crowding factor (CROWDSAP) is 0.60-0.89 across sectors. ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
