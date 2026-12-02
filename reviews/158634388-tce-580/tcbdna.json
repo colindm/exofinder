@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "KIC 7351433 is a delta Scuti-type pulsator with modes at 19.0365, 21.1109 and 14.1834 c/d (up to 3604 ppm). Two modes sit on harmonics of 1/P for this 0.579558 d TCE: 8.6247 c/d is 4.999/P (1544 ppm) and 17.234 c/d is 9.988/P (310 ppm). Sinusoids at k/P give 1437 ppm at k = 5 but 121, 179, 23 and 12 ppm for k = 1-4, where a 1050 ppm, 1.52 h box predicts 225, 212, 191 and 164. After I prewhitened the 15 strongest modes between 3 and 40 c/d, a PDCSAP fold against the local baseline fell from 1410 to 306 ppm, against a standard deviation of 158 ppm and a maximum of 283 ppm at other phases.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-55): 695 ppm, 1.52 h, b 0.10, fit SNR 10.0, Rp 6.22 Re; centroid 1.1\" +- 2.5\" from the TIC position.",
+    "Triage fold (S40, S41, S53-S55): 1050 +- 48 ppm; odd 1106, even 994. Phase 0.5 is 661 ppm brighter than the baseline, and BLS peaks at 0.34784 d as high inverted (31.1) as upright (30.8).",
+    "Star: TYC 3129-00455-1, Gaia DR3 2102922778188706944, G 10.20, 569 pc, RUWE 1.07; TIC 2.30 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
