@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 84383 (Gaia Teff 6700 K, TIC 2.25 Rsun) pulsates in a group of modes near 1 c/d, and SPOC found three TCEs inside that group: 0.940183, 0.941447 and this 0.936587 d one (1/P = 1.0677 c/d). The periodogram has 1.0486 (113 ppm), 1.1099 (101), 1.0136 (75), 1.0790 (42) and 2.1271 c/d (62). Sinusoids fitted at k/P give 62, 48, 13 and 13 ppm for k = 1-4, where a 66 ppm, 2.5 h box gives 14, 14, 12 and 10, and the fold dips 119 ppm at phase 0.43 (SNR 22.1) against 66 ppm at phase 0. 49 of the 74 events (66%) are positive; chi2 is 619 for 73 dof.",
+  "evidence": [
+    "SPOC TCE 03 (sectors 1-69): SPOC fit 106 ppm (my fold: 66), 2.50 h, b 0.50, fit SNR 11.7, Rp 2.42 Re. TCE 01: 0.940183 d, 95 ppm; TCE 02: 0.941447 d, 106 ppm.",
+    "Triage fold (0.75 d running median; S12, S39, S66): 66 +- 5 ppm; per-sector depths 51, 71, 76 ppm; odd 75, even 58 (+-7). Phase 0.5 is 82 ppm brighter.",
+    "BLS 0.3-15 d: 24.9 at 0.93780 d (light curve) and 24.8 at 0.47133 d (inverted), against 19.2 and 13.1 at P.",
+    "Star: Gaia DR3 5951420462822602496, G 7.48, 105 pc, RUWE 0.85; TIC 1.46 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
