@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Sinusoids fitted at k/P for this 0.565430 d TCE give 137, 149, 25 and 36 ppm for k = 1-4, where a 426 ppm, 1.51 h box predicts 93, 87, 78 and 67. The local noise at k = 3 is 9 ppm, so that term is 6 sigma short of a box. Prewhitening the light curve picks up peaks near 1/P (1.7684 c/d, 154 ppm) and 2/P (3.5379 c/d, 133 ppm), which a smooth wave at P and 2P would produce. The A star (Teff 9640 K) also pulsates strongly, 1811 ppm at 33.6539 c/d with many modes at 13-39 c/d, and Gaia flags it as an astrometric binary (RUWE 5.1), so the wave may come from either component.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-36): 386 ppm, 1.51 h, b 0.90, fit SNR 9.3, Rp 3.32 Re; centroid 2.2\" +- 3.5\" from the TIC position; SPOC rated 2 of 2 difference images good.",
+    "Triage fold (S34, S35): 426 +- 38 ppm; odd 460, even 393; phase 0.5 shows 17 ppm. After removing the 10 strongest pulsation modes the fold is 388 +- 19 ppm with a 116 ppm spread at other phases.",
+    "Star: TYC 8136-05019-1, Gaia DR3 5520009376045233280, G 9.82, 359 pc; TIC 1.50 Rsun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
