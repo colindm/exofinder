@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "At 1.003118 d the fold is dominated by a near-sinusoidal variation at twice the fold frequency on a hot star (TIC Teff 12700 K). Sinusoids fitted at k/P give 118, 692, 8 and 19 ppm for k = 1-4, where a 684 ppm, 4.09 h box predicts 221, 191, 145 and 92; the periodogram peak is 708 ppm at 1.9884 c/d. The fold at phase 0.5 is 679 ppm deep, against 684 ppm at the ephemeris. Over the 7 sectors used, depths run from 114 to 1449 ppm (chi2 443 for 6 dof), and the fold shows bumps at SNR 34.0. SPOC found five TCEs on this star, at 0.4725, 1.0031, 2.0089, 3.2109 and 4.0180 d.",
+  "evidence": [
+    "This is SPOC's TCE 05 (S1-S96), the 1.0031 d one: 897 ppm, 4.09 h, b 0.90, fit SNR 10.5, a/R* 1.33 and Rp 3.37 Re.",
+    "The periodogram also has 601 and 503 ppm peaks at 8.4596 and 8.2963 c/d. BLS power peaks at 0.50189 d (43.7 upright, 41.6 inverted), against 26.2 and 27.3 at the TCE period.",
+    "The target is TYC 7136-00842-1 (Gaia DR3 5642172028502379136, G 9.68, RUWE 1.05); the nearest Gaia neighbour is G 17.83 at 13.2\". The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
