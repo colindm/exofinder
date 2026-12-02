@@ -1,0 +1,10 @@
+{
+  "verdict": "unsure",
+  "summary": "The S80 light curve shows a transit-like signal of about 2.5 Re for HIP 93690 (K star, 68.6 pc), and the pixels do not settle the host. The six events give 251-442 ppm (chi2 7 for 5 dof), odd 366 and even 379 ppm, no secondary, and 347-352 ppm whether summed in the SPOC aperture or within 3.5 px. SPOC's centroid is 9.1\" +- 2.6\" off target, and my PSF fit puts the source 14\" SW (target worse by dchi2 48.7); the only Gaia star that fits nearly as well (dchi2 4.0) is G 19.78, over 10 mag below the target and too faint. The in/out difference image is a dipole, the pattern image motion produces.",
+  "evidence": [
+    "SPOC TCE 01 (S80 only) reports 363 ppm, 3.77 h, b 0.40, fit SNR 9.7 and its own Rp 2.34 Re. The 3.77 h duration is 1.18 times the longest central transit at 2.563 d for the TIC star (1.21 Rsun, 0.84 Msun).",
+    "Target Gaia DR3 4205403419598177152: G 9.13, RUWE 3.02 (a poor single-star fit). The nearest star bright enough to matter is G 15.35 at 6.5\"; putting the source there fits worse than the best position by dchi2 31.5. ExoFOP was not checked (triage catalog step failed).",
+    "A second sector, or ground photometry resolving 15\", would settle where the dip is."
+  ],
+  "model": "claude-opus-5-5"
+}
