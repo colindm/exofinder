@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "S47 is the only one of five covered 47.265613 d events that dips in both PDCSAP and SAP. With a quadratic baseline over +-1.5 d, PDCSAP gives 3195, 2218, 504, -114 and 335 ppm at the S47, S59, S60, S73 and S79 epochs, and SAP gives 3260, -199, 97, -97 and 46 ppm. The S59 and S60 values appear only after PDC's correction, and S73 and S79 are near zero in both. One event cannot establish a 47.27 d period. The TIC lists a contamination ratio of 0.54, with a G 10.59 star 17.8\" from the G 9.81 target, and the 9.39 h duration is 1.30 times the longest central transit (7.21 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-60): 1488 ppm, 9.39 h, b 0.06, fit SNR 9.5, Rp 4.37 Re; centroid 39.9\" +- 32.4\" from the TIC position; SPOC rated 0 of 2 difference images good.",
+    "Triage (2.35 d detrending window): events 1959, 2843, 310, -250, 962 ppm. The box at phase 0.58 gives SNR 23.2, against 29.7 at the fold. BLS power is 27.3 at P and 49.3 at 97.67 d.",
+    "ExoFOP lists one CTOI here, 289947860.01 (8.29 d, 4841 ppm, from S19, period marked uncertain); its period differs from this TCE's 47.27 d.",
+    "Star: TYC 4533-01307-1, Gaia DR3 1141273759458937728, G 9.81, Teff 5720 K, 119 pc, RUWE 1.03; TIC 1.12 Rsun."
+  ],
+  "model": "claude-opus-5-5"
+}
