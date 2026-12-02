@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "This is TOI-2072.01 (TIC 900715901, a TIC duplicate of 371790428; TFOPWG PC since 2020), missed by the TOI cross-match. Host is a 3 arcsec co-moving M-dwarf pair at 39 pc (G 12.7 + 13.6). In 7 SPOC sectors I find a flat-bottomed 821 ppm, 1.48 h transit whose duration matches the M-dwarf density, consistent odd/even and per-transit depths, no secondary, no variability, and difference images that put the dimming on the pair in every sector. TESS cannot split A from B, but on either star Rp ~1.4 Re. Nothing in TESS rules it out; ground follow-up is blended and inconclusive.",
+  "evidence": [
+    "Identity: SIMBAD lists TOI-2072.01 at this position; ExoFOP TOI-2072.01 is on TIC 900715901 (flagged DUPLICATE of 371790428, which is SPLIT), P=3.167981 d, 970 ppm, TFOPWG=PC, notes 'low snr; multiple stars in pixel; possible stellar variability'.",
+    "Host: LSPM J1135+7532 A+B, Gaia DR3 1079565834014085632 (G 12.70) and 1079565834013188864 (G 13.61), 3.0 arcsec apart, plx 25.63 and 25.55 mas, same proper motion: physical pair, unresolved by TESS. RUWE 1.54 and 1.60 for both. No NSS or variability flags.",
+    "SPOC 120 s LCs S40,41,47,48,60,74,75: BLS top peak P=3.16800 d, refined P=3.167986, t0=2391.6146 BTJD; combined depth 821 ppm (PDCSAP, CROWDSAP 0.68 removes B), T14 1.48 h, ingress 0.10 h; V-shape fit worse by dchi2 +14.",
+    "Per-sector PDCSAP depth (ppm): S40 548+-175, S41 1425+-196, S47 980+-189, S48 677+-220, S60 961+-191, S74 1045+-198, S75 297+-244; 49 per-transit depths have chi2 52.9/49 about the mean, no transit missing or shifted (t0 offset -1.9 min).",
+    "Odd 858+-106 vs even 790+-109 ppm. Phase 0.5: -66+-65 ppm. Box scan of all phases: no dip anywhere else above 3 sigma (strongest other features are +300 ppm brightenings from detrending noise). BLS peaks at P/2 and 2P are harmonics of P.",
+    "Duration vs star: a/R*=15.5 for 0.42 Msun, 0.44 Rsun gives max central T14 1.57 h; observed 1.48 h implies stellar density 8.3 g/cc vs 7.0 expected, i.e. a near-central transit of the M dwarf, not a giant or a blended background star.",
+    "Radius: 821 ppm on A (0.44 Rsun) gives 1.4 Re; if instead on B (31% of the pair's flux, ~0.3 Rsun) the SAP depth of ~530 ppm implies ~1700 ppm true depth and ~1.35 Re. Planet-sized either way.",
+    "Pixels: per-transit difference images in all 7 sectors peak in the pixel holding A+B (S41 S/N 6.9 and 6.2 in the two target pixels, S47 4.1, S48 4.1); TIC 371790429 (G 15.0, 55 arcsec) is outside every aperture, no excess. Flux-weighted centroid shift in-out <0.06 arcsec, <=2.8 sigma, all sectors.",
+    "Variability: Lomb-Scargle on flattened flux peaks at 14.4 d with power 0.0013 (noise level); no power at P or P/2 (0.0001). The pipeline's 'stellar wave' at P is 166 ppm, below control periods.",
+    "Ground follow-up on ExoFOP (OAA 0.4m 2020-11, 2022-01 x2; LCO 1m 2021-03, 2022-01; KeplerCam 2021-01; CMO 0.6m 2021-10): all apertures blend A and B; tentative 2-5 ppt events, one 0.4 ppt detection, one LCO run suggests B; nothing cleared or refuted. Gemini speckle 2021 and 3 TRES spectra exist.",
+    "Caveats: which of A/B hosts the transit is undetermined (depth too shallow for a TESS centroid at 3 arcsec), and both RUWEs are mildly elevated; a short-period EB on a faint unresolved third star cannot be excluded from TESS alone but would need to survive the Gemini speckle limits."
+  ],
+  "model": "claude-fable-5-1"
+}
