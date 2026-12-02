@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The TCE period P = 0.324292 d coincides with a trough of a spot-rotation signal. The target is V0444 Tau, a UV Ceti-type flare star (G 14.52, 139 pc), with a G 15.66 star 1.4\" away. The light curve has two separate periodicities: 5443 ppm at 1.4823 c/d (0.675 d; BLS 0.67466 d, 57.2 upright and 61.8 inverted), and 1202 ppm at 3.0849 c/d (1/P) with 1559 ppm at 6.1672 c/d (2/P). Sinusoids fitted at exactly k/P give 1179, 1486, 54 and 60 ppm for k = 1-4, where a 3277 ppm, 1.14 h box predicts 926, 830, 683 and 503. Sector depths drift from 2430 to 4395 ppm (chi2 45 for 4 dof).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 2-72): 1504 ppm, 1.14 h, b 0.50, fit SNR 11.4, Rp 3.99 Re; centroid 2.0\" +- 2.6\" from the TIC position.",
+    "The triage fold (S42-S44, S70, S71) gives 3277 +- 108 ppm; odd 3482, even 3079. The same box at phase 0.95 gives SNR 28.5, against 30.4 at the ephemeris.",
+    "The 0.675 d and 0.324 d periods may come from the two stars of the 1.4\" pair. The Gaia DR3 source is 70035351636365824, with RUWE 1.49. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
