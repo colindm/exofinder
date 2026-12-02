@@ -1,0 +1,11 @@
+{
+  "verdict": "planet-like",
+  "summary": "A possible 1.5 Earth-radius ultra-short-period planet at 0.717661 d around a G/K star (Gaia Teff 5410 K, TIC 0.84 Rsun, 143 pc). My fold is 267 +- 28 ppm; sector depths S11 310, S12 234, S13 267 ppm have chi2 1.1 for 2 dof, SAP gives 228, 238 and 257 ppm, odd and even depths are 310 and 227 +- 40, and 83% of 84 events are positive. A box at 181 other (overlapping) phases scatters by 48 ppm against 263 ppm at phase 0, BLS scores 9.1 at P against 3.9 for the inverted light curve, and the 1.44 h duration matches a central transit at a/R* 3.9. My difference images fit the target within dchi2 2.1.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-13; 2-min data in S11-S13): 295 ppm, 1.44 h, b 0.49 with its a/R* 3.47, fit SNR 8.4, Rp 1.55 Re. SPOC rated 3 of 3 difference images good; its centroid is 4.7\" +- 4.7\" from the TIC position.",
+    "Phase 0.5: -41 ppm; strongest other dip in the phase scan SNR 3.6. At k/P amplitudes 17-49 ppm for k = 1-8 against 18-44 for a box. On the light curve only, BLS over 0.3-15 d tops at 13.1 at 14.38 d, close to the 13.7 d TESS orbit.",
+    "Periodogram: 0.1383 (219 ppm), 0.2737 (154), 0.7264 (144) c/d, all far from 1/P = 1.3934 c/d. Flares clip 2-4% of points per sector.",
+    "Star: Gaia DR3 5201711037661775104, G 11.26, RUWE 0.86; TIC 0.94 Msun, a/R* 3.9. The nearest Gaia source, G 18.54 at 12.6\", would need a 20% eclipse. ExoFOP lists no TOI, CTOI, imaging or spectra."
+  ],
+  "model": "claude-opus-5-5"
+}
