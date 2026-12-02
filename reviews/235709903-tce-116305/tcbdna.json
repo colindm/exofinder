@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 116.31 d events appear in PDCSAP but not in the simple-aperture flux from the same pixels. Against local baselines the five events give 630, 571, 1893, 315 and 163 ppm in PDCSAP but -347, 334, -121, 71 and -35 ppm in SAP (+-84-106); the deepest, at BTJD 2581.00 (S47), has only 201 points before it in its sector. An 8.5 h box slid across all 16 sectors gives a robust scatter of 254 ppm and 291 off-ephemeris positions at 500 ppm or more (up to 3498 ppm), so PDCSAP dips of 163-1893 ppm fall within that range. The 8.55 h duration is 1.20 times the longest central transit (7.15 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-50): 1212 ppm, 8.55 h, b 0.12, fit SNR 9.9, Rp 2.51 Re. SPOC rated 0 of 3 difference images good; centroid 15.5\" +- 11.0\". vet.py could not measure centroids (transit not visible in the pixels).",
+    "Triage fold (2.14 d running median, a different baseline): 657 +- 46 ppm; per event 725, 429, 1611, -19, 831 ppm; odd 1164, even 384 (+-58-73). BLS 0.3-349 d: top 20.6 at 136.1 d, 15.4 at P; inverted light curve top 32.7 at 125.2 d, 17.0 at P.",
+    "My difference images (2-min sectors with events: S21, S25, S47, S51, S85): fitted at the target's PSF, S47 and S51 brighten in transit (-554 and -576 ppm), and the target fits worse than the combined best point by dchi2 451.",
+    "Star: Gaia DR3 1706063818604556160, G 11.26, 90 pc, Teff 4680 K, RUWE 0.89; TIC 0.73 Rsun, 0.74 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
