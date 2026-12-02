@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The TCE period P = 0.966006 d coincides with variability of this F star: the periodogram has close peaks of 90 ppm at 0.9474 c/d and 65 ppm at 1.0356 c/d, the second within 0.0004 c/d of 1/P, as gamma Dor pulsation or evolving spots would produce. The fold depth changes sign between sectors, from -83 to 208 ppm (uncertainties 15-19 ppm; chi2 559 for 31 dof), and is negative in 5 of 32 sectors (S35-S38, S12). A sinusoid fitted at exactly 1/P gives 35 ppm (noise 4) where a 3.36 h box of the 66 ppm fold depth predicts 19; the duration is 1.11 times the central maximum (3.02 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96): 43 ppm, 3.36 h, b 0.90, fit SNR 10.9, Rp 1.40 Re; centroid 2.9\" +- 3.6\" from the TIC position. SPOC TCEs 02 and 03, both near 11.589 d, were masked here.",
+    "Triage fold (32 sectors): 66 +- 3 ppm; odd 72, even 61; 60% of 605 events positive, chi2 3892 for 604 dof. BLS finds 1.0555 d upright (17.7) and 0.96565 d inverted (18.2).",
+    "Star: TYC 8548-00173-1, Gaia DR3 5483263594366471936, G 9.26, Teff 6640 K, 208 pc, RUWE 1.59. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
