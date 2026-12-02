@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "On this delta Scuti star (Teff 7170 K, TIC radius 2.25 Rsun) the 0.764963 d dip falls at the trough of a smooth variation. Triage's k/P sinusoids give 607 ppm for k = 1, where a 729 ppm, 1.5 h box predicts 118, and 1-11 ppm for k = 3-5, where it predicts 108-89. The strongest periodogram peak per sector is a 580-685 ppm sinusoid at 1.303-1.304 c/d, near 1/P (1.3073), plus modes at 16.04, 17.62, 18.58 and 29.67 c/d. Removing 10 modes per sector takes my fold from 711 +- 30 to 79 +- 22 ppm (S15) and from 861 +- 35 to 108 +- 25 ppm (S75), SNR 3.6 and 4.3, while other phases reach 6.2 and 4.3.",
+  "evidence": [
+    "SPOC TCE 01 (S14-S78) reports 296 ppm, 1.50 h, b 0.90, fit SNR 7.4 and Rp 4.42 Re, with a/R* 2.08; its centroid is 10.3\" +- 4.5\" from the TIC position.",
+    "The triage fold (both sectors, 0.75 d median, SNR 29.5) has its strongest other dip at phase 0.95, SNR 27.0, and its strongest bump at SNR 24.7. SPOC's 296 ppm against triage's 729 ppm reflects their different handling of the variation.",
+    "The target is TYC 4180-01370-1 (Gaia DR3 1617611956440767232, G 9.65, RUWE 2.11); the nearest Gaia neighbour is G 20.88 at 14.3\". The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
