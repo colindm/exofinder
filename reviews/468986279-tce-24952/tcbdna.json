@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 24.952237 d dip appears in PDCSAP but not in the uncorrected SAP flux. With a quadratic baseline, the five covered epochs give PDCSAP 393, 259, 321, 373 and 19 ppm but SAP -54 +- 9, 412 +- 551, 36 +- 17, 82 +- 32 and 51 +- 64 ppm. Where SAP is well measured (three epochs, errors 9-32 ppm), it shows no 300 ppm dip, so the dip is most likely produced by the PDC correction of this bright, saturated star. The triage fold's own four events also disagree (chi2 492 for 3 dof), and BLS peaks at 72.4 d upright and 68.5 d inverted, above its power at P.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96): 207 ppm, 4.78 h, b 0.48, fit SNR 7.8, Rp 2.03 Re; SPOC rated none of 3 difference images good (centroid 12.2\" +- 11.0\"). Its TCE 02 (113.629 d) was masked here. Epochs: BTJD 1504.68-3700.47.",
+    "The triage fold (S7, S34, S61, S72, S88, its own 1.2 d detrend) gives 238 +- 11 ppm, with sector depths of -198 to 461 ppm. My per-event errors come from the scatter of out-of-event blocks of the same length.",
+    "The triage catalog queries failed on a network error, so I did not check Gaia neighbours or ExoFOP; I expect a dip seen only in PDCSAP to be unaffected by them. The star is TIC 468986279 (Tmag 5.46)."
+  ],
+  "model": "claude-opus-5-5"
+}
