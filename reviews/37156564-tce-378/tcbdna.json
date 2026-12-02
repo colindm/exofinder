@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The PSF fit to the 0.377927 d dip prefers a G 19.82 star 12.0\" from the target over the target. The target is a G 16.13 M dwarf (Teff 3430 K) 4.9\" from a G 13.47 star that contributes most of the aperture flux. Summed over S98 and S107, my best PSF position is E-7.5\" N-15.0\"; the G 19.82 star is 4.6 above it in delta-chi2, the target 31.9 and the bright neighbour 37.7. The PDCSAP depth (11829 ppm) is relative to the target alone after crowding correction, about 0.1% of the whole aperture, and from RP the G 19.82 star would need a 48% eclipse, which an eclipsing binary can produce.",
+  "evidence": [
+    "SPOC TCE 01 (S98): 15223 ppm, 0.49 h, b 0.10, fit SNR 8.2, Rp 6.24 Re; centroid 4.3\" +- 3.6\" from the TIC position.",
+    "Triage fold (S98, S107): 11829 +- 1202 ppm (SNR 9.8); S98 13515, S107 8660 ppm; odd 12633, even 11055 (+-1688-1710); 73% of 148 events positive. The event depths scatter beyond their errors (chi2 673 for 147 dof).",
+    "The light curve has a 0.3552 c/d variation (36899 ppm semi-amplitude), and BLS on the inverted light curve peaks at 14.63 d (power 64.5).",
+    "Target: Gaia DR3 2913044496020299520, 221 pc, RUWE 0.98; TIC 0.50 Rsun. ExoFOP has no TOI or CTOI entry for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
