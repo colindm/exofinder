@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 103359 (Gaia Teff 6870 K, TIC 2.20 Rsun, Tmag 5.5) pulsates at several frequencies near 1/P, and SPOC found four TCEs between 0.6513 and 0.6562 d, near them. The periodogram has 1.5147 (203 ppm), 1.5573 (139) and 1.4531 c/d (79) around 1/P = 1.5343 for vet.py's 0.651773 d, plus 3.1723 and 6.1046 c/d. Folded at P the depth changes sign between sectors: 454, -87, 280, 40, -40, 298, -240 and 417 ppm in S15, S16, S55, S56, S75, S76, S82 and S83 (+-8-9; chi2 6437 for 7 dof). BLS tops are higher on the inverted light curve (85.4 at 0.66015 d) than on the light curve (75.6 at 0.65783 d).",
+  "evidence": [
+    "SPOC s0014-s0078 run (S82, S83 are later): TCEs 01 and 02 both at 0.655435 d (different epochs), 0.656224 d, and TCE 04 at 0.651315 d (this one: 174 ppm, 2.46 h, b 0.90, fit SNR 8.0), which vet.py refined to 0.651773 d. SPOC rated 1 of 6 difference images good.",
+    "Triage fold (0.75 d running median): 143 +- 3 ppm (formal; the scatter is far larger); odd 143, even 142; 61% of 312 events positive, chi2 18798 for 311 dof. At k/P: 65, 35, 3, 20 ppm for k = 1-4 against 43, 38, 30, 21 for a box.",
+    "BLS at P: 35.5 for the light curve, 26.8 inverted. Phase scan: another dip of 132 ppm at phase 0.95 (SNR 44.7) and a brightening at SNR 38.0.",
+    "Star: Gaia DR3 2169756798645092992, G 5.75, 51 pc, RUWE 0.88; TIC 1.48 Msun. A G 12.39 M dwarf 6.9\" away would need a 3.1% eclipse (from RP). ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
