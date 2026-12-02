@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.311961 d TCE period matches the 7.5 h rotation of this faint M dwarf (G 17.12, TIC 0.37 Rsun). The periodogram's top peak is 3.1988 c/d at 8755 ppm semi-amplitude, 0.2% from 1/P = 3.2055 c/d, and BLS on the inverted light curve peaks at 0.31246 d (11.4). A sinusoid fitted at 1/P has 7916 ppm, 2.6 times the 3061 ppm a 0.92 h box of the 12825 ppm fold depth would give, and phase 0.5 is 4593 ppm brighter than the baseline. My PSF fits give 14678 ppm at the target in S69 but -578 ppm in S96. The 0.92 h duration is also 1.41 times the longest central transit (0.65 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96): 10610 ppm, 0.92 h, b 0.32, fit SNR 7.3, Rp 3.92 Re; centroid 8.8\" +- 3.8\" from the TIC position; SPOC rated 0 of 2 difference images good.",
+    "Triage fold (S69, S96): 12825 +- 1207 ppm; 78% of 133 events positive. The box at phase 0.05 gives 12557 ppm (SNR 10.4), against 10.6 at the fold.",
+    "The per-point scatter of the light curve is 67472 ppm. The only Gaia source within 60\" is G 20.63 at 50.0\".",
+    "Star: Gaia DR3 2382399396811530752, 233 pc, RUWE 1.02; TIC 0.36 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
