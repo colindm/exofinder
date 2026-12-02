@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The out-of-eclipse light curve shows ellipsoidal variation that implies a stellar companion. With the 1.472979 d eclipses and phase 0.5 masked, a two-harmonic fit to S33 gives a cos(4 pi phase) term of -2033 +- 18 ppm; at a/R* near 4.4 that implies roughly a tenth of the primary's mass, while a hot Jupiter would give about 10 ppm. Against a local baseline, phase 0.5 also dips by 1532 +- 185 ppm. The primary eclipse is flat-bottomed, 17000-18300 ppm deep, so on the A star (Teff 8020 K, TIC 1.54 Rsun) the companion is 22-23 Re (about 0.2 Rsun), like a low-mass M dwarf.",
+  "evidence": [
+    "SPOC TCE 01 (S33) reports 17022 ppm, 3.00 h, b 0.31, fit SNR 198.1 and Rp 20.90 Re; its centroid is 1.7\" +- 2.5\" from the TIC position. SPOC's TCE 02 at 0.736471 d (P/2) picks up the ellipsoidal variation.",
+    "Triage found 16 events (chi2 23 for 15 dof) with odd and even depths of 17054 and 17093 ppm; its unmasked periodogram's top peak is 4286 ppm at 1.3578 c/d, the 2/P term. The out-of-eclipse fit also has a 168 +- 12 ppm sin(2 pi phase) term.",
+    "The target is TYC 5975-02743-1 (Gaia DR3 2928845337117030272, G 10.11, RUWE 1.89, 346 pc); the nearest Gaia neighbour is G 20.78 at 9.9\". ExoFOP lists no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
