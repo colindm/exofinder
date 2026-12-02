@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The three covered 198.69 d events on this spotted M dwarf (TIC 0.50 Rsun; VSX rotational variable) give 2534, 1524 and 1075 ppm in PDCSAP against local baselines (+-258-322), within the range of the light curve's other half-day dips: the same 13.4 h box slid across all 22 sectors gives a robust scatter of 609 ppm and 665 off-ephemeris positions at 500 ppm or more. The 13.4 h duration is 2.0 times the longest central transit at 199 d (6.7 h). BLS power at P is 24.8 for the inverted light curve and 11.0 for the original.",
+  "evidence": [
+    "SPOC s0014-s0086 run: TCE 01 644.336 d (single-type, 5459 ppm, 4.13 h) and TCE 02 198.695 d (this one: 2201 ppm, 13.42 h, b 0.50, fit SNR 8.4). SPOC produced no usable difference images for TCE 02.",
+    "SAP per event: 2369, 1019, 1312 ppm (+-243-309). The S47 event starts 133 points into the sector with a scattered-light flag; the S54 one sits on a background change of -516 e/s. The S18 epoch falls in a gap. SPOC's 2201 ppm fit is deeper than all three.",
+    "The deepest off-ephemeris features in the scan are 23067 ppm at 3639.48 (S86) and 10870 ppm at 3624.12 (S85). BLS 0.3-596 d: light curve top 21.2 at 383.0 d; inverted top 31.4 at 101.9 d.",
+    "Star: Gaia DR3 2241760898864940416, G 14.02, 101 pc, Teff 3674 K, RUWE 1.00; Gaia flags it as variable (SOLAR_LIKE). My difference images place the S84 event on the target (within dchi2 13). ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
