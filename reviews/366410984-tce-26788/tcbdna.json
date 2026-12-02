@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "The deepest event (S71, 43045 ppm in PDCSAP) coincides with a +290 e-/s rise in SAP_BKG, 2.7 times the star's 107 e-/s, and my PSF fit puts it 50\" north, so I excluded it. The other three events give a 26.788277 d signal on this M dwarf (Gaia Teff 3590 K, TIC 0.43 Rsun, Tmag 15.05) at SNR 5.7, too low to support a candidate on its own. Without S71 a flare-clipped box gives 14109 +- 2480 ppm, and at 357 other phases the SNR has a standard deviation of 1.13 and reaches 3.5 at most. PSF fits on the target give 13206, 12488 and 12887 ppm in S61, S72 and S88, about 5.3 Re.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96): 25308 ppm, 3.56 h, b 0.04, fit SNR 8.2, Rp 6.93 Re; centroid 9.6\" +- 15.6\" from the TIC position; SPOC rated 0 of 2 difference images good.",
+    "Per event with a quadratic baseline over +-1 d (PDCSAP / SAP): S61 3298 / 5844 (+-3810-3861), S72 22916 / 19232 (+-4657-4875), S88 19383 / 14607 (+-4357-5174) ppm.",
+    "3.56 h is 1.15 times the longest central transit for TIC's 0.43 Rsun and 0.43 Msun (3.09 h). The brightest Gaia source within 60\", G 17.43 at 59.3\", would need a 10.1% eclipse (from RP) to give SPOC's depth.",
+    "Star: Gaia DR3 600774493447244416, G 16.21, 219 pc, RUWE 1.03. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
