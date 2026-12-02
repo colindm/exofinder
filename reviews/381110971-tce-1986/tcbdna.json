@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.986347 d signal on TYC 0639-00559-1 (Gaia Teff 6620 K, TIC 2.21 Rsun) has its power at P and P/2. The periodogram peaks at 0.5045 and 1.0106 c/d (176 and 174 ppm), near 1/P = 0.5034 and 2/P = 1.0069 c/d. Fitted amplitudes at k/P are 162, 152, 38, 27 and 13 ppm for k = 1-5; a box with 8.24 h duration and 469 ppm depth predicts 154, 132, 99, 62 and 25. The five sector depths range from 235 to 800 ppm (+-24-25; chi2 394 for 4 dof). The 8.24 h duration is 1.81 times the longest central transit (4.54 h), which SPOC's b 0.90 cannot give.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 2-72): 207 ppm, 8.24 h, b 0.90, fit SNR 10.5, Rp 3.64 Re; centroid 8.9\" +- 5.7\" from the TIC position; SPOC rated 5 of 5 difference images good.",
+    "Triage fold (S31, S42, S43, S70, S71): 469 +- 11 ppm; odd 498, even 439 (+-15-16, 2.7 sigma apart); 96% of 54 events positive, chi2 873 for 53 dof. Phase 0.5 is 222 ppm brighter than the baseline.",
+    "My PSF fits are best about 13\" south of the target, where Gaia lists no source; the nearest neighbour is G 17.45 at 28.4\", carrying about 0.15% of the flux.",
+    "Star: Gaia DR3 21710338126822016, G 10.38, 308 pc, RUWE 1.03; TIC 1.43 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
