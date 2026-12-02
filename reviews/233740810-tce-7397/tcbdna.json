@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "TYC 4214-00680-1 (Gaia Teff 7380 K) has six SPOC TCEs, of which this 7.397281 d one is TCE 05 (0.264353, 0.297405, 0.405382, 7.39728, 11.6133 and 113.598 d). BLS peaks at 0.41095 d both upright (72.8) and inverted (71.5), against 26.7 and 33.1 at P. A 1.87 h box at this ephemeris gives SNR 33.5, but the same box at phase 0.05 gives a deeper dip (1705 ppm, SNR 37.4) and the strongest bump reaches SNR 39.8. Depths in the 26 sectors with data (S15-S86) range from 246 to 2835 ppm (chi2 218 for 25 dof), and odd/even epochs give 1209/1719 ppm (+-57/65).",
+  "evidence": [
+    "SPOC TCE 05 (sectors 14-26): 1030 ppm, 1.87 h, b 0.45, fit SNR 9.8, Rp 5.86 Re; centroid 1.0\" +- 2.7\" from the TIC position; SPOC rated 11 of 12 difference images good.",
+    "With TCEs at 0.2644, 0.2974, 113.598 and 11.6133 d masked (the 0.4054 d one would mask too much of the orbit), the triage fold gives 1430 +- 43 ppm; 96% of 45 events are positive, chi2 403 for 44 dof.",
+    "My PSF fits put the S48 and S53 variation on the target (chi2 0.8 and 3.9 above the best position). The 1.87 h duration is 0.36 of the longest central transit (5.15 h).",
+    "Star: Gaia DR3 2159688781120992512, G 9.79, 297 pc, RUWE 1.02; TIC 1.74 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
