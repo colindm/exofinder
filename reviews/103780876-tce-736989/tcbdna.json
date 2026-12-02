@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The S10, S37 and S64 events at 736.989413 d on this rotational variable (VSX; SOLAR_LIKE in Gaia's classifier) give 99, 3359 and 645 ppm in PDCSAP and -1361, 820 and -6 ppm in SAP, with a quadratic baseline over +-2 d. Only S37 dips in both fluxes, and it is four times deeper in PDCSAP than in SAP, with SAP_BKG falling by 308 e-/s. The triage detrending gives 1144, 4948 and 386 ppm, so its 2064 ppm fold is dominated by S37. BLS on the inverted light curve peaks at 25.38 d (power 40.5, against 25.6 at P), and my PSF fit for S64 gives -953 ppm at the target, a flux increase.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-65): 1123 ppm, 8.14 h, b 0.54, fit SNR 8.8, Rp 3.08 Re; centroid 13.5\" +- 14.0\" from the TIC position; SPOC rated 1 of 2 difference images good.",
+    "Triage (2.04 d running detrending): fold 2064 +- 52 ppm; strongest bump at other phases SNR 29.1.",
+    "The 8.14 h duration is 0.55 of the longest central transit (14.69 h). BLS on the upright light curve gives 23.0 at P and 30.9 at 259.35 d.",
+    "Star: Gaia DR3 6183682364168436224, G 10.43, Teff 5700 K, 114 pc, RUWE 1.23; TIC 0.89 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
