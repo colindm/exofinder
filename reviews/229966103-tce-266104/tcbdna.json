@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 94860 (Gaia Teff 12000 K, G 7.12) is listed as a slowly pulsating B star by VSX and Gaia's variability classifier. BLS peaks at 1.98321 d both upright (186.0) and inverted (181.5), against 28.6 and 21.0 at P. At the four covered events (positive = dip) the depths are -18003, 15968, 5218 and -1928 ppm (+-407-490); the first coincides with a 1615 e-/s background rise. SPOC found six TCEs on this star, at 198.7, 231.0, 252.3, 266.1, 625.9 and 680.5 d. The same 7.33 h box at phase 0.25 gives a deeper dip (10283 ppm, SNR 48.9) than at the ephemeris (SNR 8.7).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-55): 621 ppm, 7.33 h, b 0.95, fit SNR 8.9, Rp 2.88 Re; centroid 0.4\" +- 2.5\" from the TIC position.",
+    "Triage fold with the other five TCEs masked: 1853 +- 214 ppm (SPOC fits 621). Phase 0.5 is 5283 ppm brighter than the baseline. The 7.33 h duration is 0.33 of the longest central transit (22.0 h).",
+    "Gaia neighbours within 30\" are G 16.5 or fainter, over 9 mag below the target, too faint to produce dips of this size.",
+    "Star: TYC 4217-00413-1, Gaia DR3 2239863176154130944, 254 pc, RUWE 1.10; TIC 2.79 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
