@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 23.167 d TCE on TOI-5814, an active rotational variable (VSX ROT; Gaia VARIABLE), coincides with a flare. Its first event, 3361.31 (S75), measures 3036 ppm in PDCSAP but 79 +- 139 ppm in SAP, and a 5448 ppm brightening (32 sigma) peaks 0.13 d later, so the PDCSAP dip is the detrending around that flare. The other two events give 957 / 740 ppm (S81, 3523.48) and 324 / -91 ppm (S82, 3546.64) in PDCSAP / SAP. With TOI 5814.01 masked, S81 and S82 contain off-ephemeris dips of 5143, 4561 and 3916 ppm, deeper than the three TCE events. TOI 5814.01 is SPOC's TCE 02 (6.25449 d).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 23.1671 d, 1601 ppm, 3.17 h, b 0.28, fit SNR 8.3. TCE 02: 6.25449 d, 966 ppm, fit SNR 9.3 = TOI 5814.01 (PC, ExoFOP: 6.254395 d, 1174 ppm, 'variable host; slight depth-aperture correlation').",
+    "Triage fold with TCE 02 masked (0.79 d running median; S81's event masked there by TCE 02's window): 1374 +- 133 ppm; S75 1798, S82 670 ppm. BLS power 0.3-70 d: top 36.2 at 24.69 d, 22.0 at P; inverted light curve 17.0 at P.",
+    "Noise test (3.17 h box, TOI 5814.01 masked, 67 d of data in S75, S81, S82): 52 dips and 54 brightenings above 3 sigma; brightenings of 32.2 sigma at 3361.44 and 10.1 sigma at 3339.88.",
+    "Star: Gaia DR3 2054644292068475136, G 10.99, 106 pc, Teff 5056 K, RUWE 1.04; TIC 0.83 Rsun. ExoFOP lists speckle and PHARO imaging and 2 spectra; its TOI 5814.01 depth is 1174 ppm against SPOC's 966."
+  ],
+  "model": "claude-opus-5-5"
+}
