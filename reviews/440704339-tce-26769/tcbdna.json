@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Of five covered 26.768574 d epochs only BTJD 2490.32 (S43) dips deeply, and it matches background over-subtraction. The other four epochs give -3251 to 5468 ppm (errors about 1520 ppm). In 20-minute bins around the event the drop in SAP flux tracks the rise in the background estimate, both scaled to the star's 256 e-/s: at the peak bin, 220549 ppm of drop against 238111 ppm of background excess. The flux-weighted centroid also moves 0.10 pixel in both axes (out-of-event rms 0.01). The star lies 1.8 deg from the ecliptic and S43 pointed along it, so a passing asteroid is the likely cause.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 42-46): 16572 ppm, 2.69 h, b 0.01, fit SNR 9.2, Rp 6.73 Re; SPOC rated none of 3 difference images good (centroid 27.8\" +- 11.8\").",
+    "Averaged over the 2.69 h window the event is 137250 ppm in PDCSAP and 131202 ppm in SAP, with no quality flags set. It accounts for the triage fold depth (28179 +- 680 ppm over S42-S44, S70, S71).",
+    "The triage catalog queries failed on a network error, so I did not check Gaia neighbours, run PSF fits or reach ExoFOP; I expect none of them to change a background-driven dip."
+  ],
+  "model": "claude-opus-5-5"
+}
