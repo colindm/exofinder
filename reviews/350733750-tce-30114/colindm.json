@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "Independent check of all 18 SPOC 2-min sectors for LP 25-136, a Tmag 11.8 M dwarf at 69 pc. The 30.114 d signal is recovered by a blind BLS and by the top single dips in 450 d of data, depth is constant 2019-2024, there is no secondary, no 2P signature, no momentum-dump or background coincidence, and difference images in 8 sectors put the dimming on the target's core pixels with no pull toward any Gaia neighbour. Nothing rules it out; the weaknesses are low SNR (red-noise-aware ~4-5 sigma), a short grazing-like duration (b~0.9), and an unresolved companion that TESS cannot exclude.",
+  "evidence": [
+    "Catalogs: LP 25-136 / LSPM J1910+7934, Gaia DR3 2294906583666460672, RUWE 1.06, no NSS entry; VSX ROT and Gaia VARIABLE only (few-mmag rotation). Nearest Gaia stars: G=21.6 at 31 arcsec, G=19.1 at 39 arcsec, G=16.2 at 57 arcsec. CROWDSAP 0.985-0.996.",
+    "Stack of 14 events: depth 916 +- 116 ppm (white noise, 7.9 sigma); SAP flux gives 958 ppm, so not a PDC artefact. Per-event depths scatter 821 ppm rms (about 1.9x white), giving an empirical stack of 914 +- 220 ppm (4.2 sigma): a real but marginal detection.",
+    "Blind BLS over 1-80 d on the flattened stitched light curve picks 30.1138 d as the top peak; 4 of the 5 strongest 1.57 h single dips in all 450 days of data (S18, S86, S47, S24) fall within 0.5 h of the predicted times.",
+    "Per-event depths (ppm): S14 -402, S18 2426, S20 474, S24 1450, S25 397, S26 1148, S40 1047, S41 951, S47 1740, S51 -385, S52 1380, S54 349, S85 418, S86 1798. No event within 1 d of a momentum dump; background at transit 0.4-1.8x median, no spikes.",
+    "Depth by year: 2019-20 934 +- 178 (6 events), 2021-22 835 +- 178 (6), 2024 1109 +- 308 (2): stable over 5 yr, so not a transient systematic.",
+    "Odd 1346 +- 195 vs even 677 +- 145 ppm with white errors (2.8 sigma) but only ~1.5 sigma with the empirical per-event scatter; no dip at 2P phases 0.25/0.75 (-82 +- 147, 111 +- 179 ppm), so no EB-at-2P signature.",
+    "Secondary at phase 0.5: -4 +- 114 ppm. vet.py strongest other dip SNR 3.5 at phase 0.58, below the 3.65 noise level.",
+    "Difference images (per-pixel linear detrend, in minus out) in S18,24,26,40,41,47,52,86: dimming in the target's 4 brightest pixels every sector; stacked diff centroid (+0.02,+0.40) px vs mean-image (+0.07,+0.16) px, under 9 arcsec. Neighbours sit 1.5-2.9 px away and never line up with the diff.",
+    "Shape/duration: 1201 +- 163 ppm in the central 0.4 h vs 531 +- 163 at 0.2-0.4 h; box depth peaks at 0.6 h width (1351 ppm), falls to 717 at 2.0 h, so the event is ~1.2-1.5 h. With a/R* 62, R*=0.53 the max central duration is 3.7 h, so b ~0.9: allowed, near-grazing. Rp ~1.7-2.0 Re.",
+    "Not excluded: a bound or unresolved companion within ~10 arcsec hosting a diluted eclipse (Gaia sees nothing to G~21 at 3-31 arcsec). Low-amplitude rotation (ptp 1-5 mmag per sector, no stable period) is too slow and weak to make 1.5 h dips.",
+    "Likely reason for no TOI: SNR near the 7.1 threshold with red noise, a 30 d period giving only 14 events, and one 2.4 sigma odd/even hint; none is a positive false-positive indicator."
+  ],
+  "model": "claude-fable-5-1"
+}
