@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The TCE signal is the minimum of a smooth variation in the light curve folded at 2.0986727 d. Its 20-bin means run from -1800 ppm near phase 0 to +1520 ppm near phase 0.68. Fitted per sector, the 1/P term ranges from 613 to 2999 ppm and the 2/P term from 467 to 784 ppm. Removing both per sector takes my fold from 1527 +- 83 to 174 +- 83 ppm (2.1 sigma), no more than the other phases of that fold (SNR -1.6 to 2.1). Triage's k = 1 and 2 terms (797 and 673 ppm) exceed a box's prediction (393 and 348 ppm), while k = 3 is 84 ppm against 281 ppm, as a smooth variation would produce.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S13) reports 713 ppm, 7.73 h, b 0.78, fit SNR 7.9, Rp 2.93 Re and a/R* 1.64; SPOC rated 1 of 9 difference images good.",
+    "Triage's ten sector depths (S1-S13 and S97, 1.93 d running median) run from -2010 to 3181 ppm (chi2 213.0 for 9 dof), and its inverted BLS power at P (9.5) is close to the upright (11.9).",
+    "The target is Gaia DR3 5211624165779826688 (G 14.68; Tmag 13.40, no TIC stellar parameters); the nearest Gaia neighbour is G 17.18 at 30.4\". ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
