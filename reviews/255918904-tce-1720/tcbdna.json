@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The out-of-eclipse light curve shows ellipsoidal variation that implies a companion of about a tenth of the primary's mass. With the 1.720122 d eclipses and phase 0.5 masked, a two-harmonic fit to S100-S103 gives a cos(4 pi phase) term of -1349 +- 157 ppm, maxima near quadrature; a planet at a/R* near 5 would give tens of ppm. Against a local baseline, phase 0.5 also dips by 1490 +- 416 ppm. My local fit of the eclipse, 20448 ppm and 3.0 h, implies about 21 Re (0.2 Rsun) on the TIC star (Teff 6215 K, 1.37 Rsun), comparable to a late M dwarf.",
+  "evidence": [
+    "SPOC TCE 01 (S103) reports 21609 ppm, 3.01 h, b 0.01, fit SNR 26.3 and Rp 20.46 Re; its centroid is 0.3\" +- 2.5\" from the TIC position, and its one difference image is rated good.",
+    "Triage gives 20979 +- 315 ppm over 51 events, sector depths of 17856-22201 ppm, and odd and even depths of 21918 and 20173 ppm. Its unmasked periodogram's top peak is 4877 ppm at 1.1625 c/d (2/P).",
+    "Gaia via MAST lists a brighter star (G 13.49) 9.7\" away and a G 17.71 star at 4.2\"; the target is G 14.45, RUWE 1.00, about 1350 pc. ExoFOP timed out and was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
