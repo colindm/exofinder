@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The light curve of TYC 4205-00396-1 has many dips the size of the seven 95.841332 d events. SPOC found six TCEs on this star (2.09 d twice, 18.13, 59.59, 62.41, 95.84 d; 41-449 ppm), and BLS peaks at 1.0449 d both upright (45.0) and inverted (64.2). A 3.62 h box slid along all 31 sectors (robust sigma 170 ppm) reaches 400 ppm or more at 193 positions away from the ephemeris, and 500 or more at 44, up to 1413 ppm; at the seven events this scan, on its own baseline, gives 90-653 ppm. The longest central transit across the 3.18 Rsun star is 23.7 h; 3.62 h is 0.15 of that.",
+  "evidence": [
+    "SPOC TCE 06 (sectors 14-86): 449 ppm, 3.62 h, b 0.72, fit SNR 9.6, Rp 7.27 Re; centroid 7.9\" +- 3.8\" from the TIC position; SPOC rated 5 of 7 difference images good.",
+    "Triage fold with TCEs 3-5 masked: 374 +- 19 ppm; events 155-623 ppm (+-51-52), two with SAP_BKG rises of 220 and 939 e-/s; odd 443, even 321. The box at other phases reaches SNR 12.7. BLS power at P is 12.9, against 45.0 at 1.04486 d.",
+    "Star: TYC 4205-00396-1, Gaia DR3 2159169571114480640, G 8.45, Teff 6540 K, 234 pc, RUWE 0.84; TIC 1.39 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
