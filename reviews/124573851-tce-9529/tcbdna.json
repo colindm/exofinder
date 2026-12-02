@@ -1,0 +1,11 @@
+{
+  "verdict": "planet-like",
+  "summary": "This 9.529246 d TCE on TOI-669 (Teff 5820 K, 0.99 Rsun, 142 pc) is a candidate second planet beside the confirmed TOI-669 b (3.945 d). With TOI-669 b masked and flares clipped, a 2.89 h box gives 482 +- 38 ppm in PDCSAP (SNR 12.8) and 421 +- 40 ppm in SAP; at 155 other phases the box has SNR spread 1.15, maximum 2.7,; phase 0.5 is at -4 ppm. All ten events are positive in PDCSAP (246-781 ppm), including the consecutive epochs 74-76 and 151-153, so the period is P rather than 2P. Odd and even epochs give 567 and 423 ppm, 1.9 sigma apart. The 482 ppm depth corresponds to about 2.4 Re.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 1-96): 501 ppm, 2.89 h, b 0.90, fit SNR 9.0, Rp 2.59 Re. TCE 01 (3.94514 d, 642 ppm) is TOI-669 b (TOI 669.01, a confirmed planet). Period ratio 9.529/3.945 = 2.415.",
+    "Triage fold (S9, S35, S62, S89): 448 +- 45 ppm; sectors 482, 174, 613, 470 ppm (chi2 13.4 for 3 dof). The 2.89 h duration is 0.76 times the central maximum (3.81 h).",
+    "ExoFOP: 'Alopeke and NIRC2 imaging reach delta 5.4-7.6 mag at 0.5\"; 17 spectra. Gaia sources within 60\" are G 15.1-20.8 and would need eclipses of at least 2.3% (from RP, for the 448 ppm triage fold).",
+    "Star: Gaia DR3 3777506754255516800, G 10.64, RUWE 0.93; TIC 1.0 Msun."
+  ],
+  "model": "claude-opus-5-5"
+}
