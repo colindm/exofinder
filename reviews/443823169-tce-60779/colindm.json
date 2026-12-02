@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "Same star and signal as TOI-6981.01 (TFOPWG PC, alerted 2024-05-30): the ExoFOP epoch BTJD 2559.05 is the S46 event and its 425.45 d period is exactly 7 x 60.779 d, so the pipeline's TOI match missed it; this candidate duplicates a known TOI. In the data: 3 transits (S46, S61, S88) of 3600-6100 ppm, 2.4 h, flat-bottomed, on the ephemeris; difference images put the dimming on the target in all 3 sectors and exclude the 10 arcsec neighbour; no shorter alias fits; no secondary. Nothing rules out a 2.1 Re planet on this M5 dwarf; Gaia RUWE 1.5 leaves an unresolved companion possible.",
+  "evidence": [
+    "Known: SIMBAD and ExoFOP list TIC 443823169 as TOI-6981.01 (PC/PC, alerted 2024-05-30, spoc-s01-s72): epoch 2459559.05 = our S46 event, P 425.45 d = 7 x 60.779 d, depth 4753 ppm, 2.95 h; 5 imaging, 5 spectroscopy, 4 time-series obs filed. The pipeline's TOI filter missed the 7x alias.",
+    "Star: LSPM J0804+1116, M5V, 25.5 pc, Tmag 11.66, PM -166/-39 mas/yr; Gaia DR3 RUWE 1.50, astrometric excess noise 0.35 mas at 47 sigma: an unresolved companion is possible and photometry alone cannot exclude it.",
+    "Events: only S46 (BTJD 2559.05), S61 (2984.51) and S88 (3713.85) contain transits; the S7/34/44/45/71/72 epochs fall outside the data. Per-event PDC depths 6085, 3597, 5351 ppm (SAP 5464, 3543, 4602), each 2.4 h long and centred on the linear ephemeris within the 0.4 h bins.",
+    "Depth scatter: a transit-length box at random out-of-transit epochs scatters by 568 ppm, so S46 vs S61 differ by ~3 sigma; S61 shows a +3800 ppm flare-like bump 4 h after egress. Mild, not decisive (vet.py sector test 0.9 sigma with event-scatter errors).",
+    "Shape: flat bottom, ingress/egress inside one 0.4 h bin, total 2.4 h vs 3.3 h maximum central duration for a 0.27 Msun, 0.30 Rsun star (0.89x): consistent with a planet at b ~ 0.5, Rp/R* 0.067, 2.1 Re.",
+    "Systematics: no quality flags inside the events; the only momentum dump nearby is 0.94 d before the S46 transit; SAP background flat through each event (886-888, 1075-1077, 1455-1458 e/s); 2-min moment centroids steady to < 1e-3 px in transit.",
+    "Difference images (in minus out, 2-min TPFs): the dimming peaks on the target pixel in S46/S61/S88 (peak SNR 9.4/6.3/8.4) and the per-pixel depth is uniform across the target PRF (3000-7000 ppm); centroid.py source offsets -1.0/-4.7, -1.1/+2.7, +0.7/-1.0 arcsec (+-2.3 each).",
+    "Neighbours: TIC 443823171 at 10 arcsec (+7 E, +7 N), Tmag 15.9, would need a ~20% eclipse and sits ~8 sigma from the combined source position; the next stars are 24-28 arcsec away at Tmag 16.8-20.6; TIC contratio 0.06.",
+    "Period aliases: at P/k for k = 2..12 every extra covered epoch shows |depth| < 3100 ppm against a 4063 ppm transit (noise 568 ppm), so 60.779 d is the shortest consistent period; the 7 and 12 cycles between events make it the longest as well.",
+    "Secondary and odd/even: 51 ppm at phase 0.5 (SNR 0.3); strongest other dip 497 ppm at phase 0.845 (4.2 sigma, below the noise extremes); odd/even is meaningless with 3 events; no out-of-transit modulation at P or 2P (wave 43 ppm)."
+  ],
+  "model": "claude-fable-5-1"
+}
