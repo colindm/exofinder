@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.523226 d TCE on this M dwarf at 49 pc (G 15.50, Gaia RUWE 2.8) folds a smooth variation at P and P/2, as a 12.6 h spot rotation would give. Sinusoids fitted at k/P give 1083, 647, 35, 63 and 18 ppm for k = 1-5, where a 2.07 h box of the 2249 ppm fold depth predicts 709, 616, 477, 314 and 150: k = 1 exceeds the box and k = 3-5 (35, 63, 18 ppm) fall far below it. The sector depths drift from -494 to 3083 ppm in S16-S60 to 3959-5314 ppm in S73-S77, which could reflect changing spot coverage, and the box at phase 0.05 gives SNR 41.1, as high as at the fold.",
+  "evidence": [
+    "SPOC TCE 03 (sectors 14-86): 1679 ppm, 2.07 h, b 0.69, fit SNR 22.2, Rp 4.38 Re; centroid 0.7\" +- 5.4\" from the TIC position. TCEs 01 and 02 (15.5203 d, 17 h) were masked; they likely come from the ZTF eclipsing binary 13.2\" away (G 15.52).",
+    "Triage fold (37 sectors): 2249 +- 56 ppm; odd 2249, even 2250; 73% of 1077 events positive, chi2 4644 for 1076 dof. The flux at phase 0.5 is 1065 ppm above the out-of-transit level.",
+    "My PSF fits put the variation on or within 6\" of the target in S40, S58, S74 and S75.",
+    "Star: Gaia DR3 2238699167001769216, RP 13.61. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
