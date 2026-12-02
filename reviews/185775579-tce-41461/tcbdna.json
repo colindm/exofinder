@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "Of the three events at 41.46107 d, only the one at BTJD 3518.39 is clear in both PDCSAP (264 +- 38 ppm) and SAP (555 +- 60), using a quadratic baseline over +-1 d. At 1694.10 PDCSAP gives 80 +- 28 ppm but SAP -16 +- 53. At 1735.56 PDCSAP gives 134 +- 31 and SAP 77 +- 40, during a background rise of 1456 e-/s (out-of-event rms 186), 0.5% of the star's flux. The triage fold gives 148 +- 19 ppm, and BLS peaks at 40.79 d (power 12.6) rather than at P (6.8). If real and on the 1.28 Rsun TIC star, 148 ppm is about 1.7 Re before any dilution by the 0.7\" companion.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 162 ppm, 3.11 h, b 0.76, fit SNR 7.5, Rp 1.38 Re; SPOC rated neither difference image good (centroid 2.8\" +- 4.6\").",
+    "Gaia lists two sources 0.7\" apart, G 7.76 (the TIC star) and G 8.26, so either could host the signal.",
+    "The NASA Exoplanet Archive has no Kepler stellar entry for KIC 8134806, and no KOI or DR25 TCE, so Kepler data do not test the signal.",
+    "Star: HIP 99376 (TYC 3163-01459-1), Gaia DR3 2081078269591424896. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
