@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 71287 (Teff 6670 K) varies at 0.6952 c/d with an 80 ppm semi-amplitude, 0.0066 c/d from 1/P = 0.6886 for P = 1.452257 d, so it drifts through the ephemeris (beat about 150 d). Fold depth by sector: S14 110, S15 70, S16 89, S21 121, S22 144, S23 19, S41 -92, S48 82, S49 91 ppm (+-9-11; chi2 473 for 8 dof). At k/P the light curve has 35, 14, 21 and 4 ppm for k = 1-4, where a 69 ppm, 4.54 h box gives 17, 16, 14 and 11. The 4.54 h duration is 1.48 times the longest central transit (3.07 h); BLS peaks near P for the light curve (18.2) and higher for its inverse (19.9).",
+  "evidence": [
+    "SPOC s0014-s0050 run: TCE 01 at 1.45226 d (this one: 42 ppm, 4.54 h, b 0.31, fit SNR 7.3) and TCE 02 at 1.44728 d (65 ppm, 5.17 h, fit SNR 9.6). SPOC rated 5 of 9 difference images good; centroid 9.4\" +- 5.7\".",
+    "Triage fold (1.13 d running median, 9 sectors): 69 +- 3 ppm; odd 59, even 78 (+-5); 71% of 140 events positive, chi2 1657 for 139 dof. Other periodogram peaks: 2.0713, 1.3804, 0.6220, 0.7496 c/d (20-26 ppm).",
+    "BLS 0.3-15 d: light curve top 18.2 at 1.44697 d, 14.6 at P; inverted top 19.9 at 1.44958 d, 11.6 at P. Phase 0.5 is 33 ppm brighter than the baseline.",
+    "Star: Gaia DR3 1669110641544675328, G 7.88, 101 pc, RUWE 0.94; TIC 1.46 Msun. The nearest Gaia source, G 17.42 at 22.3\", would need a 21.7% eclipse (from RP, for SPOC's 42 ppm). ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
