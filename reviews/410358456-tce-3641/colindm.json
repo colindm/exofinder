@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "Star is TOI-3268 (TOI-3268.01: 1.864 d, 4130 ppm, PC); this is SPOC TCE-02, period ratio 1.953, not a harmonic. Removing all .01 transits leaves the 3.64 d dip intact at the same depth in 5 sectors over 2 years, so it is not .01 leakage. No odd/even difference, no secondary, no catalogue flags. Pixel-level depths put the dip on the target as tightly as .01, excluding the 48 arcsec neighbours. Shape unconstrained at SNR 9. Only open risk: Gaia DR3 companion 0.8 arcsec away with 11 pct of the light, which TESS cannot separate (also applies to .01).",
+  "evidence": [
+    "Identity: TIC 410358456 = TOI-3268; ExoFOP lists TOI-3268.01 (P 1.8641295 d, 4130 ppm, 1.42 h, 6.95 Re, TESS and TFOPWG PC) plus 1 stellar companion and 2 imaging entries. SPOC s0001-s0096 DV: TCE_1 = .01 (SNR 58), TCE_2 = this signal (P 3.64103 d, 1041 ppm, SNR 8.8, 27 transits).",
+    "Period ratio 3.64103/1.86413 = 1.953, not 2 (2.3 pct off), so not a harmonic of .01. About 1 in 7 of our epochs land within 1.2 h of a .01 transit; those were removed entirely (2.5 h window) for every test below.",
+    "Depth with .01 masked, 1.12 h box, SPOC PDCSAP: S65 967+-189, S66 815+-214, S67 591+-238, S93 1064+-224, S94 837+-202 ppm; weighted mean 867+-95 ppm (SNR 9.1), chi2 2.5 for 4 dof. 2023 sectors 821+-121 vs 2025 sectors 940+-152 ppm.",
+    "Events more than 3 h from any .01 transit (27 events) give 531+-70 ppm in a 2.2 h box vs 539+-68 ppm for all events: the signal does not depend on the overlapping epochs. Also present in SAP flux (599-988 ppm per sector).",
+    "Odd/even: 980+-151 vs 794+-122 ppm (1.0 sigma) in the 1.12 h box; 717+-109 vs 424+-87 (2.1 sigma) in a 2.2 h box. Secondary at phase 0.5: -47+-67 ppm (3 sigma limit about 200 ppm). Deepest dip at any other phase 157 ppm, strongest brightening -196 ppm.",
+    "Shape: trapezoid fit gives total duration 1.8-2.2 h (SPOC DV said 1.12 h), ingress 0.4-0.7 h, depth about 840 ppm; V-shaped vs flat-bottomed differ by dchi2 under 1 at this SNR. 1.8 h on a 1.02 Rsun, 0.91 Msun star (max central 2.9 h) implies b about 0.8; Rp about 3 Re.",
+    "Pixels, pooled 5 SPOC TPFs: depth ratio (this dip / .01 dip) is 0.196+-0.021 in the pipeline aperture, 0.273+-0.036 in the target pixel alone, 0.207+-0.021 in a 3x3 box: the dip is as concentrated on the target as .01, excluding TIC 410358458 (T13.9, 48 arcsec) and 410358454 (T13.6, 50 arcsec).",
+    "Pooled sky-registered difference image: .01 peaks on the target at SNR 33 (control). The 3.64 d dip is too weak to locate on its own (SNR 1.4 on target, 4.0 one pixel east, map noise about 1.7 per cell): inconclusive, not contradictory.",
+    "Blend risk: Gaia DR3 4611966432547185536 (TIC 674970771) sits 0.8 arcsec from the target, Tmag 14.3 vs 11.9 (about 11 pct of the light, no parallax); target ipd_frac_multi_peak 33 pct. If the dip were on it the true depth would be about 0.8 pct: an EB or planet there. TESS cannot test this.",
+    "Systematics: all 33 epochs with data sit 2.6 h or more from momentum dumps (most 10-80 h) and 18 h or more from gaps or sector edges; 1 epoch per sector falls in the orbit gap. CROWDSAP 0.85-0.87 in all sectors.",
+    "Catalogues: target has no VSX, ASAS-SN, Gaia DR3 variability or non-single-star entry; RUWE 1.21, Gaia FLAME Rad 1.09 Rsun, Teff 4937 K. The only VSX object within 60 arcsec is a delta Scuti 48 arcsec away (TIC 410358458), irrelevant at 3.64 d."
+  ],
+  "model": "claude-fable-5-1"
+}
