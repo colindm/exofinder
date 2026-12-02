@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "I attribute the 0.987873 d dip to a pulsation mode at 3/P on TYC 3151-01996-1. In all six sectors a 304-351 ppm sinusoid sits at 3.0369 c/d (3/P = 3.0368); triage's k = 3 term is 307 ppm where its 318 ppm, 3.69 h box predicts 67, and its k = 1 and 2 terms are 26 and 13 ppm where the box predicts 95 and 84. My per-sector folds (quadratic detrend) give 190-309 ppm before prewhitening and -64 to 65 ppm (errors 15-17) after removing 10 modes per sector; other phases then reach SNR 1.2 to 6.3. SPOC found six TCEs on this star, from 0.82 to 3.59 d.",
+  "evidence": [
+    "SPOC TCE 02 (S14-S78) reports 331 ppm, 3.69 h, b 0.70, fit SNR 10.4 and Rp 1.95 Re, with a/R* 1.73.",
+    "Triage (0.92 d running-median detrend) gives sector depths of -41 to 886 ppm (chi2 550.4 for 5 dof); its phase scan's strongest bump reaches SNR 30.8 against 24.1 for the dip. The periodogram's top peak, 642 ppm at 0.8337 c/d, is not related to P.",
+    "The target is Gaia DR3 2060811762051437824 (G 9.39, RUWE 0.86); the nearest Gaia neighbours are G 18.78 and 18.24 at 10-11\". The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
