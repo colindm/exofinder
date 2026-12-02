@@ -1,0 +1,10 @@
+{
+  "verdict": "unsure",
+  "summary": "A 5.44 d dip recurs in three sectors years apart, but crowding leaves its host and depth uncertain. The S102 aperture is crowded (CROWDSAP 0.186): the three events away from the sector end dip about 5000 ppm in SAP, which PDCSAP scales to 26000-30000 ppm. My PSF-grid fit on S102 disfavours the target (dchi2 298), and no Gaia star I tested fits well. TGLC's PSF photometry of the target in S11 shows 17245 +- 3634 ppm near 5.43 d; CDIPS aperture photometry (diluted) in S38 shows 6098 +- 980 ppm at 5.4507 d. On the G-type target (1.26 Rsun) that is an 18-24 Re hot Jupiter; a blend also fits.",
+  "evidence": [
+    "SPOC TCE 01 (S102) reports 29180 ppm, 4.26 h, b 0.04, fit SNR 18.9 and Rp 21.82 Re. The fourth predicted event (BTJD 4151.20) falls at the sector's end on a steep background ramp, and triage's -31982 ppm (a brightening) there comes from the ramp.",
+    "Triage's three good events give 30116, 26627 and 25956 ppm; the secondary is 1098 ppm (SNR 1.7). A G 10.09 star (RUWE 6.6) 26\" away and a G 14.04 star at 14.6\" share the aperture.",
+    "Ground-based photometry that resolves 15\", or another 2-min sector, would identify the host. ExoFOP lists no TOI or CTOI entry for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
