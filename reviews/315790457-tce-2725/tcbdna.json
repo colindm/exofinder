@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 2.724555 d TCE signal is a 1.28 d brightness modulation. The S100 light curve has a 29989 ppm sinusoid at 0.7807 c/d (1.281 d), and BLS finds 1.277 d both upright (29.6) and inverted (28.4), against 12.7 at P. The ten events run from -29073 to 54513 ppm (+-2884-3468), rising to a peak at BTJD 4086.35 and falling again as the two periods beat (chi2 862 for 9 dof). At each k from 3 to 8 the sinusoid at k/P exceeds both the local noise and the amplitude a 4.76 h box would give. VSX lists the G 16.83 star 5.3\" away as a rotational variable, so the modulation may come from it.",
+  "evidence": [
+    "SPOC TCE 01 (sector 100): 15636 ppm, 4.76 h, b 0.02, fit SNR 9.2, Rp 12.51 Re; SPOC rated no difference image good and gave no centroid.",
+    "Triage fold (S100 only): 10176 +- 930 ppm (SNR 10.9); odd 12788, even 8507 (+-1302-1330); 7 of 10 events positive.",
+    "My PSF fits are best 43\" north-north-west of the target (E-18\" N+39\"), and every Gaia star within 6\", including that variable, sits 1159-1318 above it in chi2, so the fits do not pin the source.",
+    "Target: Gaia DR3 5868450799994138624, Teff 3410 K, 175 pc, RUWE 1.15. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
