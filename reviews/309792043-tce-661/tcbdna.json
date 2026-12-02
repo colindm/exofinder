@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.661243 d signal on HIP 24929 (Gaia Teff 9870 K, TIC 2.63 Rsun) is a smooth variation at 1/P among several low-frequency peaks. The periodogram has 61, 60 and 41 ppm at 0.5017, 1.5127 and 0.2529 c/d, and 1.5127 c/d is within 0.0004 c/d of 1/P. Sinusoids fitted at k/P give 58, 19, 3, 0 and 2 ppm for k = 1-5, where a 2.67 h box of the 104 ppm fold depth predicts 33, 29, 22, 14 and 6: k = 1 exceeds the box and k = 3-5 give 3, 0 and 2 ppm. The eleven sector depths range from 63 to 147 ppm (+-6-7; chi2 119 for 10 dof), and odd and even epochs differ (95 and 113 ppm, +-3).",
+  "evidence": [
+    "SPOC TCE 01 (S1-S13): 36 ppm (a third of the triage fold depth), 2.67 h, b 0.04, fit SNR 12.0, Rp 1.70 Re; centroid 5.4\" +- 4.3\" from the TIC position; SPOC rated 6 of 11 difference images good.",
+    "Triage fold (S2-S13, no S11): 104 +- 2 ppm; 92% of 352 events positive, chi2 2013 for 351 dof. Phase 0.5 is 64 ppm brighter than the baseline. A box at phase 0.95 gives SNR 49.8, against 50.8 at the fold.",
+    "My PSF fits give target depths from -124 to 230 ppm across sectors. The brightest Gaia neighbour within 60\" is G 14.27 at 22.4\".",
+    "Star: TYC 8878-00413-1, Gaia DR3 4761030007064630144, G 7.08, 160 pc, RUWE 2.44. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
