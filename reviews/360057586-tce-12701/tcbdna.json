@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "SPOC found this 12.701272 d signal in S11-S12. The seven epochs in S99-S102 measure 162, 84, -315, -329, -377, -909 and 742 ppm (white-noise errors +-111), against SPOC's 4290 ppm. On this K star (Gaia Teff 4610 K, RUWE 5.16) a 5.8 h box with a quadratic baseline over +-1 d has a robust sigma of 840 ppm across all six sectors. Its deepest dip is the S12 epoch (5296 ppm at BTJD 1651.88, 0.34 d before the predicted time), and its second-deepest, 3910 ppm at BTJD 1643.18, is at phase 0.29. The 5.80 h duration is 1.67 times the longest central transit (3.48 h).",
+  "evidence": [
+    "SPOC TCE 01 (S1-S13 run; the star was in S11-S12): 4290 ppm, 5.80 h, b 0.90, fit SNR 14.5, Rp 6.10 Re; odd/even statistic 3.1. SPOC rated 1 of 2 difference images good.",
+    "Triage fold (1.45 d running median; S11, S12, S99-S102): 27 +- 37 ppm (inverse-variance weighted); S11 1185, S12 736, S99-S102 63, -116, -353, -84 ppm (chi2 149 for 5 dof); odd -425, even 239.",
+    "BLS 0.3-38 d on the inverted light curve: 235.2 at 27.20 d, which indicates brightenings or a modulation near 27 d. Light curve: 48.3 at 0.8985 d, 11.7 at P.",
+    "Star: Gaia DR3 5798145724375072640, G 10.84, 73 pc, RUWE 5.16; TIC 0.74 Rsun, 0.73 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
