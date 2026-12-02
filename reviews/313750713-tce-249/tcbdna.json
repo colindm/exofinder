@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.249453 d fold of TYC 9231-01614-1 (G 12.50, Gaia RUWE 11.2) has a 689 ppm sinusoid at 5/P, on a pulsation peak. The periodogram's strongest peaks are 15.5204 and 20.0453 c/d (1160 and 733 ppm), and 5/P is 20.044 c/d. Sinusoids fitted at k/P give 26, 53, 40, 197, 689, 22, 38 and 1 ppm for k = 1-8, where a 0.50 h box of the 867 ppm fold depth predicts 144, 139, 131, 120, 107, 92, 76 and 59: k = 5 is 6.4 times the box, k = 4 is above it, and k = 1-3 and 6-8 fall well below it. BLS power at P is 2.6 upright and 2.3 inverted, against 19.5 and 18.4 at 0.3222 d.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-65): 1123 ppm, 0.50 h, b 0.90, fit SNR 12.1, Rp 6.97 Re; centroid 4.1\" +- 3.1\" from the TIC position; SPOC rated 0 of 3 difference images good.",
+    "Triage fold (S38, S64, S65): 867 +- 56 ppm; sectors 687-970 ppm; odd 829, even 904 (+-79-80); 70% of 312 events positive. The box at phase 0.79 gives SNR 12.7, against 15.4 at the fold.",
+    "My PSF fits give the target 8.5 and a G 18.19 star 5.7\" away 8.0 above the best position in chi2, so they do not separate the two. TIC contamination ratio 0.26.",
+    "Star: Gaia DR3 5854895230335448704, 510 pc; RUWE 11.2, for which an unresolved binary is one explanation. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
