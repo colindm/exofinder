@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Against local baselines the three 28.468 d events on HIP 72550 (G 6.77, saturated; Gaia VarFlag VARIABLE) give 27, 50 and 68 ppm in PDCSAP (+-10-12) and 45, 278 and 59 ppm in SAP, with background changes of -59, -378 and -651 e/s across them. Sliding the same 15.1 h box across the four sectors gives a robust scatter of 32 ppm and off-ephemeris dips of 416 ppm (S77, 3398.6), 243 and 228 ppm, larger than the events at P in the same PDCSAP scan (49-86 ppm). The 15.1 h duration is 1.57 times the longest central transit (9.6 h), and BLS peaks at 44.11 d (23.4) against 11.3 at P.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-78): 94 ppm, 15.07 h, b 0.06, fit SNR 8.0, Rp 2.36 Re. SPOC rated 1 of 2 difference images good; its centroid is 9.1\" +- 5.8\" from the TIC position. vet.py skipped centroids (Tmag 6.8).",
+    "The triage fold, detrended with a 3.77 d running median, gives 107 +- 7 ppm (per event 59, 112, 140); its phase scan finds a 215 ppm dip at phase 0.75 (SNR 20.9). BLS on the inverted light curve peaks at 36.23 d (13.7) against 8.1 at P.",
+    "Quality flag 640 is set near the S24 and S50 events; background medians are 4233, 4737 and 9273 e/s in S24, S50 and S51. The epoch in S77, one of the four 2-min sectors, falls in a gap.",
+    "Star: Gaia DR3 1266454262088751232, G 6.77, 148 pc, RUWE 0.96; TIC 2.34 Rsun, 2.45 Msun. A VSX rotational variable (G 17.74) lies 43.7\" away. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
