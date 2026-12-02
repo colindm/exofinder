@@ -614,6 +614,12 @@ function Reviews({ c }) {
               </div>
               <p className="mt-1 text-ink-2">{r.summary}</p>
               {r.evidence?.length > 0 && <ul className="mt-1 list-disc pl-5 text-ink-2">{r.evidence.map((e, i) => <li key={i}>{e}</li>)}</ul>}
+              {(r.alt_period?.length > 0 || r.likely_host) && (
+                <p className="mt-1 text-ink-2">
+                  {r.alt_period?.length > 0 && <>Period{r.alt_period.length > 1 && "s"} the data support instead: {r.alt_period.map((p) => `${fmt(p, 4)} d`).join(", ")}. </>}
+                  {r.likely_host && <>Signal likely from {r.likely_host}.</>}
+                </p>
+              )}
             </li>
           );
         })}

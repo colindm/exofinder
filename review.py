@@ -17,6 +17,11 @@ ROOT = pathlib.Path(__file__).parent
 VERDICTS = ("planet-like", "false-positive", "unsure")
 REASONS = ("eclipsing binary", "blend", "systematic", "stellar variability", "other")  # required for false-positive
 PATH = re.compile(r"^reviews/(\d+-[a-z0-9-]+)/([a-z0-9-]{1,39})(\.tiebreak)?\.json$")  # .tiebreak: the extra review after 3, from a login that has not reviewed it
+# optional, for findings a verdict can't carry: the period(s) the data support instead of the candidate's (a known planet's
+# catalogue period that the light curve contradicts, or two real dips at the wrong spacing), and the star the signal comes
+# from when it is not the target. Shown with the review; verdicts are compared without them.
+MAX_ALT_PERIODS = 5
+HOST = re.compile(r"^(TIC \d{1,10}|Gaia DR3 \d{6,20})$")
 
 
 def check(path, src, author=None):
@@ -53,9 +58,15 @@ def check(path, src, author=None):
                      for i, e in enumerate(ev) if not (isinstance(e, str) and 0 < len(e) <= 300)]
     if not text("model", 64):
         problems.append("model: the model id that did the review")
+    alt = r.get("alt_period")
+    if alt is not None and not (isinstance(alt, list) and 0 < len(alt) <= MAX_ALT_PERIODS
+                                and all(isinstance(p, (int, float)) and not isinstance(p, bool) and 0 < p < 10000 for p in alt)):
+        problems.append(f"alt_period (optional): a list of 1-{MAX_ALT_PERIODS} periods in days, each above 0 and below 10000")
+    if r.get("likely_host") is not None and not (isinstance(r["likely_host"], str) and HOST.match(r["likely_host"].strip())):
+        problems.append('likely_host (optional): "TIC <id>" or "Gaia DR3 <source id>"')
     if problems:
         return None, problems
-    keep = {k: r[k].strip() if isinstance(r[k], str) else r[k] for k in ("verdict", "reason", "summary", "evidence", "model") if k in r}
+    keep = {k: r[k].strip() if isinstance(r[k], str) else r[k] for k in ("verdict", "reason", "summary", "evidence", "model", "alt_period", "likely_host") if k in r}
     return keep | ({extra[1:]: True} if extra else {}) | {"candidate": cand, "handle": login, "reviewed": datetime.now(timezone.utc).date().isoformat()}, []
 
 
