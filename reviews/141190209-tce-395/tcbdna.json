@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "At the TCE period P = 0.394904 d an orbit would lie inside the star, so the dip cannot be a transit on it. The target is luminous (G 10.83 at 1770 pc, TIC radius 7.31 Rsun), and for 1.5-3 Msun the semi-major axis is 2.6-3.3 Rsun. My PSF-fit positions summed over sectors coincide with the target, so the dip is the star's own variability. The harmonics do not match a box: sinusoids at k/P give 19, 182, 173 and 8 ppm for k = 1-4, where a 342 ppm, 1.44 h box predicts 100, 89, 72 and 51. Sector depths vary from 223 to 479 ppm (chi2 26 for 3 dof across the four triage sectors).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-96): 287 ppm, 1.44 h, b 0.33, a/R* 2.11, fit SNR 10.7, Rp 1.73 Re (a fit that assumes a much smaller star); centroid 0.3\" +- 2.6\" from the TIC position. Its TCE 02 at 1.57613 d was masked here.",
+    "Triage fold (S61, S62, S88, S89): 342 +- 18 ppm (SNR 18.5); odd 343, even 340; the same box at phase 0.95 gives SNR 15.8. BLS peaks at 0.3323 d both upright (21.8) and inverted (19.4).",
+    "The star is TYC 7674-02089-1 (Gaia DR3 5523121925973243008, RUWE 0.96). ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
