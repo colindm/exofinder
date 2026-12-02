@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.508404 d TCE folds a sinusoidal variation of about 31000 ppm semi-amplitude in an aperture holding an M dwarf at 46 pc (G 12.86, TIC 0.50 Rsun) and two G 12.8 stars 11.2\" and 11.3\" away (TIC contamination ratio 1.86), one a long-period variable in Gaia's classifier. The periodogram's top peak is 1.9672 c/d (31228 ppm), against 1/P = 1.9669 c/d. A 2.08 h box of the 46267 ppm fold depth would give a 14998 ppm sinusoid at 1/P; the fitted one is 30452 ppm, and phase 0.5 is 37534 ppm brighter than the baseline. The box at phase 0.95 gives SNR 111.5 against 107.7 at the fold.",
+  "evidence": [
+    "SPOC TCE 01 (S102): 19721 ppm, 2.08 h, b 0.99, fit SNR 23.6, Rp 11.89 Re; centroid 7.8\" +- 2.5\" from the TIC position; the one SPOC difference image was rated good.",
+    "Triage fold (S93, S100, S102): 46267 +- 430 ppm; sectors 51730, 43475, 43968 ppm (chi2 76 for 2 dof); events chi2 5929 for 130 dof. The 2.08 h duration is 2.26 times the longest central transit (0.92 h).",
+    "My summed PSF fit is best 8\" from the target, between it and the two G 12.8 neighbours; the target is 23286 higher in chi2.",
+    "Star: Gaia DR3 5914192540947823488, 46 pc, RUWE 1.24. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
