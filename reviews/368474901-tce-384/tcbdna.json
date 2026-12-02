@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.383893 d TCE folds a periodic variation in a crowded aperture around a young M star (Teff 3270 K; YSO in VSX and in Gaia's classifier; TIC contamination ratio 11.1). The S104 periodogram's top peak is 2.6040 c/d at 14104 ppm semi-amplitude, against 1/P = 2.6049 c/d, among other peaks of 9416-11600 ppm between 0.37 and 1.13 c/d. A sinusoid fitted at 1/P has 14095 ppm, twice the 7028 ppm a 1.29 h box of the 25982 ppm fold depth would give there, and phase 0.5 is 13892 ppm brighter than the baseline. The box at phase 0.06 gives SNR 14.2, against 14.9 at the fold.",
+  "evidence": [
+    "SPOC TCE 01 (S104): 28560 ppm, 1.29 h, b 0.73, fit SNR 9.9, Rp 9.74 Re; SPOC rated 0 of 1 difference images good.",
+    "Triage fold (S104): 25982 +- 1747 ppm; odd 25055, even 26908 (+-2470); 83% of 60 events positive, chi2 300 for 59 dof, so the events do not share one depth. The point scatter is 76830 ppm.",
+    "My PSF fit gives 89 ppm at the target (of its own PSF flux); the target and four G 19.7-20.7 stars within 5\" all have chi2 61.5-68.8 higher than the best position, 23\" north.",
+    "Star: Gaia DR3 5957978190716237952, G 15.62, 147 pc, RUWE 1.31, Gaia VarFlag VARIABLE; TIC 0.53 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
