@@ -1,0 +1,11 @@
+{
+  "verdict": "planet-like",
+  "summary": "This 3.145243 d TCE on TOI-7387 (Teff 5600 K, 598 pc) is a candidate second planet beside TOI 7387.01 (9.0857 d). With 7387.01 masked and flares clipped, a 3.92 h box gives 869 +- 43 ppm in PDCSAP (SNR 20.1) and 801 +- 41 ppm in SAP; at 34 other phases it has SNR spread 1.16 and maximum 1.4, and phase 0.5 is at -12 +- 43 ppm. Odd and even epochs agree at 837 and 900 ppm (+-62); triage's unmasked fold gave 631 and 980. Pixel fits place the source on the target in seven of eight sectors (S89 the exception). 869 ppm on a 1.41 Rsun star gives about 4.5 Re.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 1-96): 1410 ppm, 3.92 h, b 0.98, fit SNR 17.0, Rp 7.83 Re; centroid 1.6\" +- 3.0\" from the TIC position. TCE 01 (9.08735 d, 6178 ppm) is TOI 7387.01 (PC). Period ratio 9.0857/3.1452 = 2.889.",
+    "Pixel fits: dchi2 0.0-4.3 at the target in S87, S88, S93-S95, S97, S98 and 27.4 in S89 (lower is better). Gaia sources within 40\" are G 19.2-20.9 except a G 14.46 star 33.6\" away (0.4% eclipse needed).",
+    "Triage fold (S87-S89, S93-S98): 812 +- 49 ppm; sectors 397-1154 ppm (chi2 27.7 for 8 dof); 86% of 69 events positive. The 3.92 h duration is 1.08 times the central maximum for TIC's radius and mass (3.64 h).",
+    "Star: Gaia DR3 5269169855599289216, G 12.88, RUWE 1.20; TIC 1.11 Msun. TOI 7387.01 was first a CTOI from Salinas et al. (2025)."
+  ],
+  "model": "claude-opus-5-5"
+}
