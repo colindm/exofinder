@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Two of the three 405.99 d events fall on large background rises near the start of a sector's data, and the third disagrees between flux types. Against local baselines, 1694.81 (S14) gives 145 / 249 ppm (PDCSAP / SAP) with the background 5796 e/s above its median and 236 points before it; 2912.78 (S59) gives 205 / 134 ppm with background +3269 e/s and 175 points before it; 3318.77 (S74) gives 291 / 675 ppm (errors 20-26 ppm). A 14.5 h box slid across 39 sectors gives a robust scatter of 45 ppm and off-ephemeris dips up to 934 ppm (S85, 3623.8) and 734 ppm (S73), deeper than any of these events.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-78): 167 ppm, 14.50 h, b 0.28, fit SNR 7.4, Rp 2.07 Re. SPOC produced no usable difference images for it; vet.py could not measure centroids (transit not visible in the pixels).",
+    "Triage fold (3.62 d running median, a different baseline, 39 two-minute sectors from S14 to S86): 42 +- 14 ppm (SNR 3.0); per event -66, 132 and 451 ppm. BLS 0.3-990 d: power 14.5 at P, top 20.7 at 984.5 d; inverted top 21.2 at 840.2 d.",
+    "Quality flags near the events: 128 (S14), 32768 (S59), 640 (S74). In S14 and S74 the best-fit position in my difference images is not the target (dchi2 of the target 364 and 16299 above the best point).",
+    "Star: Gaia DR3 2155984389008393088, G 8.61, 97 pc, Teff 5693 K, RUWE 0.98; TIC 1.57 Rsun, 1.04 Msun; 14.5 h is 0.70 of the 20.8 h central maximum. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
