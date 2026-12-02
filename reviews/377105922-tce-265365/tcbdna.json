@@ -1,0 +1,10 @@
+{
+  "verdict": "unsure",
+  "summary": "Two dips sit 265.36 d apart; the S84 epoch predicted by that period, and by every 265.36/n, shows no dip. On this spotted K dwarf (Teff 4650 K, 88 pc; rotation 4.4-5.0 d, 1100-2450 ppm), removing the rotation leaves the S16 and S26 events at 2605 +- 84 and 3431 +- 91 ppm, each about 15 h long; a circular 265 d orbit allows at most 10 h. At the S84 epoch (BTJD 3604.03) the in-transit flux sits 895 ppm (PDC) and 562 ppm (SAP) above the baseline, and the 4 h gap at the centre of the S84 data is shorter than a 15 h dip. The two dips may be single transits or spot features.",
+  "evidence": [
+    "SPOC TCE 01 (S14-S86) reports 3839 ppm, 15.12 h, b 0.96, SNR 9.3 and Rp 6.96 Re; its centroid is 5.7\" +- 2.7\" from the TIC position. SPOC's TCEs 02 and 03 have period 2.2476 d, half the rotation period, and durations of 8-15 h.",
+    "VSX lists the star as a rotational variable, and Gaia DR3 classifies it as solar-like. The triage fold (3.78 d running median) has its strongest other dip at SNR 55.0 and its strongest bump at SNR 61.6, against 53.4 at the ephemeris.",
+    "The target is TYC 3931-01104-1 (Gaia DR3 2155243112013404672, Tmag 10.44, TIC radius 0.78 Rsun). ExoFOP lists no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
