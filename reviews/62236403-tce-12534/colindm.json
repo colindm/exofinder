@@ -1,0 +1,16 @@
+{
+  "verdict": "planet-like",
+  "summary": "Checked SPOC 2-min S15/16/82/83 plus FFI S55/S56 (TESS-SPOC, QLP, own TESScut apertures): per-event depths, timing, shape vs stellar density, odd/even, momentum dumps, difference-image PSF positions against the Tmag 14.4 star 13 arcsec away (25-33% of aperture flux), and neighbours within 1 arcmin. The dimming sits on the target, the ephemeris is coherent over 5 years, S55 FFI data not used by SPOC show both predicted events, and nothing rules a planet out. Caveats: SNR ~9, three of ten events are 1.5-3 sigma shallow, and an unresolved companion EB cannot be excluded.",
+  "evidence": [
+    "Per-event PDCSAP depths (2-min, local quadratic detrend, +-850-1000 ppm each): S15 2817, 3985; S82 4935, 3546; S83 379, 2986 ppm. S16 events fall in the sector-start and mid-sector gaps. No quality flags or momentum dumps within 0.5 d of any event.",
+    "FFI S55 TESS-SPOC PDCSAP (not in SPOC's 2-min search): 3268+-1180 and 3157+-1007 ppm at the predicted times, 4.2 sigma combined. S56 QLP: 408+-1164 and 851+-1128. Own TESScut 5-6 px apertures (undiluted, expect ~2200 ppm): S55 739+-1020, 1309+-891; S56 1359+-642, 829+-606 ppm.",
+    "Depth consistency: 7 of 10 events show the dip; S83 BTJD 3568.31 and both S56 events are 1.5-3 sigma shallow. Chi2 for a constant depth 19/9 dof with white errors, acceptable given red noise (30-min bins scatter 2000-3000 ppm). Odd/even: even mean 2490, odd 3145 ppm, under 1 sigma apart.",
+    "Timing: trapezoid fits to the 5 clear 2-min events give O-C +20, +12, +6, +9, -14 min (errors ~10 min) against P 12.5343 d, t0 1713.23; linear fit P 12.53444 d. The missing S83 event has no dip within +-2.5 h of the predicted time.",
+    "Difference images (6 events, S15/S82/S83) fitted with the out-of-transit PSF shape: dimming centre at E,N +8.9+-1.8, +2.3+-2.6 arcsec from the J2000 target; out-of-transit image at about +8.7, -2.8 (proper motion plus WCS). TIC 62236416 (Tmag 14.42, 13 arcsec at -0.9, -13.3) excluded at ~6 sigma.",
+    "Blend budget: CROWDSAP 0.66-0.72, FLFRCSAP 0.56-0.69; SAP depths are 0.7x PDCSAP (2151 vs 2817 ppm), as expected from the 13 arcsec neighbour, which would need a ~1% eclipse the pixels do not show. Next: TIC 62236433 Tmag 13.77 at 31 arcsec, 62236407 Tmag 15.5 at 34 arcsec, outside the aperture.",
+    "Shape vs star: chi2 scan of T14 over the 5 clear events allows 1.9-3.7 h (dchi2<4), best 1.9-2.4 h with a flat bottom; a circular orbit on the 0.29 Msun, 0.31 Rsun star gives T14 up to 2.06 h, so no density tension. Depth 3000-4000 ppm (clear events) -> 1.9-2.1 Re; 2296 ppm (all) -> 1.6 Re.",
+    "Secondary and other phases (vet.py): nothing at phase 0.5 (-117 ppm, SNR -0.5), no 2P modulation (72 vs 99 ppm control), strongest other dip SNR 4.1 at phase 0.216 with noise reaching 4.0. Gaia RUWE 1.09, ipd_multi_peak 0, no NSS: no close companion seen, though a faint bound EB is not excluded.",
+    "Not checked: Gaia DR3 variability flags and VSX re-query (VizieR CfA mirror returned empty tables during this review); the pipeline's own EB/VSX match was clean."
+  ],
+  "model": "claude-fable-5-1"
+}
