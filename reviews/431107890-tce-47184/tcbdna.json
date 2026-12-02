@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The target is V0383 Lac (VSX: BY Dra variable and flare star; G 8.23, 34 pc, TIC 0.85 Rsun). SPOC found six TCEs on it at 47.18, 97.98, 112.02, 139.65, 140.18 and 243.44 d. BLS on the light curve and on its inverse both peak near 2.41-2.44 d (163.5 and 141.0 respectively), consistent with fast spot rotation. The three events of this 47.183943 d TCE measure 4202, 16554 and 879 ppm (+-303-308) in triage, a factor of 19 apart, and triage's phase scan finds a 9707 ppm dip at phase 0.80 (SNR 53.7), deeper than the 7212 ppm fold at phase 0.",
+  "evidence": [
+    "SPOC TCE 04 (sectors 14-86): 1574 ppm, 6.01 h, b 0.04, fit SNR 8.1, Rp 3.37 Re; centroid 2.8\" +- 3.7\" from the TIC position; bootstrap false-alarm probability not computed (-1).",
+    "Triage fold (1.50 d running median; S16, S56, S57, S76, S77, S83, S84; the other five TCEs masked): 7212 +- 176 ppm; the three events fall in S16, S56 and S84, and the S56 one (16554 ppm) sets most of the fold depth.",
+    "BLS power at P is 34.8 for the light curve and 53.5 for its inverse, so the inverse is stronger. The Gaia sources within 25\" are all fainter than G 16.9, too faint to produce dips this deep.",
+    "Star: Gaia DR3 1999733272633122304, RUWE 1.01; TIC 0.88 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
