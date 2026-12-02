@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 18952 (Gaia Teff 6850 K, TIC 1.53 Rsun) has a 127 ppm periodogram peak at 1.6654 c/d, 0.018 c/d below 1/P = 1.6830 for this 0.594191 d TCE, so it beats against the ephemeris with a period of about 57 d. The fold depth swings between sectors: S3 225, S4 11, S5 238, S30 23, S31 155 ppm (+-10-11; chi2 443 for 4 dof). Fitted at k/P the light curve has 55, 9, 18, 25 and 38 ppm for k = 1-5, where a 129 ppm, 1.47 h box gives 26, 25, 23, 20 and 16, and BLS peaks at 0.60047 d for both the light curve (45.5) and its inverse (43.6), against 30.2 and 19.7 at P.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-36; 2-min data in S3-S5, S30, S31): 72 ppm, 1.47 h, b 0.14, fit SNR 8.9, Rp 1.33 Re. SPOC rated 2 of 5 difference images good; its centroid is 7.0\" +- 7.7\" from the TIC position.",
+    "Periodogram: 4.3675 (134 ppm), 4.4111 (129), 1.6654 (127), 1.7196 (73), 8.4204 (46, near 5/P = 8.415), 1.6340 c/d (43).",
+    "Triage fold (0.75 d running median, 5 sectors): 129 +- 5 ppm; odd 144, even 114 (+-6-7, about 3 sigma apart); 71% of 185 events positive, chi2 3097 for 184 dof. Phase scan: a 100 ppm dip at phase 0.05 (SNR 21.9).",
+    "Star: Gaia DR3 4828038987305843584, G 7.44, 80 pc, RUWE 0.99; TIC 1.53 Msun. No Gaia source within 22\". ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
