@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 4.4365 d signal matches four cycles of the 1.135 d spot rotation of this M dwarf (Teff 3500 K, TIC 1.10 Rsun, 138.5 pc) to within one sector's frequency resolution: 4/P = 0.9016 c/d, rotation 0.881 c/d. The rotation is 8775 ppm in S65 and 15086 ppm in S103 (three-harmonic fit per sector). In triage the k = 4 term is 7067 ppm where a box gives 893, and per-event depths run from -6672 to 30477 ppm. After removing the rotation, S103 folds to 87 +- 207 ppm; S65 still shows 2274 +- 176 ppm, and other phases reach SNR 10.6 in S65 and 14.2 in S103.",
+  "evidence": [
+    "SPOC TCE 01 (S65 only) reports 5613 ppm, 5.96 h, b 0.01, fit SNR 7.6 and Rp 8.16 Re; the 5.96 h duration is 1.40 times the longest central transit for the TIC star (4.26 h).",
+    "BLS power on the triage light curve peaks at 1.13658 d upright (61.7) and 1.13791 d inverted (67.0), against 15.8 and 16.2 at the TCE period. Triage sector folds disagree: S65 2207 +- 433 ppm, S103 14721 +- 419 ppm.",
+    "The target is Gaia DR3 6012565610063840128 (G 13.62, RUWE 1.59); the nearest neighbour is G 18.20 at 5.2\". The triage catalog step failed, so ExoFOP was not checked."
+  ],
+  "model": "claude-opus-5-5"
+}
