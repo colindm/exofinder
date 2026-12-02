@@ -1,0 +1,11 @@
+{
+  "verdict": "planet-like",
+  "summary": "A shallow transit-like dip on TYC 4307-00659-1 (Gaia Teff 5970 K, TIC 1.19 Rsun) repeats every 16.15046 d, half SPOC's 32.300923 d: the one covered phase-0.5 epoch (S19, t=1821.05) also dips. With a quadratic baseline over +-1.2 d the five events are 345, 263, 337, 435 and 438 ppm in PDCSAP and 504, 382, 438, 366 and 391 in SAP (+-136-232). Folded at 16.15 d with a 0.8 d running baseline, a 6.23 h box gives 279 +- 33 ppm (SNR 8.4), and 120 other phases reach SNR 3.8 at most (spread 1.50). That depth is about 2.2 Re. The 6.23 h duration is 1.2 times the 5.2 h central maximum at 16.15 d.",
+  "evidence": [
+    "SPOC TCE 02 (S14-S26): 433 ppm, 6.23 h, b 0.08, fit SNR 8.4, Rp 2.51 Re; centroid 7.4\" +- 16.8\" from the TIC position; SPOC rated 2 of 4 difference images good. TCE 01 (1.53497 d, 182 ppm) was masked.",
+    "Folded at 32.30 d, the triage depth is 305 +- 44 ppm from four events of 352-445 ppm on its own detrending (chi2 0.7 for 3 dof); its phase scan shows a 430 ppm dip at phase 0.5, the S19 event the 16.15 d period accounts for.",
+    "My PSF fits have little power at this depth: the target position's chi2 is 10.9 above the best position. Gaia sources within 20\" are G 16.58 or fainter.",
+    "Star: Gaia DR3 537024607405187328, G 10.25, 172 pc, RUWE 1.79; TIC 1.14 Msun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
