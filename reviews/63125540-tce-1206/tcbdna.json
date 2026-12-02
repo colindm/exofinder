@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "This star is KOI-5463 (KIC 8029848), and ExoFOP lists KOI 5463.01 at 1.20608769 d, the same signal as this 1.206033 d TCE, which Kepler dispositioned as a false positive. In TESS my pixel fits summed over S74, S75, S81 and S82 put the best position at E+4.5\" N-4.5\", next to Gaia DR3 2125966862578884096 (G 20.42, E+3.0\" N-5.8\"): it fits worse than the best position by dchi2 7.5, against 49.7 at the target (lower is better). From RP it would need a 49.5% eclipse for the 2725 ppm fold, which an eclipsing binary can produce. SPOC's centroid is 4.4\" +- 2.8\" from the TIC position.",
+  "evidence": [
+    "SPOC TCE 02 (sectors 14-86): 4467 ppm, 1.98 h, b 0.99, fit SNR 15.9, Rp 10.34 Re. TCE 01 is at 2.59275 d (8757 ppm, b 0.94); it was masked in my fold.",
+    "Triage fold (S74, S75, S81, S82): 2725 +- 192 ppm; sectors 2061-3264 ppm (chi2 5.0 for 3 dof); odd 2921, even 2532; 95% of 75 events positive. The 1.98 h duration is 1.09 times the target's central maximum (1.81 h).",
+    "Every other Gaia source within 11\" fits worse than the G 20.42 star (dchi2 21-128); the G 15.89 star 8.0\" away gives 127.7. Kepler's KOI 5463.01 record gives 1661 ppm and 2.23 h.",
+    "Target: Gaia DR3 2125966862582625664, G 14.22, 590 pc, RUWE 1.02; TIC 0.91 Rsun, 0.93 Msun."
+  ],
+  "model": "claude-opus-5-5"
+}
