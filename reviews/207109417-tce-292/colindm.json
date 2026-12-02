@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "Re-derived the 7.0 h signal from scratch in all 6 TESS sectors (S3, S29, S30, S69, S96, S97; the TCE used only S3+S30). BLS finds P=0.2917 d as the top peak independently in every sector; one linear ephemeris fits 4 sector mid-times to <1 min over 6200 cycles. Odd/even identical, no secondary, box-like, depth consistent at ~350-450 ppm (1.5-1.7 Re) in all sectors incl. my own TESScut photometry of S96/S97. Difference images put the dimming within ~0.5 px of the target; no Gaia source bright enough to blend within 50 arcsec. Tycho 0.8 arcsec double looks spurious. Nothing rules it out.",
+  "evidence": [
+    "Independent BLS in each sector finds P=0.29167-0.29173 d as the top peak: S3 SDE 22 (430 ppm), S29 TESS-SPOC 19.6 (380), S30 26.5 (358), S69 TESS-SPOC 23.5 (361), S97 QLP 21 (187); S96/S97 were observed 7 yr after S3 and never seen by the SPOC run.",
+    "Per-sector mid-times from a trapezoid fit (S3, S29, S30, S69) give one linear ephemeris T0=1381.79817+-0.00047 BTJD, P=0.2917071+-0.0000001 d, O-C = +0.4, -1.1, -0.2, +0.3 min (chi2 1.2 / 2 dof): strictly periodic over ~6200 cycles, not a systematic.",
+    "Odd/even depth on the combined 2-min + FFI fold: 346+-23 vs 347+-23 ppm (identical in every sector within 1.5 sigma); secondary at phase 0.5: 19+-16 ppm; strongest dip or bump at any other phase is <= 81+-15 ppm once transit leakage is excluded.",
+    "Shape: box fits as well as trapezoid or V (chi2 40743 vs 40748 vs 40749); flat bottom ~29 min at -400 ppm with sharp edges. Depth ~375 ppm -> Rp/R* 0.019 -> 1.55 Re on a 0.736 Rsun K4 dwarf. T14 30-40 min vs 61 min max central duration for a/R*=2.26 -> b~0.8, plausible.",
+    "Orbit at a/R*=2.26 (0.0077 AU) is outside the Roche limit for a rocky body (~1.9 R* at 5.5 g/cc) and sits among known USPs (K2-137b 0.18 d, KOI-1843.03 0.18 d, GJ 367b 0.32 d).",
+    "QLP S96/S97 light curves showed only 203+-31 and 187+-22 ppm, but my own 3x3/5x5 aperture photometry on TESScut cutouts gives S96 320-390+-40 and S97 411-426+-28 ppm at the predicted times (dt < 2 min), so the depth is sector-independent; the QLP shortfall is a pipeline artifact.",
+    "Difference images (in minus out of transit, per-pixel detrended) in SPOC S3, S30 and TESS-SPOC S69 TPFs: centroid 6.6, 3.6, 0.8 arcsec from the target vs 10-13 arcsec median for random-phase fakes; depth identical in 1-px, 3x3, 5x5 and pipeline apertures (e.g. S69 356/456/454/449 ppm).",
+    "Gaia DR3 within 60 arcsec: only G=18.5 (52 arcsec) and G=20.2 (54 arcsec) neighbours, 8-10 mag fainter and outside the 3x3 core that carries the full depth; CROWDSAP 0.998-0.9997 in all SPOC/TESS-SPOC sectors. A resolved blend is excluded; an unresolved companion cannot be tested with TESS.",
+    "WDS/TDSC list TDS2366, a 0.8 arcsec pair of VT 11.76+11.80 (one 1991 Tycho observation, WDS flag X = dubious). Gaia DR3 sees one source: RUWE 0.926, ipd_multi_peak 0, and M_G=6.58 at 64.4 pc matches a single K4V (Teff 4636 K); two equal stars would be 0.75 mag brighter. Likely spurious.",
+    "Star is a Gaia ROT/SOLAR_LIKE variable (VSX 2844121); Lomb-Scargle rotation 4-10 d with 5-15 ppt amplitude, no power near 0.29 d or its harmonics, so the dip is not a detrending artefact of spots. Vet's 95 ppm sinusoid at P is 0.49x the control-period level, i.e. noise.",
+    "No SIMBAD/VSX EB entry, no Gaia NSS solution, Gaia RV 15.03+-0.26 km/s single-epoch error consistent with a single star. Only literature: Hardegree-Ullman+2023 Bioverse ELT target list, nothing on variability or companions.",
+    "Caveats: SNR per sector is ~12-15 so the ingress/egress shape is not resolved; an unresolved faint EB companion diluted by the K dwarf cannot be excluded from TESS alone. Needs high-resolution imaging and RVs; expected RV semi-amplitude for a 1.5 Re rocky planet at 7 h is ~3-4 m/s."
+  ],
+  "model": "claude-fable-5-1"
+}
