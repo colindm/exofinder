@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "Wolf 332, M3 dwarf at 39 pc, no Gaia neighbour within 46 arcsec. Re-detrended SPOC S21+S48, blind BLS, depth per sector/orbit/odd-even/transit, phase scan for secondaries, box vs V fit, S48 20-s data, momentum-dump phases, SAP and Gaia variability, background-subtracted difference images with control-phase noise, and the 46-arcsec neighbour's own light curve. The 500 ppm, 0.6 h dip is coherent over two years, flat-bottomed, undiluted (CROWDSAP 0.93) and sits on the target in the pixels. Nothing rules it out; an unresolved eclipsing companion cannot be excluded with TESS alone.",
+  "evidence": [
+    "Blind BLS 0.2-14 d on both sectors flattened: P=0.48661 d is the only periodic peak (SNR 9.9, 460 ppm, 43 min); the higher peaks are single 13.7 d events. Box model beats a sinusoid (harmonic dlogL -42).",
+    "Each sector alone recovers P=0.4867 d as its top BLS peak: S21 SNR 8.0, 508+-86 ppm; S48 SNR 6.8, 494+-90 ppm. S48's local t0 lands 5.5 min from the S21 prediction after 1520 cycles; S21 local t0 is 7 min off.",
+    "Odd/even: 544+-71 vs 467+-70 ppm overall; S21 521/496, S48 440/547 ppm. Out-of-transit modulation at 2P 19.8 ppm vs 78 ppm at control periods: no sign of a twin-eclipse EB at 0.973 d.",
+    "Phase scan of the fold in 0.025 steps with the transit's duration: largest non-transit signal 151 ppm at phase 0.125 (2.4 sigma); phase 0.5 shows -4 ppm. No secondary at any phase.",
+    "92 individual events: 85 pct dip, median 509 ppm, weighted 528+-61; dropping the 5 deepest leaves 427+-64 ppm. Per orbit: S21 451/566, S48 375/618 ppm. The signal is not a few outliers.",
+    "Shape: trapezoid fit gives T14 0.73 h, ingress 0.14 h; flat-bottom box beats the V model by dchi2 9. a/R*=4.36 gives a maximum central duration of 0.86 h vs observed 0.60 h, i.e. b about 0.7: duration fits a planet on this 0.46 Rsun star. Rp 1.1 Re.",
+    "S48 20-second SPOC data, flattened and flare-clipped independently: depth 493+-83 ppm with the same 0.6 h box shape.",
+    "Difference images (per-pixel 0.5 d detrend, background from faint pixels, noise from 40 random phases): S48 dip on the target's central pixel 889+-211 ppm (4.2 sigma) and next pixel 1042+-264; S21 target block 887+-341, 789+-366. Diff centroid 0.7 (S21) and 4.4 arcsec (S48, 1.9 sigma) from target.",
+    "Only nearby star TIC 4988957 (Tmag 11.4 K dwarf at 128 pc, 46 arcsec = 2.2 px): its pixels show -15+-147 (S48) and 212+-146 ppm (S21) at the ephemeris; its own TESS-SPOC FFI light curve -22+-98 and 73+-159 ppm. Gaia G 20 stars at 70-80 arcsec are too faint. CROWDSAP 0.93-0.94.",
+    "Systematics: 9 momentum dumps in total at scattered phases (-0.15 to 0.47); excluding +-0.15 d around every dump leaves 518+-63 ppm, and the depth is largest 3-10 d after dumps (561+-79). P is not near the 13.7 d orbit or its harmonics.",
+    "Variability: Gaia DR3 calls it a SOLAR_LIKE rotator (VSX ROT, 0.03 mag) with no period listed; raw SAP Lomb-Scargle peaks only at 9-13 d sector trends, and the PDCSAP sinusoid at P is 46 ppm (S21) and 84 ppm (S48): too small to make a 500 ppm box dip. Flares clipped first.",
+    "Not excluded: a faint eclipsing companion unresolved within about 1 arcsec (RUWE 1.17, ipd_multi_peak 0, no Gaia NSS entry, no VSX/SIMBAD EB entry). Not a known TOI/CTOI; SIMBAD lists only proper-motion and nearby-star catalogue papers."
+  ],
+  "model": "claude-fable-5-1"
+}
