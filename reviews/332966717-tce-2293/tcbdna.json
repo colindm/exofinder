@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 2.29304 d TCE falls at the minimum of a smooth periodic light curve. The strongest periodogram peak, 1330 ppm at 0.4362 c/d, is 1/P (0.4361), with more peaks near 2/P (0.8695 c/d, 591 ppm) and at 3/P (1.3084, 477). Sinusoids at k/P give 1333, 593, 484, 179 and 6 ppm for k = 1-5, where an 813 ppm, 3.07 h box predicts 90, 89, 87, 83 and 79. After 0.77 d detrending, the same box at phase 0.27 gives SNR 64.5, as at the ephemeris (64.4). It could be rotation of this 10980 K star or ellipsoidal variation in a 4.59 d binary; either gives the signal without a transit.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-55): 273 ppm, 3.07 h, b 0.30, fit SNR 11.3, Rp 6.10 Re; centroid 5.9\" +- 2.9\" from the TIC position.",
+    "Triage fold (S26, S40, S53): 813 +- 13 ppm; sectors 915, 814, 695 ppm (+-20-23; chi2 46.5 for 2 dof); odd 783, even 836; all 31 events positive, chi2 448 for 30 dof.",
+    "Star: HIP 89824 (TYC 1576-01696-1), Gaia DR3 4526836091932344320, G 8.19, 418 pc; TIC Teff 10980 K, 3.53 Rsun, log g 3.80. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
