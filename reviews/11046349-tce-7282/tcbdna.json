@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "TYC 4717-00564-1 is listed as a young stellar object by VSX and by Gaia's variability classifier, and the 7.282483 d TCE picks two dips out of its irregular variability. The seven covered events (positive = dip) are -10759, -1061, 16807, -1187, 13749, -3018 and -2355 ppm (+-336-346; chi2 5153 for 6 dof): dips of 1.7% and 1.4%, a 1.1% brightening, and four smaller brightenings. BLS peaks at 3.3466 d upright (71.4) and 3.3624 d inverted (62.8), against 17.9 and 26.0 at P. The 7.55 h duration is 1.87 times the longest central transit across the star (4.03 h).",
+  "evidence": [
+    "SPOC TCE 02 (S5): 1858 ppm, 7.55 h, b 0.01, fit SNR 8.1, Rp 4.82 Re; centroid 5.1\" +- 2.5\" from the TIC position. TCE 01 (8.2951 d, 1061 ppm) was masked in my fold.",
+    "Triage fold (S5, S31): 407 +- 123 ppm, S5 -1086 and S31 1871 ppm. The box at other phases reaches SNR 23.7 as a dip and 39.6 as a bump.",
+    "SPOC's centroid (5.1\" +- 2.5\") points toward the M dwarf 5.8\" away (G 13.98, Teff 3360 K), but my PSF fits put the S5 variation nearer the target (target 391.7, M dwarf 749.4 above the best position in chi2). Either way the events are not a repeating transit.",
+    "Star: Gaia DR3 3251166758468483968, G 9.97, Teff 4990 K, 107 pc, RUWE 1.00; TIC 1.12 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
