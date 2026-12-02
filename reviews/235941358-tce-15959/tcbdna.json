@@ -1,0 +1,11 @@
+{
+  "verdict": "planet-like",
+  "summary": "A possible 1.8 Earth-radius planet at 15.9594 d on HIP 96780 (Teff 5590 K, 83 pc, TIC 0.74 Rsun). All ten covered events are positive in both PDCSAP (319-664 ppm) and SAP (210-666 ppm, +-110-165) against local baselines, with means of 500 and 401 ppm; odd and even give 553 and 448 +- 68. BLS over 0.3-48 d peaks at P (SNR 11.6) while the inverted light curve gives 5.1 there, and the strongest dip in 163 d of data is a transit (1796.33, 5.5 sigma) against 4.2 for the strongest off-ephemeris one. The 1.44 h duration is 0.42 of the 3.42 h central maximum (b about 0.91), so it may be grazing.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-26): 506 ppm, 1.44 h, b 0.50 (its a/R* 75.8), fit SNR 8.4, Rp 1.71 Re. SPOC rated 0 of 6 difference images good; its centroid is 13.5\" +- 9.8\" from the TIC position.",
+    "Triage fold (0.75 d running median, S17-S26): 503 +- 48 ppm (SNR 10.5); phase 0.5 at -48 ppm; the strongest other dip in the folded phase scan has SNR 3.2. Epochs 1764.41, 1828.24 and 2035.72 fall in gaps.",
+    "My stacked difference images (6 sectors): the target fits within dchi2 4.1 of the best point; Gaia DR3 2294770828340295936 (G 12.58, 43.4\" away), which would need a 0.5% eclipse, fits worse by 12.2. No centroid shift above 1 sigma at any event.",
+    "Star: Gaia DR3 2294770622181866496, G 10.16, RUWE 0.84; TIC 0.97 Msun, a/R* 35.7, longest central transit 3.42 h. Contamination ratio 0.12. ExoFOP lists no TOI, CTOI, imaging or spectra."
+  ],
+  "model": "claude-opus-5-5"
+}
