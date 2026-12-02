@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 100117 is ASAS J201835-6551.4, listed in VSX as a variable, and the 7.745552 d TCE does not behave like a transit. The eleven covered events range from -616 to 14677 ppm (+-143-153; chi2 9009 for 10 dof), and the sectors from 505 (S27) to 7780 ppm (S67). The 10.77 h duration is 1.43 times the longest central transit across the 2.24 Rsun star (7.55 h). The same box at other phases gives a dip of SNR 55.5 at phase 0.95 and a brightening of SNR 73.7, against SNR 74.7 at the ephemeris. BLS peaks are 77.4 upright at 17.85 d and 76.0 inverted at 5.95 d.",
+  "evidence": [
+    "SPOC TCE 01 (sector 104): 1998 ppm, 10.77 h, b 0.01, fit SNR 7.3, Rp 10.01 Re; centroid 1.9\" +- 2.5\" from the TIC position.",
+    "Triage fold (S27, S67, S94, S104; 2-3 events each): 3166 +- 42 ppm; odd 4408, even 2100 (+-58-62). The deepest event (14677 ppm, BTJD 3136.03) coincides with a 1345 e-/s background rise.",
+    "In my PSF fits the target is 170 above the best position in chi2 and the G 17.00 star 19.3\" away 993, so no listed neighbour fits better than the target.",
+    "Star: TYC 9099-00382-1, Gaia DR3 6428929051220700288, G 8.95, 129 pc, RUWE 1.34. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
