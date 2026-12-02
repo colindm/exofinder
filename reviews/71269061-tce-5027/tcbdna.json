@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The signal at the TCE period P = 5.026805 d is a smooth brightness modulation of the star, likely rotation. The strongest periodogram peak is 357 ppm at 0.1989 c/d (1/P), with 185 ppm at 2/P. Sinusoids fitted at k/P give 358 and 185 ppm for k = 1 and 2, where a 567 ppm, 14.2 h box predicts 131 and 122. The dip is inconsistent with a transit: the 16 events disagree (chi2 764 for 15 dof), odd and even epochs give 623 and 508 ppm (errors 12 ppm), and the 14.2 h duration is 1.37 times the longest central transit across the 3.62 Rsun star (10.4 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-55): 312 ppm, 14.22 h, b 0.05, fit SNR 10.2, Rp 6.54 Re; centroid 5.6\" +- 6.3\" from the TIC position; SPOC rated 3 of 3 difference images good.",
+    "The triage fold (S40, S47, S53) gives 567 +- 9 ppm, with sectors at 509-628 ppm (chi2 33 for 2 dof); SPOC's single fit is shallower. Phase 0.5 is 188 ppm brighter than the baseline.",
+    "The triage steps that query VizieR and Gaia failed, so I took Gaia neighbours from MAST: the nearest lie 26-54\" away at G 18.4-20.5, 9.3-11.4 mag fainter than the target, too faint in my judgement to cause the dip. I did not run PSF fits. Target: Gaia DR3 1110429851256098432."
+  ],
+  "model": "claude-opus-5-5"
+}
