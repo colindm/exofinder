@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.374066 d signal on HIP 98144 (Teff 7300 K) coincides with one of its pulsation peaks. The S54 periodogram has 2.9500 (124 ppm), 2.6718 (120 ppm; 1/P = 2.6733), 5.3499 (109 ppm; 2/P = 5.3466) c/d and higher modes. Sinusoids fitted at k/P give 120, 108, 18 and 28 ppm for k = 1-4, where a 287 ppm, 1.05 h box gives 65, 61, 54 and 45. The fold is below -80 ppm from phase 0.825 to 0.075 (minimum -276) and peaks at +133 ppm at 0.225, so the 1.05 h dip sits in a depression about 0.27 of the orbit wide, and the cos 2/P term differs between odd and even cycles (-96 and -47 ppm).",
+  "evidence": [
+    "SPOC TCE 01 (S54): 181 ppm, 1.05 h, b 0.03, fit SNR 9.2, Rp 2.25 Re; SPOC's centroid is 8.5\" +- 2.6\" from the TIC position, while my pixel fits put the source within 2\" of the target (dchi2 0.3).",
+    "Triage fold (0.75 d running median, S54): 287 +- 13 ppm; odd 269, even 305 (+-19); 92% of 66 events positive, chi2 149 for 65 dof. The 1.05 h duration is 0.54 times the longest central transit (1.93 h).",
+    "Out-of-transit fit with a 2 d running median: cos1 -96, sin1 72, cos2 -72, sin2 32 ppm (+-7).",
+    "Star: Gaia DR3 4304246830541111168, G 8.74, 165 pc, RUWE 0.85; TIC 1.67 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
