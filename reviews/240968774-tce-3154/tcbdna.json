@@ -1,0 +1,11 @@
+{
+  "verdict": "planet-like",
+  "summary": "This 3.154093 d TCE on TOI-1467, an M dwarf at 38 pc with a confirmed planet at 5.971 d, implies a second planet of about 1.2 Re if it is on the target. With TOI-1467 b masked and a 0.75 d running median, PDCSAP gives 492 +- 52 ppm (SNR 9.5); the same 1.23 h box at 189 other phase offsets (overlapping) gives SNR -3.2 to 3.2 (spread 1.17). SAP gives 447 +- 53 ppm. The 24 events give chi2 25 for 23 dof, sectors 427-578 ppm (chi2 1.4 for 3 dof), odd and even epochs 570 and 462 ppm (+-74-88). The duration is 0.74 of the longest central transit across the 0.49 Rsun host (1.66 h).",
+  "evidence": [
+    "SPOC TCE 02 (sectors 14-86): 513 ppm, 1.23 h, b 0.04, fit SNR 8.0, Rp 1.12 Re; SPOC rated none of 4 difference images good, so its centroid (37\" +- 31\") does not constrain the source. The period ratio to b is 1.893.",
+    "The phase-0.5 box gives -136 ppm; k/P sinusoids are at the 22-40 ppm noise. BLS on the full light curve has peaks near 14 d both upright (15.5 at 14.01 d) and inverted (12.5 at 14.60 d), consistent with red noise; VSX lists the star as a rotational variable.",
+    "My PSF fits do not localise the signal: the target and every Gaia star within 37\" sit 15-36 above the best position in chi2. The G 17.39 star 15.7\" away would need a 14.6% eclipse in RP light.",
+    "Star: Gaia DR3 403141126645929728, G 11.56, RUWE 1.47. 'Alopeke imaging detects no companion within 4.66 mag at 0.5\". TOI-1467.01 is the only TOI on the star."
+  ],
+  "model": "claude-opus-5-5"
+}
