@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Odd and even epochs of this 1.998370 d TCE on an F star toward the LMC (Gaia Teff 6880 K, TIC 2.20 Rsun, 561 pc) give 340 and 476 ppm (+-14), about 7 sigma apart, which is consistent with alternating primary and secondary eclipses of a binary at 2P = 3.99674 d. VSX and Gaia's variability classifier list an eclipsing binary 21.4\" away, Gaia DR3 4655387418066621568. The 7.18 h duration is 1.57 times the longest central transit across the target (4.56 h), and the sector depths range from 118 to 898 ppm (chi2 341 for 28 dof).",
+  "evidence": [
+    "SPOC TCE 03 (sectors 1-96): 274 ppm, 7.18 h, b 0.90, fit SNR 12.5, Rp 4.17 Re. TCEs 01 and 02 are at 4.2843 and 4.28422 d, matching periodogram peaks at 0.4667 and 0.9336 c/d (2/P and 4/P of 4.2843 d).",
+    "Triage fold (29 sectors): 405 +- 10 ppm; 79% of 322 events positive, chi2 3479 for 321 dof. BLS power is 22.5 at P = 1.99837 d and 30.5 at 2.142 d, which is 2/0.9336 c/d of the 4.2843 d signal.",
+    "VSX also lists an RR Lyrae 21.1\" away. The TIC contamination ratio is 0.12. Gaia sources within 10\" (G 16.98-20.84) would need eclipses of 8% or more (from RP).",
+    "Star: Gaia DR3 4655387418066616064, G 11.67, RUWE 0.74; TIC 1.4 Msun. ExoFOP has no TOI or CTOI entry for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
