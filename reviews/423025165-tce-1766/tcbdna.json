@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Folded at 1.766312 d, the light curve is a smooth double-humped variation, and the TCE's dip coincides with its deeper minimum. Over S40 and S47-S55, 20-bin means fall to -380 ppm at phase 0 and -188 ppm near 0.45, with maxima of +174 ppm near 0.25 and +298 ppm near 0.65. Removing sinusoids at 1/P and 2/P (99 and 236 ppm in my fit) takes my fold from 305 +- 16 to 23 +- 16 ppm, consistent with zero, and every other phase then lies within 3 sigma. The shape is consistent with rotation, pulsation or ellipsoidal variation from an unseen companion on this F star (Teff 6690 K, TIC radius 2.32 Rsun).",
+  "evidence": [
+    "SPOC TCE 01 (S14-S55) reports 248 ppm, 5.67 h, b 0.30, fit SNR 10.0 and Rp 3.76 Re; the 5.67 h duration is 1.23 times the longest central transit for the TIC star. SPOC's TCE 02 sits at 3.53191 d, near 2P.",
+    "The triage fit's k = 2 term is 272 ppm where a box predicts 119, while k = 3 and 4 are 29 and 22 against 102 and 80; the triage periodogram's top peak is 274 ppm at 1.1325 c/d, near 2/P (1.1323). Sector depths run 90-805 ppm (chi2 111.9 for 9 dof).",
+    "The target is TYC 3901-01219-1 (Gaia DR3 1434724827273347456, G 11.68, RUWE 2.44); the nearest Gaia neighbour is G 17.57 at 25.7\". The triage catalog step did not reach ExoFOP."
+  ],
+  "model": "claude-opus-5-5"
+}
