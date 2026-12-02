@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The TCE period P = 0.403423 d matches the rotation of this young M dwarf, classed as a young stellar object by Gaia DR3 and VSX (G 16.19, 142 pc). Sector 101's periodogram peaks are 16925 ppm at 2.4821 c/d, 11323 ppm at 4.9621 and 14074 ppm at 7.4406, close to 1/P, 2/P and 3/P (2.4788, 4.9576, 7.4364). Phase 0.5 is 17474 ppm brighter than the baseline, and the same box at phase 0.05 gives SNR 53.9 against 56.5 at the ephemeris, as expected for a spot-modulated curve. The 1.63 h duration is 2.06 times the longest central transit across the 0.44 Rsun star (0.79 h).",
+  "evidence": [
+    "SPOC TCE 01 (sector 101): 20066 ppm, 1.63 h, b 0.29, fit SNR 16.6, Rp 6.30 Re; centroid 3.5\" +- 2.5\" from the TIC position. TCE 02, at 0.403096 d, shows the same variation.",
+    "The triage fold gives 38897 +- 689 ppm; odd 39647, even 38144; all 54 events positive. Sinusoids fitted at exactly k/P give 16748, 11080 and 13813 ppm for k = 1-3 against 12488, 10784 and 8253 for a box.",
+    "The star is Gaia DR3 6152386758548980608 (RUWE 1.03). ExoFOP has no TOI or CTOI entry for it."
+  ],
+  "model": "claude-opus-5-5"
+}
