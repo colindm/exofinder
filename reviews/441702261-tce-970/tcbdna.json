@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.970249 d signal on HIP 70037 (Gaia Teff 6750 K, TIC 1.75 Rsun) is a harmonic of a variation that repeats every 2P. The strongest periodogram peak is 0.5159 c/d (224 ppm), next to 1/(2P) = 0.5153, with further peaks at 1.0308 and 2.0623 c/d (1/P and 2/P), and SPOC's TCE 02 sits at 1.94026 d = 2P. Odd and even events differ (181 vs 59 ppm, +-6 each), sector depths disagree (51-185 ppm, chi2 117 for 4 dof), and BLS power peaks near 2P for both the light curve (1.93795 d, 25.8) and its inverse (1.94357 d, 22.4). The 3.54 h duration is 1.25 times the longest central transit.",
+  "evidence": [
+    "SPOC s0014-s0050 run: TCE 01 0.970249 d (this one: SPOC fit 62 ppm, about half the 120 ppm fold, which mixes odd and even epochs; 3.54 h, b 0.30, fit SNR 7.8) and TCE 02 1.94026 d (114 ppm, 5.58 h, b 0.94, fit SNR 10.2). SPOC rated 5 of 5 difference images good; centroid 3.0\" +- 5.1\".",
+    "Triage fold (0.88 d running median, S16, S22, S23, S49, S50): 120 +- 4 ppm; 77% of 108 events positive, chi2 996 for 107 dof. At k/P: 62, 52, 18, 5 ppm for k = 1-4 against 35, 31, 25, 18 for a box of the fold depth.",
+    "BLS power at P: 20.7 for the light curve, 18.4 for its inverse. Other periodogram peaks: 0.5837 (81 ppm), 0.4482 (74), 0.6566 c/d (44). A central transit of this star (TIC 1.47 Msun) lasts at most 2.83 h.",
+    "Star: Gaia DR3 1508269510788404480, G 8.10, 116 pc, RUWE 1.03. The nearest Gaia source, G 19.53 at 8.6\", is 11.4 mag fainter than the target. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
