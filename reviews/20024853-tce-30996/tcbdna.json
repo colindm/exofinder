@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 30.996076 d dip on this flaring M dwarf (Teff 3360 K, 0.52 Rsun) is matched elsewhere in the light curve once flares are handled. With points 4 sigma above the baseline clipped and a 1 d running median, a 2.47 h box at the ephemeris gives 5358 +- 644 ppm (SNR 8.3), while the same box at 599 other phases has an SNR standard deviation of 3.25 and reaches 9.3 (PDCSAP); in SAP five other phases exceed the ephemeris. The third event falls from 4901 ppm in triage to 310 ppm, and the folded profile has the dip flanked by brightenings of 5000-11000 ppm within 0.1 d.",
+  "evidence": [
+    "SPOC TCE 01 (S42-S46 run): 14038 ppm, 2.47 h, b 0.01, fit SNR 11.3, Rp 6.17 Re; centroid 18.0\" +- 11.5\" from the TIC position; SPOC rated 1 of 3 difference images good.",
+    "Triage fold (S43-S45): 5845 +- 690 ppm; events 7909, 4726, 4901 ppm (+-1195). With flares clipped the events are 9116, 6513 and 310 ppm in PDCSAP and 6561, 2998 and 46 ppm in SAP.",
+    "Phase 0.5 sits at 1609 +- 1111 ppm. BLS on the inverted light curve peaks at 26.81 d (power 44.6). A G 15.57 star 14.2\" away would need a 2.6% eclipse (from RP).",
+    "Star: Gaia DR3 3397863599847597952, G 14.51, RUWE 1.20; TIC 0.52 Rsun and 0.52 Msun. ExoFOP has no TOI or CTOI entry for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
