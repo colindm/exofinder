@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.353957 d dip on HIP 46114 (Tmag 5.86, 149 pc) fits a single pulsation mode at five times 1/P. Triage's sinusoids fitted at harmonics k/P have amplitudes of 0-2 ppm for k = 1-4 and 0-1 ppm for k = 6-8, but 41 ppm for k = 5, where a box of the fold's depth (41 ppm, 0.57 h) predicts 5. The strongest periodogram peak is the same 41 ppm sinusoid, at 14.1232 c/d (f*P = 4.999; 5/P = 14.1262). A transit would put power in harmonics up to about k = 8; the measured power is at k = 5 only. Triage's seven sector depths stay at 34-50 ppm (chi2 4.5 for 6 dof), as a stable mode would also give.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S9) reports 50 ppm, 0.57 h, b 0.90, fit SNR 7.5 and Rp 4.02 Re; its centroid is 35.3\" +- 16.3\" from the TIC position.",
+    "Triage over S8, S9, S35, S36, S62, S89 and S99 gives 41 +- 2 ppm with odd 39 and even 43 ppm; its phase scan has a bump at SNR 15.4 and a second dip at SNR 14.2, against 17.4 for the fold.",
+    "The target is HIP 46114 (TYC 7695-00585-1, Gaia DR3 5429561629701428096). ExoFOP lists no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
