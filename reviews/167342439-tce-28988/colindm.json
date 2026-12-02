@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "Star is TOI-707 (validated TOI-707 b at 52.80 d, PC .02 at 17.48 d); this is SPOC TCE-03, distinct in period and epoch, not an alias. Masked both known signals and re-detrended all 37 SPOC 2-min sectors: 199+-27 ppm (SNR 7.4), 29 transits, no dominant event, odd/even equal, depth consistent over 4 years, no secondary, stable ephemeris, not tied to momentum dumps, centroid and difference images on target, Gaia RUWE 0.86, speckle shows no companion. Nothing rules it out, but SNR is marginal and total eclipses of G~19 neighbours within 9 arcsec cannot be excluded.",
+  "evidence": [
+    "Host is TOI-707: TOI-707 b validated (P 52.7996 d, 570 ppm, Rea et al. 2026), TOI-707.02 PC (17.4761 d, 163 ppm). TCE-03 at 28.98807 d, t0 1336.039 is a third signal: P3/P2 = 1.659, Pb/P3 = 1.821, no alias; transits of b and .02 masked (1.5x duration) before every measurement below.",
+    "Depth after masking: 199 +- 27 ppm, SNR 7.4 (SPOC: 228 ppm, MES 7.90, bootstrap FAP 2e-15); 29 transits with data in 37 sectors over 7 years; 25 of 29 per-transit depths positive; strongest single transit 3.8 sigma (S01, 504 ppm), SNR still 6.8 without it.",
+    "Odd 198 +- 36 vs even 203 +- 41 ppm; per year Y1 199 +- 53, Y3 199 +- 46, Y5 117 +- 67, Y7 262 +- 57 ppm; splitting at 2P gives 203 +- 41 vs 198 +- 36 ppm.",
+    "Secondary at phase 0.5: 0 +- 27 ppm; strongest dip at any other phase 3.8 sigma vs 7.4 at transit (phase-scan rms 1.1 sigma); SPOC weak-secondary stat 2.6 (not significant).",
+    "Ephemeris: best mid-time shift per year +7, -7, -14, 0 min (within noise over 2700 d); SNR drops to 2.4 at P +- 0.002 d; duration scan peaks at 2.0-2.5 h; SPOC fit b = 0.90, 2.57 h vs 5.8 h for a central transit at rho = 0.88 solar, Rp/Rs 0.016 -> 1.8 Re.",
+    "Blind BLS on the masked residuals (5-80 d, 10-min bins): top peak 28.9877 d, SNR 8.0, depth 208 ppm, t0 1336.047; but next peaks reach 7.5 and 7.4 at 70-80 d, so the detection is only marginally above the search noise floor.",
+    "Systematics: transits fall at 0.7-43 d into their sectors and at scattered orbit phases; only 1 of 29 (S67, 17 points) sits on a momentum dump, another (S98) 0.13 d from one; no 13.7 d or 27.4 d relation (period not an orbit alias).",
+    "Pixels: stacked in-minus-out flux-weighted centroid shift 0.03 +- 0.07 (col), 0.09 +- 0.07 (row) millipixel; a dip on TIC 167342430 (Tmag 14.3, 63 arcsec = 3 px) would give ~0.6 mpx. Difference images: 24 of 27 sectors positive, centroid 0.1 arcsec E, 0.6 arcsec S of target, 5 arcsec scatter.",
+    "Blends: TIC contamination 0.5%; Gaia DR3 RUWE 0.856, NSS 0, no variability flag; SOAR speckle: no companion to delta 7 mag at 1 arcsec; no VSX/EB entry. Nearest Gaia stars G 19.3 at 3, 6, 9 arcsec (flux ratio 3e-4): a near-total 29 d eclipse there could mimic 200-330 ppm; TESS cannot exclude it.",
+    "No FFI light curves exist for any neighbour (all fainter than Tmag 14), so they were checked only through the TPF difference images above. Rea et al. 2026 full text not reachable (ADS/arXiv), so whether the 29 d signal was discussed there is unknown."
+  ],
+  "model": "claude-fable-5-1"
+}
