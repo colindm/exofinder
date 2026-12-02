@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 10.373183 d TCE on this M dwarf at 26 pc (Teff 3090 K, 0.33 Rsun) has six events that disagree with one another. Triage measures 1311, -744, -58, -318, 263 and 786 ppm (+-251; chi2 49 for 5 dof about their mean). A 3.39 h box slid along the four sectors (baseline over +-3 durations; robust sigma 351 ppm) finds 215 off-ephemeris positions at 500 ppm or more, up to 3645. The scan's deepest on-ephemeris value, 2946 ppm at BTJD 1344.41 in S1, lies in a stretch (1343.1-1344.7) where off-ephemeris positions reach 2440-3645 ppm. The 3.39 h duration is 1.76 times the central maximum.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-36): 2065 ppm, 3.39 h, b 0.98, fit SNR 9.2, Rp 2.29 Re; odd/even statistic 3.0; centroid 39\" +- 36\" from the TIC position. TCE 02 (17.4372 d, 10.24 h) was masked in my fold.",
+    "Triage fold (S1, S28, S68, S95): 336 +- 101 ppm (SNR 3.3); odd -293, even 644. BLS 0.3-31 d: 3.6 at P against tops of 12.2 at 25.26 d (light curve) and 14.4 at 19.68 d (inverted).",
+    "Pixel fits give dchi2 23.7 at the target and 22.0-26.4 at the neighbours, with the best position 37\" from the target.",
+    "Star: Gaia DR3 6790332029278287360, G 12.59, RUWE 1.28; TIC 0.31 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
