@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Only one of the three 24.507441 d events on this G star (Gaia Teff 5390 K, 34 pc; a VSX rotational variable) appears in both PDCSAP and SAP. With a quadratic baseline over +-1 d the events are 427, 183 and 467 ppm in PDCSAP (S24, S25, S51) but -78, -32 and 519 ppm in SAP, and during the S25 event the background rises by 3247 e/s (median 15869). A 5.11 h box slid along the six sectors (robust sigma 113 ppm) gives 344, 142 and 382 ppm at the epochs, while 48 positions away from the ephemeris reach 400 ppm or more (24 reach 500). The S52 and S79 epochs have no usable data.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-55): 678 ppm, 5.11 h, b 0.10, fit SNR 8.6, Rp 2.20 Re. SPOC rated 0 of 3 difference images good.",
+    "Triage fold (1.28 d running median; data from S24, S25, S51, S52, S78, S79, epochs only in the first three): 507 +- 21 ppm; odd 310 (S25 alone), even 607. The 5.11 h duration is 1.13 times the longest central transit (4.51 h).",
+    "BLS 0.3-74 d: 16.3 at P against tops of 31.8 at 25.96 d (light curve) and 32.3 at 58.66 d (inverted). The largest off-ephemeris dip in the scan, 4458 ppm, is in S24 at BTJD 1968.20.",
+    "Star: Gaia DR3 1327719256146852608, G 8.04, RUWE 1.07, Gaia VarFlag VARIABLE; TIC 0.84 Rsun, 0.95 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
