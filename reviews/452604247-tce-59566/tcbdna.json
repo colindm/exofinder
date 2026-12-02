@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 59.565729 d events fall on a pair of K stars (Gaia G 12.48 and 12.42, Teff 4680 and 4790 K, under 3\" apart) that VSX lists as a rotational variable and Gaia's classifier as SOLAR_LIKE. The three covered events are 9219, -5012 and 8047 ppm (+-257-272): two dips and a brightening. The same 10.60 h box at phase 0.17 gives a 5241 ppm dip at SNR 34.2, above the 29.5 at the ephemeris, and BLS power at P (22.9) is below its peaks at 109.18 d (35.2) and, inverted, 43.30 d (28.6). The duration is 1.91 times the longest central transit for TIC's 0.72 Rsun and 0.78 Msun (5.55 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-65): 3961 ppm, 10.60 h, b 0.08, fit SNR 8.2, Rp 6.21 Re; centroid 1.6\" +- 2.7\" from the TIC position.",
+    "The triage fold, with a 2.65 d detrending window, gives 4460 +- 151 ppm (SPOC's fit gives 3961). SAP_BKG changed by +549 e-/s in the S37 event and -323 e-/s in the S65 event.",
+    "SPOC's centroid (1.6\" +- 2.7\") cannot tell the two stars apart.",
+    "Gaia DR3 5217532627734252160 (TIC match) and 5217532632028051584 (VSX match; RUWE 1.20), 156 pc. ExoFOP lists no TOI or CTOI for TIC 452604247."
+  ],
+  "model": "claude-opus-5-5"
+}
