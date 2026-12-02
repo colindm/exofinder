@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 27.998 d signal on this late M dwarf (TIC 0.17 Rsun, 39 pc) rests on a flare. Its deepest on-ephemeris event, 2260.38 in S35 (26079 ppm against a local baseline), sits 0.11 d after a 46292 ppm brightening (20 sigma) at 2260.27. The other two events give 8914 +- 1889 ppm (S45, scattered-light flag) and 7008 +- 2340 ppm (S46) in PDCSAP, while off-ephemeris dips in the same 83 d reach 16042, 11560 and 10339 ppm (4.1-4.5 sigma). BLS scores the inverted light curve higher at P (13.4) than the light curve (10.6), and the 2.91 h duration is 1.62 times the longest central transit (1.80 h).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-46): 12652 ppm, 2.91 h, b 0.25, fit SNR 8.6, Rp 1.96 Re. SPOC rated 0 of 2 difference images good; its centroid is 39.7\" +- 19.1\" from the TIC position. S8's epoch (1532.43) falls in a gap.",
+    "SAP per event: 24673, 7690, 6547 ppm. Triage fold (0.75 d running median): 10668 +- 1221 ppm; phase scan finds a 12512 ppm dip at phase 0.46 (SNR 7.2). Point scatter 18013 ppm.",
+    "A 2.91 h box finds 11 dips and 12 brightenings above 3 sigma; the box at 2260.27 is the largest feature, 20.4 sigma bright. BLS 0.3-84 d tops, away from P: 14.1 at 31.50 d; inverted 24.6 at 41.52 d.",
+    "Star: Gaia DR3 3852511486131884416, G 15.68, RUWE 1.00; TIC 0.14 Msun. My difference images fit the target in S46 (dchi2 0.6) but not S35 (373). ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
