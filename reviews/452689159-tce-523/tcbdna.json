@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.522601 d signal is the trough of a large periodic wave. Sector 15 is dominated by 4769 ppm at 1.9138 c/d (1/P is 1.9135), and sinusoids at k/P give 4768, 904, 72 and 210 ppm for k = 1-4, where a 5533 ppm, 0.93 h box predicts 811, 789, 753 and 705. Phase 0.5 is 2422 ppm brighter than the baseline. The target has a G 10.83 Gaia source 0.6\" away, and my PSF fit cannot separate them (112 and 124 above the best position in chi2), so the wave may be rotation of either star or ellipsoidal light from an unresolved binary (1.045 d orbit).",
+  "evidence": [
+    "SPOC TCE 01 (sector 15): P 0.261302 d (half this candidate's period), 1512 ppm, 0.95 h, b 0.99, a/R* 1.29, fit SNR 38.3; centroid 4.1\" +- 2.5\" from the TIC position.",
+    "Triage fold: 5533 +- 222 ppm; odd 5447, even 5627; all 37 covered events positive, chi2 8 for 36 dof (the per-event errors look overestimated). The same box at phase 0.95 gives SNR 22.5 against 24.9 at the ephemeris.",
+    "Star: TYC 2197-01015-1, Gaia DR3 1800516746514762112, G 9.48, Teff 6340 K, 138 pc, RUWE 1.09. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
