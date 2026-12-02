@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.411918 d TCE on this young M star (Teff 3470 K, G 16.06; YSO in VSX and Gaia's classifier) lies on its spot modulation. The periodogram peaks at 2.1565 and 4.3129 c/d (9827 and 6148 ppm), an 11.1 h rotation and its first harmonic, and BLS peaks there both upright (0.46383 d, 25.6) and inverted (0.46354 d, 25.0), against BLS powers of 15.8 and 10.5 at P. At this ephemeris the S43 and S44 depths differ (15291 and 8444 ppm; chi2 20 for 1 dof), the events scatter beyond their errors (chi2 378 for 106 dof), and the same box at phase 0.05 gives SNR 11.6 against 15.4 at the fold.",
+  "evidence": [
+    "SPOC TCE 01 (S42-S46): 10826 ppm, 0.95 h, b 0.89, fit SNR 8.8, Rp 12.46 Re; centroid 5.7\" +- 3.5\" from the TIC position; SPOC rated 2 of 2 difference images good.",
+    "Triage fold (S43, S44): 11813 +- 765 ppm; odd 10109, even 13529 (+-1080-1084); 81% of 107 events positive. Sinusoids at k/P give 3720 and 4316 ppm at k = 1-2 against 2229 and 2129 for a 0.95 h box.",
+    "My summed PSF fit is best at E-16.5\" N-16.5\", with the target 280.1 higher in chi2; the nearest Gaia source to that point is 20\" from it.",
+    "Star: Gaia DR3 3391576798516904064, 319 pc, RUWE 1.06, Gaia VarFlag VARIABLE; TIC 1.02 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
