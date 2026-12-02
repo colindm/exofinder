@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "TIC 152563846 is TOI-4185 (16.54 d PC, 'weak signal, possible TTVs'); this 33.44 d SPOC TCE-03 is a separate signal from 5 covered events. Only the S10 event (1174 ppm, 2.5 h) is a clean dip. S36 is the first hour after the 56 h mid-sector gap with elevated background and a whole-stamp dimming (scattered-light ramp); S99 is 6 cadences after a momentum dump; S37/S63 are 2-3 sigma wiggles in red noise; S90 shows nothing (104+-202 ppm). Without S10 the fold is 410+-117 ppm and a blind BLS does not recover the period. Not a coherent 33.44 d transit.",
+  "evidence": [
+    "Star: TOI-4185 (16.5414 d PC, 1099 ppm, SPOC s01-s39; TFOP comment 'weak signal, even transits worse than odd, possible TTVs'). This TCE (33.4372 d) is not a harmonic (2.02x) and its events are 9-196 h from the TOI ephemeris, so it is an independent SPOC signal.",
+    "Target G=11.3 K dwarf at 99.7 pc; Gaia DR3 radius 0.71 Rsun (TIC 0.94). TIC contamination ratio 0.185: Tmag 12.4 star 22 arcsec away, Tmag 15.4 at 20 arcsec, both inside the SPOC aperture. No VSX, Gaia variability or SIMBAD variable within 60 arcsec; RUWE 1.08, no Gaia NSS.",
+    "Per-event depths (PDCSAP, 1 d running median, transits masked): S10 1174+-202, S36 835+-295 (29 pts), S37 443+-203, S63 683+-202, S90 104+-202 ppm; S99 event has 6 cadences (edge). Depths are not consistent: S90 sits 2.9 sigma below the mean of S10/S37/S63 (768+-117).",
+    "S36 event (tc 2295.20) starts at the first cadence after the 56 h mid-sector gap (362 cadences flagged 4096, scattered light). First hour after the gap is 877 ppm low in raw PDCSAP, hours 2-6 flat; SAP background 2385 vs 1966 e/s in vs out. A ramp, not a transit.",
+    "S36 difference image: mean per-pixel SNR +0.50 over the 105 non-aperture pixels (63 percent positive) vs +0.04 (50 percent) for S10: the whole 11x11 stamp dims, i.e. background/scattered light, not a stellar dip.",
+    "S99 event (tc 4067.37): data resume 0.7 h after a 5.2 h gap with momentum dumps (flag 32) at tc+0.03 d; only 6 in-transit cadences, difference image is a +2/-4.5 sigma dipole (pointing jitter).",
+    "S10 event: 2.5 h dip of ~1200 ppm in 30 min bins (1065, 651, 1084, 1310, 1185, 1177 ppm), SAP depth 841 ppm, background and centroid flat. Difference-image centroid 4.4 arcsec from the target; per-pixel SNR only 1-2 so a blend is not excluded, but the Tmag 12.4 neighbour's pixel reads -0.8 sigma.",
+    "S37 and S63 events are 443+-203 and 683+-202 ppm, 1 h wide in 30 min bins, with comparable excursions nearby (S37 -5 h: 690-706 ppm brightening; S63 -3.7 h: 886 ppm dip). 1.2 percent of 3340 random out-of-transit 2.05 h windows dip by 600 ppm or more; 2 h window scatter 234 ppm vs 203 white.",
+    "Cleaned fold (6 h after every gap dropped, 5 sigma clip): 601+-101 ppm at the TCE ephemeris; without S10 410+-117 ppm (SNR 3.5). Dropping only the S36 ramp leaves SNR 6.0, below the 7.1 SPOC threshold.",
+    "Blind BLS 5-80 d on the cleaned light curve (TOI transits masked): 33.4 d is not among the top 8 peaks (SNR 7.6 vs unrelated peaks at SNR 12-13 with 1500 ppm, 3 h boxes), so the ephemeris is one of many noise/systematic combinations.",
+    "Nothing at the TOI-4185.01 linear ephemeris either (S10 -359+-155, -41+-166; S36 -354, -42; S63 -23; S90 199; S100 124 ppm), consistent with the TFOP TTV comment; the single S10 dip may be a real event of some other period but does not support 33.44 d.",
+    "Duration check: for 0.71 Rsun / 0.7 Msun, a central 33.4 d transit lasts 4.6 h; the 2.05 h TCE duration needs b ~ 0.89. Not disqualifying on its own."
+  ],
+  "model": "claude-fable-5-1"
+}
