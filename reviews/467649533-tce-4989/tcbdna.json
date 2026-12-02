@@ -1,0 +1,11 @@
+{
+  "verdict": "planet-like",
+  "summary": "This TCE recovers TOI-6045.01 (TFOPWG planet candidate) at two thirds of its period: the TOI's 7.48263 d is 1.5 times 4.98918 d, the deep TCE events (BTJD 2913.75, 2928.72, 3647.16, 3662.13) fall on the TOI ephemeris, and BLS on the light curve peaks at 7.4824 d. Folded at 7.48263 d, the six covered transits give 2351-2548 ppm (+-117), odd and even epochs 2430 and 2476 ppm, and phase 0.5 -71 +- 59 ppm. The profile is flat-bottomed, the same box at other phases reaches SNR 2.9 at most, and SAP gives 2537 ppm against 2461 in PDCSAP. The depth implies about 12 Re for the 2.29 Rsun star.",
+  "evidence": [
+    "SPOC TCE 01 (sector 86): P 4.98918 d, 1782 ppm, 6.50 h, b 0.58, fit SNR 11.7; centroid 2.7\" +- 2.6\" from the TIC position. Of the six covered events at 4.98918 d, two (BTJD 2918.75 and 2933.71) fall between TOI transits; triage gives them 46 and 589 ppm.",
+    "The 6.56 h TOI duration is about 0.8 of the longest central transit at 7.48 d for TIC's 2.29 Rsun and 1.16 Msun (about 8.1 h), consistent with SPOC's b of 0.58. My values above use a detrend with the transits masked.",
+    "My S86 PSF fit is best 10\" from the target (the target position is 177 higher in chi2), but the Gaia stars near there would need eclipses deeper than 100%; S59 favours the target more closely. Speckle imaging finds no companion within 7.0 mag at 1\".",
+    "Star: TYC 2365-02719-1, Gaia DR3 170556007482088448, G 11.04, Teff 5935 K, 389 pc, RUWE 1.18."
+  ],
+  "model": "claude-opus-5-5"
+}
