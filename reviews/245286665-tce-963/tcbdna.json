@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 99531 (G 5.88, TIC 5.16 Rsun, 314 pc; NSV 12890 in VSX) varies at several close frequencies around 1 and 2 c/d, and SPOC found three TCEs among them, at 0.959786, 0.962957 (TCE 01, this one) and 0.965753 d. The periodogram has 1.0326, 1.0638, 2.0839 and 2.0538 c/d (113, 62, 108 and 55 ppm) around 1/P = 1.0385 and 2/P. As these beat against the ephemeris the fold changes sign between sectors: 358, 76, -226, -13, 251 and 195 ppm (+-5-6; chi2 6454 for 5 dof). BLS on both the light curve and its inverse peaks at 0.48049 d (68.3 and 76.4), near half the TCE periods.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-86): 39 ppm, 2.91 h, b 0.70, fit SNR 8.3, Rp 0.67 Re (SPOC's own stellar radius); centroid 14.6\" +- 6.5\" from the TIC position; SPOC rated 1 of 6 difference images good. The star is saturated (Tmag 6.0).",
+    "Triage fold (S14, S41, S54, S55, S81, S82): 105 +- 2 ppm; odd 86, even 124 (+-3); 71% of 146 events positive, chi2 7816 for 145 dof. k/P amplitudes 48, 67, 19, 13 ppm against 26, 24, 21, 17 for a box.",
+    "Phase 0.5 is at 46 ppm. Gaia sources within 15\" are G 18.0-20.6, about 12 mag fainter than the target, too faint to produce the dip.",
+    "Star: Gaia DR3 1835635732042737408, RUWE 0.95. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
