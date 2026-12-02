@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "TESS covered four epochs at 233.580524 d. With a quadratic baseline over +-1.5 d, SAP gives 613 and 398 ppm at S22 and S47 but 21 and -114 ppm at S56 and S82 (PDCSAP 410, 374, 35, -89; +-71), so the period is wrong; periods of 700.74 or 350.37 d would leave only the two dips in the data. Those two dips do not stand out from this light curve's red noise: a 4.45 h box slid along all 34 sectors (robust sigma 107 ppm) reaches 400 ppm or more at 66 positions away from them, and 500 or more at 43, up to 1648 ppm.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-60): 400 ppm, 4.45 h, b 0.84, fit SNR 7.5, Rp 7.54 Re; centroid 4.5\" +- 28.2\" from the TIC position, consistent with the target.",
+    "Triage fold: 140 +- 36 ppm (SNR 3.9). BLS power over 0.3-701 d is 9.4 at P and 13.9 at 542.92 d; on the inverted light curve it reaches 16.3 at 649.05 d.",
+    "For a 3.37 Rsun, 1.16 Msun star the longest central transit at 233.58 d is 35.9 h; the 4.45 h duration is 0.12 of that, which requires a grazing chord.",
+    "Star: TYC 3899-00183-1, Gaia DR3 1437136051977339136, G 9.81, 401 pc, RUWE 0.90. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
