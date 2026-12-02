@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.389056 d TCE matches three cycles of a 0.463 d variation on this K star, a VSX rotational variable. The periodogram has 454 ppm at 2.1569 c/d, 0.003 c/d from 3/P (2.1597); BLS peaks at 0.46292 d, and SPOC's other TCEs, at 0.926 d, are twice that. Sinusoids at k/P give 457 ppm at k = 3 and 212 at k = 6, where a 3.49 h box predicts 75 and 41, and 25 ppm at k = 2 against 82. Depths differ between sectors: 874, 599 and -59 ppm in S11, S12, S100 (+-43-51; chi2 217 for 2 dof); odd 211, even 658 (+-37-39). The 3.49 h duration is 1.77 times the longest central transit across the 0.94 Rsun star.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-13): 986 ppm, 3.49 h, b 0.30, fit SNR 10.8, Rp 2.98 Re; centroid 0.1\" +- 2.7\" from the TIC position. TCEs 02 and 03 are at 0.926275 and 0.925948 d.",
+    "The triage fold (S11, S12, S100) gives 424 +- 27 ppm; 79% of 42 covered events are positive, chi2 5502 for 41 dof. The same box at phase 0.67 gives a dip of SNR 21.3, against 15.8 at the ephemeris.",
+    "Star: TYC 9231-00634-1, Gaia DR3 5855120973795303680, G 10.81, 126 pc, RUWE 4.5; Gaia flags it as variable. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
