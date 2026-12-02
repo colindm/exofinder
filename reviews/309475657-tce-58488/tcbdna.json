@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 58.488385 d events on this K dwarf (Teff 4920 K, 0.93 Rsun) have depths within the scatter of off-ephemeris boxes of the same width. A 2.34 h box slid along six sectors (robust sigma 440 ppm) gives 1213, 732 and 1973 ppm at the S63, S65 and S69 epochs, while 836 off-ephemeris positions reach 500 ppm or more, up to 6327 ppm. Triage's running-median fold gives 827 ppm in S61 (with the background up 640 e/s), 2020 in S63, -1407 in S65 and 1033 ppm in S69. The 2.34 h duration is 0.33 times the longest central transit (7.12 h), so it implies b about 0.95 (SPOC fits 0.24).",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-69): 1484 ppm, 2.34 h, b 0.24, fit SNR 8.2, Rp 3.55 Re; centroid 2.9\" +- 3.6\" from the TIC position.",
+    "Triage fold (S61-S65, S69): 825 +- 118 ppm, weighted (SNR 7.0); S62 and S64 hold no epoch. Its phase scan finds a 1532 ppm dip at phase 0.31 (SNR 8.6). BLS power: 21.5 at P against 35.3 at 53.92 d.",
+    "VSX lists a variable 14.3\" away (Gaia G 16.80), which fits my pixel data nearly as well as the target (dchi2 2.8 against 1.6, lower is better); from RP it would need an 8.8% eclipse.",
+    "Star: Gaia DR3 5276180822776055424, G 11.06, RUWE 0.88; TIC 0.78 Msun. ExoFOP has no TOI or CTOI entry for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
