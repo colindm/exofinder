@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "Already known: this 3.42394 d TCE on TIC 273985864 is TOI 1208.01 (PC, 444 ppm), filed on the brighter co-moving companion TIC 273985865 (G 11.10) 5.6\" away, and SPOC's TCE 01 on this star (10.983 d) is TOI 1208.02. ExoFOP's TOI notes ask for TIC 273985864 to be checked. Here the PDCSAP fold, corrected for the companion's light (TIC contamination ratio 3.8), gives 1772 +- 177 ppm, with all 33 events positive and six sectors at 1083-2819 ppm (chi2 11.8 for 5 dof). My difference images fit this star (dchi2 1.0) and the companion (2.5) about equally, so they do not separate the two.",
+  "evidence": [
+    "SPOC s0001-s0069 run: TCE 01 10.983 d (TOI 1208.02: 10.98304 d) and TCE 02 3.42394 d (this one: SPOC fit 1972 ppm, 1.93 h, b 0.51, fit SNR 8.9). TOI 1208.01 is 3.42394363 d, 1.96 h in its own fit; TOI 1208.03 is 17.726 d.",
+    "Fold with TCE 01 masked (0.75 d running median, S27, S28, S39, S66, S67, S68): odd 1635, even 1906 (+-247-252); phase 0.5 at 83 ppm; the strongest other dip in the phase scan has SNR 3.0. BLS 0.3-15 d: top 10.0 at P; inverted 3.7 at P.",
+    "ExoFOP for TIC 273985865 lists LCO 1 m time series of TOI 1208.01 from 2020-08-01, 2020-09-18 and 2020-10-19, which at 5.6\" separation could resolve the host; TFOP disposition is still PC.",
+    "Star: Gaia DR3 4618022851832408704, G 13.02, Teff 4429 K, 134 pc; the companion Gaia DR3 4618022851832408832 has the same parallax. TIC 0.66 Rsun; 1.93 h is 0.93 of the 2.07 h central maximum. My earlier review of TCE 01 did not note TOI 1208.02."
+  ],
+  "model": "claude-opus-5-5"
+}
