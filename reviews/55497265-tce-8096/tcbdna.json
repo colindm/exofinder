@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The aperture is dominated by a 3963 ppm sinusoid at 3.082389 c/d (0.324424 d) that the pixels place off the target, and the 8.099 d TCE period sits at f*P = 24.96, close enough to 25 that the sinusoid leaves a dip in a fold. Removing it with its harmonics takes my fold (quadratic per sector) from 1087 to 248 +- 64 ppm, SNR 3.9, while other phases range from SNR -10.4 to 8.8. A per-pixel fit of the 3.08 c/d signal gives 1-4 e/s at the target's pixel and 47-71 e/s at the G 11.07 neighbour 38.9\" away (S30, S32, S35); in S30 and S32 the signal peaks at the stamp edge about 2' out.",
+  "evidence": [
+    "SPOC TCE 01 (S38 only) reports 7685 ppm, 3.46 h, b 0.41, fit SNR 7.3 and Rp 14.96 Re, based on one difference image that SPOC did not rate good.",
+    "Across 21 sectors (S27-S97) the triage fold gives 1647 +- 73 ppm, but the sector depths run from -3321 to 6461 ppm (chi2 1505.2 for 20 dof). BLS power peaks at 0.32435 d (188.5 upright, 181.5 inverted), against 17.2 upright and 19.2 inverted at the TCE period.",
+    "The target is Gaia DR3 4677731345445709184 (G 12.11, Teff 6530 K in the TIC). The neighbour is Gaia DR3 4677731349742482176 (G 11.07). Gaia lists no variability flag for either. TIC contamination ratio: 1.63."
+  ],
+  "model": "claude-opus-5-5"
+}
