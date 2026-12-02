@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "At 0.466928 d the fold on HIP 81332 (Teff 6640 K, Tmag 7.62) is a weak, near-pure sinusoid that changes from sector to sector, so it does not fit a box-shaped transit. Triage's sinusoids fitted at harmonics k/P give 43 ppm for k = 1, where its 64 ppm, 1.39 h box predicts 16, while k = 3-8 are 0-4 ppm where the box predicts 13 down to 0. Across 38 sectors the box depths run from -365 to +252 ppm (errors 10-13). In triage's phase scan the ephemeris dip (SNR 35.6) is matched by a bump of SNR 34.4 and another dip of SNR 32.5 at phase 0.95.",
+  "evidence": [
+    "SPOC TCE 01 (S14-S60) fits 28 ppm, 1.39 h, b 0.90, SNR 8.1 and Rp 0.61 Re; SPOC's TCE 02 sits at 0.465367 d (0.33% shorter; 96 ppm, fit SNR 22.4).",
+    "Triage's per-event chi2 against one depth is 16027 for 1769 dof. BLS power peaks at 1.10700 d upright (54.0) and inverted (50.2), above 38.6 and 36.7 at P; the periodogram's top peak, 219 ppm at 0.9033 c/d, is that same 1.107 d variation.",
+    "The target is HIP 81332 (TYC 4420-00447-1, Gaia DR3 1649710892743774464, G 8.23, 121 pc); the nearest Gaia neighbour is G 20.59 at 43.6\". ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
