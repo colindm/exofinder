@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HIP 118257 is a close pair of G 8.50 and G 8.63 stars (Gaia, under 1.1\" apart) with a multiperiodic light curve: S52 periodogram peaks at 2.6750, 8.8445, 10.0710, 7.9947 and 21.3104 c/d (649, 619, 609, 484 and 478 ppm). For the 0.22424 d TCE, sinusoids fitted at k/P give 382, 224, 11, 41, 12 and 384 ppm for k = 1-6, where a 0.55 h box of the 895 ppm fold depth predicts 180, 171, 156, 137, 114 and 89 ppm. The k = 3-5 terms (11, 41, 12 ppm, nearby noise 18-28) fall far below a box's, and k = 6 (26.76 c/d) has 384 ppm against 89, so the fold does not match a transit.",
+  "evidence": [
+    "SPOC TCE 01 (S52): 506 ppm, 0.55 h, b 0.09, fit SNR 7.5, Rp 2.31 Re; centroid 1.4\" +- 2.5\" from the TIC position.",
+    "Triage fold (S52): 895 +- 40 ppm; odd 762, even 1027 (+-56-57); 66% of 103 events positive, chi2 1383 for 102 dof. The box at other phases reaches SNR 15.6 against 22.4 at the fold.",
+    "BLS power at P is 6.1, against 22.5 at 1.12274 d upright and 23.4 at 0.37537 d inverted. My PSF fits put the variation on the pair (the brighter star is 0.2 above the best position in chi2).",
+    "Star: HIP 118257, TYC 4491-01195-1, 154 pc, RUWE 0.99; TIC 1.79 Rsun. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
