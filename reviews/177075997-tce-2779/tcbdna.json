@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The depth of the 13 ppm dip at 2.778845 d varies between the 43 sectors, from -56 to 88 ppm (errors 3-5 ppm; chi2 1566 for 42 dof), and only 61% of the 352 events are positive (chi2 8176 for 351 dof). HIP 32912 (Gaia Teff 11460 K) varies at 1.3980 c/d (16 ppm); BLS finds 0.71533 d with power 35.0 upright and 32.7 inverted, against 13.1 and 8.8 at P. Of the sinusoids fitted at k/P only k = 4 is above the noise, 7 ppm against noise 1 and a box prediction of 2, near a periodogram peak at 1.4419 c/d (4/P is 1.4395). Low-amplitude modes beating against each other fit this fold.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-65): 13 ppm, 5.90 h, b 0.70, fit SNR 7.4, Rp 1.83 Re; SPOC rated none of 29 difference images good (centroid 14.9\" +- 8.6\"). The triage vet refined P from 2.77935 to 2.778845 d.",
+    "Triage fold (43 sectors): 13 +- 1 ppm; odd 14, even 12; the same box at phase 0.05 gives SNR 16.7 against 19.9 at the ephemeris. The G 5.38 star saturates the detector, so my PSF fits are not informative.",
+    "The star is HIP 32912 (TYC 9182-01412-1, Gaia DR3 5266581089830743296, 178 pc, RUWE 2.09). ExoFOP lists no TOI or CTOI entry for it."
+  ],
+  "model": "claude-opus-5-5"
+}
