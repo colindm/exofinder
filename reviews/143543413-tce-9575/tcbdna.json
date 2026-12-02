@@ -1,0 +1,11 @@
+{
+  "verdict": "unsure",
+  "summary": "The 9.575134 d dip is 695-999 ppm at each of its five events (all in S34-S35), but its 12.51 h duration is longer than a circular orbit allows around this F star (TYC 8135-03051-1, Teff 6570 K, TIC 2.1 Rsun, 1.59 Msun), and the pixels leave the host undetermined. A quadratic fit over +-1.6 d, transit excluded, gives 721, 786, 836, 695 and 999 ppm in SAP and 659-990 ppm in PDCSAP. The duration is 1.80 times the longest central transit for those parameters (6.95 h): an eccentric orbit or a larger star. A plain in/out difference image peaks on the target pixel in S35; S34's is noisy.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 1-36): 600 ppm, 12.51 h, b 0.18, fit SNR 9.5, Rp 5.30 Re; centroid 21.6\" +- 40.2\" from the TIC position; SPOC rated 0 of 2 difference images good.",
+    "Triage's running 3.13 d detrending filter gave 2367 ppm at t=2277.76 and S34/S35 depths of 582 and 1733 ppm; the quadratic fit above gives 999 ppm for that event.",
+    "My PSF fits put the best position at E-10.5\" N-18.0\", 20.8\" from the target, with no other Gaia source within 11\" of it; every listed source, the target included (252.7), is 201-263 above the best in chi2.",
+    "Star: Gaia DR3 5531109637425120128, G 11.21, 562 pc, RUWE 0.77. ExoFOP lists no TOI or CTOI for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
