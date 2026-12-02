@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "I attribute the 0.942848 d dip to delta Scuti pulsation on HIP 14683 (Teff 7850 K, TIC 3.18 Rsun). Two modes fall at integer multiples of 1/P: 11.6627 c/d (f*P = 10.996) and 18.033 c/d (f*P = 17.00). The 11.66 c/d mode grows from 920 ppm in S42-S44 to 1807 ppm in S70-S71, and the dip grows with it, from 869-1440 to 2230-2404 ppm per sector in my fold (quadratic per sector). Removing 15 modes per season takes that fold from 1587 +- 37 to 192 +- 21 ppm, about SNR 9, while other phases of the same prewhitened fold reach SNR 12.6 and -13.2, so what remains is no stronger than the residual noise.",
+  "evidence": [
+    "SPOC TCE 01 (S2-S72) reports 467 ppm, 0.60 h, b 0.90, fit SNR 7.7 and Rp 7.86 Re. The 0.60 h duration is 0.12 of the 4.98 h longest central transit across the TIC star, and a/R* would be 1.57.",
+    "The triage fold (0.75 d median) gives 1634 +- 40 ppm and sector depths of 838-2477 ppm (chi2 236.9 for 4 dof). Odd and even epochs differ (1273 +- 58 against 1972 +- 56 ppm), as a 13.269 c/d mode at f*P = 12.51 would make.",
+    "The target is Gaia DR3 58644862144864640 (G 8.44, RUWE 0.93); the nearest Gaia neighbour, G 15.41 at 45.6\", is 7 mag fainter. ExoFOP lists no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
