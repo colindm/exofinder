@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "SPOC's TCE 02 on this star is most likely a secondary eclipse of the same binary. Its period, 15.435 d, is twice this TCE's 7.717415 d to 1 part in 10^5, so all its events fall at one phase, 0.443, of the 7.717 d ephemeris; the four give 1645, 1600, 1138 and 1327 ppm (SAP agrees). The odd-cycle epochs where a secondary at 7.717 d would also appear all fall in S28/S68 data gaps. A secondary of 1100-1650 ppm is too deep for a planet at 7.7 d around a 5370 K star, and a secondary at phase 0.443 rather than 0.5 implies an eccentric orbit.",
+  "evidence": [
+    "The primary's six events give 1967-2741 ppm in PDCSAP and 1821-2616 in SAP, with odd and even epochs at 2219 and 2217 ppm. A trapezoid fit to the stack prefers a 15% flat part (70% is worse by dchi2 7.4), with 3659 ppm at the centre; SPOC fits 3548 ppm with b 0.95.",
+    "My PSF-grid fit puts the source 3\" from the target; the target position fits worse than that spot by dchi2 12.1, and Gaia neighbours at 29-36\" by 290 or more. The target (Gaia DR3 4900178357520477056, G 12.26, 258 pc) has RUWE 2.83, as an unresolved binary would give.",
+    "ExoFOP lists no TOI or CTOI entry for this star. Two transiting planets at a 2:1 period ratio would also fit the timing; a ratio exact to 1 part in 10^5, with no offset from resonance, makes that less likely than a secondary eclipse."
+  ],
+  "model": "claude-opus-5-5"
+}
