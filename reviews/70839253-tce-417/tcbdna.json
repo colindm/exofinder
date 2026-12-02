@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.416944 d dip on this pulsating star does not show the harmonics a transit would. Sinusoids fitted at k/P give 72, 65, 15 and 2 ppm for k = 1-4 (local noise 5-10 ppm); a 242 ppm, 1.59 h box predicts 74, 65, 51 and 35, so k = 1-2 match but k = 3-4 fall far short, as for a smooth wave. BLS power at P is 6.3, against 26.3 at 0.30843 d in the upright light curve and 33.7 at 0.41124 d in the inverted one, and the same box at phase 0.95 gives SNR 14.0, as at the ephemeris (14.1). The star pulsates with 1169 ppm at 19.4563 c/d and 371 ppm at 29.6260 c/d.",
+  "evidence": [
+    "SPOC TCE 01 (sectors 14-55): 158 ppm, 1.59 h, b 0.10, fit SNR 12.1, Rp 2.22 Re; centroid 1.3\" +- 7.0\" from the TIC position; SPOC rated 4 of 4 difference images good. SPOC TCE 02 (0.205614 d) was masked here.",
+    "Fold of S40, S41, S54, S55: 242 +- 17 ppm (error on the mean); sectors 167-323 ppm (errors about 34 ppm; chi2 10.9 for 3 dof); odd 262, even 222. SPOC's fit over more sectors gives 158 ppm.",
+    "The star is TYC 2664-00826-1 (Gaia DR3 2047417167799106048, Tmag 9.62; TIC contamination ratio 0.12). The Gaia neighbour query failed, so I did not check neighbours or run PSF fits. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
