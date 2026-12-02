@@ -1,0 +1,12 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.479929 d signal fits rotational modulation of this young M dwarf (Gaia Teff 3360 K, TIC 0.63 Rsun, 176 pc), which VSX and Gaia's classifier list as a YSO. The S93 periodogram has 2.0859 c/d at 6956 ppm semi-amplitude, beside 1/P = 2.0836, and a second period at 2.0374 c/d (5377 ppm). Sinusoids fitted at k/P give 6926, 2217 and 1229 ppm for k = 1-3, where a box of the 11068 ppm fold gives 3700, 3149 and 2340. Phase 0.5 is 5743 ppm brighter than the baseline, and the 2.03 h duration is 1.9 times the longest central transit (1.07 h).",
+  "evidence": [
+    "SPOC TCE 01 (S93): 9961 ppm, 2.03 h, b 0.99, fit SNR 11.7, Rp 10.77 Re; SPOC rated 1 of 1 difference images good.",
+    "Triage fold (S93): 11068 +- 527 ppm; odd 12546, even 9669 (+-736-754); 98% of 45 events positive. The light curve's point scatter is 24614 ppm.",
+    "The TIC contamination ratio is 0.39; Gaia sources within 7\" (G 17.5-19.5) would need eclipses of 11% or more (from RP). My pixel fit puts the best position 8.5\" from the target.",
+    "Star: Gaia DR3 6017592336735361024, G 15.22, RUWE 1.07, Gaia VarFlag VARIABLE; TIC 0.61 Msun. ExoFOP lists no TOI or CTOI."
+  ],
+  "model": "claude-opus-5-5"
+}
