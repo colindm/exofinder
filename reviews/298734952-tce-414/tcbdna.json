@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "eclipsing binary",
+"summary": "The 0.4136 d dips look like the two eclipses of a binary at 0.827 d. In my phase-curve fit the cos(2 pi phase) term is negative in all 9 sectors (weighted mean -175+-27 ppm), so flux is lowest at the eclipse, while the box depth at phase 0.5 is 53+-56 ppm. A planet's phase curve with 175 ppm semi-amplitude implies an occultation of about 350 ppm; ellipsoidal variation of a binary with orbital period 2P has minima at both eclipses and no occultation. Alternate-event box depths at 2P differ by 203+-61 ppm (PDCSAP; same sign in 8 of 9 sectors).",
+"evidence": [
+"Phase-curve fit: PDCSAP, eclipses masked, 2.07 d running median. Alternate-event boxes at 2P (quadratic baselines): SAP 148+-55 ppm, 7 of 9. SPOC DV depth 9331 ppm, 1.19 h, b 0.90, a/R* 1.96, SNR 271.8. Triage fold odd 6138+-34, even 6362+-34 ppm.",
+"Gaia DR3 2157788855092691328: RUWE 12.07; robust RV amplitude 34.9 km/s over 13 epochs, RV chi2 p 1.4e-9. Neighbour G 16.43 at 1.7\": parallax 3.78+-0.08 vs 3.92+-0.10 mas; pm (2.76, 21.93) vs (1.62, 21.53). Pixel fit dchi2 vs best: target 231.7, neighbour 1436.8. colindm: false-positive, EB."
+],
+"model": "claude-opus-5-5"}
