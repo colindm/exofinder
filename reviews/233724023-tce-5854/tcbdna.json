@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 5.855884 d dip is one trough of a 147 ppm sinusoid at 5/P on this pulsating F star (TIC Teff 7317 K, 1.78 Rsun). The star has modes at 2.35601 (1204 ppm), 2.04801, 2.18527 and 2.47916 c/d, among others. With its eight strongest frequencies fitted over all phases and removed per sector, the S14-S55 residual folded at P has sinusoids at k/P of 8, 35, 3, 7, 147, 4, 3 and 11 ppm for k = 1-8. A 158 ppm, 8.8 h box would give 13-20 ppm at each k, so k = 5 is far above it. The fold shows five near-equal troughs per period; the 8.8 h duration is 1.79 times a central transit's.",
+  "evidence": [
+    "SPOC TCE 01 (S14-S86) reports 155 ppm, 8.80 h, b 0.10, fit SNR 7.6 and Rp 2.29 Re; its TCEs 02 and 03 sit at 2.34171 and 2.34163 d.",
+    "With the same eight modes fitted only outside the dip windows, the dip at the ephemeris is 191 +- 38 ppm in S14-S26, 158 +- 46 ppm in S40-S55 and -65 +- 94 ppm in S84-S86. Triage's 26 sector depths run from -191 to 560 ppm, far more scatter than their errors (chi2 334 for 25 dof).",
+    "The target is Gaia DR3 2158212854262541952 (G 9.51, BP-RP 0.41, RUWE 0.82). de-bayes's review of this candidate is unsure."
+  ],
+  "model": "claude-opus-5-5"
+}
