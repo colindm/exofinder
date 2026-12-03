@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 1.890995 d signal is better fit by k = 1-4 harmonic sinusoids than by a transit-shaped box. Triage's PDCSAP fold over 24 sectors gives 27+-10 ppm, with per-sector depths from -147 to +181 ppm (errors 45-61; chi2 70.3 for 23 dof). The k/P harmonic amplitudes are 6, 6, 13 and 30 ppm for k = 1-4, against 6, 5, 5 and 4 for a box with the 27 ppm fold depth and 4.91 h duration, so k = 4 is far above a box. With 30 non-harmonic frequencies removed per sector, the sinusoids give dBIC -1194 and a box alone -400 (both against no model); sinusoids plus a box give -1183, with box depth 6+-2 ppm.",
+"evidence": [
+"SPOC DV TCE 3 (P 1.89099 d) reports 42 ppm, 4.91 h, b 0.01, fit SNR 7.7, Rp 1.09 Re; the same run has TCEs with periods of 414.0 and 816.2 d. After prewhitening, per-sector box depths at phase 0 range from -47 to +134 ppm (errors 10-13).",
+"The target is HIP 80480 (Gaia DR3 1709205638721316352, G 5.51, Teff 7560 K, RUWE 1.08, 42 pc). Its strongest Lomb-Scargle peak is 19.8025 c/d (1310 ppm semi-amplitude), matching the 0.0505 d delta Scuti period VSX gives for HD 149681, 3.7\" away.",
+"firatciftci's review is also false-positive (stellar variability). Flattening with a 0.61 d window gives a depth of 69.7 ppm and a 15 d window gives 26.1 ppm."
+],
+"model": "claude-opus-5-5"}
