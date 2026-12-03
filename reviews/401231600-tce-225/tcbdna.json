@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.225306 d dip is a sharp feature on the spot wave of an M dwarf. S100 shows periods of 0.225306 d and 0.25907 d; the 0.25907 d variation is smooth and larger (100-bin template from -24669 to +27249 ppm). With that variation removed, the 0.225306 d fold in 40 bins shows a sharp dip (deepest bin -28087 ppm), a shoulder near -9000 ppm just before it and an asymmetric hump to about +9500 ppm near phase 0.4. The two halves of the fold at twice the period match. This is the pattern of a complex periodic M dwarf, and the two periods suggest two stars.",
+  "evidence": [
+    "SPOC TCE 01 (S100) reports 21626 ppm, 0.55 h, b 0.90, a/R* 2.56, fit SNR 53.3 and Rp 18.77 Re.",
+    "Triage gives 22116 +- 583 ppm and a brightening of 5419 ppm at phase 0.5; its strongest periodogram peak is 24313 ppm at 3.8600 c/d, not at 1/P (4.4384 c/d, 9308 ppm).",
+    "The target is Gaia DR3 6077682021563030912 (G 13.84, BP-RP 2.95, parallax 7.64 mas, RUWE 3.57), about 2.7 mag brighter than a single main-sequence M dwarf of that colour, more than an equal pair (0.75 mag) explains, so likely young. CROWDSAP is 0.73."
+  ],
+  "model": "claude-opus-5-5"
+}
