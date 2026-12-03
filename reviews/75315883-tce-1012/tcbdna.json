@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The harmonics of the 1.011785 d period do not match a transit. In PDCSAP from S35, S36, S62 and S63, raw semi-amplitudes at k/P are 21, 66, 106, 13, 5 and 43 ppm for k = 1-6 (nearby noise 8-10 ppm). A 218 ppm, 3.12 h box (triage fold depth) predicts 54, 50, 43, 35, 25 and 15 ppm, so k = 1, 4 and 5 fall below the box and k = 3 and 6 are well above it. With 30 non-harmonic frequencies removed per sector, k = 1-4 sinusoids give dBIC -332 against -168 for a box alone (lower is better). Adding a box to the sinusoids gives dBIC -321 and a box depth of 8+-11 ppm.",
+"evidence": [
+"SPOC DV TCE 1 reports 158 ppm, 3.11 h, b 0.50, fit SNR 11.2, Rp 2.05 Re. Triage: the observed 3.12 h is 1.38x the 2.26 h maximum central duration for R* 1.55, M* 2.05 (solar units). The four sector depths (158-263 ppm) are consistent with each other (chi2 3.4 for 3 dof).",
+"The target is Gaia DR3 5327470703751154176 (G 9.45, Teff 7593 K, RUWE 0.88, 242 pc). Its strongest Lomb-Scargle peaks are 33.21 and 39.31 c/d at about 780 ppm semi-amplitude, which is consistent with pulsation. Gaia neighbours listed within 36.3\" are G 18.9 or fainter.",
+"colindm's review is also false-positive (stellar variability); it finds signals at 1.983 and 2.963 c/d, near 2/P and 3/P, in all four sectors."
+],
+"model": "claude-opus-5-5"}
