@@ -1,0 +1,7 @@
+{"verdict": "unsure",
+"summary": "A repeating 37.2473 d transit, best fit at the target in the pixel fit, with SPOC b 0.91 and a trapezoid ingress fraction of 0.335. Planet versus eclipsing binary cannot be settled here. Triage per-event depths are 4630, 4917 and 3939 ppm (errors 240-244). A trapezoid fit to S45, S46 and S72 PDCSAP gives 6687 ppm (68% 6438-7061), duration 4.51 h, ingress fraction 0.335 (68% 0.304-0.366); ingress fraction 0-0.02 fits worse than 0.19-0.5 by dchi2 37.3. Gaia DR3 gives RUWE 1.31 and RV 63.86 km/s with error 1.66 km/s from 26 RVS transits. colindm reports Gaia RV variability (26 km/s, p<1e-6).",
+"evidence": [
+"SPOC DV TCE 1 (s0002-s0072) reports 6936 ppm, 4.70 h, b 0.91, a/R* 36.81, fit SNR 37.1, Rp 16.96 Re. Triage fold depth is 4476+-139 ppm. Pixel fit is best at the target in the combined fit; Gaia neighbours within 54.4\" (G 16.40-21.20) are worse by dchi2 670-776.",
+"Gaia DR3 607109952460866560: G 12.05, Teff 5624 K, 434 pc. colindm's review is false-positive (eclipsing binary); it lists K2 candidate EPIC 211606790.01 (Kruse+2019, P=37.24709 d) and CTOI TIC 257217518.01, and says K2 shows the same transits."
+],
+"model": "claude-opus-5-5"}
