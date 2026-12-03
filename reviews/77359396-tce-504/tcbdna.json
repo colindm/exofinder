@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "systematic",
+"summary": "The 0.504257 d dips are consistent with a background-subtraction artifact from the RRab star Gaia DR3 4818595453733732352, 98.65\" away (Gaia PF 0.5042846 d). Propagating its Gaia G-band epoch of maximum over 4414 cycles puts a maximum 0.009 d before the TCE T0, within the 0.039 d propagated period error. In events.py, SAP_BKG summed over the 18-pixel aperture is higher in transit in 45 of 46 S31 events and 47 of 49 S32 events, by 6.0 and 12.4 e/s on average (background changes of 1400 and 2850 ppm of the median SAP flux, about 4300 e/s).",
+"evidence": [
+"SPOC DV TCE 1 (2-min S31, S32): depth 1556 ppm, 1.79 h, b 0.90, fit SNR 16.9, Rp 4.60 Re; TCE 2 is at 0.504332 d, 817 ppm. Triage harmonics at k/P, k=1-4: 1311, 583, 413, 297 ppm vs box-shape 591, 528, 433, 316 ppm. Lomb-Scargle peak 1.9834 c/d, 1/P = 1.9831 c/d.",
+"Mean per-event depth, S31 and S32: PDCSAP 1866 and 1472 ppm, SAP_FLUX 1051 and 830 ppm (SAP/PDCSAP is about CROWDSAP, 0.564 and 0.566). Triage pixel fit: best position E-49.5\" N+19.5\" is at the edge of its 49.5\" grid; the target has dchi2 68274 above it.",
+"Target Gaia DR3 4818594727882407808 (G 12.64, Teff 4308 K, RUWE 1.17, 99 pc) has a G 13.26 neighbour 3.4\" away (colindm gives 1.9\"). colindm's review is false-positive (systematic): the RR Lyrae brightening raises the SPOC background estimate, shown in the TPFs."
+],
+"model": "claude-opus-5-5"}
