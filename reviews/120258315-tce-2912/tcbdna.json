@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "eclipsing binary",
+"summary": "This TCE is the secondary eclipse of the known eclipsing binary V0542 Lyr (HIP 93104). SPOC found a deeper eclipse at the same 2.9115 d period (DV TCE 1, 42984 ppm); this one (18971 ppm) falls 0.395 of a period after it. The TESS EB catalogue (J/ApJS/258/16) lists this TIC at P 2.9115348 d with the secondary at phase 0.392. Both eclipses recur every 2.9115 d with alternate events within 10% in depth, so the orbit is 2.9115 d; the 5.823 d VSX period would need four eclipses per orbit. A secondary at phase 0.39 means an eccentric orbit.",
+"evidence": [
+"Box depths folded at 2P = 5.82309 d (4.5 h box, quadratic baselines, PDCSAP), per sector: deeper eclipse 22793-27049 ppm, alternate events differ by 14-1292; this one 10220-13508 ppm, by 23-1065 (errors 44-113). This eclipse deepens from S14 to S80-S81 while the deeper one gets shallower.",
+"VSX lists V0542 Lyr 0.07\" from the target, type EA, P 5.823 d (= 2 x 2.9115 d). Gaia DR3 2100107208087937152: G 5.87, Teff 11922 K, RUWE 0.88. colindm's review is also false-positive (eclipsing binary) but takes the 5.823 d VSX period as the true one."
+],
+"model": "claude-opus-5-5"}
