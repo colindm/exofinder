@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The depth of the 0.69357 d dip varies between sector groups, and its harmonics do not match a box. In the PDCSAP triage, per-sector depths (errors 11-15 ppm) are 15-91 ppm in S14-S40, 107-161 in S47-S57, 27-67 in S58-S60 and -49 to 69 in S73-S86; chi2 is 857 for 37 dof. Harmonic amplitudes at k/P are 45, 28, 2 and 2 ppm for k = 1-4; a box with the 61 ppm fold depth and 2.41 h duration gives 17, 15, 13 and 9 ppm. Lomb-Scargle peaks (c/d:semi-amplitude in ppm) are 0.8603:123, 5.2953:68, 1.4409:60, 2.1629:59 and 0.7206:55; 1/P is 1.4418 c/d.",
+"evidence": [
+"SPOC DV TCE 2 reports 68 ppm, 2.41 h, b 0.90, fit SNR 16.9, Rp 3.00 Re. The same run has TCE 1 at 1.38735 d (2P = 1.38714 d) and TCE 3 at 4.1609 d (6P = 4.16142 d; checked/219812966-tce-4161). TCE 3 T0 is 0.63 of a 0.69357 d cycle after this TCE T0, so its transits do not fall on this ephemeris.",
+"HIP 87215; TIC Teff 6854 K and R 3.17 Rsun are as listed in colindm's review, which is also false-positive (stellar variability). After prewhitening 25 frequencies, colindm's fixed-ephemeris box depths per season are 58.8+-3.6, 122.8+-3.2 and 5.7+-3.3 ppm."
+],
+"model": "claude-opus-5-5"}
