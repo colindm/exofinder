@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "other",
+"summary": "The 14.707 d TCE period is an alias of TOI-1211.01 (TFOPWG PC, ExoFOP P 18.1663644 d) on the same star. Of the 17 covered events at the TCE ephemeris (PDCSAP, quadratic local baselines), the 2 within 0.03 d of a TOI-1211.01 transit (BTJD 1363.54 in S2, 1672.35 in S13) average 528+-73 ppm; the other 15 average 80+-27 ppm. The 308.8 d between those two events is 21 x 14.705 d and 17 x 18.166 d. At the TOI-1211.01 ephemeris, 13 covered events average 480+-30 ppm, so the dips belong to the 18.17 d candidate.",
+"evidence": [
+"SPOC DV TCE 1 (run s0001-s0013, which had only S2 and S13) reports P 14.707 d, 494 ppm, 2.53 h, b 0.52, fit SNR 7.8, Rp 2.67 Re. Triage's fold of 11 sectors at 14.705 d gives 151+-27 ppm.",
+"Per-season depths at the TOI-1211.01 ephemeris: 641+-74 ppm (S2, S13; n=2; centred on the TOI times, hence not the 528 above), 572+-53 (S27-S29; n=4), 481+-66 (S67-S69; n=3), 295+-54 (S94-S96; n=4).",
+"Gaia DR3 4638613921481685248: G 10.24, Teff 5709 K, RUWE 1.12, 133 pc; a G 17.11 neighbour at 1.7\". firatciftci's review is false-positive (other): \"a period alias of the known TOI-1211.01\"."
+],
+"model": "claude-opus-5-5"}
