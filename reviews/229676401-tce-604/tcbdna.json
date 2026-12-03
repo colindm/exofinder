@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "eclipsing binary",
+"summary": "The 0.603764 d dips are most likely the two equal eclipses of a binary at 2P = 1.2075 d. Out of eclipse (eclipses masked, PDCSAP, 3 d running median), the 1/(2P) cosine term is -513 to -1868 ppm in 9 of 10 sectors (S80 +150+-223; errors 172-250), so the flux is fainter around even-numbered events. In the unmasked PDCSAP flux the 1/(2P) amplitude is 1078 ppm against 123 ppm at nearby frequencies. A trapezoid fit gives 15848 ppm (68% 13345-17609), 1.11 h and ingress fraction 0.27 (68% 0.23-0.30); a near-box shape (fraction 0-0.02) fits worse by dchi2 704.",
+"evidence": [
+"SPOC DV TCE 1 reports 24434 ppm, 1.12 h, b 0.91, fit SNR 106.4, Rp 13.45 Re. Triage's fold depth is 14874+-160 ppm, odd and even depths are 14862+-226 and 14893+-226, and sector depths run 14050-16237 ppm (errors 433-564; chi2 14.4 for 9 dof).",
+"Triage's pixel fit puts the best position at E-1.5\" N+1.5\" (target dchi2 194.9 worse, summed over 8 sectors); per-sector best positions are within 2.1\" of the target except S75 (E-12.0\").",
+"Gaia DR3 1705788081704480000 (G 15.17, Teff 4188 K, RUWE 6.23, 336 pc) has a G 17.79 source 1.5\" away. colindm's review is also false-positive (eclipsing binary) and finds the same 2P sinusoid."
+],
+"model": "claude-opus-5-5"}
