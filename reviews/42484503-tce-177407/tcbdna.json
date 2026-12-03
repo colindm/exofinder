@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 177.406675 d events appear in PDCSAP only. This star is TOI-3532; its TOI-3532.01 (PC, 2.4563 d) is SPOC's TCE 01. With TOI-3532.01's transits masked and quadratic baselines over +-1.2 d, the three covered events give 4808, 6861 and 4506 ppm in PDCSAP but 295, -1103 and 1765 ppm in SAP. The first two coincide with background rises of 9.4% and 30.4% of the star's flux (S55, S75); the third shows a 1.4% background drop. The triage fold's own event depths (2716, 8274 and 659 ppm) also disagree with each other. All three events lie more than 16 h from any TOI-3532.01 transit.",
+  "evidence": [
+    "SPOC TCE 02 (S14-S86) reports 5922 ppm, 6.79 h, b 0.02, fit SNR 9.3 and Rp 7.77 Re; its centroid is 26.0\" +- 14.5\" from the TIC position, and SPOC rated neither difference image good.",
+    "The triage fold (S54, S55, S75, S81, S82; 1.70 d running median) gives 4031 +- 377 ppm; its BLS power for dips is 9.8 at the TCE period, below the 15.3 it finds for brightenings there.",
+    "The target (Tmag 12.51) has no TIC stellar parameters. The TOI table lists TOI-3532.01 at 9098 ppm."
+  ],
+  "model": "claude-opus-5-5"
+}
