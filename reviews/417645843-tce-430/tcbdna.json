@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.430119 d signal is a smooth wave whose strength changed between 2019 and 2020, not a transit. A sinusoid at 1/P fitted per sector (PDCSAP, 1 d running median, 23.19 c/d pulsation not removed) has semi-amplitude 22, 17 and 26 ppm in S18-S20 (2019) but 62, 65 and 61 ppm in S24-S26 (2020; errors 9-10). Triage's per-sector fold depths run from -25 (S19) to 163 ppm (S26), errors 22-25, chi2 43 for 5 dof. Triage's k/P amplitudes are 46, 25, 6 and 3 ppm for k = 1-4 (noise 2-4); a box with 103 ppm depth and 1.76 h duration gives 34, 29, 22 and 14, so k = 3-4 fall well below the box.",
+"evidence": [
+"SPOC DV TCE 1 (run s0014-s0026): depth 60 ppm (triage fold depth 103 ppm), duration 1.76 h, b 0.32, fit SNR 13.1, Rp 1.48 Re.",
+"Gaia DR3 2298932136253031808 (G 8.33, Teff 7483 K, RUWE 0.86, 166 pc; triage R* 1.84 Rsun). Triage's strongest Lomb-Scargle peak is 23.1946 c/d at 1051 ppm semi-amplitude, consistent with delta Scuti pulsation at this Teff.",
+"firatciftci's review is also false-positive (stellar variability); its sinusoid amplitudes are 30, 15 and 31 ppm in S18-S20 and 70, 67 and 76 ppm in S24-S26."
+],
+"model": "claude-opus-5-5"}
