@@ -1,0 +1,8 @@
+{"verdict": "unsure",
+"summary": "Three dips in S108 whose shape and duration fit a small planet on this star poorly. Local-baseline depths (PDCSAP/SAP, ppm) are 681+-67/604+-59, 739+-64/669+-64 and 603+-68/543+-71; centroid shifts are below 0.5 mpix (errors 0.2-0.45). Trapezoid fit: 914 ppm, total duration 3.84 h (68% 3.37-4.27), ingress fraction 0.32 (68% 0.24-0.44); ingress fraction <=0.02 fits worse by dchi2 8.7. Maximum central duration for R* 0.79, M* 0.92 is 2.98 h against 3.37 h observed (x1.13). SPOC's fit has b 0.94 and a/R* 8.0, against 21 expected.",
+"evidence": [
+"SPOC DV TCE 1 (S108 only): depth 923 ppm, duration 3.37 h, b 0.94, a/R* 8.01, fit SNR 14.8, Rp 2.95 Re. Only S108 has 2-min data; I did not check QLP or TESS-SPOC FFI light curves from other sectors.",
+"Gaia DR3 2925825219190680576: G 9.36, Teff 5216 K, RUWE 1.05, 56 pc. Triage's S108 pixel fit puts the best position 1.5\" east of the target (target dchi2 0.6 relative to best). The G 12.46 star 13.4\" away is worse than best by dchi2 14.8 and would need a 0.9% eclipse.",
+"Triage per-transit depths in its own windows are 1087+-69, 643+-70 and 537+-80 ppm; de-bayes's review is also unsure."
+],
+"model": "claude-opus-5-5"}
