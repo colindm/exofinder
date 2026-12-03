@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Folded at 2P = 0.50331 d, the 0.251655 d dips resolve into the two eclipses of a binary. In my fold (quadratic detrend), S46 shows two narrow eclipses of different depth, 4432 +- 130 and 5072 +- 127 ppm (3.5 sigma apart), with flat light between them; triage's box fold at P gives odd and even epochs of 5996 +- 148 and 5374 +- 151 ppm (2.9 sigma apart). BLS power for box dips peaks at 0.50332 d (41.8) against 2.8 at P. SPOC's fit at P needs a 13.51 Re companion at a/R* 1.54 on the TIC star (Teff 5960 K, 1.03 Rsun).",
+  "evidence": [
+    "SPOC TCE 01 (S46) reports 7519 ppm, 0.94 h, b 0.97, fit SNR 51.5 and Rp 13.51 Re; its centroid is 2.4\" +- 2.5\" from the TIC position.",
+    "Triage's box fold gives 5691 +- 106 ppm over 92 events (chi2 95 for 91 dof against one depth); its Lomb-Scargle peaks lie at 1/P and its harmonics (3.9736, 7.9471, 11.9206 c/d).",
+    "The target is Gaia DR3 3695703432747332224 (G 12.72, RUWE 1.61, 438 pc); the nearest Gaia neighbour is G 17.73 at 27.2\". ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
