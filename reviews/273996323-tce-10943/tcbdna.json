@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "eclipsing binary",
+"summary": "The host is a B star (Gaia DR3 ESP-HS type B, Teff 13503 K). From the Gaia parallax (1.068 mas) and no extinction I estimate R* about 3.4 Rsun. SPOC's R* was fixed at 1.0 Rsun, not fitted, so I rescale with mine: the fitted Rp/R* 0.162+-0.042 (grazing, b 0.99) gives about 0.55 Rsun, and the SPOC depth alone (sqrt(11147 ppm) = 0.106) gives about 0.36 Rsun (3.5 RJ). The smaller triage fold depth (6182 ppm) still gives 0.27 Rsun. The companion is larger than a planet.",
+"evidence": [
+"SPOC DV TCE 1 (S37-S38): P 10.9434 d, depth 11147 ppm, 3.67 h, fit SNR 92.0, centroid offset 1.24+-2.98\". Triage's 4 per-event depths are 4404-7449 ppm (chi2 345 for 3 dof). Triage pixel fit gives a target-PSF depth of 2143-2684 ppm, best 13.8\" away at no Gaia star, which I cannot explain.",
+"Gaia DR3 6059689991279593600: G 9.27, BP-RP 0.02, RUWE 0.93. Brightest neighbour within 15\" (G 15.42, 14.6\") would need a 100.6% eclipse; the rest need >700%. No Gaia DR3 eclipsing binary within 216\" has a period near 10.94 or 5.47 d. colindm: false-positive (EB), HD 109667, B7IV/V."
+],
+"model": "claude-opus-5-5"}
