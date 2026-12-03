@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Folded at 0.567909 d, the S34 light curve of this 7440 K star falls to a minimum at the TCE dip, then rises quickly and declines slowly. In 20 bins the flux is -3632 ppm just before phase 0, +3741 ppm by phase 0.2, then a plateau of -1300 to -1600 ppm over phases 0.5-0.85. Folded at 2P both halves repeat (peaks +3531 and +3419 ppm), which argues against an eclipsing binary with unequal eclipses. Triage's sinusoids at 1/P and 2/P are 2077 and 1320 ppm where a box of its 3617 ppm depth predicts 645 and 619, and the light curve also carries delta Scuti-type modes at 13.6-27.4 c/d.",
+  "evidence": [
+    "SPOC TCE 01 (S34) reports 1990 ppm, 1.23 h, b 0.39, fit SNR 10.8 and Rp 4.65 Re; its centroid is 2.3\" +- 2.5\" from the TIC position.",
+    "Triage gives a dip depth of 3617 +- 111 ppm against SPOC's 1990 ppm model depth, and its fold at phase 0.5 sits 1413 ppm below the mean; its phase scan has flux rises at SNR 37.4 against 32.7 for the dip, and inverted BLS power at P (47.8) beats upright (31.9).",
+    "The target is TYC 6000-00750-1 (Gaia DR3 5720761889837512320, G 11.85, RUWE 2.16, 625 pc); the nearest Gaia neighbour is G 20.09 at 8.5\". ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
