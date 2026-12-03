@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The pixels place the 8.432887 d dip on a fainter star northwest of the target, although the dip itself looks transit-like: six events of 2056-5902 ppm (chi2 9 for 5 dof) and -276 ppm at phase 0.5. PSF fits to the in/out difference images put the source at E-6.0\" N+6.0\" in S64 and E-3.0\" N+9.0\" in S66, matching SPOC's 9.8\" +- 2.7\" centroid offset. Among Gaia stars, Gaia DR3 5224358194055332992 (G 18.08, 6.5\" away) fits best (dchi2 9.4 from the best spot) and the target worst (66.4). At 3.97 mag fainter than the G 14.11 target, that star would need an eclipse of about 19%.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S69) reports 7317 ppm, 3.05 h, b 0.93, fit SNR 11.6 and Rp 15.48 Re; SPOC rated neither difference image good.",
+    "Triage (S64, S66) gives 4813 +- 438 ppm, odd 5573 and even 3854 ppm (+-627, 612), other phase-scan dips up to SNR 4.4, and BLS power peaking at the TCE period. SPOC's 7317 ppm comes from its own S1-S69 fit.",
+    "The target is Gaia DR3 5224358194060043136 (G 14.11, RUWE 1.44, TIC Teff 5390 K, 1.41 Rsun, 689 pc). A G 18.50 star at 5.6\" fits worse than the G 18.08 one (dchi2 20.0). ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
