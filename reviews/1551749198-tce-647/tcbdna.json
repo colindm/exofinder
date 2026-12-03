@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.646718 d dip's harmonics do not match a transit. Over S15-S25 this hot star (TIC Teff 9058 K) has coherent signals at multiples of 1/P: 1.54611 c/d (114 ppm, f*P 0.9999), 3.09272 c/d (47 ppm, 2.0001) and 6.18543 c/d (66 ppm, 4.0002). Triage's sinusoids fixed at k/P (on its detrended light curve) are 100, 49, 8 and 67 ppm for k = 1-4, where a 194 ppm, 2.1 h box gives 51, 46, 39 and 31: k = 1 and 4 are twice too strong and k = 3 is 31 ppm short (noise about 4 ppm). A periodic stellar signal at P, such as rotation of a chemically peculiar A star, fits this.",
+  "evidence": [
+    "SPOC TCE 01 (S14-S26) reports 222 ppm, 2.12 h, b 0.20, fit SNR 13.0 and Rp 3.70 Re.",
+    "The star is a delta Scuti pulsator (strongest peaks 67.7145, 67.4760 and 61.1399 c/d at 1301, 983 and 816 ppm). The signal at P remains at 199 +- 45 ppm after 30 such frequencies are removed, and triage's 11 sector depths range from 13 to 529 ppm (chi2 84 for 10 dof).",
+    "The target is Gaia DR3 2269103107346676736 (G 7.02, BP-RP 0.08, RUWE 0.93), with a G 10.10 star 5.6\" away. de-bayes's review of this candidate is unsure."
+  ],
+  "model": "claude-opus-5-5"
+}
