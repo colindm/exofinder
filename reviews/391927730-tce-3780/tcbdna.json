@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 3.780196 d dip sits in a variation of this F star (TIC Teff 7197 K, 1.77 Rsun) at the same period, and the variation is non-sinusoidal. Fitted per year-group of the 34 sectors, the 1/P sinusoid has amplitudes of 447, 429 and 597 ppm at phases of 118, 112 and 109 deg (S1-S13, S27-S39, S87-S98); the folds have maxima of +400 to +536 ppm and minima of -484 to -845 ppm near phase 0.75. With harmonics k = 1-4 fitted per sector outside the 9.53 h window, the ephemeris shows -12 +- 38, 18 +- 38 and -22 +- 140 ppm, well below the 134 ppm fold depth in the first two groups.",
+  "evidence": [
+    "SPOC TCE 02 (S1-S96) reports 154 ppm, 9.53 h, b 0.74, fit SNR 22.0 and Rp 2.37 Re; its a/R* of 2.26 is far below what a 1.77 Rsun star needs at this period. Its TCE 01 at 3.78009 d is the same signal 0.245 earlier in phase.",
+    "Triage gives 134 +- 3 ppm after its 2.38 d running median, but its 34 sector depths run from -57 to 267 ppm (chi2 713 for 33 dof), and its sinusoid at 1/P (124 ppm) is over four times a box's prediction (28).",
+    "The target is Gaia DR3 5263981736965971328 (G 9.52, BP-RP 0.53, RUWE 0.93). colindm's review of this candidate also finds a coherent 3.78 d variation and no transit."
+  ],
+  "model": "claude-opus-5-5"
+}
