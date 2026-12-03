@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.416515 d dip is one of two sharp dips locked to a large rotational modulation of a young M dwarf. In S100 a sinusoid at P has amplitudes of 18117 and 19945 ppm in the two halves of the sector (phases -167 and -172 deg). On it sit a dip to -35257 ppm at phase 0 and one of about -11000 ppm at phase 0.16-0.20, SPOC's TCE 02 (0.416666 d, the same period within errors). The two halves of the 2P fold match (-36819, -34646 ppm). The dip lasts 1.90 h, about twice the 0.97 h maximum for a central transit of this star. The pattern matches a complex periodic (scallop-shell) M dwarf.",
+  "evidence": [
+    "SPOC TCE 01 (S100) reports 21317 ppm, 1.90 h, b 0.49, a/R* 1.89, fit SNR 19.4 and Rp 8.83 Re; its TCE 02 at 0.416666 d reports 10915 ppm and 0.54 h.",
+    "Triage (S100) gives a depth of 35806 +- 506 ppm, measured from the top of the modulation, and the star is 22392 ppm brighter at phase 0.5; triage's sinusoid at 1/P is 20457 ppm, and the 2.4011 c/d periodogram peak matches 1/P.",
+    "The target is Gaia DR3 5332645589620288640 (G 14.63, BP-RP 3.14, parallax 8.95 mas, RUWE 3.26; TIC Teff 3111 K, 0.59 Rsun), about 2 mag brighter than a main-sequence star of its colour."
+  ],
+  "model": "claude-opus-5-5"
+}
