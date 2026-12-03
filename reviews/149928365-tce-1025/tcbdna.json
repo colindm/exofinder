@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 1.025335 d fold is consistent with a sinusoid at 2/P, with dips of similar depth at phases 0 and 0.5, rather than a transit. In PDCSAP from 7 sectors, semi-amplitudes at k/P for k = 1-4 are 2, 31, 2 and 5 ppm (nearby noise 1-2 ppm), while a 43 ppm, 3.64 h box (triage fold depth) predicts 12, 11, 9 and 7 ppm. With 30 non-harmonic frequencies removed per sector, box depths (out minus in) are 18 +- 2 ppm at phase 0 and 13 +- 2 ppm at 0.5. Lomb-Scargle peaks near 2/P = 1.9506 c/d: 1.9560 (33 ppm), 1.9305 (17), 1.9049 (15), 1.9775 and 2.0142 (10 each); the top one is 0.0054 c/d from 2/P.",
+"evidence": [
+"SPOC DV TCE 2 (run s0014-s0050) reports P 1.02533 d, 28 ppm, 3.64 h, b 0.12, fit SNR 9.7, Rp 1.22 Re; TCE 1 of the same run has P 1.0197 d, 23 ppm. Triage per-sector depths are 15-83 ppm (errors 5-6; chi2 114.6 for 6 dof). Triage BLS top period: 0.51124 d on the light curve, 0.51088 d inverted.",
+"The target is HIP 52877 (Gaia DR3 1058588633919989248, G 6.40, Teff 10561 K, RUWE 1.16, 126 pc; triage R* 2.22 Rsun); several close peaks near 2 c/d in a star this hot are consistent with g-mode pulsation. The only Gaia neighbour within 60\" is G 20.43, at 56.2\".",
+"The upstream reviews/149928365-tce-1025/ folder held no reviews when I checked."
+],
+"model": "claude-opus-5-5"}
