@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.36027 d dip fits the trough of a large periodic variation at 1/P. The S97 periodogram has 13256 ppm at 2.7755 c/d (1/P), next to a stronger 18476 ppm signal at 1.9224 c/d (0.5202 d). Triage's box fold dips 22200 ppm at the ephemeris and rises 18235 ppm at phase 0.5, as a near-sinusoidal variation plus the second signal would give. Its sinusoid at k = 1 is 13252 ppm, where a box of the fold's depth (22200 ppm, 1.85 h) predicts 8796, while k = 2-8 fall below or near the box's values. Gaia shows a G 15.37 star 2.5\" from the G 15.72 target, unresolved by TESS, so either could vary.",
+  "evidence": [
+    "SPOC TCE 01 (S97) reports 14356 ppm, 1.85 h, b 0.99, fit SNR 16.5, Rp 20.09 Re and a/R* 1.44; its centroid is 1.1\" +- 2.5\" from the TIC position.",
+    "Triage's 116 events scatter widely (chi2 1581 for 115 dof); BLS power is 53.1 upright at 0.51959 d and 53.4 inverted at 14.59 d, against 44.2 and 32.6 at P.",
+    "The target is Gaia DR3 5285693866097230848 (G 15.72, RUWE 1.56; Tmag 14.55 for the blended pair; no TIC stellar parameters). ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
