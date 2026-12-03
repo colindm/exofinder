@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The S24, S47 and S52 events at P = 156.35495 d each fall at the start of a data segment or on a background feature. The S24 event at BTJD 1956.22 lies in a 0.8 d segment at the start of the sector, with too few baseline points to measure. The S47 event at 2581.64 comes 0.70 d after the sector starts (1214 ppm in PDCSAP, 1349 in SAP). The S52 event at 2737.99 gives 452 ppm and coincides with a background rise of 9.6% of the star's flux. SPOC's TCE 02 (637.984 d) uses events 0.39 d and 0.67 d after segment starts.",
+  "evidence": [
+    "SPOC TCE 01 (S14-S55) reports 1203 ppm, 12.45 h, b 0.24, fit SNR 11.2 and Rp 4.05 Re; SPOC rated both of its difference images as not good. Triage's fold at P (3.11 d running median, TCE 02 masked) gives -24 +- 66 ppm.",
+    "With quadratic baselines over +-2 d, the TCE 02 event at 2596.55 in S47 measures 1240 ppm in PDCSAP, about the depth of the TCE 01 event at 2581.64 (1214 ppm) 14.9 d earlier; both sit about 0.7 d into a segment.",
+    "The target is a G star (TIC Teff 5743 K, 1.15 Rsun; Gaia G 11.50, RUWE 0.85). firatciftci's review likewise finds the events at segment starts and in high background."
+  ],
+  "model": "claude-opus-5-5"
+}
