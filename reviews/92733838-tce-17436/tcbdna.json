@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "systematic",
+"summary": "The 17.4364 d signal rests on two S1 events that coincide with background changes; the S28 and S68 events are within 1 sigma of zero. Per-event depths, local baseline (events.py, PDCSAP/SAP ppm, positive = dip): S1 26442+-2833/19487+-1986 and 30797+-3584/17549+-2644; S28 -1872+-2631/-1564+-1964; S68 2018+-2637/1828+-2128 and -607+-2765/-481+-2336. First S1 event: data start about 11 h before mid-transit and SAP_BKG rises ~560 to ~840 e/s over the next ~30 h (in-out -1.6 e/s). Second: SAP_BKG climbs to ~1150 e/s before mid-transit, then falls to ~650 e/s through the window (in-out -54.8 e/s).",
+"evidence": [
+"SPOC DV TCE 1 (run s0001-s0036): 18864 ppm, 1.81 h, b 0.01, fit SNR 7.7, Rp 1.99 Re. Triage S1 pixel fit: best position E-7.5\" N-48.0\"; dchi2(target) 687.8 (combined target vs best 683.4); target-PSF depth -8233 ppm.",
+"Gaia DR3 6777760556924773248: G 15.91, RUWE 0.999, 27 pc; triage R* 0.14, M* 0.12. firatciftci's review is also false-positive (systematic); phase-free BLS in S28 and S68 finds nothing above the shuffled-flux null."
+],
+"model": "claude-opus-5-5"}
