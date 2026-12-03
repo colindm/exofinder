@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "At neither ephemeris do the S9 events repeat at a consistent depth. At the candidate's 7.5344 d (T0 BTJD 1544.2, before the first cadence), quadratic baselines over +-0.6 d give the three covered later epochs 823 +- 540, 335 +- 359 and 333 +- 341 ppm in PDCSAP (SAP 1031, -36 and -84). At SPOC's own TCE ephemeris, 13.8074 d, its two events give 1746 +- 356 and 580 +- 320 ppm, and the stronger falls 1.0 d after the sector's first cadence (BTJD 1545.45 against 1544.44). The data show one dip near the start of the sector rather than a periodic transit.",
+  "evidence": [
+    "SPOC TCE 01 (S9 only) reports 13.8074 d, 2994 ppm, 2.11 h, b 0.19, fit SNR 7.0 and Rp 5.41 Re; the candidate record lists 7.5344 d instead.",
+    "Triage at 7.5344 d (0.75 d running median, a different baseline) gives a fold of 815 +- 227 ppm (SNR 3.6) with odd 1118 and even 186 ppm; its inverted BLS power (32.1 at 7.68 d) beats upright (17.5 at 1.36 d).",
+    "Gaia lists two near-equal stars at the TIC position (G 12.23 and 12.29, 0.3\" and 0.6\") and a G 12.30 star at 15.4\" (RUWE 2.91). The star is TYC 7178-00465-1, at 189 pc. ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
