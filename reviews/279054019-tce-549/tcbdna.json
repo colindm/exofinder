@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Folded at 0.549122 d, the light curve (nine sectors, S4-S13 without S11) is a smooth variation whose minimum the TCE picks up. In 20 bins it runs from -107 ppm at phase 0 to +76 ppm near phase 0.6. Removing sinusoids at 1/P and 2/P (68 and 26 ppm) takes my fold from 90 +- 7 to 5 +- 7 ppm, and every other phase of that fold then lies within -1.4 to 0.8 sigma. Triage's k = 1 term is 64 ppm where a 123 ppm, 2.05 h box predicts 37, while k = 3 and 4 are 6 and 5 ppm where it predicts 26 and 18. Gaia lists two stars of similar brightness at the TIC position (G 10.78 and 10.71), unresolved by TESS.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S13) reports 70 ppm, 2.05 h, b 0.48, fit SNR 7.7 and Rp 1.44 Re, with a/R* 1.95; its centroid is 8.7\" +- 4.9\" from the TIC position.",
+    "Triage over the same nine sectors gives 123 +- 8 ppm with sector depths of 51-177 ppm (chi2 25.3 for 8 dof). Its phase scan has another dip at phase 0.05, next to the ephemeris, with SNR 14.3 against 15.1 at the ephemeris.",
+    "The target is TYC 8548-01587-1 (Tmag 10.04, 291 pc in the TIC; no TIC stellar parameters). ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
