@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.32561 d dip looks like the trough of a large periodic modulation at P rather than a transit. A sinusoid at 1/P fitted per sector (PDCSAP, 1 d running median) has semi-amplitude 12917+-318 ppm in S59 and 19668+-332 ppm in S86. Triage measures 14674, 6457, 2328 and 1611 ppm at k/P for k = 1-4; a box with its 27681 ppm fold depth would give 6843, 6306, 5467 and 4404. At 2P, the 1/(2P) and 3/(2P) terms are 322 and 411 ppm (nearby medians 397 and 319), so no odd-even difference is seen. Per-sector fold depths are 22408+-696 ppm (S59) and 35210+-832 ppm (S86).",
+"evidence": [
+"SPOC DV TCE 1 (run S14-S86) reports 17116 ppm, 0.99 h, b 0.31, fit SNR 20.9, Rp 5.49 Re. A per-pixel sinusoid amplitude map at P (TPFs, 1 d running median per pixel) peaks on the target pixel in both sectors (0.8 e/s in S59, 1.6 e/s in S86), with neighbours at 0.1-0.7 e/s falling off like a PSF.",
+"Triage's box-based pixel fit instead puts the best position at E-40.5\" N-7.5\" (target dchi2 3650; target-PSF depth 361 and -411 ppm), which disagrees with the map. Gaia DR3 225327354588235008: G 15.71, Teff 3321 K, RUWE 1.16, 127 pc; a G 17.85 star lies 3.7\" away.",
+"colindm's review is also false-positive (stellar variability): rotation of an active M dwarf, or a blended variable."
+],
+"model": "claude-opus-5-5"}
