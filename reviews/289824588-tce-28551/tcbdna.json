@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "With quadratic baselines over +-0.6 d, the five covered 28.551228 d events give 380 +- 66, 503 +- 60, 822 +- 74, 92 +- 65 and 83 +- 58 ppm in PDCSAP (S1, S28, S68, S92, S95). The S68 event, the strongest, is 326 ppm in SAP and coincides with a -2298 ppm background feature, so it is at least partly a background artifact. S92 and S95 give about zero at the ephemeris. Sliding the same 1.56 h box through S92 and S95 finds unrelated dips of SNR 8.7 and 9.9, comparable to the S1 and S28 events (SNR 5.8 and 8.4). The remaining events are not distinguishable from that red noise.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S69) reports 606 ppm, 1.56 h, b 0.70, fit SNR 7.4 and Rp 2.64 Re, from the S1, S28 and S68 events; its centroid is 4.0\" +- 2.9\" from the TIC position.",
+    "Triage (S1, S28, S68, S92, S95; its own 0.75 d detrending) gives 373 +- 31 ppm, but its five events disagree (chi2 110 for 4 dof). Its BLS power is higher at 32.43 d (15.9) and at 78.47 d inverted (19.0) than at P (7.8).",
+    "Gaia resolves the target into two near-equal stars, G 9.23 and 9.45 (both BP-RP 1.10), 0.3\" and 0.6\" from the TIC position. The TIC target is TYC 6928-00225-1, and ExoFOP lists no TOI for it."
+  ],
+  "model": "claude-opus-5-5"
+}
