@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Two periodic signals share this S93 aperture, and the TCE dip lasts 1.51 times the longest central transit across the TIC star. The strongest signal is an 8000 ppm variation at 3.8568 c/d (0.25928 d), a W UMa-type curve if its period is 0.51857 d. With it removed, the 0.528706 d dip stays at 13497 +- 297 ppm, round-bottomed and about 1.8 h long; phase 0.5 shows 601 +- 301 ppm (2 sigma). The TIC lists the star as an M dwarf (Teff 3170 K, 0.70 Rsun). An eclipsing binary on the target or a neighbour fits the dip better than a planet of 9-11 Re on a 12.7 h orbit.",
+  "evidence": [
+    "SPOC TCE 01 (S93) reports 18147 ppm, 1.80 h, b 0.88, fit SNR 21.8 and Rp 11.46 Re; its centroid is 2.3\" +- 2.5\" from the TIC position.",
+    "Triage gives 13641 +- 367 ppm, odd 14352 and even 12896 ppm (about 2 sigma apart) and per-event chi2 319 for 41 dof; its sinusoid fits at k/P stay above a box's prediction at k = 6-8, as a sharp-sided dip gives.",
+    "The target is Gaia DR3 5977595952035905920 (G 14.28, RUWE 1.55, 138 pc). TIC contamination is 1.25, with Gaia sources of G 17.54-20.79 at 3.8-5.3\". ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
