@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "systematic",
+"summary": "Of the three epochs with data (S4, S37, S90), the S37 and S90 events lie near sector edges and appear only in PDCSAP. Depths in ppm, local baseline (events.py), PDCSAP / SAP: S4 125+-52 / 116+-55; S37 1226+-56 / 6+-54; S90 547+-62 / -28+-58. S37 has 124 cadences before the event (943 after), quality flag 32768 within one transit duration, and SAP_BKG 452 e/s higher in transit. S90 has 418 cadences after it (944 before) and SAP_BKG 268 e/s higher. S4, with 942 before and 936 after, measures 125+-52 ppm in PDCSAP against the 513 ppm SPOC depth.",
+"evidence": [
+"SPOC DV TCE 1 (run s0001-s0096): depth 513 ppm, duration 9.11 h, b 0.91, fit SNR 8.1, Rp 2.45 Re. Only three epochs (S4, S37, S90) have data in the 35 sectors. Triage odd depth 713+-62 ppm (S37 only), even 327+-42 ppm (S4 and S90).",
+"Triage per-event depths, in its own windows: 246+-58 (S4), 713+-62 (S37), 462+-60 ppm (S90), with background differences of -1, +705 and +508 as printed by triage.",
+"colindm's review is also false-positive (systematic). S37: event starts 0.36 d after the sector's first cadence, on PDC's start-of-sector ramp, SAP 118 ppm. S90: data end 0.77 d after mid-transit, PDCSAP step, SAP 70 ppm."
+],
+"model": "claude-opus-5-5"}
