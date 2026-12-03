@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "blend",
+"summary": "The 0.485852 d signal most likely comes from the RR Lyrae star ST Pic, 160\" from the target, not from a transit. ST Pic is RRab/Blazhko in VSX (P 0.4857445 d, V 9.29-9.77; Gaia G 9.45, VARIABLE), 0.022% from the TCE period. A per-pixel sinusoid fit at P in two sectors (S4, S5) puts the largest amplitudes on stamp-edge pixels (11-13% of their flux), while on the target's brightest pixels the amplitude at P is 0.4-2.0 times that at a control period (8-25 on edge pixels). Per-sector amplitudes at 1/P are 409-576 ppm in S4-S8 and 172-312 ppm in S9-S13.",
+"evidence": [
+"SPOC DV TCE 1 (P 0.485852 d): depth 315 ppm, 1.56 h, b 0.50, fit SNR 19.2, Rp 2.27 Re; TCE 2 at 0.485893 d. Triage fold depth 595+-13 ppm, per-sector 331+-37 (S13) to 920+-40 (S6), chi2 216/8; k/P amplitudes 365, 142, 57, 14 ppm against box-model 154, 141, 120, 94.",
+"Target Gaia DR3 5481319387227133568 (G 11.24, RUWE 2.32, 388 pc). ST Pic is at E+143\" N-71\"; triage's pixel fits run to the search-grid edge (E+49.5\", N-13.5 to -43.5\") in every sector, the same general direction, farther out.",
+"colindm's review is also false-positive (stellar variability), attributed to the target or an unresolved companion, not to ST Pic."
+],
+"model": "claude-opus-5-5"}
