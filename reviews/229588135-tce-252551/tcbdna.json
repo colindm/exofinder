@@ -1,0 +1,10 @@
+{
+  "verdict": "unsure",
+  "summary": "The 252.551143 d signal comes from three events, and dips of similar depth occur elsewhere in the light curve. Only three epochs have data (S41, S50, S60; the S23 epoch falls in a gap), so the period comes from these three. With quadratic baselines over +-1.5 d, the three epochs give depths of 1033, 1563 and 1531 ppm in PDCSAP (679, 1364 and 1412 in SAP). Sliding the same 4.4 h box through all 630 d of data in 0.1 d steps gives a scatter of 444 ppm, and 0.59% of positions reach 1300 ppm, which is about a dozen separate dips that deep. On that scale the events are 2.3, 3.5 and 3.4 sigma.",
+  "evidence": [
+    "SPOC TCE 01 (S14-S86) reports 1555 ppm, 4.40 h, b 0.29, fit SNR 7.4 and Rp 1.56 Re; its centroid is 28.0\" +- 15.5\" from the TIC position, and SPOC rated none of its 3 difference images good.",
+    "The host is a nearby M dwarf (TIC Teff 3438 K, 0.39 Rsun, 43 pc; Gaia G 13.06). Gaia DR3 2269054041640200960 (G 13.66, 31.7\" away) is 0.6 mag fainter and shares the aperture.",
+    "firatciftci's review of this candidate is also unsure."
+  ],
+  "model": "claude-opus-5-5"
+}
