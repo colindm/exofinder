@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 2.407584 d dip sits at the broad minimum of a variation of this hot star (TIC Teff 14405 K, Gaia BP-RP -0.17) at the same period. In undetrended PDCSAP, sinusoids at 1/P fitted per sector outside the dip window have amplitudes of 9243, 9279, 9382 and 9071 ppm at phases of -117, -120, -125 and -126 deg in S7, S34, S88 and S108; the S108 fold runs from -10825 to +7809 ppm. With harmonics k = 1-3 removed that way, the leftover dip is 1480, 1346, 803 and 586 ppm (+-14 to 36) in those four sectors. A transit would keep one depth; this leftover changes with the model's fit.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S96) reports 245 ppm, 5.73 h, b 0.10, fit SNR 7.8 and Rp 1.65 Re; its TCE 02 at 32.8437 d is 1778 ppm. Triage's fold gives 2355 +- 46 ppm with a 1.43 d running median.",
+    "Triage's 1.43 d running median suppresses much of the variation, yet its sinusoid at 1/P is still 3311 ppm where a box predicts 459, its k = 3 term is 1171 ppm, and its BLS power at P is higher for brightenings (67.8) than for dips (57.4).",
+    "The target is Gaia DR3 5618981575929080192 (G 8.03, RUWE 4.05, TIC 548 pc). A variation this stable over 8 years fits rotation of a chemically peculiar B star or a slowly pulsating B star."
+  ],
+  "model": "claude-opus-5-5"
+}
