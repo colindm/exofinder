@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "Depths at the 199.84 d epochs disagree with each other and with the SPOC DV 3209 ppm. PDCSAP per-event depths with a local baseline (events.py) are 155+-146 (S7), 1471+-171 (S36), 975+-226 (S66) and 59+-173 (S88), -222+-120 ppm (S95); SAP gives 1295+-173 (S36), 399+-128 (S66). S29 has no in-transit cadences (flag 4096). The star is an M dwarf (TIC Teff 3812 K) with a Lomb-Scargle peak at 7.5-8.3 d in 34 of 43 sectors. A sliding 4 h box within +-3 d of the S36 and S66 epochs has depth std 2586 and 2445 ppm, above the 1132 and 1682 ppm it gives at those epochs.",
+"evidence": [
+"SPOC DV TCE 6 (run s0001-s0069, before S88 and S95) reports 3209 ppm, 4.16 h, b 0.02, fit SNR 12.5, Rp 3.81 Re; that run has five more TCEs at 374.8-976.4 d. Triage's PDCSAP fold over 43 sectors gives 846+-78 ppm.",
+"PDCSAP 2-98% flux range per sector is 1.6-8.4%. Projecting checked/294754396-tce-9075's 9.075 d ephemeris, epochs 0-12 at 199.84 d fall 47-104 h from the nearest 9.075 d event (half period 108.9 h), so none coincides.",
+"Gaia DR3 4662589219211975296 (G 11.68, RUWE 1.00, 60 pc); nearest Gaia neighbour G 20.51 at 6.0\". Triage target-PSF depths: 177 (S7), 2294 (S36), 298 (S66), 804 (S88), -1324 ppm (S95). colindm's review is false-positive (stellar variability)."
+],
+"model": "claude-opus-5-5"}
