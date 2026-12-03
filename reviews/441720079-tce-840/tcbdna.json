@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.839772 d signal is fit better by sinusoids at k/P (k = 1-4) than by a box, suggesting stellar variability. Raw PDCSAP semi-amplitudes at k/P (16 sectors) are 73.4, 14.5, 36.3 and 14.3 ppm; a 108 ppm (triage fold depth), 2.87 h box gives 29.8, 26.8, 22.3 and 16.8, so k = 1 and 3 exceed it and k = 2 and 4 fall below it. The k = 1 minimum is at phase 0.847, not 0. After removing 30 non-harmonic frequencies per sector, sinusoids give dBIC -445.8 and a box alone -267.4 (lower is better); both together give -435.9, box depth -19+-4 ppm (out minus in).",
+"evidence": [
+"SPOC DV TCE 1 (s0014-s0086) reports depth 84 ppm, 2.87 h, b 0.90, fit SNR 11.6, Rp 2.02 Re. The strongest Lomb-Scargle peak in triage is 1.1909 c/d (80 ppm semi-amplitude) against 1/P = 1.1908. The next five are 0.5467, 3.5730, 0.3926, 0.6306 and 0.4667 c/d (35-41 ppm).",
+"The target is Gaia DR3 1704674138987001216 (G 9.34, Teff 6912 K, RUWE 0.998, 232 pc), HIP 83092 per colindm.",
+"colindm's review is also false-positive (stellar variability). A one-harmonic fit at P to out-of-transit data alone gives 63.4, 86.7 and 73.1 ppm in three seasons. Their TIC Teff is 7026 K, logg 4.06."
+],
+"model": "claude-opus-5-5"}
