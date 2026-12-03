@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.180887 d dip shares its period with a large, coherent modulation of this A star (HIP 85462, TIC Teff 9324 K, 2.54 Rsun). In S24 the fold runs from +2274 ppm at phase 0.16-0.20 to -1512 ppm at 0.44-0.48; sinusoids at k/P give 1464, 715 and 167 ppm for k = 1-3, with the same amplitudes and k1 phase (-48 deg) in each half of the sector. A planet making a dip of under 1000 ppm could not drive a 1464 ppm modulation. With 3 harmonics removed the dip is V-shaped (trapezoid 931 ppm, T14 4.24 h, flat/T14 0.08), longer than the 3.76 h central maximum for this star.",
+  "evidence": [
+    "SPOC TCE 01 (S24) reports 431 ppm, 2.25 h, b 0.31, fit SNR 10.4 and Rp 5.50 Re; triage's fold gives 861 +- 27 ppm and its inverted BLS power at P (56.2) beats the upright power (38.4).",
+    "The dip's depth depends on how the modulation is modelled: 765, 414 and 504 ppm (+-15) in a 2.25 h box with 3, 6 and 10 harmonics. The dip's 20 events have mean 759 and std 86 ppm, and SAP gives 776 ppm.",
+    "Gaia DR3 1419393473357808640 (G 8.67) has RUWE 4.87. Its nearest Gaia neighbour, G 17.12 at 3.8\", is 8.45 mag fainter and would need a 180% dip. ExoFOP lists no TOI or follow-up."
+  ],
+  "model": "claude-opus-5-5"
+}
