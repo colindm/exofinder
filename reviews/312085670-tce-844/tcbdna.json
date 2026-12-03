@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.843657 d dip is made by two pulsation modes at integer multiples of 1/P. Over S41-S82 the periodogram has 9.48233 c/d (238 ppm, f*P = 7.9998) and 8.30039 c/d (493 ppm, f*P = 7.0027). Triage's sinusoids fixed at k/P give 195 and 204 ppm at k = 7 and 8, where a box fitted to its 125 ppm fold would give 11 and 10 ppm, while k = 2-6 stay near the noise. The 8.30039 c/d mode drifts against 7/P with a beat of about 314 d, and triage's sector depths drift with it: 248-293 ppm in S41-S55, 129 in S75, 29 in S81 and -224 +- 32 ppm in S82 (chi2 185 for 5 dof).",
+  "evidence": [
+    "SPOC TCE 01 (S14-S78) reports 339 ppm, 1.47 h, b 0.50, a/R* 3.94, fit SNR 8.3 and Rp 1.91 Re.",
+    "Fitted separately, the 8.300 c/d mode has 646, 514 and 423 ppm in S41, S54-S55 and S81-S82 and the 9.482 c/d mode 304, 263 and 193 ppm, so both are present in all three sector groups, about three years apart.",
+    "The target is TYC 2683-01542-1 (Gaia G 9.32, BP-RP 0.34, RUWE 4.85; TIC distance 2214 pc), a hot star whose colour suits delta Scuti pulsation; its nearest Gaia neighbour brighter than G 18, at 7.1\", is 8.1 mag fainter."
+  ],
+  "model": "claude-opus-5-5"
+}
