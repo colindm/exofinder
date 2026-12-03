@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The 0.752410 d dip most likely comes from a faint star southeast of the target. My PSF grid fit puts the source at E+6.0 to +7.5\", N-4.5 to -6.0\" in each of the five sectors (S9-S13), and the per-event difference-image centroids sit 7.9-14.6\" from the target. The nearest Gaia star in that direction is DR3 5261281473848584448 (G 19.07, BP-RP 2.51) at E+4.1\", N-2.3\"; dchi2 is 61.5 for it and 453.7 for the target. SPOC's centroid offset is 7.5\" +- 2.6\". That star is 5.46 mag fainter, so it would have to dim by 50-84% (for the 3259 and 5483 ppm depths): an eclipsing binary.",
+  "evidence": [
+    "SPOC TCE 01 (S9-S13) reports 5483 ppm, 1.55 h, b 0.99, a/R* 2.16, fit SNR 45.6 and Rp 12.79 Re.",
+    "Triage gives 3259 +- 80 ppm with sector depths of 2971-3480 ppm (chi2 5.4 for 4 dof), odd 3451 +- 113 and even 3067 +- 114 ppm, and 199 ppm at phase 0.5.",
+    "The target is Gaia DR3 5261281478144413952 (G 13.61, BP-RP 1.04, RUWE 9.77, parallax 0.88 mas). ExoFOP lists no TOI or follow-up."
+  ],
+  "model": "claude-opus-5-5"
+}
