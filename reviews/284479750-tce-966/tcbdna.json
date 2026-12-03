@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.966328 d signal is dominated by a sinusoid at P. In PDCSAP from 11 sectors, semi-amplitudes at k/P for k = 1-4 are 35, 13, 3 and 3 ppm (nearby noise 2-3 ppm). A 54 ppm, 3.79 h box (triage fold depth) predicts 17, 15, 12 and 8 ppm, so k = 1 is twice the box value and k = 3-4 are near the noise. With 30 non-harmonic frequencies removed per sector, box depth is 60 ppm at phase 0 but -23, -32 and -30 ppm at phases 1/3, 1/2 and 2/3 (+-4; out minus in, negative = brighter in window). Sinusoids at k = 1-4 fit better than the box (dBIC -252 vs -207 against no model; more negative is better).",
+"evidence": [
+"SPOC DV TCE 1: 34 ppm, 3.79 h, b 0.02, fit SNR 7.5, Rp 1.15 Re. Triage: 3.79 h is 1.33x the 2.84 h maximum central duration for R* 1.91 Rsun, M* 1.89 Msun. Top Lomb-Scargle peak is 1.0348 c/d = 1/P (43 ppm semi-amplitude); next are 0.9257 (30 ppm) and 0.5853 c/d (25 ppm).",
+"Gaia DR3 2239482092296279168: G 8.97, Teff 7817 K, RUWE 0.85, 248 pc. The 0.9257 and 0.5853 c/d peaks are not harmonics of 1/P, so the star has variability at other frequencies too.",
+"firatciftci's review is also false-positive (stellar variability)."
+],
+"model": "claude-opus-5-5"}
