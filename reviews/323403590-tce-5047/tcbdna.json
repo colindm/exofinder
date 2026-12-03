@@ -1,0 +1,10 @@
+{
+  "verdict": "planet-like",
+  "summary": "The 5.046836 d dip looks like a large planet transiting the pulsating A star HIP 109724 (TIC Teff 9121 K, 3.37 Rsun, 2.31 Msun). With 15 pulsation frequencies prewhitened per sector, fitted outside the dips, all 40 events dip, by 1594-3180 ppm averaged over the 4.51 h window (mean 2448 +- 39 ppm, chi2 72 for 39 dof). Their stack fits a trapezoid with a 3506 ppm flat bottom 1.71 h long and T14 4.45 h, giving Rp/R* 0.059, b 0.92 and a/R* 4.58. That implies a host density of 0.051 solar, close to the TIC's 0.060, and Rp of about 22 Re, like inflated hot Jupiters around A stars.",
+  "evidence": [
+    "The flux at phase 0.5 is 80 +- 43 ppm lower. The cos(4 pi phase) term, fitted per sector, averages 101 +- 91 ppm; its value plus 3 sigma limits the mass ratio to under 0.024 (under about 58 Jupiter masses).",
+    "SPOC TCE 01 (S14-S86) reports 2894 ppm, 4.51 h, b 0.93, fit SNR 30.1 and Rp 21.01 Re, with a centroid 4.1\" +- 2.8\" from the TIC position. The star has no TOI and no VSX or TESS EB catalog entry.",
+    "Gaia RUWE is 8.5, which suggests an unresolved companion; my pixel-level centroids were too noisy to localise the dip. The nearest bright Gaia neighbour (G 13.23, 5.3\") is 5.1 mag fainter and would need an eclipse of about 27%."
+  ],
+  "model": "claude-opus-5-5"
+}
