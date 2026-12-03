@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.290162 d signal varies smoothly, with a broad minimum. S9 and S10 contain two periodic signals, which I separated with iterated 100-bin phase templates (flux, not depth): SPOC's TCE 01 at 0.320372 d, a sharp dip to -17627 ppm, and this TCE's 0.290162 d signal, which runs from -6760 to +4572 ppm with a broad, rounded minimum. My sinusoids at that period give 4085, 1181 and 380 ppm for k = 1-3. Gaia resolves the source into two stars of M-dwarf colour, so this fits spot modulation on a fast-rotating M dwarf, and the 0.320 d dip may belong to the other star.",
+  "evidence": [
+    "SPOC TCE 02 (S1-S13, which covers S9 and S10 here) reports 4061 ppm, 1.15 h, b 0.70, a/R* 1.76, fit SNR 10.4 and Rp 6.82 Re; SPOC rated both difference images not good. Its TCE 01 at 0.320372 d is 16333 ppm.",
+    "Triage (S9, S10) gives 6508 +- 178 ppm and is 4322 ppm brighter at phase 0.5; triage's sinusoid at 1/P (4124 ppm) is twice a box's prediction (2056), while k = 3-4 fall below it.",
+    "Gaia lists two stars 0.5\" and 0.9\" from the TIC position, G 15.12 and 15.22, both BP-RP 2.97; neither has a Gaia parallax. CROWDSAP is 0.85 in S9 and 0.90 in S10."
+  ],
+  "model": "claude-opus-5-5"
+}
