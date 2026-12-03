@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.794395 d dip lies close to the minimum of a sinusoid at P, on a Teff 7682 K star with Lomb-Scargle peaks at 22-26 c/d. Triage's amplitudes at k/P are 131, 20, 6 and 6 ppm for k = 1-4 (noise 3-7). A box with the 98 ppm fold depth gives 35, 29, 20 and 11 ppm: k = 1 is nearly four times that, and k = 3-4 are 6 ppm against 20 and 11. A sinusoid at 1/P fitted per sector (PDCSAP, 1 d median detrend) has semi-amplitude 101-193 ppm (errors 12-14) in all 11 sectors, with its minimum ranging from 7 degrees after T0 in S15 to 48 degrees before it in S26.",
+"evidence": [
+"SPOC DV TCE 1 (P 0.794395 d) reports depth 82 ppm, duration 3.62 h, b 0.01, fit SNR 14.6, Rp 2.09 Re; TCE 2 has P 0.213258 d. Triage's fold at P has depth 98+-10 ppm, per-sector depths 43+-32 (S22) to 179+-33 (S16), chi2 23.6/10; its box at phase 0.5 is -60 ppm (a brightening).",
+"The target is HIP 86525 (Gaia DR3 1652678405907724288, G 8.91, Teff 7682 K, RUWE 0.88, 288 pc). Its highest Lomb-Scargle peak is 22.1862 c/d at 1138 ppm semi-amplitude (1/P = 1.2588 c/d). de-bayes's review is unsure; it notes a coherent sinusoid at the transit period (191 ppm, coherence 0.97)."
+],
+"model": "claude-opus-5-5"}
