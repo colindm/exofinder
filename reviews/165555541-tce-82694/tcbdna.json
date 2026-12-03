@@ -1,0 +1,8 @@
+{"verdict": "unsure",
+"summary": "The 82.694 d ephemeris is not confirmed. Per-event depths, local baseline (events.py, PDCSAP/SAP_FLUX, ppm): S25 769+-491/667+-486, S41 2219+-420/2160+-414, S47 58+-366/-544+-359, S50 2634+-406/3408+-402, S53 2912+-629/2932+-623. S47 shows no dip two periods after S41. S50 has only 69 baseline cadences before the event, SAP_BKG 258 e/s higher in transit and centroid shifts of +2.45 and -2.30 mpix; S53 has SAP_BKG 287 e/s higher in transit. S41, S50 and S53 sit 3 and 1 periods apart, so a period that fits all three also predicts a dip at S47.",
+"evidence": [
+"SPOC DV TCE 1 reports 2263 ppm, 8.57 h, b 0.47, fit SNR 7.7, Rp 2.33 Re. Triage: 8.57 h is 1.76x the 4.88 h maximum central duration for this M dwarf (R* 0.48, M* 0.47); odd and even depths are 3070+-323 and 1659+-264 ppm.",
+"Gaia DR3 1435070383162337920 (G 14.15, Teff 3471 K, RUWE 0.96, 98 pc). Triage pixel fits, target-PSF depth 1551 ppm (S41) and 1562 ppm (S53): best position E+48.0\" N-49.5\" (S41) and E+40.5\" N-49.5\" (S53), at the 49.5\" grid edge. Nearest Gaia neighbour G 18.03 at 24.6\".",
+"firatciftci's review is false-positive (systematic)."
+],
+"model": "claude-opus-5-5"}
