@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "other",
+"summary": "The 0.212009 d dip is present in both sectors and stable, but it cannot come from a planet orbiting this star if the TIC mass and radius (1.94 Msun, 1.66 Rsun) are right: Kepler's law gives a/R* = 1.12, just above the stellar surface. The dip is V-shaped: a trapezoid fit to S44 and S47 PDCSAP gives 950 ppm (68% 881-1013), total duration 0.94 h and ingress fraction 0.45 (68% 0.41-0.49); limiting ingress fraction to <=0.02 (near-box) fits worse by dchi2 57. A diluted eclipse of an unresolved stellar companion, or something intrinsic to the star, would fit.",
+"evidence": [
+"SPOC DV TCE 1 (S14-S50) reports 803 ppm, 0.48 h, b 0.90, a/R* 1.93, fit SNR 19.4, Rp 5.37 Re. Triage fold depth is 760+-37 ppm (S44 784+-52, S47 736+-52; odd 778+-52, even 742+-52). Triage Lomb-Scargle peaks at 4.7165, 9.4326, 14.1498 c/d sit at multiples of 1/P = 4.7168 c/d.",
+"Gaia DR3 897427201683777152: G 11.23, Teff 8124 K, RUWE 0.95, 614 pc. Triage pixel fit is best at 1.5\" E, 3.0\" N of the target; the target is dchi2 9.6 worse, Gaia neighbours within 54\" (G 17.5-20.7) are dchi2 244-265 worse. colindm's review is also false-positive (other)."
+],
+"model": "claude-opus-5-5"}
