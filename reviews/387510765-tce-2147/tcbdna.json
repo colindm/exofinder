@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The PDCSAP light curve varies at the TCE period, and the 2.14664 d dip fits as part of that wave. A sinusoid at 1/P fitted per sector (4 d median detrend) has semi-amplitude 159-205 ppm in S16-S18, S24-S25; 319-344 in S52, S56-S58; 346-409 in S76-S78; 268-295 in S83-S85 (errors 2-4). Its minimum falls 95-110, 58-69 and 43-52 deg after T0 in those years. Triage's amplitudes at k/P are 153, 37, 82 and 30 ppm for k = 1-4 (noise 3-5), against 24, 23, 21 and 19 for the box (128 ppm). Triage's per-sector depths run from 0 (S18) to 276 ppm (S84), errors 8-9, chi2 1165 for 14 dof.",
+"evidence": [
+"SPOC DV TCE 2: 111 ppm, 4.97 h, b 0.10, fit SNR 21.8, Rp 2.22 Re. Same run: TCE 1 (2.14662 d, 103 ppm, 11.80 h) and TCE 3 (2.14648 d, 38 ppm, 2.04 h), with T0 0.79 d later and 0.39 d earlier than TCE 2. Triage LS top peak 0.4659 c/d (semi-amplitude 165 ppm); 1/P = 0.4658.",
+"The target is HIP 102684 (Gaia DR3 2270940872314294784, G 6.89, Teff 6710 K, RUWE 0.81, 78 pc). Triage finds a G 13.89 neighbour 2.6\" from the TIC position. Which star carries the wave was not determined.",
+"colindm's review is also false-positive (stellar variability). It places the G 13.89 companion 4.2\" south and says which star makes the wave was not determined."
+],
+"model": "claude-opus-5-5"}
