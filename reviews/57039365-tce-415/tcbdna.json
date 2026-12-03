@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.415057 d dip is the fold of a variation with power at 1/P, 2/P and 3/P, not a transit; the star (Teff 7380 K) has strong peaks at 18-26 c/d. In PDCSAP from S8, S34 and S35, raw semi-amplitudes at k/P are 55, 42, 43 and 7 ppm for k = 1-4. A 98 ppm, 1.55 h box (triage fold depth) predicts 29, 26, 21 and 15: k = 1-3 exceed it and k = 4 falls below it. After removing 30 non-harmonic frequencies per sector, k = 1-4 sinusoids give dBIC -518 and a box alone gives -63 (box depth 27+-3 ppm), both against no model. Triage sector depths: S8 197+-7, S34 39+-6, S35 78+-7 ppm (chi2 286.2 for 2 dof).",
+"evidence": [
+"SPOC DV TCE 1 (S1-S36 run): 91 ppm, 1.55 h, b 0.01, fit SNR 15.3, Rp 1.62 Re. TCE 2 of that run: 0.200089 d. LS peaks at 2.4132, 4.8186 and 7.2293 c/d (71, 41, 43 ppm) lie 0.16%, 0.00% and 0.02% from 1/P, 2/P and 3/P.",
+"HIP 41754 = Gaia DR3 5639707060877311744 (G 7.03, Teff 7380 K, RUWE 1.01, 78 pc); VSX lists NSV 4118 (suspected variable, no type) 0.03\" away. Strongest LS peak: 22.4086 c/d (111 ppm), consistent with delta Scuti pulsation.",
+"de-bayes's review is also false-positive (stellar variability); it reports NSV 4118, A9V."
+],
+"model": "claude-opus-5-5"}
