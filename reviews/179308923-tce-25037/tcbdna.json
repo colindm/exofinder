@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 37 events at 25.037301 d have depths (positive = dip) from -18426 to +17709 ppm, chi2 2836 for 36 dof, and 24 of 37 are dips. I measured them with local quadratic baselines over +-1 d, after removing SPOC's TCE 01, a 0.941912 d eclipsing signal, with a 300-bin phase template (-17951 to +5009 ppm). The light curve still scatters by 17752 ppm rms after that. SPOC's other long-period TCEs on this star (49.7, 57.7, 117.7 and 179.3 d) have depths of 1.2-2.0%, similar to that irregular scatter.",
+  "evidence": [
+    "SPOC TCE 05 (S1-S69) reports 9995 ppm, 4.74 h, b 0.80 and fit SNR 10.5, but its bootstrap false-alarm value is -1 and SPOC rated only 4 of 22 difference images good.",
+    "Triage (41 sectors, the long-period TCEs masked) gives 633 +- 238 ppm (SNR 2.7), with odd 2090 and even -1265 ppm and sector depths from -16308 to 38854 ppm.",
+    "Gaia resolves two stars at the TIC position, G 11.92 (BP-RP -0.24) and G 12.77, 0.4\" apart; they lie on the sky toward the LMC. The TIC has no stellar parameters for the target."
+  ],
+  "model": "claude-opus-5-5"
+}
