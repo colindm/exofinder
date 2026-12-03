@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.359698 d signal in S13 is asymmetric and sawtooth-like in the fold, which a symmetric transit does not produce. Folding S13 PDCSAP in 20 bins (1 d median detrend), flux falls from +105 and +7 ppm in the two bins before phase 0 to -225 ppm just after it, then recovers over about a quarter of the cycle (-214, -140, -105, -58, -6 ppm). Mean flux at phases -0.2 to -0.08 minus mean flux at +0.08 to +0.2 is 193+-25 ppm in PDCSAP (101+-16 vs -92+-19) and 200+-49 ppm in SAP_FLUX; a symmetric transit gives a difference near zero.",
+"evidence": [
+"SPOC DV TCE 1 (S13-only run): 204 ppm, 1.01 h, b 0.30, fit SNR 12.5, Rp 2.43 Re. Triage k/P semi-amplitudes for k = 1-4 are 110, 74, 48, 23 ppm vs 60, 56, 49, 41 for a 261 ppm, 1.01 h box; its LS peaks 2.7791, 5.5610, 8.3400 c/d are near 1x, 2x, 3x 1/P = 2.7801.",
+"Target HIP 91810 (Gaia DR3 6650047848955102720, G 8.80, RUWE 1.02, 249 pc). A +-99\" difference-image grid fits best at E+51\" N+54\" (74\" away; target worse by dchi2 605), but Gaia sources within 25\" of that point have G 17.88-20.75.",
+"colindm's review is also false-positive (stellar variability) and reports a 174+-23 ppm pre-minus-post difference, measured with different windows and detrend."
+],
+"model": "claude-opus-5-5"}
