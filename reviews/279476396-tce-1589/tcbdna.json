@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 1.588904 d dip matches a pulsation mode at 3/P, which puts three troughs in each period. HIP 33800 (NSV 3349, F0V; TIC Teff 7118 K, 1.99 Rsun) has a mode at 1.888135 c/d over S1-S98, f*P = 3.00007, with 38, 38, 33 and 44 ppm in S1-S13, S27-S39, S61-S69 and S87-S98. Triage's sinusoids at k/P are about 1 ppm for k = 1-2 and 4-8; at k = 3 the sinusoid is 34 ppm, against 7 ppm predicted for a box of the fold's depth. The 5.31 h duration is 1.45 times the longest central transit for this star.",
+  "evidence": [
+    "SPOC TCE 03 (S1-S69) reports 34 ppm, 5.31 h, b 0.01, fit SNR 13.6 and Rp 1.20 Re; SPOC rated 1 of 33 difference images good.",
+    "Triage (all 43 sectors) gives 33 +- 1 ppm with odd 33 and even 32 ppm, as a mode at 3/P would give, while its sector depths range from -2 to 84 ppm. firatciftci's review also attributes the dip to this 3/P mode.",
+    "The star's other open candidate, tce-50842 (50.84 d, 109 ppm, 3.41 h), has a different depth and duration; its period is close to 32 times this one (31.997)."
+  ],
+  "model": "claude-opus-5-5"
+}
