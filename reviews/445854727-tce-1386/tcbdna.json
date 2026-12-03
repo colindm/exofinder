@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 1.386298 d dip is the fold of variability near half that period, not a transit. In PDCSAP from 10 sectors, semi-amplitudes at k/P for k = 1-6 are 7, 47, 3, 23, 6 and 11 ppm, while a 61 ppm, 3.68 h box (triage fold depth, SPOC duration) predicts 13, 12, 11, 10, 8 and 6. The odd harmonics are close to the 3.6-4.6 ppm noise and the even ones exceed the box, so the power is near 2/P (1.4427 c/d); the strongest Lomb-Scargle peaks are 1.4495 c/d (67 ppm semi-amplitude) and 2.8950 c/d (54 ppm). Triage's per-sector depths run from -73 to +237 ppm (errors 14-17; chi2 374 for 9 dof).",
+"evidence": [
+"SPOC DV TCE 3 (P 1.3863 d): 114 ppm, 3.68 h, b 0.19, fit SNR 7.9, Rp 2.68 Re. The same run lists TCE 1 at 0.690619 d and TCE 2 at 1.37433 d; a longer run (s0014-s0041) gives 1.37421 d, as in checked/445854727-tce-1374.",
+"After removing 30 non-harmonic frequencies per sector, box depths are 25 ppm at phase 0 and 29, 17 and -32 ppm at phases 1/3, 1/2 and 2/3 (each +-4), so phase 0 is not singled out. Gaia DR3 1726048301433380608: G 8.99, Teff 6954 K, RUWE 0.96, 268 pc.",
+"de-bayes's review reached the same verdict, false-positive (stellar variability)."
+],
+"model": "claude-opus-5-5"}
