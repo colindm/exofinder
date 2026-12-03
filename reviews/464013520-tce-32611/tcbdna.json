@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "systematic",
+"summary": "The 32.6108 d signal is carried by two events (S39, S93) at data edges. Both coincide with SAP background offsets and appear in PDCSAP but not SAP. Per-event depths with a local baseline (events.py, PDCSAP/SAP_FLUX ppm, positive = dip): S12 -117+-39/579+-90, S39 882+-59/-2166+-144, S93 2518+-35/-210+-72; the S66 epoch has no in-transit cadences. S39 has 343 post-transit cadences, after a 1.0 d gap (colindm), and SAP_BKG 3159 e/s higher in transit; S93 has no post-transit data and SAP_BKG 2644 e/s higher. S12, with the fullest baseline, shows no PDCSAP dip.",
+"evidence": [
+"SPOC DV TCE 1 reports 1187 ppm depth, 3.54 h duration, b 0.99, fit SNR 19.2, Rp 4.86 Re (2-min S12, S39, S66, S93). Triage's PDCSAP fold depth is 643+-25 ppm.",
+"The target is Gaia DR3 5974066343551468544 (G 7.70, Teff 5451 K, RUWE 0.91, 31 pc). OR of QUALITY bits within one duration of mid-transit: 164 (S12), 33408 (S39), 32896 (S93).",
+"colindm's review is also false-positive (systematic): S39 mid-transit is 0.01 d before a 1.0 d gap, S93 is 0.03 d from the last good cadence, both with SAP background jumps of about 3300 e/s; S12 PDCSAP is -120 ppm."
+],
+"model": "claude-opus-5-5"}
