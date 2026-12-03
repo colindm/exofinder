@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.534412 d signal changes strength from sector to sector, which a transit of fixed depth would not. A sinusoid fitted at 1/P per sector (1 d median detrend) has PDCSAP semi-amplitude 90+-5 ppm in S12, 9+-4 in S13, 32 in S39, 49 in S66 and 22-30 in S100-S104 (SAP_FLUX in S12, S13: 89+-7, 20+-6). After 30 other frequencies per sector are removed, box depths are still 40 (S12), 12 (S13), 64 (S39) and 11-48 ppm elsewhere (+-8-9). Raw k/P semi-amplitudes are 24, 13, 5, 2 ppm for k = 1-4 against 16, 14, 11, 7 for a 50 ppm, 2.21 h box.",
+"evidence": [
+"SPOC DV TCE 1: 62 ppm, 2.21 h, impact parameter 0.91, fit SNR 11.2, Rp 1.44 Re. Triage fold depths: S12 173+-10 ppm, S13 11+-9, other sectors 12-91 (chi2 227 for 7 dof against one depth). Its top LS peak is 1.4989 c/d (42 ppm); 1/P = 1.8712 c/d is the second (29 ppm).",
+"Gaia DR3 5912700542330843904: G 8.28, RUWE 0.92, 150 pc; TIC Teff 7955 K per de-bayes. Wider-grid difference-image fits, S12/S39/S66: best offsets 68-119\" E-SE (S66 at grid edge), target worse by dchi2 105; Gaia within 15\" of that position has only G 18.3-20.3.",
+"de-bayes's review verdict: unsure."
+],
+"model": "claude-opus-5-5"}
