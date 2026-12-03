@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The sinusoid at 1/P fitted per sector (PDCSAP, 3 d running median) has semi-amplitude 8334 and 8635 ppm in S42 and S43 (2021) and 14152 and 14582 ppm in S70 and S71 (2023), errors 374-472. Its minimum is 35 and 23 degrees before T0 in 2021 and 103 and 108 degrees before in 2023, so the 0.504384 d dip lies near the minimum in 2021 and not in 2023. Triage depths at the fixed ephemeris are 16421, 15997, 1383 and -971 ppm (errors 1086-1182): they fall with the phase shift while the amplitude rises. This fits spot modulation, not a transit.",
+"evidence": [
+"SPOC DV TCE 1 (s0002-s0072): 17329 ppm, 1.06 h, b 0.10, fit SNR 22.3, Rp 5.08 Re; TCE 2: 0.503646 d. Triage k/P amplitudes 9036, 2003, 1249, 1548 ppm (noise 481, 346, 263, 331) vs 1372, 1321, 1238, 1127 for a 7951 ppm box: only k1 is well above. Top Lomb-Scargle peak 1.9816 c/d; 1/P = 1.9826.",
+"Gaia DR3 41872327659525504: G 16.30, Teff 3314 K, RUWE 1.04, 145 pc; triage R* 0.38 Rsun. A G 15.30 neighbour lies 32.0 arcsec away. colindm also filed false-positive (stellar variability), with a pixel amplitude map placing the variability on the target and not that neighbour."
+],
+"model": "claude-opus-5-5"}
