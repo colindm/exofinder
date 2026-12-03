@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "eclipsing binary",
+"summary": "The eclipsing body is about 0.85-1.3 Rsun across if the host has the O9.5V radius I assumed (about 7 Rsun), which is stellar-sized. VSX lists the target (GSC 04026-00334) as an O9.5V eclipsing binary, and Gaia DR3 ESP-HS gives spectral type O. SPOC fixed R* at 1.0 Rsun (not fitted) and fit Rp/R* 0.186+-0.019 on a grazing chord (b 0.99): 0.186 x 7 Rsun = 1.3 Rsun. Even sqrt(14819 ppm) = 0.12 gives 0.85 Rsun.",
+"evidence": [
+"SPOC DV (S85): P 2.6399 d, depth 14819 ppm, dur 3.83 h, a/R* 3.61, fit SNR 175.2. Triage fold depth 11593+-36 ppm; odd 11737+-51, even 11451+-52. Pixel fit best at E-1.5\" N+0.0\"; dchi2 vs best: target 275, Gaia G 18.97 (6.3\") 7120, G 19.12 (8.1\") 1673, G 13.36 (15.4\") 8598.",
+"VSX: type EA, P 18.831 d (7.13 x the 2.6399 d TCE period), amplitude 0.39 (R band). Gaia DR3 528593517887714560: G 9.10, parallax 0.952+-0.020 mas, RUWE 1.73. colindm's review is also false-positive (eclipsing binary): V-shaped 1.7% eclipse, R* 7-10 Rsun, ~1 Rsun companion."
+],
+"model": "claude-opus-5-5"}
