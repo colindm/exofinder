@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "blend",
+"summary": "The difference-image position matches Gaia DR3 519919676816690304 (G 18.83, 34.9\" from the target), not the K dwarf target. The TCE period 0.228665 d is off; my search gives P 0.2284935 d, with PDCSAP depths 932, 435, 626 and 704 ppm (errors 49 to 58) in S18, S24, S25 and S52. Stacked difference images at that P put the source at E+16.5 to +18.0\" and N-27.0 to -33.0\" per sector, combined E+16.5\" N-30.0\", within the 1.5\" grid step of that star; the target is worse by dchi2 3696. That star's RP is 6.53 mag fainter, so my 664 ppm depth needs a ~27% eclipse on it.",
+"evidence": [
+"SPOC DV TCE 1: 762 ppm, 0.70 h, b 0.65, fit SNR 11.6, Rp 1.79 Re at 0.228665 d. At that period triage's depths are S18 937, S24 -59, S25 -141, S52 418 ppm (+-55 to 63). At my P, odd 587 and even 739 ppm (+-38); triage's top BLS peak, 0.45698 d, is twice my P.",
+"Target Gaia DR3 519919672515103104 (G 12.14, Teff 4150 K, RUWE 0.945, 69 pc). Triage's pixel fit at the TCE ephemeris, combined over sectors, gave E+16.5\" N-28.5\".",
+"colindm's review is false-positive (blend) and names the same G 18.83 star from per-pixel deficit maps in S18 and S24."
+],
+"model": "claude-opus-5-5"}
