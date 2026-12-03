@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 0.340399 d dip is accompanied by ellipsoidal variation. After fitting out a separate 4.3257 c/d signal (7512 ppm), the S103 light curve outside the dip has a cos(4 pi phase) term of -1856 +- 255 ppm, minimal at the dip and at phase 0.5, and similar in each half of the sector (-1587 +- 352, -2147 +- 371). The dip's trapezoid fit (19299 +- 566 ppm, T14 0.94 h, flat 0.35 h) needs a/R* of about 2.3-2.7 and a host density of 1.4-2.3 solar, far lower than an M dwarf's. Over that a/R* range the ellipsoidal term implies a mass ratio of 0.014-0.024 or more.",
+  "evidence": [
+    "SPOC TCE 01 (S103) reports 18801 ppm, 0.97 h, b 0.84, a/R* 2.30, fit SNR 26.9 and Rp 15.51 Re; the two halves of the 2P fold agree (20212 +- 553, 20520 +- 550 ppm), and phase 0.5 gives 670 +- 354 ppm.",
+    "A cos(2 pi phase) term of -1627 +- 286 ppm peaks at phase 0.5. The target is Gaia DR3 6000942019814642944 (G 14.97, BP-RP 3.03, 165 pc, RUWE 6.02), about 2 mag brighter than a single M dwarf of that colour.",
+    "Gaia lists a G 16.46 star 1.5\" away (parallax 0.94 mas); CROWDSAP is 0.48. My PSF grid gives dchi2 86 for the target against 231 for that star, but the eclipse may sit on any star in this unresolved group."
+  ],
+  "model": "claude-opus-5-5"
+}
