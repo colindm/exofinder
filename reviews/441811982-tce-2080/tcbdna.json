@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 2.07963 d dip's harmonics do not match a transit. Sinusoids fixed at k/P, fitted to PDCSAP from 9 sectors (S40, S47-S52, S54, S55) with a quadratic baseline per continuous segment, have amplitudes of 220, 16, 44 and 4 ppm (+-3) for k = 1-4. A 7.9 h box with triage's 339 ppm fold depth predicts 103, 90, 72 and 49 ppm: k = 2-4 fall well below it and k = 1 is about twice it. The k = 1 phase spans 63 degrees across the sectors. An F subgiant (TIC Teff 6556 K, logg 3.52; triage R* 3.36) varying at P, by rotation or pulsation, is consistent with this.",
+  "evidence": [
+    "SPOC DV TCE 2 reports depth 195 ppm, duration 7.88 h, b 0.70, fit SNR 11.1 and Rp 5.04 Re. TCE 1 on the same star is at 2.15904 d (130 ppm, 6.78 h), a period 3.8% longer.",
+    "Triage's 9 sector fold depths range from 125 to 604 ppm (chi2 469 for 8 dof). Its strongest Lomb-Scargle peak is 0.4813 c/d (155 ppm semi-amplitude) against 1/P = 0.4809 c/d.",
+    "Gaia DR3 1651633629343583488 (G 14.53, VSX type ROT, range 14.52-14.55 G mag) is 44.3\" away. In triage's pixel fit, dchi2 from the best position is 105.9 for the target and 253.7 for this neighbour. colindm's review is also false-positive (stellar variability)."
+  ],
+  "model": "claude-opus-5-5"
+}
