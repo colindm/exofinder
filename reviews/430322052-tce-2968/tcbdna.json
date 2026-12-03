@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 2.967909 d dip is mostly made by the pulsations of this F subgiant (TIC Teff 6649 K, 3.93 Rsun). With only a linear trend removed per sector, the ephemeris shows a brightening of 675 +- 81 ppm in S15 and dips of 688 +- 69, 1335 +- 74 and 1011 +- 72 ppm in S56, S82 and S83. I prewhitened 15 frequencies, each found and fitted outside the dip windows so the fits do not absorb a transit; the dip then drops to 0 +- 33 ppm in S15 and 102 +- 17 ppm in S56-S83, against SPOC's 1157 ppm. Triage's sinusoids at 2/P, 3/P and 4/P are 393, 109 and 164 ppm; a box of its 497 ppm fold predicts 21.",
+  "evidence": [
+    "SPOC found 5 TCEs on this star, at 0.290937, 0.484755, 2.96791, 0.242312 and 0.484789 d; this is TCE 03 (S56): 1157 ppm, 1.54 h, b 0.69, fit SNR 8.6, Rp 14.33 Re.",
+    "The strongest frequencies are 0.7041 c/d (about 1600 ppm) with its harmonic near 1.408 c/d, then 6.406, 10.313 and 5.702 c/d. Triage's BLS power is 75.4 at 1.4175 d and 23.8 at the TCE period.",
+    "The target is TYC 2725-00149-1 (Gaia G 8.68, RUWE 2.82, TIC 310 pc). The nearest Gaia neighbour, G 13.95 at 11.9\", is 5.3 mag fainter."
+  ],
+  "model": "claude-opus-5-5"
+}
