@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The 5.700549 d dip is transit-like in the light curve, and the pixels place it on a fainter star about 47\" east of the target. The dip's five events agree (box depths 5406-8846 ppm, chi2 5 for 4 dof); stacked, they fit a 1.85 h trapezoid whose central depth is about 12000 ppm. Fitting a PSF to the in/out difference images gives the target -41 ppm in S84 and -228 ppm in S85, which is no dip, and places the best source at E+46.5\" N+7.5\" (the target fits worse by dchi2 202). The nearest Gaia star to that position, G 19.19 and 12\" from it, would need an eclipse of about 50%.",
+  "evidence": [
+    "SPOC TCE 01 (S14-S86) reports 11718 ppm, 1.94 h, b 0.87, fit SNR 15.7 and Rp 12.18 Re; its centroid offset is 89.8\" with an uncertainty of 48.0\".",
+    "Triage (S84, S85) gives a box depth of 7178 +- 562 ppm, odd 7429 and even 6909 ppm, 681 ppm at phase 0.5, and no other dip in its phase scan above SNR 2.8.",
+    "The target is Gaia DR3 2159794883992807680 (G 14.58, TIC Teff 4000 K, 0.96 Rsun, 335 pc). FFI light curves (TARS) exist for many more sectors and were not examined. ExoFOP lists no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
