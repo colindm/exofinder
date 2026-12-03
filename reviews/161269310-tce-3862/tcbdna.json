@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 3.862131 d dip has the V shape of a grazing eclipse. With quadratic baselines over +-0.7 d, the six S68 events average 6966-10248 ppm across the central 2.25 h (SAP 5798-8934 ppm). Their stack fits a trapezoid with a peak depth of 13656 +- 1690 ppm, T14 2.88 h and no measurable flat bottom (0.06 +- 0.36 h); SPOC also fits b 0.99. A grazing body that blocks 1.4% of the star is larger than that depth implies, and SPOC already gives Rp 18.50 Re. Fitted with the shared shape, odd and even events peak at 15179 +- 724 and 12894 +- 512 ppm, 2.6 sigma apart. The target's Gaia RUWE is 11.5.",
+  "evidence": [
+    "SPOC TCE 01 (S68) reports 12345 ppm, 2.82 h, b 0.99, a/R* 6.64, fit SNR 26.1 and Rp 18.50 Re; its centroid is 1.0\" +- 2.5\" from the TIC position.",
+    "Triage (S68) gives 5581 +- 285 ppm with a 0.75 d running median, which cuts into a dip this deep, and 45 ppm at phase 0.5; its six events scatter more (1351-9020 ppm) than my six.",
+    "The target is Gaia DR3 6513393362666587520 (G 13.47, BP-RP 0.74, TIC 665 pc, RUWE 11.5); the nearest Gaia neighbour, G 16.09 at 13.2\", is 2.6 mag fainter. CROWDSAP is 0.87."
+  ],
+  "model": "claude-opus-5-5"
+}
