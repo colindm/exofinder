@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "other",
+"summary": "The 20.8523 d period is not supported by the S57 epochs. Of its four covered epochs (PDCSAP, local quadratic baseline excluding points within 0.2 d of TOI-6012.01 transit times), BTJD 2856.64 gives -127+-141 ppm and 2877.49 gives 15+-143 ppm, so neither S57 epoch shows a dip. In S84, 3607.32 (3172+-140 ppm) lies 0.08 d from the TOI-6012.01 time predicted from the ExoFOP ephemeris (P 16.21176 d; 3607.40), and 3586.47 (1374+-153 ppm) is a dip that no TOI transit explains; firatciftci attributes it to a scattered-light ramp.",
+"evidence": [
+"SPOC DV TCE 2 reports 1500 ppm, 3.01 h, b 0.63, fit SNR 10.6, Rp 4.85 Re. DV TCE 1 is at 16.1568 d (3720 ppm), close to TOI-6012.01 (ExoFOP P 16.21176 d, TFOPWG PC). My 4 h box scan has maxima above 1000 ppm at 2861.66, 2877.86, 3591.18 and 3607.38, matching the TOI ephemeris.",
+"The same scan has maxima at 2866.42 (1481 ppm), 2881.72 (1146), 3586.42 (1852) and 3588.76 (4686); 3586.42 is within 0.05 d of the 20.85 d epoch 3586.47 and the other three match neither ephemeris. Gaia DR3 2871325554528103424: G 10.95, Teff 5830 K, RUWE 1.08, 230 pc.",
+"firatciftci's review: false-positive (other); says the 3586.47 dip sits on a scattered-light ramp with sap_bkg 1.29x the sector median."
+],
+"model": "claude-opus-5-5"}
