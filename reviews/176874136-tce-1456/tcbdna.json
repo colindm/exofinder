@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 1.456119 d dip looks like the trough of a large sinusoid at P rather than a transit. Triage's harmonic amplitudes at k/P are 1420, 105, 37 and 31 ppm for k = 1-4 (noise 67, 44, 23, 33), against 502, 441, 349 and 239 for a box at its 1649 ppm fold depth. Its strongest Lomb-Scargle peak is 0.6868 c/d (1485 ppm semi-amplitude) = 1/P. My freqs.py on raw PDCSAP at 2P = 2.912 d gives 870, 1335 and 420 ppm at k = 1-3 (nearby median 109, 67, 64), which suggests alternate cycles differ. Triage's per-sector depths run from -1094 (S67) to 3511 ppm (S32), chi2 659.2 for 29 dof.",
+"evidence": [
+"SPOC DV TCE 3 (s0001-s0096) reports depth 868 ppm, duration 5.55 h, b 0.01, fit SNR 12.1, Rp 3.02 Re. The same run has five more TCEs (1.415, 1.264, 37.09, 47.59 and 192.3 d). Triage's phase scan finds a -1447 ppm box at phase 0.5 (negative = brighter).",
+"colindm's review is also false-positive (stellar variability). It lists Gaia DR3 5262235270121936768 (G 13.04, RUWE 1.26, VarFlag VARIABLE, vari_classifier DSCT|GDOR|SXPHE, score 0.64) and a neighbour 2.15\" away (G 13.91) with the same parallax and proper motion.",
+"CROWDSAP is 0.46-0.51 per colindm, so about half the aperture flux is from other stars. Which star varies is not settled from the TESS data."
+],
+"model": "claude-opus-5-5"}
