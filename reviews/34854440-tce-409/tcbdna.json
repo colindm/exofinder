@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.409307 d signal is a smooth wave whose amplitude changed between S42-S44 and S70-S71, not a transit. Triage's k/P semi-amplitudes are 7074, 3794, 176 and 111 ppm for k = 1-4, against 4070, 3508, 2674 and 1704 expected for a box of 12606 ppm depth and 1.66 h duration, so k = 3-4 are not detected. Triage's per-sector fold depths are 18782, 15863 and 16702 ppm in S42-S44 but 7973 and 4994 ppm in S70-S71 (errors 940-1027; chi2 156 for 4 dof). In my fit at 2P, the 1/(2P) and 3/(2P) terms are 143 and 256 ppm, below the nearby noise (305 and 287), so no alternate-minimum difference is detected.",
+"evidence": [
+"SPOC DV TCE 1: P 0.409307 d, depth 11112 ppm, duration 1.66 h, b 0.70, fit SNR 21.0, Rp 3.55 Re. Triage's top Lomb-Scargle peak is 2.4419 c/d (7377 ppm semi-amplitude) vs 1/P = 2.4432, then 4.8838 c/d; its phase-0.5 box is -5972 ppm (negative = brighter).",
+"Gaia DR3 111728390182594304: G 16.53, Teff 3280 K, RUWE 1.05, 128 pc; a G 17.22 neighbour lies 2.4\" away. Triage's pixel fit is best at E+1.5\" N-1.5\" from the target; dchi2 vs that best is 10.8 for the target and 29.1 for the neighbour.",
+"colindm's review: false-positive (stellar variability); its alternatives are spot modulation or a contact binary at 2P on the 2.35\" neighbour."
+],
+"model": "claude-opus-5-5"}
