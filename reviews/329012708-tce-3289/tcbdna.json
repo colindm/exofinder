@@ -1,0 +1,10 @@
+{
+  "verdict": "unsure",
+  "summary": "The 3.289261 d signal recurs in all 16 covered events, but my PSF fit cannot say which star hosts it. With +-0.35 d quadratic baselines the events average 1296 +- 42 ppm in PDCSAP (chi2 13.1 for 15 dof against one depth), all positive; SAP averages 1095 ppm. Odd and even epochs agree (1286 and 1289 ppm) and phase 0.5 shows 6 ppm. The stacked transit has T14 of about 2.45 h; a 20% flat part fits best, 70% is worse by dchi2 46. The target and a G 16.23 star 2.9\" away fit equally well (dchi2 13.2 and 12.9); that star would need a 47% eclipse, which an eclipsing binary can give.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S65) reports 1201 ppm, 1.55 h, b 0.70, fit SNR 16.0 and Rp 8.93 Re; its centroid is 3.3\" +- 2.7\" from the TIC position, with both difference images rated good.",
+    "The target is a hot star (TIC Teff 10670 K, 2.39 Rsun, 2.76 Msun, 596 pc) with Gaia RUWE 9.57 and a 1874 ppm variation at 0.2765 c/d. With the target as host, the depth gives about 9-10 Re; SPOC's shorter 1.55 h fit is a box duration.",
+    "The target is Gaia DR3 6094113879233116160 (TYC 8268-02360-1, G 9.84). Imaging that resolves 3\", or radial velocities, could test which star is the host. ExoFOP lists no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
