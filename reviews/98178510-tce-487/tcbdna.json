@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "blend",
+"summary": "The 0.487413 d signal most likely comes from the RRab star V0753 Sco (Gaia DR3 6038409012403068416, mean G 14.6), 86\" from the target, and is probably not a transit. The target's strongest Lomb-Scargle peak, 2.0502 c/d (2065 ppm semi-amplitude), matches the Gaia period of V0753 Sco, 0.4877728 d (2.0501 c/d). The TCE period is 0.074% shorter, about one alias step (0.00034 d) for S65 and S91 events 707 d apart. Triage's pixel fit lands at E+37.5\" N-49.5\", at the 49.5\" grid edge, toward the star at E+54\" N-67\"; the target position is worse by dchi2 65458.",
+"evidence": [
+"SPOC DV TCE 1: 2630 ppm, 1.57 h, b 0.10, fit SNR 17.0, Rp 4.36 Re. In events.py, SAP_BKG is higher in transit in 44 of 52 S65 events and 34 of 35 S91 events (mean +3.6, +7.5 e/s). Gaia G maximum, propagated, falls 3.3 h (S65) and 4.2 h (S91) after the TCE events, +-1 h.",
+"The target is Gaia DR3 6038409321640732672 (G 13.76, Teff 3554 K, RUWE 1.08, 139 pc), listed as a YSO in VSX. colindm's review is also false-positive (blend); it names V0753 Sco leaking into the SPOC background estimate."
+],
+"model": "claude-opus-5-5"}
