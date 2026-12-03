@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "systematic",
+"summary": "The 1.49643 d dip is present in PDCSAP in two of 23 sectors and absent from SAP_FLUX there. Per-event quadratic-baseline fits, averaged per sector, give S74 1168+-65 ppm in PDCSAP vs 47+-53 ppm in SAP_FLUX, and S80 819+-102 vs -10+-77 ppm. The other 21 sectors give -127 to +191 ppm in PDCSAP. A transit of this depth on the target would appear in SAP_FLUX too and in every sector, so the S74 and S80 dips are most likely introduced by PDC cotrending.",
+"evidence": [
+"SPOC DV TCE 1 (single-sector S74 run): 975 ppm, 3.36 h, b 0.28, fit SNR 11.3, Rp 6.30 Re. Triage's 23-sector PDCSAP fold: 97+-17 ppm, per-transit chi2 2177 for 327 dof; triage's per-sector depths are 1205+-75 ppm (S74) and 838+-93 ppm (S80).",
+"Target Gaia DR3 2288959149176044160: G 11.65, Teff 6235 K, RUWE 1.00, 492 pc. Nearest Gaia neighbour G 18.36 at 6.9\" (triage).",
+"colindm's review is false-positive (systematic); for S74 it reports PDCSAP +1084+-60 ppm against SAP_FLUX -148+-51 and its own TPF aperture sum -144+-51 ppm."
+],
+"model": "claude-opus-5-5"}
