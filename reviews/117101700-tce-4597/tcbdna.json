@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "This 4.59725 d TCE is three times SPOC's TCE 04 at 1.53242 d, and the fold shows a periodic 1.53 d variation, not a transit. Triage's sinusoids at k/P are 916 ppm at k = 3 and 1890 ppm at k = 6, where a 1336 ppm, 14.4 h box predicts 268 and 88. At k = 1 and 2 they are 29 and 141 ppm, where the box predicts 340 and 312. The periodogram has 920 ppm at 0.6524 c/d (1/1.5324 d) and 1816 ppm at 1.3052 c/d (2/1.5324 d), and BLS power peaks at 1.53239 d. The 14.4 h duration is 0.13 of P and 0.39 of a 1.53 d cycle.",
+  "evidence": [
+    "SPOC TCE 03 (S2-S72) reports 3092 ppm, 14.44 h, b 0.99, fit SNR 10.2 and a/R* 1.49. SPOC found three other TCEs: 2.73853 d (10061 ppm, fit SNR 77.8), 0.414465 d and 1.53242 d (15.63 h).",
+    "Triage (2.74 d signal masked) gives 1336 +- 40 ppm with sector depths of 866-1683 ppm (chi2 49.7 for 7 dof) and odd and even epochs of 953 and 1655 ppm.",
+    "Gaia lists two stars at the TIC position, G 11.77 and G 11.40 (1.3\" apart), unresolved by TESS. VSX lists an EA-type binary 83\" away. ExoFOP lists no TOI or CTOI entry."
+  ],
+  "model": "claude-opus-5-5"
+}
