@@ -1,0 +1,10 @@
+{
+  "verdict": "unsure",
+  "summary": "The 4.768501 d transit looks like a giant planet's, but it probably sits on the companion TIC 356014480 (Gaia DR3 1636535307469149056, G 13.84), 6.3\" away with the same parallax (2.17 against 2.19 mas). A trapezoid fit gives 20641 ppm, T14 2.94 h and a 2.14 h flat bottom; the two halves of the 2P fold agree (20182 +- 499, 20357 +- 492 ppm) and phase 0.5 shows -35 +- 298 ppm. My PSF grid gives dchi2 43 at the companion and 170 at the target (lower fits better), and SPOC's centroid is 6.0\" +- 2.6\" from the target. On the companion the depth would be about 1.6% and Rp about 11.5 Re.",
+  "evidence": [
+    "SPOC TCE 01 (S14-S86) reports 21685 ppm, 3.00 h, b 0.03, a/R* 13.76, fit SNR 48.1 and Rp 12.29 Re; for R* 0.84 and M* 0.85 triage expects a/R* 13.44. The target has no TOI and no ExoFOP observations; I did not check the companion there.",
+    "Two-source fits of the S84 and S85 difference images leave residual rms 0.11 and 0.18 with the signal on the companion, against 0.23 and 0.32 on the target; the stars are 0.3 px apart, so this split is weak.",
+    "Triage (S84, S85) gives 17352 +- 352 ppm at CROWDSAP 0.46, with chi2 17 for 7 dof across the 8 events. The target is TIC Teff 5079 K, 0.84 Rsun, 429 pc, Gaia RUWE 2.25; the companion is TIC Teff 5300 K, 0.83 Rsun."
+  ],
+  "model": "claude-opus-5-5"
+}
