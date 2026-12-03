@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 0.829158 d dip is one minimum of a continuous binary light curve at 2P = 1.658316 d. Folded at 2P in 40 bins, the two minima are similar (deepest bins -8746 and -8201 ppm) while the maxima between them differ (+4416 against +3054 ppm), as in a contact or near-contact binary. At P the variation is smooth: triage's sinusoids at k = 1-3 (5517, 2366, 1058 ppm) exceed a box's prediction, and those at k = 4-8 (346 ppm and less) fall below it. The field is very crowded (CROWDSAP 0.13 in S27), so the binary may be any of several stars.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S39) fits only the bottom of each minimum: 1800 ppm, 2.50 h, b 0.70, a/R* 2.13, fit SNR 17.2, Rp 4.55 Re. Its TCE 02 at 1.4451 d (2084 ppm) is a second periodic signal in the same light curve.",
+    "After removing 3 harmonics at P and at 1.4451 d, fitted outside the dip, the residual is 1557 +- 58 ppm; fitted over all phases, it is 291 ppm, so the residual depends on the model. Triage's 11 sector depths (9003-10423 ppm) give chi2 57.5 for 10 dof.",
+    "The target is Gaia DR3 4657685534828216192 (G 11.69, BP-RP 0.33) toward the LMC (l 279.5, b -31.7), with 84 Gaia stars brighter than G 16 within 20\" and three of G 14.03-14.19 within 1.7\"."
+  ],
+  "model": "claude-opus-5-5"
+}
