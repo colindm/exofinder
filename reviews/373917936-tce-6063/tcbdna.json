@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 6.062547 d dip repeats, and around this host a planet would need at least 30 Re to make it. The target is hot (Gaia BP-RP -0.25, G 13.20) and lies toward the LMC. Its parallax is -0.74 +- 0.31 mas, so the 3-sigma upper limit is 0.19 mas and, if the astrometry holds, the distance exceeds about 5 kpc: a B star of roughly 3 Rsun or more. The light curve also contains a binary signal at 5.463566 d (minima at phases 0.08 and 0.58). With that removed, 6.0625 d is still the top BLS period, and the 121 events give 8376 +- 826 ppm, with odd 9143 +- 1124 and even 7647 +- 1198 ppm.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S96) reports 12332 ppm, 6.81 h, b 0.77, a/R* 5.54, fit SNR 18.9 and Rp 12.16 Re, which implies a star of about 1 Rsun; SPOC rated none of its 29 difference images good.",
+    "After removing a 200-bin template of the 5.463566 d signal (range -28898 to +21057 ppm), red noise is 14242 ppm in 1-h bins; BLS power at P is 0.059 against a 99.9th percentile of 0.018, and phase 0.5 gives 1167 +- 1498 ppm.",
+    "Gaia RUWE is 10.1. Gaia lists a G 14.64 hot star 2.5\" away, where the dip would be deeper still, and three G 17.99-18.62 stars at 1.6-2.2\". Triage's per-sector depths (-2466 to 24803 ppm) scatter widely, as the red noise would produce."
+  ],
+  "model": "claude-opus-5-5"
+}
