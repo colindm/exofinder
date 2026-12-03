@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "eclipsing binary",
+"summary": "SPOC DV TCE 2 (P 54.5247 d) is most likely the shallower eclipse of an eccentric eclipsing binary. SPOC TCE 1 on the same star has the same period, a 128738 ppm depth and T0 2068.4674, which is phase 0.507 from this TCE's T0. Triage's phase scan finds its strongest other dip at phase 0.51 (54177 ppm, SNR 1176), a different depth from TCE 1's. Gaia DR3 lists a single-lined spectroscopic orbit (I/357/tbosb1) with P 54.511+-0.077 d, K1 16.42+-0.66 km/s and e 0.140+-0.036; its period agrees with the eclipse period within 1 sigma.",
+"evidence": [
+"SPOC DV TCE 2 (this candidate): depth 12221 ppm, duration 8.24 h, impact parameter b 0.77, fit SNR 215.5, Rp 13.40 Re. Triage fold depth is 8887+-42 ppm (per event 8320-9392 ppm, errors 157-158; odd 8855+-56, even 9007+-63), below SPOC's 12221 ppm.",
+"Gaia DR3 4650833167861993600: G 11.84, Teff 5804 K, RUWE 1.001, NSS 2, 304 pc.",
+"colindm's review is also false-positive (eclipsing binary): the TCE is the secondary eclipse, with a ~12.6% deep primary eclipse at phase 0.507, and a Gaia SB1 orbit."
+],
+"model": "claude-opus-5-5"}
