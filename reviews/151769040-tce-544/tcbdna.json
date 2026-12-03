@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.5443694 d dip (triage-refined period) is consistent with the fold of two strong high-frequency signals, 23.8658 and 27.5605 c/d (Lomb-Scargle semi-amplitudes 227 and 223 ppm), which fit 12.992 and 15.003 cycles into the period. Removing the 10 strongest 3-60 c/d frequencies per sector, fitted outside the transit window, takes the PDCSAP box depth from 330+-12 to 18+-10 ppm (11+-10 with 20 removed). A 330 ppm, 0.37 h box injected at phase 0.25 and cleaned the same way is recovered at 370+-10 ppm, so this cleaning does not remove a box of that depth and duration.",
+"evidence": [
+"SPOC DV TCE 2 (P 0.544431 d): 380 ppm, 0.37 h, b 0.40, fit SNR 9.1, Rp 4.05 Re; TCE 1 of the same run is at 0.217716 d. Triage: 0.37 h is 0.14x the 2.67 h maximum central duration for R* 1.99, M* 1.66 (solar); per-sector depths run from 52+-47 (S99) to 464+-30 (S63), chi2 83 for 6 dof.",
+"Gaia DR3 5389362247635466624 (G 8.45, Teff 7111 K, RUWE 1.09, 169 pc); brightest Gaia neighbour G 18.37 at 27.0\", others fainter out to 37.2\". firatciftci also reviews false-positive (stellar variability), noting 12.993 and 15.005 cycles at P 0.544431 d for 23.8658 and 27.5604 c/d."
+],
+"model": "claude-opus-5-5"}
