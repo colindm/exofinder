@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "A 0.503759 d orbit around a 1.5-3 Msun star has a radius of 3.0-3.8 Rsun, inside the target HIP 70363, a K giant of 10.7 Rsun (TIC Teff 4828 K, 105 pc), so no body orbiting the target can make this dip. With local linear baselines, my per-sector depths are 253-365 ppm (+-35-55) in both PDCSAP and SAP across S11-S102, consistent with one depth (chi2 about 5 for 5 dof), and events last about 1.0 h. The dip most likely comes from another star in this saturated target's large aperture, such as Gaia DR3 5896317299373438464 (G 13.09, 32.2\"), which would need a 27% eclipse.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S65) reports 79 ppm, 1.00 h, b 0.10, fit SNR 7.5 and Rp 9.42 Re; its centroid offset (13.9\" +- 21.2\") is too uncertain to locate the source, and none of its 3 difference images rated good.",
+    "Triage, with a 0.75 d running median, gives 318 +- 4 ppm, sector depths of 256-374 ppm (chi2 106 for 5 dof) and odd 287, even 350 ppm; its sinusoids at k/P (68 down to 23 ppm for k = 1-8) track a box's prediction.",
+    "The target (Gaia DR3 5896317303689266176, G 5.69) has RUWE 3.58, so an unresolved companion is another possible source. VSX lists no variable within 2'."
+  ],
+  "model": "claude-opus-5-5"
+}
