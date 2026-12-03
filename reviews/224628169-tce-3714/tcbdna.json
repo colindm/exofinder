@@ -1,0 +1,10 @@
+{
+  "verdict": "planet-like",
+  "summary": "The 3.713634 d dip looks like a giant planet transiting an evolved F star (TIC Teff 6302 K, Gaia G 13.42, parallax 0.89 mas). With quadratic baselines over +-0.8 d, the six S82 events give 5345-7154 ppm in PDCSAP and 4021-5362 ppm in SAP, which is not corrected for crowding. The PDCSAP stack is flat-bottomed: a trapezoid of 6593 +- 284 ppm, T14 4.70 h, flat 3.46 +- 0.19 h, giving Rp/R* 0.081, b 0.68, a/R* 5.12 and a host density of 0.13 solar, which suits a star of about 2 Rsun. Rp is then about 18 Re. The centroid and the out-of-transit light curve both favour a planet on the target.",
+  "evidence": [
+    "The per-event difference-image centroid (col 5.91 +- 0.06, row 5.65 +- 0.06 px) is 0.11 px from the target and 2.5 px from the nearest bright neighbour (G 15.25, 52\"). My PSF-grid fit was pulled off by a corner-pixel artefact, so I rely on the centroid.",
+    "Out of transit, a cos(4 pi phase) term of -69 +- 83 ppm limits the mass ratio to under 0.028 at 3 sigma, about 30-40 Jupiter masses for a 1.0-1.3 Msun host. Odd and even give 6067 +- 465 and 6856 +- 329 ppm; phase 0.5 gives -39 +- 257 ppm.",
+    "Gaia lists a G 16.07 star 0.7\" from the target, unresolved by TESS; an eclipse on it would have to be about 8% deep, and I cannot exclude that. SPOC TCE 01 (S82) reports 6806 ppm, 4.88 h, b 0.67, fit SNR 19.1; the TOI table has no entry for this star."
+  ],
+  "model": "claude-opus-5-5"
+}
