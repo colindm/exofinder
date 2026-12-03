@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.315718 d signal looks like a smooth periodic variation of the star, not a transit. Its frequency (3.1674 c/d) is the third harmonic of a 0.947 d signal: the four highest Lomb-Scargle peaks (1.0558, 2.1115, 3.1675, 4.2232 c/d) are harmonics 1-4, the strongest being 2.1115. A 0.64 h, 581 ppm box would give 39-88 ppm at k3-k8 of the fold at P, but 1-43 ppm is measured (nearby noise 2-3 ppm). The other SPOC TCEs, at 0.4736 and 0.9472 d, sit at half of 0.947 d and at 0.947 d.",
+"evidence": [
+"Triage fold at P (0.75 d detrend), measured/nearby noise/box prediction in ppm: k1 590/9/97, k2 140/4/94, k3 32/3/88, k4 43/2/81, k5 11/2/72, k8 1/2/39. My per-sector sine fit at 1/P (PDCSAP, 1 d median filter, S14-S26 except S19): 636-698 ppm, minimum at phase -0.20 to -0.21 from T0; SAP agrees.",
+"Gaia DR3 2267256271408757248: G 8.80, Teff 9358 K, RUWE 4.56. SPOC DV TCE 3: depth 599 ppm, 0.64 h, fit SNR 41.6. colindm also filed false-positive (stellar variability), reading 0.3157 d as the 3rd harmonic of a 0.94714 d double-humped variation."
+],
+"model": "claude-opus-5-5"}
