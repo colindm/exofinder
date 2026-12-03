@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "The 2.711079 d dip most likely comes from a neighbour 6.3\" from the target. With quadratic baselines over +-0.8 d, each of the seven S66 events dips (PDCSAP 1301-2863 ppm, SAP 1560-2394 ppm); triage's 267-3077 ppm spread came from its detrend. In 1-h bins each event is V-shaped, peaking at 2437-4290 ppm. My PSF fit places the source at E-3.0\" N-6.0\", where Gaia DR3 5925793831722211968 (G 13.19) fits nearly as well (dchi2 16.2) and the G 11.35 target much worse (186.4). That star is 1.84 mag fainter, so it would need an eclipse of about 1%, and the V shape fits an eclipsing binary.",
+  "evidence": [
+    "SPOC TCE 01 (S66) reports 2689 ppm, 4.36 h, b 0.99, fit SNR 13.4 and Rp 8.69 Re with a/R* 2.28; its centroid is 5.2\" +- 2.5\" from the TIC position, in line with the neighbour.",
+    "Triage (S66) gives 1834 +- 48 ppm with odd 1563 and even 2039 ppm; with my baselines even epochs average 2157 and odd 1957 ppm. BLS power is highest at the TCE period (37.6), and phase 0.5 shows -190 ppm.",
+    "The target is Gaia DR3 5925793831722621056 (G 11.35, RP 9.89, a very red star; TIC distance 4218 pc). ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
