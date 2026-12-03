@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.20415 d dip on HIP 96195 (A star, TIC Teff 8450 K, Tmag 6.50) fits a delta Scuti mode at three times 1/P: the strongest periodogram peak, 558 ppm at 14.6925 c/d, has f*P = 3.000. Triage's sinusoids fitted at harmonics k/P give 391 ppm at k = 3, where a 382 ppm, 0.52 h box predicts 69, and 2-31 ppm at k = 1, 2 and 4-6, where the box predicts 79 down to 37. Sector depths change sign, as they would for a mode whose phase drifts against the ephemeris: 420-621 ppm in six sectors and -494 +- 34 ppm in S74 (chi2 800 for 6 dof).",
+  "evidence": [
+    "SPOC TCE 01 (S14-S55) reports 191 ppm, 0.52 h, b 0.90, fit SNR 7.7, Rp 1.58 Re and a/R* 1.69; its fit spans different sectors from triage's (S40-S82). SPOC's TCE 02 is at 0.327646 d (471 ppm).",
+    "Triage gives 382 +- 13 ppm with odd 390 and even 374 ppm; its phase scan has another dip (SNR 27.5) and a bump (26.4) comparable to the ephemeris (29.5), and BLS power at P is 4.9.",
+    "The target is HIP 96195 (TYC 3135-00564-1, Gaia G 6.63, 129 pc); the nearest Gaia neighbour is G 16.59 at 9.3\". ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
