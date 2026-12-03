@@ -1,0 +1,7 @@
+{"verdict": "unsure",
+"summary": "The 1.85921 d eclipse implies a large body, and one sector cannot tell a blend from an extreme planet. SPOC fit a grazing chord (b 0.99, Rp/R* 0.178) with R* fixed at 1.0 Rsun as the TIC has no radius. Gaia G, parallax and TIC Teff give R* about 2.0 Rsun (my estimate), so Rp is about 3.5 RJ, or 2.3 RJ if Rp/R* is the square root of the SPOC depth. If the eclipse is on the target, a mass ratio of 0.08 or more would give over 2000 ppm of ellipsoidal variation; my 2/P limit is 474 ppm, so M2 is under about 27 MJ (M1 about 1.5 Msun).",
+"evidence": [
+"S54 PDC, eclipses masked: 2/P semi-amplitude 185 ppm (SAP 121); 390 control periods give median 204, 95th pct 474. Phase 0.5 box: PDC -106+-19, SAP -31+-21; control phases -189 to +76 (PDC). Alternate-event depths differ by 240 ppm in PDC (7903+-25 vs 8143+-25), 87 ppm in SAP (7511+-26 vs 7598+-26).",
+"Gaia DR3 4295623330821970048: RUWE 4.56 and a FirstDegreeTrendSB1 solution, so an unresolved companion could host a blended EB. VSX lists KELT KS14C001431 (EA, P 1.8590175 d) 0.16\" away. colindm's review (false-positive, EB) cites that VSX entry, the V shape and odd/even at 4.7 sigma."
+],
+"model": "claude-opus-5-5"}
