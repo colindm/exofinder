@@ -1,0 +1,11 @@
+{
+ "verdict": "false-positive",
+ "reason": "stellar variability",
+ "summary": "The 21.367 d signal rests on S46, which sits next to a brightening, and on S45, which has elevated background and quality flags. Per-event depths, local baseline (events.py, PDCSAP / SAP_FLUX, ppm): S8 539+-766 / 528+-861, S35 960+-768 / 1188+-807, S45 3670+-917 / 3147+-885, S46 8930+-940 / 8822+-936, S62 1467+-772 / 1333+-789. S46 PDCSAP, 1 h bins normalised to the sector median, tc-4 h to tc-1 h: -1971, -2168, -3187, -2664; tc: -6418; tc+2 h to tc+4 h: +7563, +12269, +10735; tc+5 h: +525. S45 SAP_BKG in-out: +83.3 e/s; quality flags OR'd within one duration: 4224.",
+ "evidence": [
+  "SPOC DV TCE 1: depth 4803 ppm, duration 1.78 h, b 0.90, fit SNR 9.1, Rp 1.93 Re. Triage: per-transit chi2 44/4, fold depth 2923+-356 ppm. Excluding S45 and S46, S8, S35 and S62 have depth/error 0.70, 1.25 and 1.90.",
+  "Gaia DR3 3848859904937235840: G 13.90, Teff 3134 K, RUWE 1.030, 31 pc; triage R* 0.24, M* 0.21. In S46 the background in-out is +3.1 e/s and no quality flags are set, so the 1.2% brightening is in the aperture flux, not the background; it is consistent with a flare on this M dwarf.",
+  "de-bayes's review is false-positive (systematic): S46 event 8378+-769 ppm, then about 1.3 percent brightening over 3 h. Gaia neighbours: G 20.16 at 35.4\" and G 20.01 at 54.4\"."
+ ],
+ "model": "claude-opus-5-5"
+}
