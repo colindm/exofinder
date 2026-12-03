@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 0.320372 d dips fit the two eclipses of a binary with period 2P = 0.640744 d, blended with a second variable. The aperture holds two periodic signals: this one and SPOC's TCE 02 at 0.290162 d (a 3995 ppm sinusoid at its frequency). With the second removed, the S9-S10 fold at 2P, in 20 bins, has two unequal minima, about -8000 to -9000 ppm near phase 0 and -5300 to -6500 ppm near phase 0.47 (one 0.05 bin from 0.5), with continuous variation between them. Gaia lists two stars of nearly equal brightness at the TIC position (G 15.12 and 15.22, 0.5\" and 0.9\" away), unresolved by TESS.",
+  "evidence": [
+    "SPOC TCE 01 (S1-S13) reports 16333 ppm, 0.89 h, b 0.90, fit SNR 39.1, Rp 16.13 Re and a/R* 2.19, implying a companion of stellar size on a 7.7 h orbit.",
+    "Triage's box fold gives 11969 +- 204 ppm, but its 130 events scatter widely (chi2 1902 for 129 dof); that fold sits 2772 ppm above the mean at phase 0.5, and its inverted BLS power peaks at 12.64 d (power 112.5).",
+    "Both Gaia stars have RP 13.23 against G 15.1-15.2, so both are red; the TIC lists no stellar parameters for the target. ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
