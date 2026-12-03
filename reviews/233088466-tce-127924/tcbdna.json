@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "systematic",
+"summary": "At the five 127.924 d events (S17, S22, S26, S40, S54), PDCSAP and SAP_FLUX depths differ at every one, and in sign at S22, S40 and S54. Depths from events.py (local baseline +-1.5 d; PDCSAP / SAP ppm; positive = dip): S17 1415+-50 / 728+-55, S22 643+-38 / -138+-46, S26 877+-59 / 111+-57, S40 543+-50 / -140+-49, S54 -2387+-83 / 1011+-58. SAP_BKG in-transit minus out is -116, +521, -654, -436 and -1311 e/s, on out-of-transit levels of 1536-9645 e/s. In the baseline window S22 has 126 cadences before the event and S54 has none after it.",
+"evidence": [
+"SPOC DV TCE 1 (sectors 14-50) reports depth 1300 ppm, duration 10.70 h, impact parameter b 0.99, fit SNR 12.1, Rp 6.05 Re; TCE 2 of the same run is at 133.546 d. Triage per-transit depths (ppm): 2339, 357, 1368, -68, -494 (errors 61-70); triage odd 400+-42, even 1182+-37 ppm.",
+"Per colindm, the target is HIP 88973 (Gaia DR3 2158583600136073216). colindm's review is also false-positive (systematic): S22 and S54 events sit in scattered-light ramps and S17 on a 5 ppt 2-day slide."
+],
+"model": "claude-opus-5-5"}
