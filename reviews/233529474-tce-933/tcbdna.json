@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Folded at the TCE period of 0.933341 d, the dip is a pulsation mode at 2/P. This gamma Dor-type F star (TIC Teff 6845 K, 1.69 Rsun) has a 636 ppm mode at 2.143139 c/d over S14-S85, with f*P = 2.00028. Triage's sinusoids fixed at k/P give 395 ppm at k = 2, where a box of its fold's depth predicts 55, and 12 ppm at k = 1 against 66. The mode drifts against 2/P with a beat of about 3338 d, so triage's box depth at the fixed ephemeris goes from +722 ppm in S14 to near zero in S47-S49 and -616 ppm in S85 (chi2 4424 for 18 dof); other modes add to those box depths.",
+  "evidence": [
+    "SPOC TCE 04 (S14-S41) reports 649 ppm, 4.20 h, b 0.94, a/R* 1.20, fit SNR 16.0 and Rp 5.10 Re; the 4.20 h duration is 1.56 times the longest central transit for this star.",
+    "SPOC also found TCEs at 0.673621, 0.673637 and 0.391243 d on this star, and the periodogram has a second strong peak at 2.3494 c/d (668 ppm).",
+    "The target is Gaia DR3 2157181241775050496 (G 9.86, BP-RP 0.52, RUWE 1.00). colindm's review of this candidate also concludes it is gamma Dor pulsation folded at the TCE period."
+  ],
+  "model": "claude-opus-5-5"
+}
