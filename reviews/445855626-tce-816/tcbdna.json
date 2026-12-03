@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 0.815756 d dip's harmonics do not match a transit. This star (Gaia Teff 6707 K) has 8 modes at 1.185-1.262 c/d around 1/P = 1.2259 c/d, 5 below and 3 above. After they are fitted out of transit and removed, sinusoids fixed at k/P are 23, 28, 3 and 6 ppm for k = 1-4, where a 55 ppm, 2.94 h box gives 16, 14, 12 and 8: k = 2 is twice the box value and k = 3 is 3 ppm (2-8 per season). On the residual's 50-bin orbit fold a two-harmonic sinusoid (5 parameters) gives chi2 80 and the best box (3) 218. A rotation signal at P with r-mode-like peaks mostly below it is consistent with this.",
+  "evidence": [
+    "SPOC DV TCE 1 (run s0014-s0078) reports 38 ppm, 2.94 h, b 0.70, fit SNR 7.4 and Rp 1.13 Re. The folded depth after the 8 modes are removed is 52-65 ppm.",
+    "Triage's 10 sector fold depths range from -86 to +228 ppm (chi2 1286 for 9 dof); after the 8 modes are removed, the per-sector depths range from -18 to +127 ppm.",
+    "The target is Gaia DR3 1719082792192295808 (G 8.30, RUWE 0.90, 127 pc), TIC contamination ratio 0.0004. firatciftci's review of this candidate is false-positive (stellar variability)."
+  ],
+  "model": "claude-opus-5-5"
+}
