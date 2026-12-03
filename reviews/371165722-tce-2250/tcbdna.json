@@ -1,0 +1,10 @@
+{
+ "verdict": "false-positive",
+ "reason": "eclipsing binary",
+ "summary": "The 2.25029 d signal has a secondary eclipse. A 3.08 h box at phase 0.5 gives 531-859 ppm in all 7 sectors (weighted mean 684+-29 ppm); the same test at phases 0.25 and 0.75 gives -408 to +144 ppm, 12 of 14 negative. Treating the primary as a planet (Rp 20.11 Re, a/R* 5.18, Teff 6086 K) with zero albedo and no heat redistribution, I estimate about 160 ppm of thermal emission at 800 nm, so 684 ppm would need a geometric albedo near 0.95. VSX lists the EA binary KELT KC05C19062 at P 2.25024 d, 12.8\" from the TIC position.",
+ "evidence": [
+  "SPOC DV TCE 1: 14745 ppm, 3.08 h, b 0.64, fit SNR 269.1; its TCE 2 is at 1.12514 d (P/2), 727 ppm. Triage odd/even: 12096+-46 and 12166+-50 ppm. Pixel fit best point is 1.5\" from the TIC position; the G 17.72 star 5.5\" away fits worse by dchi2 6608 and the G 14.07 star 58\" away by 101713.",
+  "Phase-0.5 test: quadratic local baselines on PDCSAP; SAP gives 390-831 ppm. Gaia DR3 has an SB1 orbit at 3.06 d (K1 26.4+-2.3 km/s, e 0.375), not the eclipse period, so I do not use it. colindm's review is also false-positive (eclipsing binary) and cites that orbit as a possible alias."
+ ],
+ "model": "claude-opus-5-5"
+}
