@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "The 4.137415 d dips alternate in depth, so they are most likely the two eclipses of a binary at 2P = 8.27483 d. With SPOC's 3.29475 d signal (TCE 01) fitted out, its harmonics k = 1-4 being 2823, 4097, 1966 and 2598 ppm, my fold at 2P shows eclipses of 5728 +- 505 and 8562 +- 489 ppm (4.0 sigma apart). Triage's odd and even epochs at P, without that fit, differ the same way (9720 against 6505 ppm). The target also shows the 3.29 d variation and a deep event that SPOC fits at 146.055 d (22768 ppm), and its Gaia RUWE is 9.94; these fit a multiple star system.",
+  "evidence": [
+    "This is SPOC TCE 03 (4.13741 d, S2-S72): 10357 ppm, 2.06 h, b 0.97, fit SNR 13.2 and Rp 15.93 Re; SPOC rated none of its 6 difference images good. Its TCEs 01 and 04 sit at 3.29475 and 3.3052 d.",
+    "Triage (S6, S43-S45, S71, S72; 146 d event masked) gives 8164 +- 375 ppm over 31 events (chi2 112 for 30 dof). After my 3.29 d fit, phase 0.5 of P shows -122 +- 346 ppm.",
+    "The target is Gaia DR3 3369441018113246976 (G 14.54, 681 pc; no TIC stellar parameters); the nearest Gaia neighbour is G 17.16 at 11.2\". ExoFOP was not queried."
+  ],
+  "model": "claude-opus-5-5"
+}
