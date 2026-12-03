@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 1.74992 d signal fits pulsation harmonics at k/P better than a transit. PDCSAP Lomb-Scargle (5 sectors) has many peaks at 0.24-0.73 c/d, the strongest 0.5702 c/d (130 ppm semi-amplitude) next to 1/P = 0.5715. Raw k/P semi-amplitudes are 70, 22, 30, 34 ppm for k = 1-4; a 101 ppm, 6.05 h box predicts 28, 25, 21, 16, and the k = 1 minimum is 0.15 cycle after T0. With 30 non-harmonic frequencies removed per sector, dBIC vs no model is -96.7 for k = 1-4 sinusoids, -35.5 for a box alone (21+-3 ppm), and -85.9 for both, with the box at 5+-3 ppm.",
+"evidence": [
+"SPOC DV TCE 1: 101 ppm, 6.05 h, b 0.30, fit SNR 8.0, Rp 1.69 Re. Triage: 6.05 h is 1.95x the 3.10 h maximum central duration for R* 1.63, M* 1.56 (solar), and depths are S10 181+-8, S36 158+-8, S37 137+-8, S99 24+-9, S100 4+-8 ppm.",
+"HIP 54545 (Gaia DR3 5388783904519911168): G 7.56, GSP-Phot Teff 6964 K, RUWE 1.03, 92 pc. Many low-frequency peaks near 1/P in a star this hot are consistent with gamma Doradus pulsation.",
+"Gaia neighbours: G 16.28 at 10.5\", G 17.44 at 11.8\", G 12.89 at 28.6\". Triage's per-sector pixel fits put the best source 7-29\" from the target in different directions (dchi2 at the target 2-131). de-bayes's review is unsure."
+],
+"model": "claude-opus-5-5"}
