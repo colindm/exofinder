@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 193.07282 d events come from this star's 4.38150 d variation, which SPOC's detrending left in: HIP 78270 (TIC Teff 7225 K, 2.24 Rsun) varies at that period with a sinusoid of 11738-12404 ppm in the sectors that hold events, and each 21 h event window lands on a different part of that cycle. I fitted the variation (4 harmonics plus a quadratic) per sector outside the event windows. The six covered events then give -765 +- 272, 580 +- 218, 302 +- 193, 169 +- 108, 417 +- 405 and 369 +- 114 ppm (S18, S25, S53, S60, S74, S81), with errors that include hour-scale correlated noise.",
+  "evidence": [
+    "SPOC TCE 03 (S14-S55) reports 5282 ppm, 20.98 h, b 0.91, fit SNR 19.8 and Rp 18.74 Re, with no bootstrap false-alarm value (-1); its TCE 06 at 4.38151 d matches the variation period.",
+    "Triage (38 sectors) uses a 5.24 d running median, which cannot remove a 4.38 d variation; it gives 7840 +- 276 ppm, but its event and sector depths range from -21653 to 21547 ppm, and its BLS power peaks at 4.38131 d.",
+    "The target is Gaia DR3 1642851138480909312 (G 8.30, BP-RP 0.37, RUWE 7.27); the nearest Gaia neighbour, G 17.95 at 9.5\", is 9.7 mag fainter. TIC gives 183 pc."
+  ],
+  "model": "claude-opus-5-5"
+}
