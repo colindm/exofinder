@@ -1,0 +1,8 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.68159 d dip falls near the minimum of the star's strongest sinusoidal signal, at 1/P = 1.4672 c/d (Lomb-Scargle peak 1.4671 c/d, 121 ppm semi-amplitude). A sinusoid at 1/P fitted per sector (PDCSAP, 2 d median detrend) has semi-amplitude 74 (S21) to 205 ppm (S41), errors 4-6 ppm, with its minimum -42 to +49 deg from T0. Triage's harmonic amplitudes at k/P, k = 1-4, are 125, 25, 4 and 3 ppm (noise 5, 3, 3, 2), against 63, 55, 44 and 30 for a box (207 ppm fold depth). A box at phase 0.5 measures -167 ppm (negative = brighter).",
+"evidence": [
+"SPOC DV TCE 2 (s0014-s0086) reports depth 100 ppm, duration 2.58 h, b 0.70, fit SNR 16.3, Rp 1.63 Re. Triage's fold depth is 207+-3 ppm; its per-sector depths run 122+-11 (S49) to 297+-9 ppm (S41), chi2 383 for 13 dof.",
+"TCE 1 of the same run (0.646212 d, candidate 462575057-tce-646) I filed as false-positive, stellar variability (PR #727).",
+"Gaia DR3 1644726737815031808: G 8.19, Teff 6903 K, RUWE 0.87, 109 pc. HIP 75983 per colindm, whose review of this candidate is also false-positive (stellar variability); colindm describes it as a Teff 6900 K F star in the gamma Dor range."
+],
+"model": "claude-opus-5-5"}
