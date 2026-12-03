@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "stellar variability",
+"summary": "The 0.235574 d dip sits near the minimum of a sinusoid at 1/P whose phase differs between sectors, as spot modulation on an M dwarf would. Fitted per sector (PDCSAP, 1 d median detrend), the semi-amplitude is 3003, 4231 and 4993 ppm in S42-S44 and 2165 and 2869 ppm in S70 and S71 (errors 438-607). The minimum falls 23-44 degrees before T0 in 2021 and 17 and 77 degrees after T0 in 2023. Triage's depths at the fixed ephemeris are 7186, 7892, 7146, 4394 and 785 ppm in S42, S43, S44, S70, S71 (errors 930-1017).",
+"evidence": [
+"SPOC DV TCE 1 reports 6560 ppm, 1.00 h, b 0.90, fit SNR 12.2, Rp 3.05 Re. Triage: 1.00 h is 1.84x the 0.54 h maximum central duration for R* 0.32, M* 0.30. Lomb-Scargle peaks: 3.0012 c/d (4306 ppm semi-amplitude) and 4.2446 c/d (3273 ppm), the latter near 1/P = 4.2449.",
+"Gaia DR3 69856272976786560 (G 16.59, Teff 3278 K, RUWE 1.06, 132 pc). colindm's review is also false-positive (stellar variability), lists the star in Gaia DR2 Pleiades members and attributes the 5.65 h TCE to spot rotation."
+],
+"model": "claude-opus-5-5"}
