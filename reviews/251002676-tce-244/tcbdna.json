@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "SPOC's TCE 02 finds a 0.487989 d variation, close to 2P (0.487948 d), and the 0.243974 d dips are its two minima per cycle. Folded at 0.487989 d in 40 bins, the S70 light curve runs from +12247 ppm at phase 0.25 to -10096 ppm at 0.575, with a smaller dip reaching -4807 ppm near phase 0 and a shoulder near 0.85-0.95; sinusoids at that period give 8583 ppm at k = 1 and 4834 ppm at k = 2. The two minima fall at phases 0.575 and about 0, which fits spots on a fast-rotating star better than an eclipsing binary. Odd and even dips at P differ (7846 against 6123 ppm).",
+  "evidence": [
+    "SPOC TCE 01 (S70) reports 3430 ppm, 1.02 h, b 0.94, a/R* 1.35, fit SNR 13.3 and Rp 7.31 Re; its TCE 02 at 0.487989 d reports 4069 ppm and b 0.99.",
+    "Triage's BLS power is 1.1 at P against 45.4 at 0.48781 d, and its strongest periodogram peak is 8771 ppm at 2.0500 c/d (0.4878 d), with the harmonic at 4.0999 c/d (4701 ppm).",
+    "The target is Gaia DR3 2621879759554020352 (G 13.44, BP-RP 0.87; TIC Teff 5440 K, 1.0 Rsun, 428 pc; RUWE 1.43). The nearest Gaia neighbour is G 20.82 at 66\"."
+  ],
+  "model": "claude-opus-5-5"
+}
