@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "The 50.841676 d dip matches the beat of this star's two strongest pulsation modes, which both lie near integer multiples of 1/P: 1.809514 c/d (37 ppm, f*P = 91.999) and 1.888131 c/d (36 ppm, f*P = 95.996). Their beat period, 12.7199 d, is close to P/4 (12.7104 d), and SPOC found it separately as TCE 04 (12.711 d). Both f*P values are near even integers, so the modes realign at phase 0.5 as well, where triage sees a similar 86 ppm dip. With six frequencies fitted outside the dips and removed, the 20 events average 7 +- 13 ppm, half of them positive.",
+  "evidence": [
+    "SPOC TCE 05 (S1-S69) reports 109 ppm, 3.41 h, b 0.70, fit SNR 10.7 and Rp 2.23 Re; its bootstrap false-alarm value is -1, and SPOC rated 1 of 14 difference images good.",
+    "Triage's 20 sector depths at this ephemeris run from -79 to 248 ppm. The six removed frequencies are 1.809514, 1.888131, 1.536457, 1.536798, 1.537399 and 3.074247 c/d.",
+    "The star is HIP 33800 (NSV 3349, F0V; TIC Teff 7118 K, 1.99 Rsun). Its TCE 03 (1.5889 d), reviewed in PR #671, is three cycles of the 1.888131 c/d mode. de-bayes's review of this candidate is unsure whether the dip is a transit."
+  ],
+  "model": "claude-opus-5-5"
+}
