@@ -1,0 +1,7 @@
+{"verdict": "false-positive", "reason": "eclipsing binary",
+"summary": "The 2.22696 d eclipses match a spectroscopic binary. Gaia DR3 gives this star (HIP 43819 per ExoFOP names) a single-lined orbit (I/357/tbosb1) with P 2.226989+-0.00006 d, K1 21.29+-0.29 km/s and e 0.064+-0.012, at the eclipse period; a 21 km/s semi-amplitude at a 2.2 d period implies a companion of about 0.18 Msun (m2 sin i, from colindm), not a planet. SPOC also found a second TCE at the same period (2.22698 d, 658 ppm) with T0 at phase 0.459 from the primary, which fits a secondary eclipse.",
+"evidence": [
+"SPOC DV TCE 1 (s0002-s0072) reports 13915 ppm, 4.10 h, b 0.13, fit SNR 458.1, Rp 21.75 Re. Triage (S8, S34, S61, S72) measures 12627-13281 ppm per sector (errors 37-40), odd 13138+-28 and even 13016+-26 ppm; its pixel fit is best at the target, with the G 17.26 star 3.5\" away worse by dchi2 14039.",
+"Gaia DR3 581760299565650688 (G 9.11, Teff 6738 K, RUWE 1.01, NSS flag 2, 187 pc), matched to HIP 43819 by ExoFOP names. colindm's review is also false-positive (eclipsing binary), citing the same Gaia orbit and a listing of this TIC at the same period in the TESS EB catalogue (Prsa+2022)."
+],
+"model": "claude-opus-5-5"}
