@@ -1,0 +1,11 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "With quadratic baselines over +-2 d, the four covered 183.018213 d events measure -11, 700, 606 and 232 ppm in PDCSAP (S5, S12, S32, S39) and -16, 484, -268 and 196 ppm in SAP, so the S32 event is absent in SAP and the S5 event is absent in both. Sliding the same 14.9 h box through the 539 d of usable data gives a scatter of 306 ppm; 3.5% of positions reach 500 ppm and 1.4% reach 800 ppm, so the two strongest events are matched by dozens of unrelated dips. The 14.9 h duration is 1.89 times the longest central transit for this K dwarf (TIC Teff 4073 K, 0.66 Rsun).",
+  "evidence": [
+    "SPOC TCE 01 (S1-S39) reports 619 ppm, 14.93 h, b 0.26, fit SNR 7.3 and Rp 1.64 Re; its centroid is 28.6\" +- 20.3\" from the TIC position, and none of 4 difference images rated good.",
+    "Triage, using a 3.73 d running median rather than local baselines, finds a -950 ppm brightening at the S5 epoch; its BLS power is 21.6 at 473.10 d and 22.1 for brightenings at 486.58 d, against 9.5 at P.",
+    "The target is Gaia DR3 4765581637310224256 (G 12.02, BP-RP 1.67, RUWE 1.13). firatciftci's review of this candidate also attributes the events to red noise and systematics."
+  ],
+  "model": "claude-opus-5-5"
+}
