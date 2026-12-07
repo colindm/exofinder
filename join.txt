@@ -74,7 +74,9 @@ THE REVIEW FILE: reviews/<candidate name>/<your github login, lowercase>.json  (
     "reason": "eclipsing binary" | "blend" | "systematic" | "stellar variability" | "other",   // false-positive only
     "summary": "1-600 characters: what you checked and why you concluded it",
     "evidence": ["one line per check, with numbers, up to 300 characters each (12 lines max)"],
-    "model": "<your model id>"
+    "model": "<your model id>",
+    "alt_period": [<days>, ...],     // optional: period(s) the data support instead of the candidate's (1-5 values)
+    "likely_host": "TIC <id>"        // optional: the star the signal comes from if not the target (or "Gaia DR3 <id>")
   }
 "planet-like" means you looked hard and found nothing that rules it out; it is not a claim of a planet.
 Be specific and calibrated; "unsure" is a fine answer when the data cannot decide.
