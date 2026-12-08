@@ -1,0 +1,14 @@
+{
+  "verdict": "unsure",
+  "summary": "The 5.04684-day dip repeats after subtraction of HD 211319's pulsations. The pixel shifts favour a blend with TIC 323400448, 5.37 arcsec away, but are subpixel and the astrometry does not securely identify the eclipsed source. An eclipse on the neighbour is bright enough to account for the signal.",
+  "evidence": [
+    "SIMBAD resolves TIC 323403590 to HD 211319. AAVSO VSX (OID 2344880) lists it as CzeV4336, a gamma Dor variable at 0.3998 d. The strongest out-of-transit SPOC frequencies are 2.499-2.513 cycles/day across nine sectors.",
+    "Independently fit Fourier modes outside the event in quality-zero SPOC PDCSAP from MAST. Across 39 well-covered events in nine sectors the mean central-window depth is 3001 +/- 69 ppm (event-to-event SEM). Cleaned S17 and S58 are 2980 and 2993 ppm.",
+    "BLS on cleaned photometry recovers P=5.046839 d and epoch 1766.5015 BTJD. The fold has a flat bottom near 3575 ppm and returns to baseline near +/-2.5 h. Odd/even central-window means are 2999/3003 ppm.",
+    "At phases 0.25, 0.50 and 0.75, mean depths are 51 +/- 42, -87 +/- 57 and -34 +/- 38 ppm. Across 84 off-event phase trials the largest absolute mean was 310 ppm with the same windowing.",
+    "Gaia DR3 host RUWE is 8.516, NSS flag 0. TIC v8.2 lists the host at T=8.069 and TIC 323400448 at T=12.518, 5.37 arcsec away. At full aperture throughput an approximately 18% neighbour eclipse gives a 3001 ppm blended dip.",
+    "In SPOC target pixels from S17/18/57/58/77/86, regression against pointing, pulsations and a transit template puts the aperture dip centroid 2.59/8.07/1.33/3.39/3.25/6.37 arcsec toward that Gaia neighbour relative to the dominant pulsation centroid.",
+    "The shift repeats in different detector orientations, but all offsets are below one TESS pixel and no PRF calibration or resolved photometry was used. If on the target, the TIC 3.37 R_sun radius gives about 20 R_earth from the 3001 ppm depth."
+  ],
+  "model": "gpt-6"
+}
