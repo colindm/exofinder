@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "Independent check from our own blind TESS search, which found this 15.96 d signal in S17-S26 2-min data before we knew of the TCE. It is in 30 of 30 covered transits, recovered in 17 later FFI sectors against 200 null ephemerides (p=0.005), on the target in difference images of 35 transits, with no secondary and flat Gaia DR4/CfA RVs (<5.5 M_Jup). A limb-darkened fit with a Gaia density prior needs b~0.97, so Rp~2.8 Re (95%: 1.7-6.0). Agrees with colindm and tcbdna; the open risk is an unresolved bound companion. AI-assisted.",
+  "evidence": [
+    "Detection: blind BLS on SPOC 2-min S17-S26 gave P=15.9585 d. Joint fit of 30 transits (10 SPOC 2-min, 13 200-s and 7 10-min TESS-SPOC FFI, 2019-2024): P=15.958665+-0.000028 d, T0=2737.88841+-0.00097 BTJD, dchi2=390 over no transit (S/N ~20).",
+    "FFI re-test on 17 sectors (S40-S86) the search never used: 472+-39 ppm box (562 expected at that cadence), empirical p=0.005 vs 200 null ephemerides (0/200 reached it; the test passed 0/252 nulls on quiet stars), sector chi2 p=0.80, leave-one-transit-out S/N >= 11.",
+    "Per transit: 30 of 30 positive (best-model shape scaled per event), chi2=36.2 for 29 dof about 669 ppm; odd 636+-49 vs even 699+-47 ppm. Phase 0.5 box: -1+-31 ppm against 431+-29 ppm at transit with the same box.",
+    "Every reduction shows it (shape fixed): SPOC 2-min PDCSAP 690+-64, TESS-SPOC FFI 561+-88 (2019-20) and 658+-50 ppm (2021-24), QLP 851+-184 (S40-54) and 758+-90 ppm (S58-86). The 2-min vs FFI depth gap colindm noted follows the reduction, not time.",
+    "Pixels: per-transit difference images of 35 transits (10 TPF, 25 FFI cutouts) fitted with a Gaia DR3 scene: target loses 8.1+-0.6 e/s (11.7 sigma vs null phases), 35/35 positive; source 3\" from target, 99.7% of bootstraps within 13\"; G=12.6 at 42\" and G=10.0 at 68\" excluded (dchi2 ~168).",
+    "Fit: batman+emcee, exposure-integrated, quadratic LD, Gaia density prior (M 0.79+-0.07, R 0.78+-0.06 Rsun from DR4 FLAME/GSP-Phot): b=0.972 (+0.016/-0.011), Rp/R*=0.0328 (+0.009/-0.0035), T14=1.40 h, 62% of samples grazing, Rp=2.8 (+0.8/-0.4) Re (95%: 1.7-6.0).",
+    "Why larger than the 1.5-1.8 Re in earlier reviews: those square a box/trapezoid depth (450-500 ppm) with TIC M=0.97, R=0.74 (a/R* ~36, b~0.9). Gaia's lower density (a/R* 30) makes the 1.4 h chord b~0.97, crossing the dim limb, so the same depth needs a bigger body. The radius is prior-driven.",
+    "RVs: 40 Gaia DR4 epoch RVs over 1856 d are constant (chi2 30.0/39, rms 0.70 km/s); at P and transit phase K=-0.04+-0.16 km/s, so <5.5 M_Jup (3 sigma) if on the target. CfA 1982-91: 12 RVs, chi2 9.3/11, CfA-Gaia -0.44+-0.22 km/s over 31 yr. DR4 RUWE 0.97, no NSS or acceleration entry.",
+    "Background star: the star moves 269 mas/yr. On the POSS-I red plate (1953-10-01) its 2019-2024 positions lie 18-19\" from its 1953 image and are empty to G>19.6 (3 sigma; an injected G=18.3 star is recovered at S/N 9). A background EB here would need T<~17.8.",
+    "TRICERATOPS (10 runs per variant): FPP 0.163 (0.126-0.197) with our pixel localisation (NFPP 0); 0.138 adding the POSS-I and RV limits; 0.164 without localisation (NFPP <= 7.9e-3). What is left is unresolved bound companions (SEBx2P 0.05, STP 0.05, SEB 0.03).",
+    "Archives: SPOC TCE S14-S26 (MES 7.52, P 15.95936+-0.00031 d, epoch agrees to 0.7 sigma); ExoMiner++ 0.44+-0.14; no TOI/CTOI within 120\"; Gaia DR4 EB, transit and exoplanet tables empty; no AO/speckle in ExoFOP, MAST, KOA, WDS or speckle catalogues; ASAS-SN, Hipparcos too shallow.",
+    "Open: no high-resolution imaging exists, so bound companions inside ~2\" (beyond Gaia DR4's ~0.3\" recovery curve, fainter than dm~6) stay the main false-positive route. Four raw Keck/HIRES frames (1997, 2000) exist and were not reduced here. TESS returns in S119 (mid-2027)."
+  ],
+  "model": "claude-opus-5-5"
+}
