@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Spurious SPOC TCE (dropped in s0014-s0078/s0086 DV runs) driven by a Sector 50 PDCSAP systematic. At Ep 6 (2665.622 BTJD, before a bad_q=1085 gap), sap_bkg triples (2096->6667), producing a +2516.1+/-95.4 ppm (26.4 sig) PDCSAP dip (vet.py 1935.6 vs rest 255.3 ppm, 8.3 sig) while SAP stays -494.0+/-71.1 ppm. Ep 0 sits 0.11 d from the S16 edge in a -2748 ppm ramp; Ep 7 (S55) is +51.1+/-89.0 ppm locally with a 7.6 sig SW DV shift toward 7.55 arcsec companion TIC 219822382; clean Ep 11 (S77) and Ep 12 (S83) show zero transit (-103.6 and +9.1 ppm).",
+  "evidence": [
+    "Ep 6 (BTJD 2665.622, Sec 50, vet.py 1935.6 vs rest 255.3 ppm, 8.3 sig) sits in a 0.38 d sliver [2665.272, 2665.654] before bad_q=1085; sap_bkg jumps 2096->6667 while local-lin PDCSAP plunges +2516.1+/-95.4 ppm (26.4 sig) and SAP stays bright at -494.0+/-71.1 ppm (unphysical CBV systematic).",
+    "Ep 0 (BTJD 1762.370, Sec 16) sits 0.11 d before the sector end (bad_q=606 after 1762.476) on a monotonic brightening ramp reaching -2748 ppm in PDCSAP (SAP ~ -1000 ppm), yielding spurious depth from slope extrapolation.",
+    "Ep 11 (BTJD 3418.332, Sec 77, N=2280, bad_q=0) and Ep 12 (BTJD 3568.874, Sec 83, N=2876, bad_q=0) have continuous clean coverage and show zero transit: local-lin PDCSAP = -103.6+/-86.2 ppm (SAP -67.5+/-72.2) and +9.1+/-75.6 ppm (SAP +8.6+/-56.2).",
+    "Ep 7 (BTJD 2816.164, Sec 55) shows local-lin PDCSAP +51.1+/-89.0 ppm (SNR 0.57, SAP +109.6+/-68.7 ppm) amid ~740-940 ppm sector scatter (Lomb-Scargle P=11.364 d, 143 ppm). SPOC s0014-s0060 DV measured a 7.55 sig SW Sec 55 centroid offset (3.13+/-0.41 arcsec, dRA=-2.34, dDec=-2.08 arcsec).",
+    "TIC 219822384 (BD+64 1227A, T=8.952, RUWE=1.016, plx=9.02 mas) forms a physical binary with TIC 219822382 (BD+64 1227B, 7.55 arcsec at PA=202.6 deg, T=10.077, plx=9.03 mas, VSX ROT, CROWDSAP=0.736); later SPOC DV runs s0014-s0078 and s0014-s0086 dropped the 150.542 d TCE completely.",
+    "No Exoplanet Archive TOI, Gaia DR3 NSS/EB, ASAS-SN, or TESS EB match exists for TIC 219822384; orbit-chunk period scan over [149.0, 152.0] d recovers no coherent transit (best P=149.187 d, SNR 2.85; secondary ph=0.5 is -92.4+/-33.7 ppm)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "219822384-tce-150542",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
