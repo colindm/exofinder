@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "TIC 359271092 (GJ 341, TOI-741) is a 10.5 pc M0V dwarf (0.53 Rsun, 3745 K, RUWE 1.021) hosting confirmed GJ 341 b (7.577d). This P=2.42660d, ~0.55 Re TCE shows ~74-81 ppm flat-bottomed transits across 69 epochs (detected at 3.1-6.9 sigma in S10/36/37/62/64/89 in PDCSAP and SAP). Masking GJ 341 b gives odd/even agreement (0.63 sigma) and no secondary (-15 +/- 7 ppm). 7-sector TPF checks recover the transit in central 3x3 (SNR 3.35) and full aperture (86 +/- 9 ppm), null on the 15.5 arcsec neighbor (-172 +/- 97 ppm), and WCS centroid shift 1.64 +/- 1.75 mas.",
+  "evidence": [
+    "Confirmed sub-Earth host GJ 341 (TIC 359271092): Tmag=7.669, Teff=3745 K, R*=0.525 Rsun, M*=0.522 Msun, d=10.45 pc, Gaia DR3 RUWE=1.021 (NSS=0); ExoFOP lists confirmed GJ 341 b (P=7.5769d, 289 ppm, 0.88 Re).",
+    "Multi-sector consistency (2019-2025, masking GJ 341 b): S10 (+87+/-23 ppm), S36 (+53+/-17), S37 (+111+/-16), S62 (+52+/-17), S64 (+71+/-16), S89 (+75+/-15) all agree in PDCSAP & SAP (S9 +11+/-22 ppm); refined P=2.426604d, t0=1544.4270 BTJD gives SNR 11.00.",
+    "Odd/even & secondary checks: odd (85.7 +/- 10.4 ppm) vs even (76.4 +/- 10.5 ppm) agree within 0.63 sigma (rules out 2P=4.853d); phase-0.500 depth is -15.2 +/- 7.0 ppm (SNR -2.19, rules out P/2=1.213d); max dip elsewhere SNR 2.49.",
+    "Shape & duration: flat-bottomed box in PDCSAP & SAP (core 79.0 ppm, wing 86.3 ppm, wing/core=1.093); duration 1.398h is 0.868x circular b=0 limit (1.610h, a/R*=11.53), matching a ~0.55 Re planet.",
+    "7-sector TPF aperture & neighbor-pixel test: central 3x3 core (+61.3 +/- 18.3 ppm, SNR 3.35) and full SPOC aperture (+85.8 +/- 8.8 ppm, SNR 9.76) recover the transit, while bright neighbor TIC 359455552 (15.5 arcsec, dT=+7.31, RUWE=2.63) pixel shows -172 +/- 97 ppm.",
+    "7-sector WCS sky centroid (N_in=2523): dRA*cosDec=+0.78 +/- 1.37 mas, dDec=-1.44 +/- 1.09 mas, total 1.64 +/- 1.75 mas (0.93 sigma), ruling out off-target blends.",
+    "High-res imaging & catalogs: Gemini Zorro speckle (2020-01-14) excludes companions to d832=6.84 mag and d562=5.29 mag at 0.5 arcsec; closer TIC neighbors (6.2-14.8 arcsec) require 57-766% eclipses; CfA SIMBAD/VizieR DR3-Var/ASAS-SN show no EB flags."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "359271092-tce-2427",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
