@@ -1,0 +1,19 @@
+{
+  "verdict": "unsure",
+  "summary": "TIC 240968774 (TOI-1467, M2V, Tmag 10.60, host to TOI-1467 b) shows a consistent 441-502 ppm U-shaped 3.154126 d transit across SPOC S17/18/58/85 (TOI-1467.02) with no odd/even or secondary eclipse flags. However, multiple centroid diagnostics pull 9.6-12.1 arcsec NW (3.1-4.7 sigma, SPOC DV 0/4 good metrics, S58 core 1x1 drops to +22 ppm while NW/N pixels show 846-1079 ppm). Because no Gaia DR3 star sits at 11.8 arcsec NW and control planet TOI-1467 b also shows S58/S85 Northward systematics, TESS data cannot distinguish a genuine planet from a subtle blend.",
+  "evidence": [
+    "SPOC S17/18/58/85 (2019-2024): refined P=3.1541261 d, T0=1767.44875 BTJD gives box depth 440.7+/-54.3 ppm (SNR 8.11; vet.py 502.4 ppm, SNR 10.62) and SAP/PDCSAP=0.88.",
+    "Sector consistency (refined): S17=351+/-114 ppm (SNR 3.09), S18=524+/-115 ppm (4.55), S58=434+/-94 ppm (4.61), S85=465+/-117 ppm (3.98).",
+    "Transit shape & timing: trapezoid T14=1.395 hr, flat_frac=0.42, U-shape preferred over V-shape (dChi2=-5.93); T14/T_circ=0.84 for R*=0.491 Rsun, M*=0.489 Msun (a/R*=14.53).",
+    "EB & variability checks: odd 564+/-84 vs even 350+/-72 ppm (1.94 sigma); phase 0.5 depth -159+/-53 ppm (SNR -2.98); max elsewhere SNR 3.12 at ph=0.225; LS peak 12.96 d (VSX ROT).",
+    "Catalogs & neighbors: Gaia DR3 RUWE=1.467, NSS=0, VarFlag=VARIABLE; no Gaia EB/NSS/ASAS-SN/TESS-EB match. Neighbors: TIC 602264101 (5.2\", Tmag 20.1, req 324% impossible); TIC 240968773 (15.7\" WSW, Tmag 16.8, req 15.3%); TIC 240968785 (32.2\" N, Tmag 16.8, req 15.8%).",
+    "Centroid offsets: vet.py 10.3\" (3.1 sig, 3 sec); 4-sec 3x3 diff-image 9.56+/-2.86\" (3.34 sig, PA 301d); 4-sec 2D PSF 12.06+/-2.89\" (4.18 sig, PA 321d; joint dChi2=21.73, 4.66 sig vs target).",
+    "SPOC DV XML (s0014-s0086 TCE-02): 0/4 good diff-image metrics (S58 off 9.77+/-2.82\", 3.47 sig NW; S18 8.33+/-3.51\"; S17/S85 failed). MOM_CENTR1/2 shift is 3.44+/-2.04 mas (1.69 sig).",
+    "Regional photometry: Target Core 2x2 is 440+/-70 ppm (S58 peak 1x1 +22 ppm), vs 846+/-197 ppm (SNR 4.30) on TIC 240968773 (WSW) and 1079+/-209 ppm (SNR 5.16) on TIC 240968785 (N).",
+    "Control TOI-1467 b (P=5.97114 d, 1387 ppm): 3x3 diff=2.51+/-1.84\" (1.36 sig), joint 4-sec PSF=3.67\" (2.59\" in S17/18/58) with S58/S85 Northward drift; TCE-3154 PSF peak at 11.8\" NW has no Gaia star and disfavors TIC 240968773 (dChi2=+20.2) and TIC 240968785 (+35.8)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "240968774-tce-3154",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
