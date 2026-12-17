@@ -1,0 +1,15 @@
+{
+  "verdict": "planet-like",
+  "summary": "Clean 3.13018 d Earth-sized (1.1-1.24 R_earth) transit candidate around quiet G-dwarf TIC 159629419 (R*=0.93 Rsun, Teff=5510 K, RUWE=0.906). Consistently detected in PDCSAP across all 9 SPOC sectors (54/61 transits positive, SNR 8.35, depth 126.5-150.4 ppm) with symmetric limb-darkened profile (0.90x circular duration), zero odd/even or secondary signals, flat OOT baseline (<5 ppm harmonics), and 9-sector vector difference centroid within 1 sigma of the target (4.92 +/- 5.36\"), ruling out faint neighbors >=23\" away.",
+  "evidence": [
+    "Signal & consistency: 9 SPOC sectors (S15-23, S41, S48-50) yield 150.4 +/- 18.4 ppm (SNR 8.16; vet 126.5 ppm, SNR 8.35); all 9 sectors positive (+72 to +243 ppm) and 54/61 individual transits positive (median 158.1 ppm).",
+    "Transit shape & duration: Implied Rp=1.1-1.24 R_earth; duration 2.258 hr is 0.90x circular max (2.498 hr at a/R*=9.57); wing/core=0.65 (core 180.5 vs wings 117.4 ppm) and ingress/egress symmetry=1.01.",
+    "EB & variability checks: Odd/even diff -0.58 sigma (138.4 vs 159.8 ppm); phase-0.5 secondary -1.1 +/- 18.4 ppm (-0.06 sigma); max OOT dip SNR 2.11 vs brightening 2.55; 1P/P2/2P harmonics <=4.1 ppm.",
+    "Catalog & neighbors: TIC 159629419 (Tmag=10.33, d=139.6 pc) has Gaia DR3 RUWE=0.906, NSS=0, IPDfmp=1, contratio=0.0020; no SIMBAD/VSX/ASAS-SN/TESS-EB/TOI match; nearest neighbor TIC 1102355670 at 23.05\" (T=18.10) would need a 16.3% eclipse.",
+    "TPF centroid: 9-sector vector-averaged 3x3 difference-image offset is dE=+4.72\", dN=-1.37\" (4.92 +/- 5.36\", 0.92 sigma), and 5-sector Bryson flux centroid is 1.93 +/- 2.45\" (0.79 sigma), >4 sigma from TIC 1102355670 at (-4.4\", +22.6\")."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "159629419-tce-3130",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
