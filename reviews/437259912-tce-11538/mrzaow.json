@@ -1,0 +1,16 @@
+{
+  "verdict": "planet-like",
+  "summary": "TIC 437259912 (LP 792-16, M3.0V at 22.4 pc, Tmag 10.56, R*=0.38 Rsun) shows a clean 1.1 R_earth Earth-sized transit at refined P=11.5377822 d across SPOC S9/63/90 (649-737 ppm, SNR 8.5-11.6) plus an independent 2026 QLP S100 detection (750+/-164 ppm, SNR 4.58). All 7 transits (2019-2026) are positive and consistent, with a sharp U-shaped profile (dChi2=-19.32 vs V, flat_frac=0.75, T14/T_circ=1.00), no odd/even or secondary flags, and an empty field (CROWDSAP 0.998, no neighbor within 45\" brighter than Tmag 18.7, 3x3 centroid offset 3.79+/-2.36\", 1.60 sigma).",
+  "evidence": [
+    "SPOC S9/63/90 refined P=11.5377822 d, T0=1549.22905 BTJD: box depth 648.8+/-76.6 ppm (SNR 8.47; vet.py 736.7 ppm, SNR 11.55; SPOC DVR 909.5+/-126.3 ppm, MES 8.71), SAP/PDCSAP=1.19.",
+    "Multi-year & QLP S100 confirmation: SPOC S9=608+/-133, S63=620+/-131, S90=720+/-134 ppm; all 6 SPOC transits 422-889 ppm (SNR 2.3-4.7); 2026 QLP S100 ep 219 confirms transit at 750.3+/-163.9 ppm (SNR 4.58).",
+    "Transit shape & duration: trapezoid T14=2.162 hr, flat_frac=0.75, U-shape strongly favored over V-shape (dChi2=-19.32); T14/T_circ=1.00 (max_circ=2.171 hr, a/R*=40.61) for Rp~1.1 R_earth.",
+    "EB & variability checks: odd 564+/-109 vs even 731+/-108 ppm (1.09 sigma refined; 2.06 sigma vet.py); phase 0.5 dip 139+/-79 ppm (SNR 1.76); max elsewhere SNR 2.93 (ph=0.53); no 2P wave (26 vs 55 ppm); LS peak 7.55 d (pwr 0.005).",
+    "Catalogs & neighbors: Gaia DR3 RUWE=1.448, NSS=0, VarFlag=NOT_AVAILABLE; no VSX/Gaia-EB/ASAS-SN/TESS-EB match; CROWDSAP=0.998. Nearest neighbor TIC 901915567 (18.9\", Tmag 20.8) requires 889% eclipse depth (impossible); TIC 437259910 (Tmag 16.1) is 55\" SE.",
+    "Centroid & ghost checks: vet.py 3.2\" (1.6 sigma); 3x3 diff-image centroid 3.79+/-2.36\" (1.60 sigma, S9=2.23\", S90=0.26\", peaking on target pixel); SPOC DV msTicOffset=4.31+/-20.34\" (2/3 good metrics); Ghost halo=-1.03 (sig 0.15)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "437259912-tce-11538",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
