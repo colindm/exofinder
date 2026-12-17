@@ -1,0 +1,16 @@
+{
+  "verdict": "planet-like",
+  "summary": "TIC 350733750 (LP 25-136, isolated M1V at d=69.0 pc, R=0.526 Rsun, RUWE=1.064, CROWDSAP=0.992) shows 14 coherent transits over 5.4 yr (SPOC S14-S86) at P=30.11396 d, T0=1687.0413 BTJD. Stacked locally-detrended transits yield a flat-bottomed U-shaped dip of 1295-1340 ppm (SNR=8.77, Rp~2.06 R_Earth), T14=1.41-1.67 h (0.37-0.44x circular T_max), odd/even difference 0.81 sigma, and no secondary eclipse (-12+/-121 ppm). MOM_CENTR<=0.02 arcsec in all 14 transited sectors and TPF difference peak pixels sit on target in 5/5 tested sectors, leaving it planet-like.",
+  "evidence": [
+    "MAST TIC & Gaia DR3: TIC 350733750 (LP 25-136, Tmag=11.821, Teff=3693 K, R=0.526 Rsun, M=0.523 Msun, rho=5.07 g/cm3, d=69.0 pc, contratio=0.0041) is single (RUWE=1.064, IPDfmp=0, RV=-30.02+/-0.91 km/s) with 0 Gaia neighbors in 30 arcsec.",
+    "Nearest TIC neighbor TIC 350733755 (39.21 arcsec, Tmag=17.938, dT=+6.117) has max 100%-eclipse diluted depth 3576 ppm and is 24.7-32.7 arcsec from TPF diff centroids. VizieR Gaia NSS/EB, Kostov+25, Prsa+22, and ASAS-SN return 0 rows; VSX lists ROT.",
+    "SPOC 120s LCs across 18 sectors (S14-S86, 286111 cadences, CROWDSAP=0.985-0.996) refine the ephemeris to P=30.113962 d, T0=1687.04133 BTJD (O-C within -1.7 to +3.7 min across 10 SNR>2.5 transits, chi2=19.4 for 14 individual depths, dof=13).",
+    "Locally-detrended stack gives core depth 1339.7+/-152.8 ppm (SNR=8.77) and U-shaped trapezoid depth 1294.7+/-162.5 ppm (Rp=2.06 R_Earth), T14=1.408+/-0.165 h, T23=0.864+/-0.177 h, T23/T14=0.613 (0.462 rolling); T14/T_max=0.37-0.44 (a/R*=62.4).",
+    "Odd/even core depths match within 0.81 sigma (1506+/-255 vs 1247+/-191 ppm); phase-0.5 depth is -12.1+/-121.2 ppm (SNR=-0.10), strongest OOT dip SNR=2.46 at phase 0.510, and raw OOT 1P/2P harmonics are 20.2/50.4 ppm.",
+    "MOM_CENTR shifts <=0.02 arcsec in all 14 transited sectors; locally-detrended TPF diff-images for the 5 strongest transits (S18/S24/S47/S52/S86) peak on the exact target pixel in 5/5 sectors (diff-OOT 3.5-9.4 arcsec from single-transit sky noise)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "350733750-tce-30114",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
