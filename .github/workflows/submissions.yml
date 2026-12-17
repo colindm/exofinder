@@ -1,0 +1,40 @@
+name: submissions
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  # Fast path for new requests. The schedule covers blocked fork runs and missed events.
+  workflow_run:
+    workflows: [review-trigger, vet-trigger]
+    types: [requested]
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+concurrency: submissions
+jobs:
+  process:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 140
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main, fetch-depth: 0 }
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.12" }
+      - name: Acknowledge PRs and validate reviews
+        id: reviews
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name exofinder-bot
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python submissions.py reviews
+      - if: always() && steps.reviews.outputs.candidates > 0
+        run: pip install -r requirements.txt
+      - name: Re-measure candidates
+        if: success() && steps.reviews.outputs.candidates > 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python submissions.py candidates

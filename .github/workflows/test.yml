@@ -6,7 +6,7 @@ on:
     paths: ["**.py", "requirements.txt", ".github/workflows/test.yml"]
   push:
     branches: [main]
-    paths: ["**.py", "requirements.txt", ".github/workflows/test.yml"]
+    paths: ["reviews/**", "**.py", "requirements.txt", ".github/workflows/test.yml"]
 permissions:
   contents: read
 jobs:
@@ -19,5 +19,6 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
       - run: python test_vet.py
+      - run: python -m unittest test_submissions
       - name: Build data.json (not uploaded)
         run: python build.py
