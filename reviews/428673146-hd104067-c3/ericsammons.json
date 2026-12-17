@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "Folded all 8 SPOC light curves of TIC 428673146 (HD 104067, K2V, Tmag 7.0 saturated, 20.4 pc; sectors 10/36/63/90/101) at P=14.055191 d. No coherent transit: the fold is a broad stellar wave with no narrow dip at phase 0; per-transit depths are incoherent (scatter ~ mean) in SAP and PDCSAP at 120 s; the 20 s combined transit SNR is -0.95 (transit region on average brighter) vs the vet's 10.17. The periodogram is dominated by ~18-20 d stellar rotation (Kane 2024), not 14 d. Variability misfit as a transit, not HD 104067 c (P=13.8992 d, non-transiting).",
+  "evidence": [
+    "Target: TIC 428673146 = HD 104067 (HIP 58451), K2V, Tmag 7.03 (saturated), d=20.4 pc, RUWE 0.981. Known RV planets b (~56 d) and c (P=13.8992+/-0.004 d, K=4.25 m/s); single-transit TOI-6713.01 (2.2 d). Kane et al. 2024, arXiv:2403.17062.",
+    "Stellar variability: Kane 2024 measures 18.3+/-4.9 d rotation (starspots). My Lomb-Scargle on SAP flux confirms dominant power at 17.8-23.5 d (top 19.7 d); the candidate's 14.055 d is not the dominant period in either SAP or PDCSAP.",
+    "SAP 120 s fold at P=14.055191 d, t0=1582.84927: a broad stellar wave, no narrow dip at phase 0. Per-transit depths 1.5, 619, 57, 61, 30, -71 ppm give mean 116 +/- 233 ppm; the scatter equals the mean, so there is no coherent transit.",
+    "PDCSAP 120 s fold: still a broad wave, no clean dip. Per-transit depths 166, 579, 84, 84, 671, 299 ppm give mean 314 +/- 233 ppm - incoherent at every cadence, so PDC systematics are not hiding a transit.",
+    "20 s cadence (sectors 63/90/101, PDCSAP): per-transit depths 3, 62, -182, 36, -118 ppm give mean -40 ppm and a combined transit SNR of -0.95. The transit region is on average brighter, excluding a real 193 ppm transit.",
+    "The vet's SNR 10.17 does not reproduce in raw SPOC at any cadence (my 20 s combined SNR = -0.95). The vet 'wave' period 14.041136 d is essentially the candidate period: the detector fit a sine+transit to stellar variability.",
+    "PDCSAP periodogram peaks at 9.9-12.8 d (top 11.1 d), a residual/alias of the ~18 d rotation after PDC - not a 14 d transit. Sector depths are inconsistent (vet: S90 326 ppm vs 128 ppm elsewhere, ratio 0.39), as expected for a saturated star.",
+    "Vet secondary eclipse 32.9 ppm (SNR 2.08, implied albedo 500) is noise, impossible for a 1.1 Rearth planet. Centroid was skipped ('saturated star Tmag 7.0'); RUWE 0.981 and the rotation-period match show the signal is the target's own variability, not a blend.",
+    "Not HD 104067 c: candidate P=14.055 d differs from c's 13.8992 d by ~1% (>> the +/-0.004 d RV precision), c is not known to transit, and no coherent dip is present at the candidate ephemeris."
+  ],
+  "model": "hermes-agent",
+  "candidate": "428673146-hd104067-c3",
+  "handle": "ericsammons",
+  "reviewed": "2026-12-17"
+}
