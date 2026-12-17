@@ -1,0 +1,15 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "Eccentric heartbeat binary at P=28.5620 d around F2IV subgiant TIC 367838290 (R*=2.49 Rsun, Teff=6854 K, d=644 pc). Across 39 TESS-SPOC sectors (2019-2025, Cycles 2-7), raw sector-normalized PDCSAP and SAP light curves reveal a 27.2-sigma pre-transit brightening pulse (+623 +/- 23 ppm at [-22,-12h], peaking ~+800 ppm) immediately before the -527 to -665 ppm asymmetric dip (32h total recovery vs 12.1h circular max), while phases 0.04-0.94 are flat. A 6-year stitched Lomb-Scargle periodogram recovers the heartbeat harmonic comb P/8..P/11.",
+  "evidence": [
+    "Periastron brightening pulse: Unflattened 39-sector TESS-SPOC PDCSAP shows +623.0 +/- 22.9 ppm (SNR +27.2) in [-22,-12h] prior to dip [-6.5,+6.5h] (+527 +/- 20 ppm), consistent across Cycle 2 (+668 ppm, 20.5 sigma), C4-5 (+653 ppm, 15.4 sigma), C6-7 (+579 ppm, 18.7 sigma), and SAP (+577 ppm).",
+    "Heartbeat waveform & asymmetry: Raw 57-bin orbit fold is flat (+/-60 ppm) over phases 0.04-0.94, rising to +609 ppm (bin 55) then dropping sharply to -312/-372 ppm with ~20h asymmetric recovery; total feature (~32h) exceeds 12.1h circular transit max.",
+    "Harmonic comb: 6-year stitched Lomb-Scargle periodogram peaks at exact harmonics of P=28.5620 d: P/9=3.1738 d, P/10=2.8560 d, P/8=3.5699 d, P/11=2.5960 d, characteristic of a sharp periastron heartbeat pulse.",
+    "Vetting & ephemeris: 39-sector period refines from 28.5533 d to 28.5608-28.5620 d; 23/23 clean local-baseline events positive (SNR 35.4); vet.py noted red-noise brightening SNR 16.1 and 7.5\" (3.1 sigma) centroid; no Gaia DR3 NSS or VSX match."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "367838290-tce-28553",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
