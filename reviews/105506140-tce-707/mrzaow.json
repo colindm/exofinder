@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "TIC 105506140 (HD 85706) is a quiet K0V dwarf (0.93 Rsun, 5216 K, 43.6 pc, Gaia DR3 RUWE 1.022) with a P=0.70637d (16.95h), ~1.2 Re USP transit signal (~139 ppm). It is consistently detected across SPOC S21 (PDCSAP 167+/-20, SAP 192+/-30 ppm) and S48 (PDCSAP 117+/-16, SAP 129+/-16 ppm) plus TESS-SPOC S21/S48 (SNR 3.8/5.5) and QLP S48 (SNR 3.0). Odd/even depths agree (1.46 sigma), phase-0.50 dip is +5 +/- 14 ppm, and 2-sector TPF tests place the signal in the central 3x3 pixels (243+/-33 ppm, SNR 7.30) with outer ring -67+/-104 ppm and WCS sky centroid 0.67+/-6.67 mas (0.10 sigma).",
+  "evidence": [
+    "Multi-sector, multi-pipeline recovery: SPOC S21 (PDCSAP 167.4+/-19.9, SAP 191.6+/-30.3 ppm) and S48 (PDCSAP 116.8+/-16.3, SAP 129.2+/-16.4 ppm) agree with TESS-SPOC (S21 96.3+/-25.6, S48 108.1+/-19.6 ppm) and QLP S48 (75.2+/-24.7 ppm).",
+    "Odd/even & secondary checks: at P=0.706372d, t0=1870.5540 BTJD, odd (126.0 +/- 20.7 ppm) vs even (168.8 +/- 20.8 ppm) agree within 1.46 sigma (rules out 2P=1.413d); phase-0.500 depth is +5.1 +/- 14.0 ppm (SNR 0.37, rules out P/2=0.353d).",
+    "Transit shape & USP geometry: flat-bottomed box (core 139.5 ppm, wing 149.6 ppm, wing/core=1.072) with 0.510h duration (0.322x circular b=0 limit 1.586h, a/R*=3.45), consistent with a non-grazing b~0.95 ~1.2 Re planet (Rp/R*~0.012 < 1-b).",
+    "No pulsation/EB wave: OOT wave at P is 14.6 ppm (0.37x control periods), OOT variation at 2P is 10.3 ppm (noise 15.5 ppm), and strongest dip elsewhere in phase is 26.8 ppm (SNR 1.94).",
+    "TPF aperture-ring test (S21+S48): central 3x3 core measures +242.6 +/- 33.2 ppm (SNR 7.30) and full SPOC aperture +145.4 +/- 12.2 ppm (SNR 11.94), whereas outer ring (ap-3x3) measures -67.1 +/- 104.2 ppm (SNR -0.64).",
+    "WCS sky-frame centroid & neighbor pixels: combined WCS shift (N_in=3383) is 0.67 +/- 6.67 mas (0.10 sigma); brightest neighbor TIC 105506136 (33.9 arcsec, dT=+6.15) pixel shows -860 +/- 343 ppm; TIC 840753768 (22.0 arcsec) requires 39% eclipse.",
+    "Catalogs & target properties: Gaia DR3 single star (RUWE=1.022, NSS=0, IPDfmp=0); CfA SIMBAD and VizieR Gaia DR3-Var/VSX/ASAS-SN show no EB or variability flags; ExoFOP lists no prior TOIs/CTOIs."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "105506140-tce-707",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
