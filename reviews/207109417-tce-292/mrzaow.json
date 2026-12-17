@@ -1,0 +1,16 @@
+{
+  "verdict": "planet-like",
+  "summary": "TIC 207109417 is a K4V star (0.74 Rsun, 4596 K, 64.8 pc, Gaia DR3 RUWE 0.926) with an ultra-short-period (P=0.291707d, 7.00h) ~1.3-1.6 Re transit signal. Across SPOC S3+S30 (143 transits), refining t0 to 1381.79958 BTJD raises SNR to 15.90 (~400 ppm) and TESS-SPOC S69 independently confirms it 5 years later at 435.2 +/- 33.8 ppm (SNR 12.86). Odd/even depths match (0.17 sigma), phase-0.50 secondary is +10 +/- 25 ppm, OOT sinusoid at P is 6.7 ppm, and WCS sky centroids shift <=4.7 mas (<1 sigma). WDS 02495-5438 is flagged X (dubious Tycho split).",
+  "evidence": [
+    "Multi-epoch, multi-pipeline confirmation: refined S3+S30 ephemeris (P=0.2917070d, t0=1381.799583 BTJD) yields SNR 15.90 (~400 ppm); QLP S69 gives 287.6 +/- 46.7 ppm (SNR 6.15) and TESS-SPOC S69 (200s) gives 435.2 +/- 33.8 ppm (SNR 12.86).",
+    "Odd/even & secondary checks: odd (394.5 +/- 34.9 ppm) vs even (403.0 +/- 35.2 ppm) agree at 0.17 sigma (rules out 2P=0.5834d); phase-0.500 secondary is +9.9 +/- 24.8 ppm (SNR 0.40, rules out P/2=0.1459d).",
+    "Transit shape & USP physics: box-shaped 0.485h dip (core 344.5 ppm, wing 300.8 ppm, wing/core=0.873; survives blind OOT detrending); a/R*=2.25 lies outside the rocky Roche limit (~1.89 R*), duration is 0.473x circular b=0 limit (1.025h).",
+    "Not a pulsation/rotation wave: masking the 7% duty-cycle transit leaves OOT sinusoid amplitude 6.7 ppm at P; raw PDCSAP LS peaks at 6.04d (S3) and 9.49d (S30), matching VSX ROT (30 mmag) and Gaia DR3 SOLAR_LIKE classification.",
+    "TPF core-vs-aperture & WCS sky centroid: core 3x3 matches full SPOC aperture in S3 (462.7 +/- 38.6 vs 449.7 +/- 36.1 ppm) and S30 (397.1 +/- 41.8 vs 375.1 +/- 36.6 ppm); WCS sky shifts are 4.74 +/- 5.67 mas (S3) and 3.15 +/- 3.21 mas (S30).",
+    "Neighbors & multiplicity catalogs: no MAST TIC stars within 50 arcsec (nearest at 50.8 arcsec, dT=+8.0 mag); Gaia DR3 single source (RUWE=0.926, NSS=0, IPDfmp=0); SIMBAD/WDS TDS2366 (0.8 arcsec) carries WDS note X (dubious double)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "207109417-tce-292",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
