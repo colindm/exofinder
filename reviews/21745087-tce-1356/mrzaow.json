@@ -1,0 +1,15 @@
+{
+  "verdict": "planet-like",
+  "summary": "Strong 1.35605 d rocky super-Earth candidate (1.4-1.56 R_earth) around nearby active K0V star TIC 21745087 (BD+31 2962, d=38.5 pc, Tmag=8.15, RUWE=1.049, VSX ROT P~3.9-5.0 d). Although vet.py flagged a 406 ppm wave at P (0.58x noise), broadband periodograms show no narrow 1.356 d peak (just rotation leakage), and per-transit local quadratic detrending recovers 26/26 clean transits positive at 307.9 +/- 13.7 ppm (SNR 22.49; S25 339 ppm, S79 278 ppm) with U-shape (wing/core=0.80), dur 0.88x circular max, no odd/even or secondary, and TPF core detection ruling out neighbors.",
+  "evidence": [
+    "Local quadratic detrending ([-5h,+5h]): Cleanly removes ~4-5 d stellar rotation without window artifacts, yielding 307.9 +/- 13.7 ppm (SNR 22.49); 15/15 S25 transits (338.7 +/- 18.5 ppm, SNR 18.30) and 11/11 S79 transits (278.4 +/- 19.4 ppm, SNR 14.33) are positive (excl S79 start-ramp Epoch 1083).",
+    "Wave check: Slow-flattened (10.8 d) periodogram shows P=1.356 d amplitude (123 ppm in S25, 291 ppm in S79) is comparable to/below broadband 0.8-2.0 d rotation noise (medians 176 & 225 ppm, peaks 543-735 ppm; vet wave_noise_ratio=0.58).",
+    "Shape, duration & EB tests: Rp=1.4-1.56 R_earth; dur 1.526 hr is 0.88x circular max (1.725 hr, a/R*=6.00); wing/core=0.80; sym=1.07; odd/even +0.86 sigma (vet 0.04 sigma); secondary +16 +/- 14 ppm (+1.14 sigma); OOT harmonics <=15.1 ppm.",
+    "Catalog & neighbors: Gaia DR3 RUWE=1.049, IPDfmp=0, NSS=0, contratio=0.0047; no TESS-EB/ASAS-SN/TOI match; nearest neighbors TIC 21745089 (14.4\", T=15.99) and TIC 21745084 (19.2\", T=14.81) require 32.8% and 11.1% eclipses.",
+    "TPF centroid: Target core shows +699 +/- 70 ppm (S25) and +465 +/- 31 ppm (S79) vs zero/negative flux on TIC 21745089 and TIC 21745084; 2-sector vector diff centroid is 6.48 +/- 3.85\" (1.68 sigma) and Bryson is 7.82 +/- 4.59\" (1.70 sigma)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "21745087-tce-1356",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
