@@ -1,0 +1,16 @@
+{
+  "verdict": "unsure",
+  "summary": "TIC 351339274 (L 115-21, M5V, d=12.86 pc) shows a coherent 4.225117 d transit across SPOC S13/S27/S67/S94 (core depth 381+/-37 ppm, SNR=10.3; T14=1.50-1.61 h matching R*=0.372 Rsun; Rp~0.8-0.9 R_Earth; odd/even 1.37 sigma). However, wide binary companion TIC 351339273 (L 115-22, dT=+1.19) sits at 17.59 arcsec (CROWDSAP=0.751), vet.py finds a 17.1 arcsec (2.5 sigma) centroid offset, TPF centroids conflict across sectors (S27/S94 favor A; S67/S13 do not), and TIC 351339273 shows a 1483+/-387 ppm dip in S104. Host attribution is unresolved.",
+  "evidence": [
+    "MAST TIC/Gaia DR3/SIMBAD: TIC 351339274 (L 115-21, V0375 Pav, M5V, Tmag=9.208, R=0.372 Rsun, M=0.359 Msun, d=12.86 pc, RUWE=1.367, IPDfmp=0) has physical companion TIC 351339273 (L 115-22, M3.5V, Tmag=10.394, dT=+1.186, R=0.248 Rsun) at 17.59 arcsec.",
+    "Both stars are active BY Dra variables in VSX (V0375 Pav; Gaia DR3 VarFlag=VARIABLE). VizieR Gaia NSS (I/357), Gaia EB (I/358), ASAS-SN (II/366), Kostov+25, and Prsa+22 return 0 EB matches.",
+    "SPOC 120s LCs across 2019-2025 (S13/S27/S67/S94, CROWDSAP=0.751, 61179 cadences) yield refined ephemeris P=4.2251172 d, T0=1657.5864 BTJD, core depth 381.4+/-37.2 ppm (SNR=10.25), full depth 286.7+/-29.3 ppm, and consistent per-sector PDCSAP depths (245-462 ppm).",
+    "Trapezoid fit gives depth=491+/-108 ppm (Rp~0.90 R_Earth on TIC 351339274), T14=1.614+/-0.175 h vs circular T_max=1.566 h (ratio 0.86-1.03), T23/T14=0.062+/-0.231 (shape uncertain at low per-transit SNR); odd/even differ by 1.37 sigma, phase-0.5 depth is 16.3+/-34.4 ppm.",
+    "Locally-detrended TPF diff-images peak near TIC 351339274 (A) in S27 (3.49\" from A vs 21.10\" from B, pix SNR=6.0) and S94 (5.10\" from A vs 16.24\" from B, pix SNR=2.7), but S67 centroid sits 5.47\" from B (12.55\" from A) and S13 is noisy (16.4\" from A, 17.3\" from B).",
+    "vet.py measures a 17.1\" (2.5 sigma) 4-sector centroid offset; SPOC LCs of TIC 351339273 (CROWDSAP=0.33-0.54) folded at the refined ephemeris give 406+/-189 ppm over 7 sectors and 1483+/-387 ppm in S104, leaving A vs B host attribution inconclusive."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "351339274-tce-4225",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
