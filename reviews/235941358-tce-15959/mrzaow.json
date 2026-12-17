@@ -1,0 +1,15 @@
+{
+  "verdict": "planet-like",
+  "summary": "Clean 15.96 d super-Earth (1.8 R_earth) transit candidate around nearby quiet G/K dwarf TIC 235941358 (HIP 96780, d=82.7 pc, Tmag=9.68, RUWE=0.836). SPOC S17-26 detect 10/10 individual transits positive (SNR 11.37-11.83, depth 479-508 ppm) with flat U-shaped profile at refined P=15.9602 d (wing/core=0.92), duration 0.41-0.42x circular max, no odd/even or secondary eclipse, zero OOT modulation (<=1.4 ppm), and TPF core detection (+443 +/- 85 ppm) with 3-sector Bryson centroid 7.35 +/- 5.61\" (1.31 sigma) ruling out nearby stars >=28\" away.",
+  "evidence": [
+    "Signal & consistency: SPOC S17/18/20/24/25/26 yield 479.4 +/- 42.6 ppm (emp SNR 10.73; vet 485.1 ppm, SNR 11.83); all 6 transiting sectors and 10/10 individual transits are positive (+323 to +712 ppm, median 460.3 ppm).",
+    "Transit shape & duration: Refining P=15.9602 d, T0=1780.363 BTJD gives 507.9 ppm (SNR 11.37) and box-like U-shape (core 528 vs wings 488 ppm, wing/core=0.92); Rp=1.8 R_earth; dur 1.437 hr is 0.42x circular max (3.406 hr, a/R*=35.8).",
+    "EB & variability checks: Odd/even diff +0.68 sigma (508 vs 447 ppm); phase-0.5 secondary -23 +/- 47 ppm (-0.49 sigma); max OOT dip 2.65 sigma vs 3.01 sigma brightening; 1P/P2/2P harmonics <=1.4 ppm; no VSX/ASAS-SN/TESS-EB/TOI match.",
+    "Catalog & neighbors: TIC 235941358 has Gaia DR3 RUWE=0.836, IPDfmp=0, NSS=0, Teff=5587 K, logg=4.55; nearest neighbor TIC 1884595438 (28.1\", T=17.85) needs 90.1% eclipse; TIC 235941359 (T=12.14) is 43.4\" away.",
+    "TPF & QLP check: SPOC TPF target core shows +442.7 +/- 84.7 ppm (5.23 sigma) vs +137.2 +/- 165.3 ppm (0.83 sigma) on TIC 235941359; 3-sector Bryson centroid is 7.35 +/- 5.61\" (1.31 sigma). Post-S26 QLP gives +377 +/- 240 ppm (1.57 sigma, FFI noise limited)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "235941358-tce-15959",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
