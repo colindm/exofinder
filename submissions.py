@@ -58,17 +58,22 @@ def alert(title, body):
     elif not issue:
         run("gh", "issue", "create", "--assignee", "colindm", "--title", title, "--body", body)
     elif issue["body"] != body:
+        # Editing an issue alone may not notify its assignee when another PR stalls.
+        added = sorted(set(body.splitlines()) - set(issue["body"].splitlines()))
+        if added and all(line.startswith("- #") for line in added):
+            run("gh", "issue", "comment", str(issue["number"]), "--body",
+                "@colindm Additional PRs have waited over 24 hours.\n\n" + "\n".join(added))
         run("gh", "api", "-X", "PATCH", f"repos/{REPO}/issues/{issue['number']}", "-f", f"body={body}")
 
 
-def scan(prs):
+def scan(prs, *, notify=True):
     pending, stale = [], []
     cutoff = datetime.now(timezone.utc) - timedelta(hours=24)
     for pr in prs:
         if pr["isDraft"] or pr["baseRefName"] != "main" or marked(pr, result_marker(pr)):
             continue
         path = submission(pr)
-        if not marked(pr, ACK):
+        if notify and not marked(pr, ACK):
             message = ("Your submission is queued for automated checks. We’ll post the result here."
                        if path else "This PR needs a maintainer’s review. Only single new candidate or review files are processed automatically.")
             comment(pr, f"{ACK}\nThanks for contributing to Exofinder! {message}")
@@ -76,8 +81,9 @@ def scan(prs):
             stale.append(pr["number"])
         if path:
             pending.append((pr, path))
-    alert("Exofinder PRs waiting over 24 hours",
-          "\n".join(f"- #{n}" for n in sorted(stale)))
+    if notify:
+        alert("Exofinder PRs waiting over 24 hours",
+              "\n".join(f"- #{n}" for n in sorted(stale)))
     return pending
 
 
@@ -126,6 +132,8 @@ def judge(pr, path):
         check = subprocess.run([sys.executable, *args], stdout=subprocess.PIPE, text=True,
                                timeout=1800, env=env)
     if check.returncode not in (0, 1) or not check.stdout.startswith(("**RECORDED**", "**ACCEPTED**", "**REJECTED**")):
+        # JSON quoting keeps multiline errors from being interpreted as runner commands.
+        print("Validator exit", check.returncode, json.dumps(check.stdout[:1500]), flush=True)
         raise RuntimeError("Validator failed, retry next run")
     if not current(pr):
         raise RuntimeError("PR changed during validation")
@@ -160,7 +168,7 @@ def process(pending):
                     else:
                         comment(pr, result_marker(pr) + "\n" + report)
             except Exception as exc:
-                print(f"#{pr['number']} needs retry ({type(exc).__name__})")
+                print(f"#{pr['number']} needs retry ({type(exc).__name__})", json.dumps(str(exc)[:500]))
                 failed.append(pr["number"])
                 # Never let a later push include unverified or unpushed changes.
                 if run("git", "status", "--porcelain") or run("git", "log", "--oneline", "origin/main..HEAD"):
@@ -172,17 +180,34 @@ def process(pending):
         raise RuntimeError(f"Retry needed for {failed}")
 
 
+def monitor():
+    for name in ("publish", "submissions"):
+        runs = api(f"actions/workflows/{name}.yml/runs?branch=main&status=completed&per_page=10")
+        latest = next((r for r in runs["workflow_runs"] if r["conclusion"] != "cancelled"), None)
+        if latest:
+            print(name, latest["conclusion"], latest["html_url"])
+            alert(f"Exofinder {name} failed", "" if latest["conclusion"] == "success"
+                  else f"Inspect the failed run: {latest['html_url']}")
+
+
+def open_prs():
+    return reversed(json.loads(run("gh", "pr", "list", "--limit", "1000", "--json", FIELDS)))
+
+
+def main(mode):
+    if mode == "monitor":
+        return monitor()
+    pending = scan(open_prs(), notify=mode == "intake")
+    candidates = [p for p in pending if p[1].startswith("candidates/")]
+    with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+        print(f"pending={len(pending)}", file=output)
+        print(f"candidates={len(candidates)}", file=output)
+    if mode == "intake":
+        return
+    # Only intake posts acknowledgments. Refresh from GitHub after acquiring the writer lock.
+    batch = [p for p in pending if p[1].startswith("reviews/")] if mode == "reviews" else candidates[:4]
+    process(batch)
+
+
 if __name__ == "__main__":
-    if sys.argv[1:] == ["monitor"]:
-        event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())["workflow_run"]
-        if event["head_branch"] == "main" and event["conclusion"] != "cancelled":
-            alert(f"Exofinder {event['name']} failed",
-                  "" if event["conclusion"] == "success" else f"Inspect the failed run: {event['html_url']}")
-    else:
-        prs = json.loads(run("gh", "pr", "list", "--limit", "1000", "--json", FIELDS))
-        pending = scan(reversed(prs))
-        reviews = [p for p in pending if p[1].startswith("reviews/")]
-        candidates = [p for p in pending if p[1].startswith("candidates/")]
-        with open(os.environ["GITHUB_OUTPUT"], "a") as output:
-            print(f"candidates={len(candidates)}", file=output)
-        process(reviews if sys.argv[1:] == ["reviews"] else candidates[:4])
+    main(sys.argv[1])

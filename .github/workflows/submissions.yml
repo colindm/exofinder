@@ -12,10 +12,28 @@ permissions:
   pull-requests: write
   issues: write
   actions: write
-concurrency: submissions
 jobs:
-  process:
+  intake:
+    concurrency: submissions-intake
     if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    runs-on: ubuntu-latest
+    outputs:
+      pending: ${{ steps.scan.outputs.pending }}
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main, persist-credentials: false }
+      - id: scan
+        run: python3 submissions.py intake
+        env:
+          GH_TOKEN: ${{ github.token }}
+  process:
+    needs: intake
+    concurrency: submissions-writer
+    if: needs.intake.outputs.pending > 0 && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 140
     steps:
@@ -23,7 +41,7 @@ jobs:
         with: { ref: main, fetch-depth: 0 }
       - uses: actions/setup-python@v7
         with: { python-version: "3.12" }
-      - name: Acknowledge PRs and validate reviews
+      - name: Validate reviews
         id: reviews
         env:
           GH_TOKEN: ${{ github.token }}
@@ -31,7 +49,7 @@ jobs:
           git config user.name exofinder-bot
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python submissions.py reviews
-      - if: always() && steps.reviews.outputs.candidates > 0
+      - if: steps.reviews.outputs.candidates > 0
         run: pip install -r requirements.txt
       - name: Re-measure candidates
         if: success() && steps.reviews.outputs.candidates > 0

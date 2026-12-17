@@ -1,12 +1,17 @@
 name: monitor
 on:
+  workflow_dispatch:
+  # Bot-dispatched publishes may not emit a downstream workflow_run.
+  schedule:
+    - cron: "2,17,32,47 * * * *"
   workflow_run:
     workflows: [publish, submissions]
     types: [completed]
 permissions:
+  actions: read
   issues: write
   contents: read
-concurrency: monitor-${{ github.event.workflow_run.name }}
+concurrency: monitor
 jobs:
   monitor:
     runs-on: ubuntu-latest
