@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "TIC 263484696 (TYC 9264-1198-1, F0V, Teff=7120 K, R=1.60 Rsun, d=548 pc) is a false-positive eclipsing binary at 2P=8.53364 d superposed on strong DSCT/GDOR pulsations (VSX Gaia DR3 5795723599025315456; P_LS=0.896 d at 12263 ppm). Pre-whitening 25 pulsation modes in SPOC S39 reveals an 11.57-sigma odd/even eclipse depth difference (11101+/-228 vs 7614+/-197 ppm), independently confirmed at 10.61 sigma across 5 yr of QLP data (S39-S102 at P=4.266821 d: 6829+/-160 vs 4510+/-149 ppm). S39 TPF (diff-OOT=2.82 arcsec) and faint neighbors (Tmag>=16.34, max<=9656 ppm) place the EB on target.",
+  "evidence": [
+    "MAST TIC/Gaia DR3/VSX: TIC 263484696 (Tmag=11.301, Teff=7120 K, R=1.596 Rsun, M=1.58 Msun, d=547.7 pc, RUWE=0.997, RV=-10.45+/-1.87 km/s) is cataloged in VSX as DSCT|GDOR|SXPHE variable Gaia DR3 5795723599025315456 (VarFlag=VARIABLE). Gaia NSS/EB, Kostov+25, Prsa+22, ASAS-SN return 0 rows.",
+    "All 80 TIC neighbors within 60 arcsec have Tmag>=16.339 (dT>=+5.04, max 100%-eclipse diluted depth <=9656 ppm), ruling out any resolved neighbor as host of the 1.1-2.0% primary eclipses.",
+    "SPOC S39 (19335 cadences, CROWDSAP=0.819) shows +/-3-4% OOT pulsations (Lomb-Scargle peaks at 0.8958 d / 12263 ppm, 1.0275 d / 9751 ppm, 0.7316 d / 1999 ppm), causing raw odd/even depths of 19731+/-263 vs 11677+/-232 ppm (22.96 sigma) and 1P/2P waves of 2112/1560 ppm.",
+    "25-mode pulsation pre-whitening of SPOC S39 (masking transits) drops OOT scatter to 3351 ppm and measures trapezoid depth=9052+/-187 ppm (T14=3.359+/-0.057 h, T23=2.409+/-0.059 h) with an 11.57-sigma odd/even depth mismatch: Odd=11101+/-228 vs Even=7614+/-197 ppm (true P_orb=8.5336 d).",
+    "7-sector QLP pre-whitened analysis across 2021-2026 (S39/S65/S66/S93/S99/S100/S102) confirms coherent eclipses over 5 yr at P=4.266821 d (SNR=47.8) and independently confirms the odd/even EB asymmetry at 10.61 sigma (Odd=6829+/-160 vs Even=4510+/-149 ppm).",
+    "SPOC S39 TPF difference image gives diff-OOT=2.82 arcsec (diff-Target=4.55 arcsec, diff_max=16.21 e-/s) and MOM_CENTR=0.04+/-0.01 arcsec, localizing the eclipsing binary on TIC 263484696."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "263484696-tce-4267",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
