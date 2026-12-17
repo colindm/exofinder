@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "Spurious SPOC TCE pairing a single transit of known candidate TOI-4185.01 (BTJD 1593.005, P=16.5384 d, 1115 ppm) with systematics and missing events. At P=33.4372 d, Ep 0 (1593.02) is 1328 ppm, while Ep 21 sits on a S36 gap-edge bkg ramp (SAP +222+/-248 ppm), Ep 22 has SAP=-440+/-184 ppm, Ep 65 is absent (-11.9+/-204.6 ppm in S90), and Ep 74 sits on a S99 gap with a 560 mas jump. Masking TOI-4185.01 drops the signal to 367 ppm (SNR 3.45), and 33.366 d yields SAP=-69 ppm plus 4.9-5.8 sig WNW TPF offsets and 0/3 good SPOC DV centroid metrics. False positive.",
+  "evidence": [
+    "TIC 152563846 (TOI-4185, T=10.719, R*=0.94, M*=0.69, RUWE=1.076) hosts TOI-4185.01, whose 7-sector ephemeris (T0=1593.005 BTJD, P=16.5384 d, SNR 11.01) directly coincides with candidate Ep 0 at BTJD 1593.020 (PDCSAP 1327.7+/-178.0 ppm, SNR 7.46; SAP 1405.5+/-191.2 ppm).",
+    "Other epochs at JSON P=33.4372 d fail: Ep 21 (S36, N=29) sits on a post-gap bkg drop (2425->1813, SAP +222+/-248 ppm); Ep 22 (S37) shows PDCSAP +292.6+/-193.3 vs SAP -439.8+/-184.3 ppm; Ep 65 (S90) is -11.9+/-204.6 ppm (vet.py -20.6); Ep 74 (S99, N=6) hits a gap + 560 mas jump.",
+    "Masking TOI-4185.01 (+/-0.16 d) drops JSON P=33.4372 d to 366.7+/-106.3 ppm (SNR 3.45). Scanning [33.25, 33.50] d peaks at 33.436 d (470.2+/-82.4 ppm) solely from an S100 end-of-sector ramp at 4099.184 (PDCSAP +2679 vs SAP -549 ppm), while P=33.366 d gives SAP -68.9 ppm.",
+    "SPOC s0001-s0065 DV Planet 3 reports 0/3 good centroid metrics, msTicCentroidOffsets=13.61+/-6.46 arcsec (2.11 sig), and 5.1-6.5 sig shifts in S10/37/63; our TPF diff images show 14.9-18.0 arcsec single-transit offsets (and 15.53+/-2.67 arcsec, 5.81 sig WNW at 33.366 d).",
+    "Regional TPF photometry confirms TOI-4185.01 on Core_tgt (+809/+614 ppm in S10/36), whereas Ep 22/43/65/75 show weak Core_tgt (+252.3+/-87.5 ppm, SNR 2.88) vs S_ctrl (+1320.9+/-490.8 ppm, SNR 2.69). Bright neighbor TIC 152563847 (22.1 arcsec W, dT=+1.72) is unrelated (0.3 sig).",
+    "Catalog checks (MAST TIC, CfA SIMBAD, CfA VizieR Gaia DR3) show no matches in VSX, Gaia NSS/EB, ASAS-SN, or TESS EB; unflattened PDCSAP scatter is ~1500-1638 ppm across all 7 SPOC sectors."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "152563846-tce-33437",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
