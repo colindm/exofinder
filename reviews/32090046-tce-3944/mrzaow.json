@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "33-sector SPOC 120s data (S1-S96, 2018-2025) support a ~1.4 R_earth planet around quiet M3V dwarf TIC 32090046 (82.1 pc, R*=0.35 Rsun, Teff=3326 K, RUWE=1.095, IPDfmp=0). Across 7 yr (Cycles 1, 3, 7), transits persist at P=3.9435532 d with constant depth (1428/1340/1276 ppm), flat U-shape (T23/T14=0.781), circular duration (1.165 vs 1.453 hr max), odd-even 0.79 sigma, and no secondary (SNR -0.89). Stacking 8 SPOC TPFs recovers on-target difference peaks (SNR up to 4.4) and a 5.09 mas (1.57 sigma) centroid shift, ruling out field blends. (vet.py hit a CDS VizieR timeout; CfA VizieR succeeded.)",
+  "evidence": [
+    "7-yr SPOC 33-sector linear ephemeris (S1-S96): P=3.9435532 d, T0=1329.03284 BTJD; cycle-by-cycle depths remain steady across Cycle 1 (+1428+/-259 ppm, SNR 5.51), Cycle 3 (+1340+/-244 ppm, SNR 5.50), and Cycle 7 (+1276+/-309 ppm, SNR 4.13) with <=0.02 hr timing offset.",
+    "Overall depth & trapezoid shape: PDCSAP=1354+/-154 ppm (SNR 8.79) matches SAP=1271+/-143 ppm (SNR 8.87). Trapezoid fit gives depth=1359+/-155 ppm, T14=1.165+/-0.109 hr, T23=0.910+/-0.113 hr (T23/T14=0.781, flat bottom, off=+0.016+/-0.027 hr). Implied Rp ~ 1.3-1.4 R_earth.",
+    "Circular orbit check: TIC R*=0.35 Rsun, M*=0.33 Msun gives a/R*=20.74 and T_circ_max=1.453 hr vs observed T14=1.165 hr (ratio 0.80).",
+    "33-sector odd-even consistency: Even=1469.4+/-207.4 ppm vs Odd=1235.4+/-213.6 ppm (diff=0.79 sigma), ruling out a 2P eclipsing binary.",
+    "Secondary eclipse scan: phase 0.5 depth=-134.6+/-151.6 ppm (SNR=-0.89); all-phase scan 0.03-0.97 max dip +413.4 ppm at phase 0.354 (SNR=+2.73).",
+    "8-sector SPOC TPF centroid & neighbors (S1,5,11,28,33,37,89,96): diff-image peaks sit at/adjacent to target WCS (SNR up to 4.4 in S28); stacked detrended centroid shift 5.09 mas (dcol=+5.08+/-3.24, drow=-0.19+/-3.17 mas, 1.57 sigma), ruling out >=13 arcsec neighbors.",
+    "Blend geometry: nearest 13.24 arcsec star (TIC 650334314, T=19.88) needs 35% eclipse (k>=0.59, incompatible with T23/T14=0.781 requiring k<=0.12); 33-37 arcsec stars (T=15.65/16.31) would cause ~47 mas centroid shifts.",
+    "Catalogs & RV: RUWE=1.095, IPDfmp=0, NSS=0, contratio=0.0097; SIMBAD RV=49.368+/-0.036 km/s matches Gaia DR3 RV=52.23+/-2.98 km/s (o_RV=19). Gaia EBs/varisum, VSX, ASAS-SN, TESS-EB, and ExoFOP have no alerts."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "32090046-tce-3944",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
