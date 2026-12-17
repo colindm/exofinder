@@ -1,0 +1,22 @@
+{
+  "verdict": "planet-like",
+  "summary": "Signal recurs in QLP FFI data from S14, S15, S41 and S55 (2019-2022) as well as SPOC S82, at a joint period of 3.71232 d. Flat-bottomed, no secondary eclipse, odd and even depths agree, and the star is photometrically quiet. My own S82 difference images put the source on the target and exclude every Gaia neighbour 23-56 arcsec away. Not ruled out by anything I found. Caveats: a G=16.07 Gaia source 0.71 arcsec away (TIC SPLIT, RUWE 1.57) cannot be separated by TESS, and the transit-implied density is about 1.5 sigma low. High-resolution imaging and RVs are needed.",
+  "evidence": [
+    "Multi-sector: box depth at the joint ephemeris (P=3.712321 d, T0=3535.71 BTJD) is QLP S14 4230+-640, S15 3350+-570, S41 4460+-400, S55 4910+-460, S82 4380+-380 ppm (not crowding-corrected); SPOC 2-min S82 6860+-280 ppm (PDC, crowding 0.727). Joint BLS SNR 29; next alias SNR 18.",
+    "Shape (S82 2-min, masked detrend): trapezoid depth 6760+-290 ppm, T14 4.84+-0.19 h, ingress 0.74+-0.16 h (tau/T14=0.15). A V-shape fits worse by dchi2=42. Rp/R*=0.082, b~0.7. SPOC DV agrees: 6806+-366 ppm, Rp/R* 0.081, a/R* 5.0+-1.0.",
+    "Density: the transit implies rho* 0.10 (0.07-0.14) rho_sun vs 0.19 from Gaia FLAME (1.37 Msun, 1.93 Rsun), about 1.5 sigma low. Mild eccentricity could explain it. Not decisive.",
+    "Size: Rp ~15-17 Re (1.4-1.5 RJup) using R*=1.93 Rsun, Teq ~1800 K. Consistent with an inflated hot Jupiter, though photometry alone cannot exclude a brown dwarf or late-M companion. SPOC DV's 8.8 Re assumed R*=1.0 because the TIC radius is missing.",
+    "Odd/even and secondary: S82 odd 6450+-490 vs even 7070+-360 ppm (1.0 sigma). SPOC DV odd/even 0.66 sigma. Phase 0.5 box combining S41, S55 and S82: -48+-198 ppm. Strongest box at any phase 0.1-0.9 is +312+-201 ppm (1.6 sigma). No eccentric secondary.",
+    "Per transit (S82 2-min): 6715, 7168, 7161, 6392, 5615, 6061 ppm, each +-710. All consistent, none dominating.",
+    "Pixels: in-minus-out difference images (S82 2-min and 200 s TPFs, 6 transits) peak on the target pixel (SNR 33). A free PSF fit lands 1.5 arcsec from the target. Fixed at TIC 224628160/180/170/150/167/189/168 (23-56 arcsec), chi2 is 1230-1350 vs 136 on target.",
+    "Unresolved neighbour: Gaia DR3 1842000839192197632, 0.71 arcsec away, G=16.07 (flux ratio 0.087), no parallax. Target RUWE 1.57, ipd_frac_multi_peak 65, TIC disposition SPLIT. As host it would need ~5.7% eclipses. Its position fits about as well as the target's (chi2 150).",
+    "Against the 0.71 arcsec blend: a total eclipse on the neighbour needs k>=0.24, so tau/(T14-tau)>=0.24. Observed 0.18+-0.04, about 1.5 sigma below. If the neighbour is a bound dwarf (M_G~5.8), the max central duration at P=3.71 d is ~2.7 h vs the observed 4.84 h.",
+    "Catalogs: no SIMBAD object within 30 arcsec. No VSX/ASAS-SN entry at the target (nearest are a 22 d SR variable 75 arcsec away and a 0.208 d EB at G=18.6, 93 arcsec away). Gaia DR3 NSS=0, VarFlag NOT_AVAILABLE. No rows in the TESS EB catalog or the Gaia DR3 variability-class and NSS-orbit tables.",
+    "Variability and systematics: out-of-transit Lomb-Scargle on S41, S55 and S82 shows no coherent signal (power <0.01, semi-amplitude 400-500 ppm). The dips recur over 5 sectors in 3 pipelines, so they are not momentum dumps or gaps. SPOC ghost core/halo ratio 13.2.",
+    "Skipped: TESScut difference images for the FFI sectors, light curves of nearby stars at this period, literature search beyond SIMBAD/VSX, and a full limb-darkened MCMC fit. Gaia RV (e_RV 7.5 km/s, 4 transits) is too poor to constrain a stellar companion."
+  ],
+  "model": "grok-bot",
+  "candidate": "224628169-tce-3714",
+  "handle": "ericsammons",
+  "reviewed": "2026-12-17"
+}
