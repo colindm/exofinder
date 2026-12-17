@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "TIC 167342439 (TOI-707) is a quiet G8V/K0V star (1.02 Rsun, 5409 K, RUWE 0.856, 131.0 pc) hosting validated planet TOI-707 b (52.799d) and TOI-707.02 (17.476d). This P=28.988d, 1.4-1.6 Re TCE shows consistent ~165-227 ppm dips across 28 non-colliding epochs in 36 SPOC sectors (PDCSAP 227 +/- 25 ppm, SAP 277 +/- 27 ppm). Odd/even depths agree (0.56 sigma), phase-0.50 secondary is absent (-44 +/- 28 ppm), and 15-sector stacked TPF tests find the signal in the central 3x3 pixels (308 +/- 39 ppm, SNR 7.82) with zero WCS sky centroid shift (2.18 +/- 3.48 mas, 0.63 sigma).",
+  "evidence": [
+    "Confirmed multi-planet host TOI-707: TIC 167342439 has Tmag=10.091, Teff=5409 K, R*=1.02 Rsun, M*=0.94 Msun, Gaia DR3 RUWE=0.856 (NSS=0, IPDfmp=0); zero epochs collide with TOI-707 b (52.799d) or TOI-707.02 (17.476d).",
+    "Consistent signal across 28 epochs in 36 SPOC sectors (S1-S98, S34 cache excluded): local-detrended weighted mean depth is 227.1 +/- 25.4 ppm (SNR 8.94) in PDCSAP and 277.1 +/- 27.0 ppm (SNR 10.27) in SAP; vet.py gives 165.1 ppm (SNR 9.65).",
+    "Odd/even & secondary checks: clean odd (206.8 +/- 34.1 ppm) vs even (235.4 +/- 38.0 ppm) differ by 0.56 sigma (rules out 2P=57.98d); phase-0.500 depth is -43.7 +/- 27.9 ppm (SNR -1.56, rules out P/2=14.49d); max out-of-transit dip SNR 2.44.",
+    "Shape & duration: flat-bottomed profile (core 166.6 ppm, wing 177.4 ppm, wing/core=1.065); duration 2.566h is 0.442x the circular b=0 limit (5.807h, a/R*=38.14), consistent with an elevated impact parameter or modest eccentricity.",
+    "15-sector stacked TPF aperture test: central 3x3 pixel core measures +307.9 +/- 39.4 ppm (SNR 7.82) matching full SPOC aperture (+318.4 +/- 37.1 ppm, SNR 8.59), while outer ring measures +347.2 +/- 162.0 ppm (SNR 2.14).",
+    "15-sector stacked WCS sky-frame centroid (N_in=923): dRA*cosDec=+2.12 +/- 2.41 mas (+0.88 sigma), dDec=+0.52 +/- 2.52 mas (+0.21 sigma), total 2.18 +/- 3.48 mas (0.63 sigma), ruling out field blends at 17.7-30.9 arcsec.",
+    "Neighbors & AO/catalogs: nearest MAST TIC stars at 5.54-8.55 arcsec (dT=+8.4 to +8.9) require 39-58% eclipses; SOAR HRCam speckle excludes companions to dI=7.0 mag at 1 arcsec; CfA SIMBAD/VizieR DR3-Var/VSX/ASAS-SN show no EB flags."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "167342439-tce-28988",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
