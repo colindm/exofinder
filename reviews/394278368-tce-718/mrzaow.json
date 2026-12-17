@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "8-sector SPOC (S11-13) and TESS-SPOC (S38,39,64-66) light curves spanning 4.2 yr support a ~1.4-1.5 R_earth ultra-short-period planet around quiet G8/K0V star TIC 394278368 (142 pc, R*=0.84 Rsun, Teff=5409 K, RUWE=0.856, RV=9.08+/-0.41 km/s). Transits persist in every sector at P=0.7177093 d (combined SNR=15.47, depth=270.5+/-17.5 ppm) with U-shaped flat bottom (T23/T14=0.593), circular duration (1.58 vs 1.41 hr max), 1.32 sigma odd-even, and no secondary (SNR -0.33). S11-13 TPF diff images peak on-target (SNR 11.5-15.7) with 1.01 mas (0.86 sigma) centroid shift.",
+  "evidence": [
+    "4.2-yr ephemeris (SPOC S11-13 + TESS-SPOC S38,39,64-66): P=0.7177093 d, T0=1601.43598 BTJD; signal detected in all 8 sectors (+164 to +361 ppm, SNR 2.6-7.6 each), combined core depth=270.5+/-17.5 ppm (SNR=15.47).",
+    "Trapezoid fit & radius: depth=245.2+/-18.1 ppm, T14=1.576+/-0.114 hr, T23=0.935+/-0.123 hr (T23/T14=0.593, off=-0.008+/-0.028 hr). Implied Rp ~ 1.4-1.5 R_earth for R*=0.84 Rsun.",
+    "Circular orbit check: TIC R*=0.84 Rsun, M*=0.94 Msun gives a/R*=3.93 and T_circ_max=1.409 hr vs observed T14=1.576 hr (ratio 1.12, within 1.5 sigma).",
+    "Odd-even consistency (2019-2023): inv-var Even=248.6+/-23.5 ppm vs Odd=292.6+/-23.7 ppm (diff=1.32 sigma), ruling out a 2P eclipsing binary.",
+    "Secondary eclipse & variability: phase 0.5 depth=-5.7+/-17.4 ppm (SNR=-0.33); vet.py all-phase scan max dip SNR=1.63 at phase 0.282 (noise 1.89) and 2P modulation 15.9 ppm (<84.3 ppm noise).",
+    "TPF centroid & neighbors (SPOC S11-13): diff-image peaks sit at target pixels (SNR 11.5-15.7) with offsets 1.62-6.37 arcsec in inconsistent directions; stacked detrended centroid shift 1.01 mas (dcol=+0.97+/-1.16, drow=+0.27+/-1.52 mas, 0.86 sigma), disfavoring >=14.5 arcsec neighbors.",
+    "Catalogs & RV: Gaia DR3 RUWE=0.856, IPDfmp=0, NSS=0, Dist=141.7 pc, RV=9.08+/-0.41 km/s (o_RV=19), contratio=0.0246; SIMBAD, Gaia EBs/varisum, VSX, ASAS-SN, TESS-EB, and ExoFOP show no alerts."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "394278368-tce-718",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
