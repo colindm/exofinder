@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "11-sector QLP (S14-S79, 2019-2024) and 4-sector SPOC (S14,20,26,47) data support a ~2.4 R_earth sub-Neptune around active K2V rotator TIC 459928783 (P_rot~10 d, VSX ROT, R*=0.74 Rsun). SPOC PDCSAP suffered CBV artifacts in S14/S20, but SPOC SAP recovers all 8 transits (724-1383 ppm, 0.72 sigma odd-even) and 5-yr QLP detects the dip in all 11 sectors at P=11.066735 d with flat U-shape (T23/T14=0.72), circular duration (2.89 vs 3.21 hr max), odd-even 0.94 sigma, no secondary (SNR -0.98), stable Gaia RV (-17.75+/-0.31 km/s, o_RV=25), and 1.73 mas (0.59 sigma) stacked centroid shift.",
+  "evidence": [
+    "5-yr QLP ephemeris (11 sectors S14-S79, 2019-2024): P=11.066735 d, T0=1692.34219 BTJD; signal detected in all 11 sectors (+412 to +1173 ppm, SNR 2.0-7.6 per sector).",
+    "SPOC PDCSAP vs SAP: S14/S20 PDCSAP CBVs distorted Ep1/14/15 (+59/+2960/-241 ppm), whereas SPOC SAP recovers all 8 transits (+724 to +1383 ppm) with Even=1095+/-115 vs Odd=981+/-108 ppm (0.72 sigma).",
+    "5-yr QLP odd-even (21 full transits: 10 even, 11 odd): inv-var Even=811.0+/-75.1 vs Odd=910.7+/-74.6 ppm (0.94 sigma; unweighted 0.99 sigma), ruling out a 2P eclipsing binary.",
+    "Trapezoid shape and radius: 5-yr QLP stack gives depth=775+/-64 ppm, T14=2.888+/-0.217 hr, T23=2.080+/-0.227 hr (T23/T14=0.720, flat bottom); SPOC SAP gives depth=1182+/-92 ppm, T14=3.212+/-0.254 hr. Implied Rp ~ 2.3-2.8 R_earth.",
+    "Circular orbit check: TIC R*=0.74 Rsun, M*=0.81 Msun gives a/R*=26.33 and T_circ_max=3.212 hr vs observed 2.58-3.21 hr (ratio 0.80-1.00).",
+    "Secondary eclipse and variability: 5-yr QLP phase 0.5 depth=-60.0+/-61.5 ppm (SNR=-0.98); all-phase scan max dip SNR=+2.02 at phase 0.490. Target has 2.3-6.7 mmag spot modulation (P_rot ~ 10 d; VSX ROT, Gaia VARIABLE dG=0.029 mag).",
+    "TPF centroid & neighbors: locally detrended S14/20/26/47 difference images peak on the target pixel (SNR 10.6-26.1); stacked detrended moment centroid shift 1.73 mas (0.59 sigma), ruling out >=26.8 arcsec neighbors (Tmag>=16.66).",
+    "Gaia DR3 & catalogs: RUWE=1.116, IPDfmp=1, NSS=0, RV=-17.75+/-0.31 km/s (o_RV=25), Teff=4978 K, d=113.4 pc; SIMBAD, Gaia EBs, ASAS-SN, TESS-EB, and ExoFOP show no binary flags."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "459928783-tce-11067",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
