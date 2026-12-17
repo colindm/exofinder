@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "False positive (blend). TIC 271160797 (KIC 8307489, KOI-5502) was observed for 4 yr by Kepler (4 arcsec pixels), where folding Q2-Q5 at TESS P=0.5310575 d gives a flat line (<15 ppm), ruling out an on-target signal. TESS SPOC is dominated by a P=0.177017 d (5.64918 d^-1) 301 ppm sinusoid whose 3x harmonic triggers the 0.531 d TCE (and unphysical a/R*=1.55). Pixel mapping across SPOC S74, 75, 81, 82 TPFs localizes this ~10 e/s (7-8% amplitude) 0.177 d variable 96-111 arcsec off-target near RA=294.594, Dec=44.194 (close to TIC 271160749, T=15.22).",
+  "evidence": [
+    "Kepler Q2-Q5 null check: TIC 271160797 = KIC 8307489 (KOI-5502.01 is an unrelated P=421.98 d candidate). Folding 4 arcsec Kepler light curves at TESS P=0.5310575 d yields 10 phase bins all between -6.5+/-4.6 and +4.3+/-4.6 ppm (<15 ppm), vs 268-575 ppm in TESS.",
+    "Periodogram harmonic: unflattened TESS SPOC S74-82 light curve peaks at freq=5.64918 d^-1 (P=0.177017 d, amp=301.3 ppm), exact 1/3 of P=0.531051 d. Folding unflattened SPOC at 0.5310575 d shows 3 equal sinusoidal cycles (-356/-234/-182 ppm troughs, +282 to +369 ppm peaks).",
+    "Unphysical planet geometry: catalog P=0.531007 d around F5IV host (R*=2.02 Rsun, M*=1.44 Msun, Teff=6740 K, d=838 pc, Tmag=11.93) gives a/R*=1.55 inside the Roche limit, plus vet metrics secondary_snr=-5.8 (-178.4 ppm at phase 0.5) and wave_ppm=694.4 ppm.",
+    "5-yr TESS consistency: S14-S82 BLS recovers P=0.5310575 d (depth=371.2 ppm, dur=2.184 hr), with strong sector depth variation across roll angles: S14 +537+/-85, S15 +195+/-97, S40 +53+/-66, S41 +364+/-71, S54 +318+/-81, S74 +415+/-75, S75 +265+/-67, S81 +575+/-65, S82 +417+/-67 ppm.",
+    "TPF pixel map of 5.64918 d^-1 wave: amplitude peaks 96-111 arcsec off-target near RA=294.594 Dec=44.194 in all 4 S74-82 TPFs: S74 px(8,8)=10.00 e/s (7.08%, 97.8 arcsec), S75 px(6,9)=9.47 e/s (7.75%, 103.2 arcsec), S81 px(1,1)=11.11 e/s (8.16%, 108.0 arcsec), S82 px(3,0)=9.47 e/s (6.93%).",
+    "TPF difference image and centroid: S74-S82 out-minus-in difference peaks are offset 11.34 arcsec (S74), 12.42 arcsec (S75), 6.03 arcsec (S81), and 14.08 arcsec (S82), with stacked detrended centroid shift 1.73 mas (3.88 sigma) and catalog centroid offset 10.1 arcsec (2.1 sigma).",
+    "Catalog checks: TIC 271160797 has Gaia DR3 RUWE=0.978, IPDfmp=0, NSS=0, RV=-19.28+/-0.69 km/s (o_RV=25), contratio=0.1435, no Gaia veb/varisum/ASAS-SN/TESS-EB/Kepler-EB match. Off-target 7-8% variable lies 96.4 arcsec away near TIC 271160749 (T=15.22)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "271160797-tce-531",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
