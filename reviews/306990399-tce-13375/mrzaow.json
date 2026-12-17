@@ -1,0 +1,15 @@
+{
+  "verdict": "planet-like",
+  "summary": "Strong 13.3753 d sub-Neptune candidate (3.3-3.4 R_earth) around rotating K-dwarf TIC 306990399 (TOI-5034; Teff=5161 K, R*=0.77 Rsun, RUWE=0.901, VSX ROT P~10.1 d), forming a near-3:2 pair with TOI-5034.01 (P=8.7043 d PC, recovered independently by BLS). Detected in all 6 SPOC sectors (12/12 transits positive, SNR 15.3-21.6, depth 1514-1651 ppm) with flat U-shaped profile (wing/core=0.98, dur 1.01x circular max), no odd/even or secondary eclipse, and 5-sector clean TPF centroids within ~3.8\" of target (vet's 8.1\" offset was skewed by scattered-light/low-CROWDSAP S102).",
+  "evidence": [
+    "System & signal: SPOC S66/93/100-103 yield 1530.4 +/- 99.8 ppm (SNR 15.33, 0.5d flatten; vet 1513.7 ppm, SNR 21.55); all 6 sectors (3.6-8.9 sigma each) and 12/12 transits positive; distinct from TOI-5034.01 (P=8.7043 d PC, no transit overlap).",
+    "Transit shape & duration: Implied Rp=3.3-3.4 R_earth; duration 3.503 hr is 0.97-1.01x circular max (3.460 hr at a/R*=29.53); flat U-shape (core 1603 vs wings 1572 ppm, wing/core=0.98) and ingress/egress symmetry=1.12.",
+    "EB & variability checks: Odd/even diff +1.69 sigma (1752 vs 1415 ppm); phase-0.5 secondary -105 +/- 168 ppm (-0.63 sigma); max OOT dip 3.00 sigma vs 3.16 sigma brightening; OOT harmonics <=14.4 ppm; 10.1 d rotation modulation (~0.6-0.8%) detrends cleanly.",
+    "Catalog & neighbors: Gaia DR3 RUWE=0.901, IPDfmp=0, NSS=0, d=221.3 pc; nearest neighbor TIC 1510357985 (7.2\", T=20.24) needs 282% depth; TIC 1510357983 (12.7\", T=17.52, dN=-12.5\" S) needs 23.2% depth; no TESS-EB/ASAS-SN match.",
+    "TPF centroid: Clean 5-sector (excl S102 outlier) Bryson centroid is (+3.16\", +2.10\") = 3.79 +/- 1.28\" (2.95 sigma), and per-transit 3x3 diff-img centroids in S66/93/100/101/103 are all <=3.5\" from target, opposite to S neighbor TIC 1510357983."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "306990399-tce-13375",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
