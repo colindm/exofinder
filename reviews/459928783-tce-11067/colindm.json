@@ -14,5 +14,8 @@
     "No quality-flagged cadences or gaps within 0.4 d of any 2-min transit; momentum dumps do not coincide.",
     "Caveats: depths in the 2-min S14/S20 odd events are individually consistent with zero (red noise 450-780 ppm); 2-min fold depth 860+-76 vs FFI-only 602+-64 ppm (2.6 sigma apart). Ground-based follow-up for a 2.2 Re candidate around an active T=10.8 K dwarf would be worthwhile."
   ],
-  "model": "claude-fable-5-1"
+  "model": "claude-fable-5-1",
+  "candidate": "459928783-tce-11067",
+  "handle": "colindm",
+  "reviewed": "2026-12-02"
 }

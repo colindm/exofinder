@@ -12,5 +12,8 @@
     "Secondary and other phases (vet.py): nothing at phase 0.5 (-117 ppm, SNR -0.5), no 2P modulation (72 vs 99 ppm control), strongest other dip SNR 4.1 at phase 0.216 with noise reaching 4.0. Gaia RUWE 1.09, ipd_multi_peak 0, no NSS: no close companion seen, though a faint bound EB is not excluded.",
     "Not checked: Gaia DR3 variability flags and VSX re-query (VizieR CfA mirror returned empty tables during this review); the pipeline's own EB/VSX match was clean."
   ],
-  "model": "claude-fable-5-1"
+  "model": "claude-fable-5-1",
+  "candidate": "62236403-tce-12534",
+  "handle": "colindm",
+  "reviewed": "2026-12-02"
 }

@@ -15,5 +15,8 @@
     "Systematics: 2.4266 d is not a TESS orbit or momentum-dump period; the dip is present in SAP and PDCSAP for 2021-2025 sectors. Stellar wave at P only 22.7 ppm (0.88x control), not a pulsation trough.",
     "Not a known TOI/CTOI/EB at this period (ExoFOP lists only TOI-741.01 at 7.577 d). Rp 0.5 Re at a = 0.0285 AU around GJ 341 is physically plausible as an inner sub-Earth in a known system."
   ],
-  "model": "claude-fable-5-1"
+  "model": "claude-fable-5-1",
+  "candidate": "359271092-tce-2427",
+  "handle": "colindm",
+  "reviewed": "2026-12-02"
 }

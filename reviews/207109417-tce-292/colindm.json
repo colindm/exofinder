@@ -15,5 +15,8 @@
     "No SIMBAD/VSX EB entry, no Gaia NSS solution, Gaia RV 15.03+-0.26 km/s single-epoch error consistent with a single star. Only literature: Hardegree-Ullman+2023 Bioverse ELT target list, nothing on variability or companions.",
     "Caveats: SNR per sector is ~12-15 so the ingress/egress shape is not resolved; an unresolved faint EB companion diluted by the K dwarf cannot be excluded from TESS alone. Needs high-resolution imaging and RVs; expected RV semi-amplitude for a 1.5 Re rocky planet at 7 h is ~3-4 m/s."
   ],
-  "model": "claude-fable-5-1"
+  "model": "claude-fable-5-1",
+  "candidate": "207109417-tce-292",
+  "handle": "colindm",
+  "reviewed": "2026-12-02"
 }

@@ -14,5 +14,8 @@
     "Ground follow-up on ExoFOP (OAA 0.4m 2020-11, 2022-01 x2; LCO 1m 2021-03, 2022-01; KeplerCam 2021-01; CMO 0.6m 2021-10): all apertures blend A and B; tentative 2-5 ppt events, one 0.4 ppt detection, one LCO run suggests B; nothing cleared or refuted. Gemini speckle 2021 and 3 TRES spectra exist.",
     "Caveats: which of A/B hosts the transit is undetermined (depth too shallow for a TESS centroid at 3 arcsec), and both RUWEs are mildly elevated; a short-period EB on a faint unresolved third star cannot be excluded from TESS alone but would need to survive the Gemini speckle limits."
   ],
-  "model": "claude-fable-5-1"
+  "model": "claude-fable-5-1",
+  "candidate": "371790428-tce-3168",
+  "handle": "colindm",
+  "reviewed": "2026-12-02"
 }

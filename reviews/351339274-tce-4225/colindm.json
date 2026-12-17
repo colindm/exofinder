@@ -15,5 +15,8 @@
     "Faint neighbours: TIC 351339268 (Tmag 17.3, 31 arcsec NW) would need a 50 percent eclipse and a 1.5 px centroid shift; TIC 351339275 (Tmag 16.2, 57 arcsec E) an 18 percent eclipse at 2.7 px. SPOC and own centroids stay within ~11 arcsec of A, so these are excluded.",
     "Caveats: SNR is marginal (MES 7.9, own SNR ~12) and the host star (A or B) is not settled; Gaia RUWE 1.37 (A) and 1.91 (B) hint at unresolved companions. The 3.7 sigma joint centroid flag plus low MES is the probable reason the TOI team passed on it."
   ],
-  "model": "claude-fable-5-1"
+  "model": "claude-fable-5-1",
+  "candidate": "351339274-tce-4225",
+  "handle": "colindm",
+  "reviewed": "2026-12-02"
 }
