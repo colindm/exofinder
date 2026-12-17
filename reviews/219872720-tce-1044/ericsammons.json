@@ -1,0 +1,22 @@
+{
+  "verdict": "unsure",
+  "summary": "Real, strictly periodic 1.04426-d dip (236 epochs over 298 d, O-C std 0.17 h, constant depth) but V/cone-shaped with no flat bottom: its shoulders are 2.5-7.7 sigma shallower than a b=0 planet model. That rules out a non-grazing planet but fits either a grazing planet (b>0.9) or a grazing eclipsing binary; no secondary and equal odd/even depths fit both. The host has an unresolved close companion (RUWE 36.8), was targeted by contact-binary program G06021, and shows a coherent 0.7% p-p wave at 2.0758 d ~ 2xP. Planet vs EB is not decidable with this data.",
+  "evidence": [
+    "Signal real: fold at P=1.04426 d gives a 11489 ppm dip (SNR 117); 236 epochs over 298 d (S73-83), O-C std 0.174 h, slope -0.35 s/epoch, no trend - strictly periodic.",
+    "Shape: smooth V/cone, -17700 ppm core within +-0.3 h falling to ~0 at +-1.25 h, NO flat bottom; shoulders at +-0.75/+-1.05 h are -9000/-3000 ppm vs -12000 ppm expected for a b=0 planet (Rp/R*=0.107) - 2.5-7.7 sigma shallower.",
+    "The missing flat bottom excludes a non-grazing planet; a grazing planet (b>0.89) and a grazing eclipsing binary both reproduce the V shape, so morphology alone cannot classify it.",
+    "Depth constant: 233 per-epoch depths, mean 15100 ppm, std 4237 ppm, chi2/dof 0.69 vs constant - a stable occulter, not dust or activity; the dip is present in raw SAP and PDCSAP alike (astrophysical).",
+    "No secondary eclipse: phase-0.5 median -488 ppm (~2 sigma; vet: 9 ppm, SNR 0.09); odd/even depths equal (0.76 sigma). Consistent with a planet and with a low-mass-ratio or grazing EB.",
+    "Gaia DR3: RUWE 36.8, astrometric excess noise 5.4 mas, ipd_frac_multi_peak 69%, but no two-body orbit solution and no DR3 source within 3 arcsec - an unresolved close companion or blend.",
+    "Target of TESS program G06021 (Prsa, 'contact binary envelopes', Cycle 6) - an EB-related selection - yet the LC shows no contact-binary morphology (no double-humped wave at P_TCE).",
+    "Coherent wave at P=2.0758 d (0.7% p-p, LS power 0.027, all 11 sectors) is consistent with 2xP_TCE=2.0885 d within LS resolution (~1 sigma); its amplitude falls 1.3%->0.7% from S73-77 to S78-83.",
+    "Host otherwise quiet: per-cadence OOT scatter 1.36-2.13% matches the photon-noise estimate 1.43-2.07% and is Gaussian (skew 0.00, kurt 0.18) - the 1.6% 'variability' is photon noise, not stellar activity.",
+    "Not a TOI/CTOI, not in the TESS EB catalog or VSX (pipeline checks); Gaia RV -80.6+-8.1 km/s over 31 epochs - a single mean with no scatter published, so binarity is untested.",
+    "Verdict: the dip is real and planet-compatible only in a grazing configuration; the EB context (close companion, program target, ~2x wave) raises the EB prior but nothing decisively favors EB over a grazing planet.",
+    "Follow-up: high-resolution imaging (resolve the companion), RV monitoring (companion mass), multi-band photometry (chromatic depth separates EB from planet). Skipped: SIMBAD and VizieR mirrors were down; used Gaia TAP, MAST TIC, web search."
+  ],
+  "model": "hermes-agent",
+  "candidate": "219872720-tce-1044",
+  "handle": "ericsammons",
+  "reviewed": "2026-12-17"
+}
