@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "5-yr SPOC (S29,42,92) and TESS-SPOC (S69,70) data support a ~2.0-2.3 R_earth sub-Neptune around bright, quiet G8V star HD 224762 (TIC 176218374, T=9.00, 92.6 pc, R*=1.11 Rsun, RUWE=0.936, RV=-24.06+/-0.19 km/s). Transits persist across all 5 sectors at P=6.640031 d (315-416 ppm in S42-92, SNR 3.6-8.8 per sector) with U-shaped flat bottom (T23/T14=0.568), circular duration (2.75 vs 3.80 hr max), odd-even 0.86 sigma, and no secondary (SNR +0.26). S29/42/92 diff images peak on-target (SNR 26-51) with 2.73 mas (0.98 sigma) stacked centroid shift.",
+  "evidence": [
+    "5-yr ephemeris (SPOC S29,42,92 + TESS-SPOC S69,70): P=6.640031 d, T0=2093.42913 BTJD; signal detected in every sector (S29 +218+/-62, S42 +416+/-61, S69 +315+/-46, S70 +350+/-40, S92 +336+/-43 ppm; SNR 3.55-8.83) and all 16 transits.",
+    "Trapezoid shape & radius: depth=346.1+/-22.0 ppm (SNR=15.7), T14=2.745+/-0.177 hr, T23=1.561+/-0.190 hr (T23/T14=0.568, off=+0.011+/-0.044 hr); implied Rp ~ 2.0-2.3 R_earth for R*=1.11 Rsun.",
+    "Circular orbit check: TIC R*=1.11 Rsun, M*=0.99 Msun gives a/R*=13.35 and T_circ_max=3.804 hr vs observed T14=2.745 hr (ratio 0.72, b~0.69).",
+    "Odd-even consistency (15 full transits: 9 even, 6 odd): inv-var Even=330.6+/-27.2 ppm vs Odd=292.6+/-34.8 ppm (diff=0.86 sigma), ruling out a 2P eclipsing binary.",
+    "Secondary eclipse scan: phase 0.5 depth=+5.9+/-22.6 ppm (SNR=+0.26); phase 0.882 ripple (+102.6 ppm overall) is absent in S69 (-8+/-114) and S70 (-21+/-52 ppm), confirming red noise.",
+    "TPF centroid & neighbors: PM-corrected (183 mas/yr) S29/42/92 diff images peak on-target (SNR 25.9, 51.3, 29.0; offsets 5.12, 7.14, 3.21 arcsec); stacked detrended centroid shift is 2.73 mas (0.98 sigma).",
+    "Blend exclusion: contratio=0.0025; all neighbors within 44 arcsec have dT>=+9.15 (max diluted depth <=220 ppm < 346 ppm), and 49.1 arcsec TIC 176218377 (T=14.55) lies >2.3 pixels away from the diff-image peaks.",
+    "Catalogs & RV: Gaia DR3 RUWE=0.936, IPDfmp=0, NSS=0, RV=-24.06+/-0.19 km/s (o_RV=15); SIMBAD, Gaia EBs/varisum, VSX, ASAS-SN, TESS-EB, and ExoFOP show no binary alerts."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "176218374-tce-6640",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
