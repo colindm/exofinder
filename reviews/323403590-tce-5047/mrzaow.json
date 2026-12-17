@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "TIC 323403590 (HD 211319 / CzeV4336, A0 GDOR pulsator, RUWE=8.516) is a false-positive eccentric eclipsing binary (likely blended on its 5.37 arcsec bound YSO companion TIC 323400448). Pre-whitening 25 pulsation modes (dominant P=0.3998 d at 3700 ppm) across 9 SPOC sectors (S17-S86) boosts transit SNR to 366 (3586+/-13 ppm primary, P=5.046800 d, T0=1766.5115 BTJD, odd/even 0.68 sigma) and reveals a 34.9-sigma flat-bottomed secondary eclipse at phase 0.5331 (359.1+/-10.3 ppm, T14=5.90 h vs 4.54 h). TPF difference centroids point toward TIC 323400448 (PA~226 vs 227.9 deg) in 6/7 sectors.",
+  "evidence": [
+    "TIC 323403590 (HD 211319, Tmag=8.069, Teff=9121 K, R=3.37 Rsun, M=2.31 Msun, d=344 pc, RUWE=8.516) is VSX GDOR variable CzeV4336 (P=0.3998 d). Bound YSO companion TIC 323400448 (Tmag=12.518, dT=+4.449, Plx=2.670 mas, max diluted depth 1.66%) lies at 5.37 arcsec (PA=227.9 deg).",
+    "25-mode pulsation pre-whitening across 9 SPOC 120s sectors (S17-S86, 136528 cadences) drops OOT scatter from ~3300 to 534.3 ppm, recovers all 41 individual transits at SNR 25-86 (O-C std=1.0 min), and refines ephemeris to P=5.046800 d, T0=1766.51151 BTJD.",
+    "Pre-whitened primary fold yields core depth 3174.7+/-8.7 ppm (SNR=366.1) and trapezoid depth 3586.1+/-13.3 ppm, T14=4.535+/-0.016 h, T23=1.698+/-0.018 h (T23/T14=0.374); odd/even depths agree within 0.68 sigma (3169+/-12 vs 3181+/-12 ppm).",
+    "Pre-whitened fold uncovers a 34.9-sigma flat-bottomed eccentric secondary eclipse at phase 0.5331: depth=359.1+/-10.3 ppm (2.3x max Ag=1 reflected limit of 154 ppm on TIC 323403590), T14=5.902+/-0.150 h (> primary T14=4.535 h), T23=3.427+/-0.157 h.",
+    "Locally-detrended TPF difference images across 7 sectors (S17/S18/S57/S58/S77/S84/S86) point consistently along PA=198.4-247.4 deg (mean 226 deg vs PA=227.9 deg for TIC 323400448), sitting closer to TIC 323400448 (1.58-5.21 arcsec) than TIC 323403590 (3.98-10.51 arcsec) in 6/7 sectors.",
+    "Diluted by TIC 323403590 (1.66% flux fraction), the 3586 ppm primary and 359 ppm secondary eclipses correspond to ~21.6% primary and ~2.2% secondary eclipses on the 5.37 arcsec companion TIC 323400448, confirming a blended eccentric EB."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "323403590-tce-5047",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
