@@ -200,7 +200,9 @@ const score = (c) => { // best first: standing, then net planet-like votes, then
   const rs = c.reviews ?? [], n = (v) => rs.filter((r) => r.verdict === v).length;
   return RANK[standing(c)] * 1e6 + (n("planet-like") - n("false-positive") + 10) * 1e4 + rs.length * 1e2 + Math.min(c.vet.snr ?? 0, 99);
 };
-const val = (c, k) => (k === "score" ? score(c) : k === "depth" ? c.vet.depth_ppm ?? -Infinity : k === "distance" ? c.vet.distance_pc ?? Infinity : k === "snr" ? c.vet.snr ?? -Infinity : k === "status" ? (c.reason ?? c.status) : c[k]);
+// newest review date (ISO yyyy-mm-dd, so string order is date order); "" when a signal has no reviews yet
+const lastReview = (c) => (c.reviews ?? []).reduce((m, r) => (r.reviewed > m ? r.reviewed : m), "");
+const val = (c, k) => (k === "score" ? score(c) : k === "depth" ? c.vet.depth_ppm ?? -Infinity : k === "distance" ? c.vet.distance_pc ?? Infinity : k === "snr" ? c.vet.snr ?? -Infinity : k === "status" ? (c.reason ?? c.status) : k === "last_review" ? lastReview(c) : c[k]);
 
 function SignalTable({ id, title, intro, items, error, dateKey, filters, empty, className = "", sortKey }) {
   const [sort, setSort] = useState({ k: sortKey ?? dateKey, dir: -1 });
@@ -216,6 +218,7 @@ function SignalTable({ id, title, intro, items, error, dateKey, filters, empty, 
     ["status", dateKey === "checked" ? "Why not" : "Reviews"],
     ["handle", "By"],
     [dateKey, dateKey === "checked" ? "Checked" : "Accepted"],
+    ["last_review", "Last Reviewed"],
   ];
   const all = items ?? [];
   const rows = useMemo(() => {
@@ -307,6 +310,7 @@ function SignalTable({ id, title, intro, items, error, dateKey, filters, empty, 
                 </td>
                 <td className={`${td} max-sm:order-3 max-sm:truncate max-sm:text-right`}>@{c.handle}</td>
                 <td className={`${td} max-sm:order-1 max-sm:text-right max-sm:text-sm max-sm:text-muted`}>{c[dateKey]}</td>
+                <td className={`${td} max-sm:order-5 max-sm:col-span-3 max-sm:text-sm max-sm:text-muted`}>{sm("Last Reviewed ")}{lastReview(c) || "–"}</td>
               </tr>
             ))}
           </tbody>
