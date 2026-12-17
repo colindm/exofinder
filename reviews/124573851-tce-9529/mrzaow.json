@@ -1,0 +1,16 @@
+{
+  "verdict": "planet-like",
+  "summary": "Strong 9.529 d transiting sub-Neptune candidate (2.2 R_earth) around TOI-669 (G4V, R*=0.99 Rsun, RUWE=0.934), distinct from confirmed inner planet TOI-669 b (P=3.945 d). Consistently detected in all 4 SPOC sectors (10/10 transits, SNR 16.34; SNR 12.10 after masking TOI-669 b) with U-shaped profile, duration 0.76x circular max, no odd/even or secondary eclipse, no nearby star capable of causing the dip, and TPF difference centroids on target. ExoFOP TOI table query timed out at 20s.",
+  "evidence": [
+    "Signal & ephemeris: SPOC S9/35/62/89 detect 10/10 clean transits at P=9.52925 d (refined 9.52930 d), depth 428.6 ppm (vet SNR 16.34); masking known TOI-669 b (P=3.94515 d) yields 454.1 +/- 37.5 ppm (SNR 12.10, N_in=854).",
+    "Sector consistency: S9=356+/-84 ppm (4.2 sigma), S35=343+/-67 ppm (5.1 sigma), S62=469+/-69 ppm (6.8 sigma), S89=441+/-83 ppm (5.3 sigma); all 10 individual transits are positive (+187 to +850 ppm).",
+    "Transit shape & duration: Implied Rp=2.2 R_earth; duration 2.889 hr is 0.76x circular max (3.812 hr, a/R*=19.1); U-shaped profile (refined core 491 ppm, wings 396 ppm, wing/core=0.81).",
+    "EB & variability checks: Odd/even diff +1.28 sigma (461 vs 363 ppm); phase-0.5 secondary -13+/-43 ppm (-0.31 sigma); max out-of-transit dip 4.60 sigma vs 3.62 sigma brightening; 1P/P2/2P OOT harmonics <4 ppm; no VSX/ASAS-SN/TESS-EB match.",
+    "Catalog & neighbors: TIC 124573851 (Tmag=10.18, d=142.9 pc) has Gaia DR3 RUWE=0.934, IPDfmp=0, NSS=0, contratio=0.0041; nearest neighbor TIC 841755113 (7.7\", T=19.81) would need a 306% eclipse depth.",
+    "TPF centroid: Per-transit difference images (TOI-669 b masked, PM-corrected) peak on target pixel (5,5) in all 4 sectors with offsets 5.85-8.73\" (median 6.87\", vet 7.1\" at 1.5 sigma), excluding >43\" neighbors."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "124573851-tce-9529",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
