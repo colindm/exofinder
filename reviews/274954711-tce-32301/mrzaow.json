@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "Multi-sector TESS and TPF analysis shows 274954711-tce-32301 is a blended background eclipsing binary in the E/SE (near TIC 274954710, 17.6\" E, Tmag 16.0). Masking a separate 54\" SE EB (SPOC DV TCE-01 at P=1.53484 d, 32.6 sig) across 10 TESS-SPOC sectors (S18-S86) refines this signal to P=32.322087 d (412+/-28 ppm, SNR 15.0) and reveals a 10.14-sigma secondary eclipse at phase 0.5 (306+/-30 ppm, 6 events, P_half=16.161 d). P1-masked TPF centroids shift 8.9-11.1\" SE (3.6-3.8 sigma; vet.py 14.1\"), while TIC 274954710 shows 1792+/-597 ppm vs 511 ppm on the target core.",
+  "evidence": [
+    "Refined 10-sector TESS-SPOC (S18-S86, masking TCE-01 P=1.53484 d): P=32.322087 d, T0=1804.78588 BTJD gives primary depth 412.3+/-27.5 ppm (SNR 15.01, 9 events 219-710 ppm); nominal P=32.3009 d missed 2022-2024 transits by ~1 day.",
+    "Phase 0.5 secondary eclipse: 306.1+/-30.2 ppm (SNR 10.14) across 6 clean events (S19/52/58/59/78/85, SNR 2.0-5.5), T14=5.05 hr, depth 350 ppm (implied albedo >1300); at P/2=16.16104 d, combined SNR=17.13 (348+/-20 ppm).",
+    "TPF centroid offsets (with P=1.53484 d masked): 3x3 diff-image 8.91+/-2.46\" (3.62 sigma, PA 126.0d SE; 7.64+/-2.24\", 3.41 sigma using P/2); 2D PSF 11.12+/-2.91\" (3.83 sigma, PA 144.7d); vet.py 14.1\" (2.7 sigma).",
+    "SPOC DV XML (s0014-s0026 TCE-02): Sec 25 off by 20.12+/-1.44\" (14.0 sigma, PA 126d SE), Sec 19 11.91+/-1.53\" (7.8 sigma), Sec 18 75.38\" (hit by TCE-01 at -5.6 hr); 2/4 good metrics.",
+    "Regional TPF photometry (P1 masked): TIC 274954710 (17.6\" E, Tmag 16.00, req depth 8.2%) shows +1792+/-597 ppm (SNR 3.00, >1100 ppm in all 4 sectors), vs Core 2x2 +511+/-191 ppm (S25 +89 ppm) and NW -308+/-426 ppm.",
+    "Catalogs: TIC 274954711 (Tmag 9.83) has Gaia DR3 RUWE=1.787 and ipd_frac_multi_peak=63% (close visual binary); no Gaia NSS/EB, VSX, ASAS-SN, or TESS-EB catalog entry."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "274954711-tce-32301",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
