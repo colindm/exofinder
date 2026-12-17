@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "TIC 357685774 (Teff=6872 K, 1.78 Rsun, logg=4.11) is a multi-periodic Gamma Doradus pulsator whose 0.683575d oscillation trough produced this 51 ppm TCE. Raw PDCSAP Lomb-Scargle peaks at P=0.6834d (140 ppm), 0.7100d (135 ppm), 1.129d (106 ppm), and 0.6381d (91 ppm). Folding at P=0.683575d shows a continuous sinusoid with a +104.3 +/- 3.9 ppm brightening at phase 0.500 (SNR -26.43). Subtracting the 24-sector 1f wave (amp 130.9 ppm) drops the dip from 119.7 to +6.2 +/- 3.8 ppm (SNR 1.64), and 1f+2f+3f leaves +2.7 +/- 3.8 ppm (SNR 0.72).",
+  "evidence": [
+    "Gamma Doradus F-star host: TIC 357685774 has Teff=6872 K, R*=1.776 Rsun, M*=1.491 Msun, logg=4.11, d=286.2 pc, Gaia DR3 RUWE=0.992; raw PDCSAP Lomb-Scargle (S14-S16) shows multi-periodic modes at 0.6834d (140.3 ppm), 0.7100d (135.3 ppm), 1.1290d (105.5 ppm), and 0.6381d (91.3 ppm).",
+    "Sinusoidal phase curve across 24 SPOC sectors (731 epochs): phase 0.00 trough (-102 to -127 ppm) is mirrored by a smooth brightening crest at phase 0.500 (-104.3 +/- 3.9 ppm depth, i.e. +104.3 ppm flux, SNR -26.43; vet.py -46.0 ppm at SNR -12.4).",
+    "Fourier subtraction eliminates the dip: fitting 24-sector harmonics at P=0.683575d yields 1f amp=130.9 ppm (2f=6.6 ppm, 3f=4.7 ppm); removing 1f drops |dt|<1.40h depth from +119.7 ppm to +6.2 +/- 3.8 ppm (SNR 1.64), and 1f+2f+3f leaves +2.7 +/- 3.8 ppm (SNR 0.72).",
+    "No residual box transit: after 1f+2f+3f subtraction, 30-min binned residuals across [-1.5h, +1.5h] are +9.8, -18.6, +2.1, -6.0, +1.6, +7.8 ppm, indistinguishable from out-of-transit noise.",
+    "vet.py wave & red-noise flags: vet.py measured a 247.9 ppm peak-to-peak / 0.97 coherent wave at P (2.1x control periods) and out-of-phase brightening SNR 12.59 vs transit SNR 13.48; 2.80h duration matches half a cosine cycle rather than a detached transit.",
+    "Catalogs & neighbors: Gaia DR3 NSS=0, IPDfmp=0; CfA SIMBAD/VizieR DR3-Var/VSX/ASAS-SN list no EB flags; ExoFOP has no TOIs/CTOIs; stacked LC centroid shift is 0.003 +/- 0.003 arcsec (on-target pulsation)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "357685774-tce-684",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
