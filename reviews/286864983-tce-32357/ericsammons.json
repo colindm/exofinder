@@ -1,0 +1,22 @@
+{
+  "verdict": "false-positive",
+  "reason": "other",
+  "summary": "The TCE is a 23:1 period alias of TOI-772.02, the known 744.2-d transiting companion of this star (TIC 286864983 = TOI-772, which also hosts the 11.016-d planet TOI-772.01 b; Nabbie et al. 2026, arXiv:2606.17218). The two significant TCE events fall within 3-6 min of TOI-772.02's catalogued transit times and show the predicted ~10-20 h widths; the third event has no significant dip. The star's 2-3.5% quasi-periodic variability inflates depths and produces transit-mimicking troughs. No new planet at 32.36 d.",
+  "evidence": [
+    "Identity: TIC 286864983 = TOI-772, known multi-planet system: TOI-772.01 b (P=11.0163419 d, Rp/R*=0.078, b=0.49) and TOI-772.02 (P=744.20081 d, T0=BJD 2459313.64135, Rp/R*=0.061, b=0.66) - Nabbie et al. 2026 (arXiv:2606.17218).",
+    "Period alias: TCE epochs n=22/45 (BTJD 2313.640/3057.846) match TOI-772.02 transits k=0/1 (2313.641/3057.842) within 3/6 min; P_TCE=32.3568 d equals 744.20081/23 within 21 s; ephemerides agree at all 5 check points (3-22 min).",
+    "Event shapes: S37 shows a broad ~10-15 h depression centered on the 744-d epoch (504 cadences below local baseline-3sigma within +-12 h); S64 a ~15-20 h depression centered on its epoch - consistent with the predicted ~10.6 h transit of a 744-d orbit (a=1.53 AU, b=0.66).",
+    "Third event n=67 (BTJD 3769.696, S90): no significant dip - 0 cadences below local baseline-3sigma; the earlier 1167 ppm was a window artifact. The true k=2 transit is at 3802.04 (TCE n=68), outside our sector coverage.",
+    "Known planet b confirmed in data: fold at P=11.0163419/T0=BTJD 1575.94471 shows a 3831 ppm dip in a +-5.3 h window (expected 6100 ppm diluted by window); S37 also shows its narrow transit ~10 h after the 744-d event.",
+    "Depth inflation: measured 4681/8602 ppm at n=22/45 vs 3720 ppm expected from Rp/R*=0.061; the excess is the star's own variability, which reaches 2-3.5% p-p.",
+    "Stellar variability: sawtooth waves, quasi-period ~7.2 d (per-sector LS: S64/90/101 7.17-7.32 d; S10/37 3.5 d harmonic), p-p 2-3.5%, SAP rms 4.4-7.9 mmag; full-baseline LS power at 32.36 d is at the noise floor (max 0.02).",
+    "Literature: this star is a flagged example of 'dubious rotation periods... multiple periodicities that cannot be clearly diagnosed' in the ApJS TESS rotation survey (doi:10.3847/1538-4365/aba73f).",
+    "No secondary eclipse: vet's phase-0.508 dip (1081 ppm) is a variability trough; with only 3 epochs, phase-fold features are unreliable.",
+    "Blend excluded: nearest bright neighbor TIC 951863424 at 2.5\", dT=+5.84 mag (SOAR-resolved binary companion) is only 0.46% of aperture flux - cannot produce 0.5-0.9% dips; vet centroid on primary (1.2\", 1.2 sigma).",
+    "Skipped: SIMBAD (CfA mirror timeout/503) and Gaia archive TAP (503/404) unreachable; used MAST TIC (Gaia DR3 cross-ID, parallax 7.36 mas, d=136 pc) and literature instead. ASAS-SN/VSX not queried (catalog mirrors down); pipeline already rejects cataloged EBs."
+  ],
+  "model": "hermes-agent",
+  "candidate": "286864983-tce-32357",
+  "handle": "ericsammons",
+  "reviewed": "2026-12-17"
+}
