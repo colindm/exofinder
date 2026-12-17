@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "TIC 286864983 (TOI-772) is a K-dwarf (0.82 Rsun, 5106 K, 135.4 pc) hosting three TESS PCs (.01/.02/.03); this TCE matches TOI-772.02. Masking TOI-772.01 (11.016d) and .03 (2.791d) removes vet.py artifacts: odd/even depths match at 0.51 sigma (4156 vs 4294 ppm), the apparent phase-0.508 dip is TOI-772.01 transit #230 (BTJD 4109.704), and clean phase-0.50 depth is -204 +/- 91 ppm. Both odd and even epochs appear across S37/S64/S90 plus S101 SAP. TPF centroids sit within 0.9-1.3 arcsec; the bound 2.35 arcsec companion (dI=5.8) cannot explain a ~4300-4600 ppm depth.",
+  "evidence": [
+    "Multi-planet host TIC 286864983 (TOI-772): ExoFOP lists PCs TOI-772.01 (P=11.0163d, 6919 ppm), TOI-772.02 (P=32.3569d, this TCE), and TOI-772.03 (P=2.7912d, 877 ppm); 11 CORALIE RVs note a young active star.",
+    "Transit consistency across 4 epochs: S37 k=22 (4589 +/- 269 ppm PDCSAP), S64 k=45 (4815 +/- 257 ppm), S90 k=67 (4688 +/- 224 ppm), plus S101 k=78 at BTJD 4125.620 in SAP (q=4096 straylight); rules out 2P=64.71d.",
+    "Clean odd/even & secondary (masking TOI-772.01/.03): odd 4155.8 +/- 157.0 ppm vs even 4293.5 +/- 222.1 ppm (0.51 sigma); phase-0.500 depth -203.9 +/- 91.3 ppm (rules out P/2=16.18d); vet.py 0.508 dip is TOI-772.01 at BTJD 4109.704.",
+    "Transit shape & duration: flat-bottomed U-shape (core |dt|<0.97h 4246 ppm, wing 1.10-1.85h 3718 ppm, wing/core=0.876); duration 4.409h is 0.884x the circular b=0 limit (4.988h, a/R*=49.56), yielding Rp~5.7 Re.",
+    "TPF difference-image centroids sit on target: Diff-OOT offsets 0.97 arcsec (S37), 0.88 arcsec (S64), 1.26 arcsec (S90), flux-weighted shifts <=0.02 arcsec; rules out field neighbors >=17 arcsec (all require >=98% true depth).",
+    "Bound Gaia DR3 companion 3502914273659237504 (TIC 951863424) at 2.35 arcsec (plx 7.44 mas, pm -29.2/-10.5 mas/yr): SOAR dI=5.8 mag and TIC dT=5.836 mag limit a 100% eclipse to <=4609 ppm diluted, physically unable to cause a ~4500 ppm flat transit.",
+    "Gaia DR3 RUWE=1.739 (NSS=0, IPDfmp=0) for TIC 286864983; Gemini Zorro speckle (d832=6.65 mag at 0.5 arcsec) and Keck NIRC2 AO (dKp=7.3 mag at 0.5 arcsec) detect no additional companion inside 2.3 arcsec; VizieR VSX/ASAS-SN/DR3-Var empty.",
+    "All checks run (MAST TIC, CfA SIMBAD & VizieR Gaia DR3/NSS/Var/VSX/ASAS-SN, ExoFOP, SPOC S10/37/64/90/101 LC & TPF); S64 dip near BTJD 3054.8 is a PDCSAP pre-gap Earthshine ramp at the mid-sector downlink."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "286864983-tce-32357",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
