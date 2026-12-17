@@ -1,0 +1,19 @@
+{
+  "verdict": "planet-like",
+  "summary": "SPOC S82 (120s) and 5-yr QLP (S14,15,41,55,82) support a hot Jupiter around TIC 224628169 (R*=1.93 Rsun, Teff=6152 K). Transits persist over 2019-2024 at P=3.712287 d with flat U-shape (T23/T14=0.70), circular duration (4.76-5.04 hr vs 4.91 hr max), no odd-even offset (1.13 sigma SPOC; 1.50 sigma QLP), and no secondary (SNR -0.55). TPF centroid sits on-target (1.56 arcsec, 0.37 sigma). Caveat: Gaia resolves a 0.71 arcsec companion TIC 512366846 (dT=+2.56, RUWE=1.57, IPDfmp=65), though shape/duration disfavor it; RV/AO follow-up needed. (Gaia TAP HTTP 400; CfA VizieR DR3 ok.)",
+  "evidence": [
+    "5-yr QLP ephemeris (S14, S15, S41, S55, S82; 26 full transits): P=3.7122869+/-0.0000096 d, T0=3535.69801+/-0.00229 BTJD, consistent depths across all 5 sectors (5587-7248 ppm).",
+    "SPOC S82 trapezoid fit: depth=6161+/-312 ppm (PDCSAP, CROWDSAP=0.7269), T14=4.761+/-0.212 hr, T23=3.314+/-0.225 hr, T23/T14=0.696; 5-yr QLP stack gives depth=7016+/-295 ppm, T14=5.045+/-0.188 hr, T23/T14=0.709.",
+    "Flatness and symmetry (SPOC S82): inner |dt|<=0.65 hr depth 6201+/-468 ppm vs outer 0.65-1.30 hr 6543+/-454 ppm (ratio 1.06); ingress -3091+/-515 ppm vs egress -3569+/-464 ppm (0.69 sigma diff).",
+    "Duration vs stellar density: TIC R*=1.93 Rsun, M*=1.37 Msun gives a/R*=5.81 and circular central transit T_circ_max=4.910 hr vs observed 4.76-5.04 hr (ratio 0.97-1.03); implied Rp ~ 15.2-16.5 R_earth (1.36-1.47 R_Jup).",
+    "Odd-even consistency: SPOC S82 Even=6269+/-390 ppm vs Odd=5522+/-536 ppm (1.13 sigma); 5-yr QLP 16 even=6561+/-260 ppm vs 10 odd=5936+/-327 ppm (1.50 sigma inv-var; 0.86 sigma unweighted).",
+    "Secondary eclipse and phase curve: 5-yr QLP phase 0.5 depth=-148+/-270 ppm (SNR=-0.55); all-phase scan 0.08-0.92 max dip SNR=+1.53 at phase 0.180; SPOC S82 OOT harmonics <= 169 ppm.",
+    "SPOC S82 TPF difference image: peak SNR=8.2 at target pixel (6,6); diff centroid offset 1.56 arcsec (0.37 sigma) from target WCS; detrended in-transit centroid shift 4.57 mas (1.71 sigma), ruling out >=7.5 arcsec field blends.",
+    "Catalogs: CfA SIMBAD, Gaia DR3 NSS/veb/varisum, VSX, ASAS-SN, TESS-EB, and ExoFOP show no binary or variable alerts. Gaia DR3 gives Teff=6152 K, logg=4.00, Dist=989 pc, RV=13.87+/-7.54 km/s (n_RV=2, o_RV=4).",
+    "0.71 arcsec companion TIC 512366846 (G=16.07, dT=+2.56, contratio=0.095) drives RUWE=1.57 and IPDfmp=65 on TIC 224628169. Hosting the dip on it needs ~6.5-7.5% undiluted depth (k>=0.265), disfavored by T23/T14=0.70 (k<=0.18) and bound K2V duration (~3.0 hr)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "224628169-tce-3714",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
