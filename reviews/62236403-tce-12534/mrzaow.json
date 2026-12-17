@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "5-yr SPOC (S15,16,82,83), TESS-SPOC (S55), and QLP (S56) data support a ~1.6-2.0 R_earth super-Earth around M3.2V dwarf TIC 62236403 (51.7 pc, R*=0.31 Rsun, Teff=3443 K, RUWE=1.093, RV=-34.01 km/s). Transits persist over 2019-2024 at P=12.53425 d (including S55 at 3.7-6.2 sigma and S56 at 2.5 sigma) with odd-even 0.26 sigma, no secondary (SNR -0.17), and rounded U-shape (T23/T14=0.460). Despite dense Cygnus crowding (contratio=0.255), PM-corrected TPF diff images sit on-target (3.0-7.2 arcsec, <=1.66 sigma) with 5.47 mas (1.66 sigma) stacked centroid shift.",
+  "evidence": [
+    "5-yr ephemeris (S15,55,56,82,83): P=12.534250 d, T0=1713.23060 BTJD. Transits appear in S15 (+2334, +3879 ppm), TESS-SPOC S55 (+3356+/-915, +5005+/-805 ppm; SNR 3.7, 6.2), QLP S56 (+2060+/-825 ppm, SNR 2.5), S82 (+5405, +2492 ppm), and S83 Ep149 (+2598+/-934 ppm, SNR 2.8).",
+    "Odd-even consistency (8 full SPOC + TESS-SPOC transits): inv-var Even=3294+/-444 ppm vs Odd=3131+/-439 ppm (diff=0.26 sigma), ruling out a 2P eclipsing binary.",
+    "Trapezoid shape & radius: depth=3495+/-442 ppm, T14=2.839+/-0.365 hr, T23=1.307+/-0.410 hr (T23/T14=0.460, off=+0.075+/-0.090 hr); implied Rp ~ 1.6-2.0 R_earth for R*=0.31 Rsun.",
+    "Duration vs density: TIC R*=0.31 Rsun, M*=0.29 Msun gives a/R*=48.49 and T_circ_max=1.975 hr vs observed 2.58-2.84 hr (ratio 1.30-1.44, compatible with moderate eccentricity e ~ 0.3).",
+    "Secondary eclipse & activity: phase 0.5 depth=-55+/-324 ppm (SNR=-0.17); all-phase scan 0.05-0.95 max dip SNR=+3.08 at phase 0.214 (below vet.py noise floor 3.99); VSX ROT / Gaia VARIABLE (dG=0.028 mag).",
+    "TPF centroid & Cygnus neighbors: PM-corrected (165 mas/yr) 3x3 diff-image offsets are 3.00 arcsec (0.67 sigma, S15), 7.16 arcsec (1.66 sigma, S82), and 3.67 arcsec (0.57 sigma, S83); stacked detrended centroid shift is 5.47 mas (1.66 sigma).",
+    "Blend exclusion: resolved Cygnus neighbors >=7.1 arcsec (TIC 62236408 T=17.80, TIC 62236398 T=17.42, TIC 62236416 T=14.42, TIC 62236433 T=13.77) would induce 16-72 mas centroid shifts, excluded by our 5.47 mas measurement.",
+    "Catalogs & RV: Gaia DR3 RUWE=1.093, IPDfmp=0, NSS=0; SIMBAD RV=-34.012+/-0.014 km/s; Gaia EBs, ASAS-SN, TESS-EB, and ExoFOP have no binary alerts."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "62236403-tce-12534",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
