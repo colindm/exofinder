@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "Multi-epoch SPOC 120s data (S1,28,68,95,106; 2018-2026) support a ~1 R_earth planet around nearby M dwarf TIC 61710094 (24.1 pc, R*=0.35 Rsun, Teff=3327 K). Transits persist over 8 yr along a linear ephemeris (P=1.8389594 d) with consistent depths (735-944 ppm) despite 2.1 arcsec of proper motion, matching circular duration (1.16 vs 1.13 hr max), no secondary (SNR -1.66), and stable Gaia RV (-15.57+/-0.40 km/s, o_RV=31). Stacked 5-sector centroids (2.30 mas, 1.11 sigma) rule out >=10 arcsec blends. Mild 2.12 sigma odd-even offset (driven by S28; S68/95/106 <0.7 sigma) warrants follow-up.",
+  "evidence": [
+    "8-yr SPOC linear ephemeris (S1, S28, S68, S95, S106): P=1.83895940+/-0.00000132 d, T0=1326.23930+/-0.00133 BTJD, O-C <= 7.1 min, consistent per-sector depths (944, 883, 735, 774, 876 ppm; SNR 5.7-7.8 each).",
+    "Stacked trapezoid fit: depth=897+/-67 ppm, T14=1.160+/-0.084 hr, T23=0.517+/-0.097 hr (T23/T14=0.446); 9-min binned profile is symmetric (-574/-689/-927/-1041/-926/-578 ppm). Implied Rp ~ 0.9-1.1 R_earth.",
+    "Circular orbit check: TIC R*=0.35 Rsun, M*=0.33 Msun gives a/R*=12.47 and T_circ_max=1.128 hr vs observed T14=1.160 hr (ratio 1.03).",
+    "Odd-even check (54 full transits): inv-var Even=652.8+/-78.3 ppm vs Odd=883.0+/-75.5 ppm (2.12 sigma; unweighted 2.30 sigma). S68/S95/S106 agree within 0.27-0.65 sigma; offset is driven by S28 (3.62 sigma) and S1 (1.90 sigma).",
+    "Secondary eclipse and variability: phase 0.5 depth=-78.1+/-47.0 ppm (SNR=-1.66); all-phase scan 0.05-0.95 strongest dip +136 ppm at phase 0.520 (SNR=+2.47); OOT rotation 5.4-12.0 d (100-933 ppm), 2P mod 41.8 ppm (<71.5 ppm noise).",
+    "Stacked 5-sector TPF detrended centroid shift: dcol=-1.55+/-1.81 mas, drow=-1.70+/-2.41 mas, total=2.30 mas (1.11 sigma); rules out TIC 2028139237 (T=17.15, ~16 arcsec away, which requires ~23% eclipse and >=13 mas shift).",
+    "Proper motion & Gaia DR3: pm=263 mas/yr moves target 2.1 arcsec from S1 to S106 at constant depth, ruling out a stationary background EB. RV=-15.57+/-0.40 km/s (o_RV=31), RUWE=1.346, IPDfmp=4, NSS=0; SIMBAD/VSX/ASAS-SN/TESS-EB/ExoFOP clean."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "61710094-tce-1839",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
