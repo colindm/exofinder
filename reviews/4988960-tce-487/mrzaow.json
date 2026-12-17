@@ -1,0 +1,16 @@
+{
+  "verdict": "planet-like",
+  "summary": "TIC 4988960 (Wolf 332, single M3V at d=39.26 pc, R=0.460 Rsun, RUWE=1.174, CROWDSAP=0.93-0.94) hosts a coherent ultra-short-period (P=0.4866070 d, T0=1870.80192 BTJD) Earth-sized transit signal across SPOC S21 and S48 (SNR=10.27; S48 20s cadence 506+/-63 ppm, 8.0 sigma). Stacked transits are U-shaped (depth 561+/-65 ppm, Rp~1.1-1.2 R_Earth, T23/T14=0.613, T14=0.762 h vs circular T_max=0.872 h), with odd/even difference 0.50 sigma, no secondary (-11+/-53 ppm), MOM_CENTR=0.01 arcsec, and TPF diff peaks on target (S48 diff-OOT=2.06 arcsec), excluding TIC 4988957 at 46.2 arcsec.",
+  "evidence": [
+    "MAST TIC/Gaia DR3/SIMBAD: TIC 4988960 (Wolf 332, M3V, Tmag=11.125, Teff=3492 K, R=0.460 Rsun, M=0.457 Msun, rho=6.62 g/cm3, d=39.26 pc) is single (RUWE=1.174, IPDfmp=0, RV=-29.82+/-0.50 km/s). VizieR Gaia NSS/EB, Kostov+25, Prsa+22, and ASAS-SN return 0 rows; VSX lists ROT.",
+    "Only 1 neighbor within 60 arcsec: TIC 4988957 at 46.18 arcsec (Tmag=11.442, dT=+0.317, CROWDSAP=0.940 in S21 / 0.927 in S48). Excluded by S21/S48 TPF diff-images (37.0 and 46.6 arcsec from TIC 4988957) and MOM_CENTR=0.01+/-0.01 arcsec.",
+    "SPOC 120s LCs (S21 & S48, 32694 cadences, 92-93 transits over 740 d) yield refined P=0.4866070 d (combined SNR=10.27; S21 dt0=-0.05h at SNR=7.41, S48 dt0=0.00h at SNR=7.80). S48 20s cadence confirms core depth 506.3+/-63.3 ppm (8.0 sigma).",
+    "Combined 120s fold gives core depth 465.9+/-74.6 ppm, full depth 474.6+/-50.6 ppm (core/full=0.982), and flat-bottomed U-shaped trapezoid depth 560.6+/-64.9 ppm (Rp~1.18 R_Earth), T14=0.762+/-0.080 h (0.87x circular T_max=0.872 h at a/R*=4.36), T23/T14=0.613.",
+    "Odd/even depths match within 0.50 sigma (503+/-106 vs 429+/-105 ppm); phase-0.5 depth is -11.4+/-52.5 ppm (SNR=-0.22); strongest OOT dip is SNR=2.66 at phase 0.140; raw OOT 1P/2P harmonics are 38.0/9.1 ppm.",
+    "Locally-detrended TPF diff-images peak on the exact target pixel in both S21 (max_pix=(4,5) vs target (4.50,4.49), SNR=2.3) and S48 (max_pix=(5,4) vs target (5.18,4.12), SNR=3.5, diff-OOT=2.06\", diff-Target=4.31\")."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "4988960-tce-487",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
