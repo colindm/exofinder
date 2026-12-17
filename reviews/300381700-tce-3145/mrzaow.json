@@ -1,0 +1,16 @@
+{
+  "verdict": "planet-like",
+  "summary": "Strong 3.14524 d Neptune-sized (4.65-5.0 R_earth) candidate around TIC 300381700 (TOI-7387; Teff=5999 K, R*=1.41 Rsun, RUWE=1.195), distinct from the P1=9.0870 d (4739 ppm) signal recovered in the same light curve. After masking P1 (which collided with Epoch 91), P2 is detected at SNR 21.05 (911.4 +/- 43.3 ppm) across all 9 SPOC sectors (4.6-9.2 sigma each) with symmetric profile, duration 1.04-1.08x circular max, no odd/even or secondary eclipse, flat OOT baseline, and 8/9-sector centroids on target (1.76 +/- 1.14\" Bryson, 2.15 +/- 1.62\" diff-img). ExoFOP TOI query timed out at 20s.",
+  "evidence": [
+    "Multi-signal separation: Independent BLS recovers P1=9.0870 d (core 4739 ppm, likely TOI-7387.01) colliding with Epoch 91; masking P1 yields clean P2=3.14524 d depth 911.4 +/- 43.3 ppm (emp SNR 21.05, N_in=8107; vet 1047.9 ppm, SNR 36.78).",
+    "Sector consistency: Clean P2 is detected in all 9 SPOC sectors (S87-89, S93-98) at +596 to +1223 ppm (4.63-9.15 sigma each); 69/72 individual transits positive (median 886.4 ppm).",
+    "Transit shape & duration: Implied Rp=4.65-5.0 R_earth; duration 3.916 hr is 1.04-1.08x circular max (3.634 hr at a/R*=6.61); symmetric ingress/egress (925 vs 897 ppm, wing/core=0.53).",
+    "EB & variability checks: Clean odd/even diff +0.96 sigma (954 vs 870 ppm); phase-0.5 secondary -98 +/- 43 ppm (-2.27 sigma); max OOT dip 3.82 sigma vs 2.52 sigma brightening; 1P/P2/2P harmonics <=16.8 ppm; no VSX/ASAS-SN/TESS-EB match.",
+    "Catalog & neighbors: TIC 300381700 (Tmag=12.43, d=597.5 pc) has Gaia DR3 RUWE=1.195, IPDfmp=0, NSS=0, contratio=0.0715; nearest neighbor TIC 765006992 (16.4\", T=20.53) needs 181% depth; bright neighbor TIC 300381697 (T=14.04) is 33.5\" away.",
+    "TPF centroid: Masking P1 reduces Bryson centroid offset from vet's 6.0\" (3 sectors) to 1.76 +/- 1.14\" (1.54 sigma, 8 sectors), and 9-sector vector diff-img centroid is 2.15 +/- 1.62\" (1.33 sigma), >19 sigma from TIC 300381697."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "300381700-tce-3145",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
