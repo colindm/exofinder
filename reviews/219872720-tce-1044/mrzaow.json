@@ -1,0 +1,18 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "TIC 219872720 (219872720-tce-1044) is an eclipsing binary in a Gaia-resolved close multiple system. It is published as a validated EB in Kostov+2025 (J/ApJS/279/50, P=1.044349 d, depth=16 ppt). Gaia DR3 shows RUWE=36.812, IPDfmp=69%, IPDgofha=0.232, and RV=-80.63+/-8.05 km/s. SPOC S73-S83 light curves show V-shaped 1.94% eclipses (T14=2.304 h, T23/T14=0.218) localized on TIC 219872720 by TPF difference images and MOM_CENTR, excluding the faint 20.2 arcsec neighbor TIC 1271235593. No odd/even or secondary eclipse is detected, consistent with a diluted grazing or 2P twin EB.",
+  "evidence": [
+    "Published EB in Kostov+2025 TESS Ten Thousand EB catalog (Vizier J/ApJS/279/50/table3, TIC 219872720): P=1.044349 d, T0=1726.8604 BTJD, depth=16 ppt, dur=2.5 h; projects over 1493 orbits to S73-S83 T0=3285.9216 BTJD at P=1.044247 d.",
+    "Gaia DR3 1634061268868641152 (G=15.093, BP-RP=1.000, Plx=1.773+/-0.507 mas) shows extreme multiplicity: RUWE=36.812, IPD_frac_multi_peak=69%, IPD_gof_harmonic_amp=0.232, AEN=5.383 mas (sig=8389), RV=-80.63+/-8.05 km/s (n_RV=2, o_RV=31).",
+    "TIC v8 lacks Teff/R/M for TIC 219872720 (Tmag=14.381, V=15.101, J=13.504, K=13.004) due to poor astrometry. Colors (BP-RP=1.00, V-K=2.10) indicate ~5200 K; unresolved sub-arcsec companion dilutes the true eclipse depth by >=2x.",
+    "SPOC 120s light curves across S73-S83 (172028 cadences, 232 transits) yield refined sector ephemeris P=1.0442494 d, T0=3285.9216 BTJD, OOT scatter 15953 ppm, core depth 17301+/-181 ppm, and full-box depth 11595+/-137 ppm (core/full=1.492).",
+    "Trapezoid fit across S73-S83 shows a deep V-shaped geometry: depth=19445+/-279 ppm (1.94%), T14=2.304+/-0.027 h, T23=0.502+/-0.037 h, T23/T14=0.218 (grazing b~0.84, k>=0.14 undiluted or >=0.20 diluted); sector T23/T14 ranges 0.164-0.311.",
+    "Odd/even core depths match within 0.47 sigma (17216+/-256 vs 17387+/-256 ppm); phase-0.5 depth is 14.6+/-126.1 ppm (SNR=0.12), and strongest other-phase dip is SNR=1.79 at phase 0.580 (consistent with single-eclipse or twin 2P EB).",
+    "SPOC TPF difference images (S73-S83) and MOM_CENTR (<=0.04 arcsec in 10/11 sectors) place eclipses on TIC 219872720 (diff-OOT 0.52-3.77 arcsec) and rule out nearest TIC neighbor 1271235593 (20.2 arcsec, dT=+4.62, max 100% diluted depth 1.42%, sep 17.5-23.8 arcsec)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "219872720-tce-1044",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
