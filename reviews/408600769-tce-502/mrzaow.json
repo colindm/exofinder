@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "blend",
+  "summary": "Off-target blend on neighbor TIC 408600774 (9.82 arcsec NW at PA=315.0 deg, T=16.590, dT=+5.07, requiring 6.24% true depth). SPOC DV XML reports 2/2 good centroid metrics shifting NW in Sec 43 (9.94+/-1.89 arcsec, 5.3 sig) and Sec 44 (12.35+/-3.11 arcsec, 4.0 sig; combined 10.49+/-3.04 arcsec, 3.4 sig). Locally detrended TPF diff images track TIC 408600774 across the 180-deg S43->S44 camera flip, giving combined offsets of 10.04+/-2.70 arcsec (3.72 sig, PA=325.4 deg) flux-weighted and 11.14+/-2.75 arcsec (4.05 sig, PA=324.1 deg) 2D PSF, only 1.81-2.12 arcsec from TIC 408600774.",
+  "evidence": [
+    "MAST TIC lists neighbor TIC 408600774 at sep=9.82 arcsec, PA=315.0 deg (NW), Tmag=16.590 (dT=+5.07 vs target Tmag=11.522, F_nb/F_tgt=0.00939). Producing the 580.9 ppm signal requires a 6.24% eclipse on TIC 408600774.",
+    "SPOC s0042-s0046 DV XML reports fractionOfGoodMetrics=1.0 (2/2) with NW offsets matching TIC 408600774: Sec 43 9.94+/-1.89 arcsec (5.26 sig, dRA=-4.74, dDec=+8.74), Sec 44 12.35+/-3.11 arcsec (3.97 sig, dRA=-8.42, dDec=+9.03), and msTic=10.49+/-3.04 arcsec (3.44 sig).",
+    "Per-transit locally detrended TPF diff images follow TIC 408600774 across the 180-deg camera rotation: Sec 43 peaks +0.69 e-/s (5.4 sig) at pixel (6,6) near TIC 408600774 (5.82,6.02); Sec 44 shifts to (4,5)/(5,5) (+0.22/+0.24 e-/s) near TIC 408600774 (4.75,5.31) while (6,6) drops to -0.05.",
+    "Combined locally detrended TPF centroids sit 1.81-2.12 arcsec from TIC 408600774 and 3.7-4.1 sig off-target: flux-weighted 10.04+/-2.70 arcsec (3.72 sig, PA=325.4 deg, dRA=-5.70, dDec=+8.26) and 2D PSF 11.14+/-2.75 arcsec (4.05 sig, PA=324.1 deg).",
+    "QLP multi-aperture light curves show depth increasing with aperture radius in every sector containing multi-aperture data: Sec 43 sml +527+/-56 -> std +620+/-74 ppm; Sec 44 sml +343+/-49 -> std +460+/-71 ppm; Sec 19 sml +170+/-71 -> lag +275+/-111 ppm (plus S71 +543+/-72 ppm).",
+    "SPOC S43-44 refined P=0.501772 d gives PDCSAP 573.5+/-52.0 ppm (SNR 11.03, SAP 565.8 ppm), U-shape dChi2(U-V)=-3.38, odd/even 1.55 sig, ph=0.5 -39.7+/-51.5 ppm. Target TIC 408600769 shows 2.658 d rotation (940 ppm, Gaia Vbroad=24.4 km/s, RUWE=1.098, a/R*=1.85)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "408600769-tce-502",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
