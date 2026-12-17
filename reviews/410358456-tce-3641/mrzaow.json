@@ -1,0 +1,16 @@
+{
+  "verdict": "planet-like",
+  "summary": "TIC 410358456 (TOI-3268, host to 1.864 d PC TOI-3268.01) shows a consistent 3.64104 d U-shaped transit across all 9 TESS sectors (2019-2025) once TOI-3268.01 is masked: TESS-SPOC S12/13/27/39 (627-805 ppm, SNR 6.88) and SPOC S65/66/67/93/94 (659-963 ppm, box 790+/-93 ppm, SNR 8.47; vet.py 889 ppm, SNR 9.02). Odd/even (1.61 sig), phase 0.5 (0.35 sig), and 5-sec centroids (3x3 1.49+/-1.97\", 0.75 sig; vet.py 2.2\") rule out resolved field blends. A 0.81\" Gaia companion (TIC 674970771, dT=+2.41, ipd_multi_peak=33%) implies 0.91% undiluted depth if on the secondary, still planetary.",
+  "evidence": [
+    "SPOC S65/66/67/93/94 (TOI-3268.01 masked): T0=3071.03066 BTJD, P=3.6410343 d gives box depth 790.0+/-93.3 ppm (SNR 8.47; vet.py 888.9 ppm, SNR 9.02; SPOC DVR 1041+/-166 ppm); SAP/PDCSAP=0.88.",
+    "All 9 sectors consistent (2019-2025, .01 masked): TESS-SPOC S12=805+/-226, S13=627+/-190, S27=754+/-234, S39=762+/-207 ppm (comb SNR 6.88 at P=3.641046 d); SPOC S65=925, S66=665, S67=776, S93=963, S94=659 ppm (all >3.1 sig).",
+    "Transit shape & duration: T14=1.519 hr, flat_frac=0.74, U-shape favored over V-shape (dChi2=-4.27); T14/T_circ=0.52 (max_circ=2.935 hr, a/R*=9.50) for Rp~3.3 R_earth on primary.",
+    "EB checks: odd 971.5+/-147.2 vs even 664.4+/-120.5 ppm (1.61 sig; vet.py 0.22 sig); phase 0.5 secondary 31.3+/-90.4 ppm (SNR 0.35); no Gaia NSS/EB, ASAS-SN, or TESS-EB match.",
+    "Centroids: 5-sec 3x3 diff-image 1.49+/-1.97\" (0.75 sig), 2D PSF 3.18+/-2.39\" (1.33 sig), vet.py 2.2\" (1.0 sig, 4 sec), SPOC DV joint=3.32+/-10.79\"; rules out nearby VSX variable TIC 410358458 (48.1\" SE).",
+    "Close companion dilution: Gaia DR3 resolves TIC 674970771 at 0.81\" (Tmag 14.32 vs 11.90, dT=+2.41, ipd_multi_peak=33%, RUWE=1.21); even if hosted by the secondary, undiluted depth is ~0.91% (still planetary-scale)."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "410358456-tce-3641",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
