@@ -1,0 +1,17 @@
+{
+  "verdict": "false-positive",
+  "reason": "eclipsing binary",
+  "summary": "SPOC S41,54,55,74,75,81,82 data reveal a diluted eclipsing binary (likely blended from background neighbor TIC 1875104453 at 3.5 arcsec, RUWE=2.052, or another star in the saturated T=7.25 aperture) rather than a planet around HD 187123 (TIC 58559140, known RV host of HD 187123 b/c). At P=1.759824 d, the unflattened light curve shows a V-shaped primary (T23/T14=0.163, T14=5.77 hr = 2.29x circular max), a ~70 ppm secondary eclipse at phase 0.50 (>12 sigma), a coherent 80.3 ppm P/2=0.8799 d ellipsoidal wave in every sector, 2.91 sigma odd-even offset, and 142-261 ppm sector depth jumps.",
+  "evidence": [
+    "Refined ephemeris & sector jumps: BLS across 7 SPOC sectors gives P=1.7598236 d, T0=2421.19306 BTJD (drifted from cat P=1.75533 d); depth varies >10 sigma by sector orientation (250-261 ppm in S41,74,75 vs 142-169 ppm in S54,55,81,82), indicating aperture/roll-angle blend variation.",
+    "V-shaped primary & duration violation: trapezoid fit gives depth=243.1+/-4.9 ppm, T14=5.766+/-0.086 hr, T23=0.937+/-0.129 hr (T23/T14=0.163, extreme V-shape). T14=5.77 hr is 2.29x the 2.52 hr circular max for HD 187123 (R*=1.15 Rsun, M*=1.04 Msun).",
+    "Secondary eclipse (>12 sigma): unflattened orbit-detrended phase curve at P=1.759824 d drops from +45 ppm plateau (phases 0.15-0.40, 0.60-0.85) to -248/-223 ppm at phase 0.00 (~290 ppm primary) and -21.2/-24.7+/-3.9 ppm at phase 0.45-0.55 (~70 ppm secondary).",
+    "Ellipsoidal / harmonic modulation: unflattened Lomb-Scargle shows P/2=0.879929 d (80.3 ppm) as top peak in every sector (75-84 ppm), plus P=1.759927 d (55.2 ppm) and P/4=0.439948 d (51.7 ppm).",
+    "Odd-even asymmetry: at P=1.759824 d, Even=204.9+/-4.5 ppm vs Odd=186.6+/-4.3 ppm (diff=2.91 sigma).",
+    "Host star & blend context: TIC 58559140 is RV-monitored HD 187123 (planets b/c at 3.1d/3810d; RUWE=0.906, IPDfmp=0); 554 TIC stars lie within 90 arcsec, including background star TIC 1875104453 at 3.5 arcsec (T=14.31, max_2star_depth=1490 ppm, Gaia RUWE=2.052, IPDfmp=8) and ZTF EB at 45.3 arcsec."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "58559140-tce-1755",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
