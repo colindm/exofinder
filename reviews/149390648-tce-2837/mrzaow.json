@@ -1,0 +1,18 @@
+{
+  "verdict": "planet-like",
+  "summary": "32-sector SPOC 120s data (S2-S96, 2018-2025) support an Earth-sized (~1.0-1.2 R_earth) planet around M3V dwarf TIC 149390648 (74.0 pc, R*=0.35 Rsun, Teff=3382 K, RUWE=1.229, IPDfmp=1). Across 7 yr (Cycles 1, 3, 7), transits persist at P=2.8368872 d (SNR 8.76, PDCSAP=882.5 vs SAP=859.5 ppm) with rounded U-shape (T23/T14=0.411), circular duration (1.36 vs 1.30 hr max), odd-even 0.56 sigma, and no secondary (SNR -1.60). Stacking 8 SPOC TPFs yields a detrended centroid shift of 1.55 mas (0.59 sigma), ruling out >=15 arcsec neighbors despite vet.py's 2-sector 2.9 sigma flag.",
+  "evidence": [
+    "7-yr SPOC 32-sector ephemeris (S2-S96): P=2.8368872 d, T0=1355.09865 BTJD; detected across Cycle 1 (+617+/-180 ppm, SNR 3.43), Cycle 3 (+1060+/-158 ppm, SNR 6.72), and Cycle 7 (+948+/-190 ppm, SNR 5.00).",
+    "Depth & trapezoid fit: PDCSAP=882.5+/-100.8 ppm (SNR=8.76) matches SAP=859.5+/-100.7 ppm (SNR=8.54). Trapezoid gives depth=1032+/-119 ppm, T14=1.355+/-0.154 hr, T23=0.557+/-0.179 hr (T23/T14=0.411, off=+0.010+/-0.038 hr); implied Rp ~ 1.0-1.2 R_earth.",
+    "Circular orbit check: TIC R*=0.35 Rsun, M*=0.33 Msun gives a/R*=16.65 and T_circ_max=1.302 hr vs observed T14=1.355 hr (ratio 1.04).",
+    "32-sector odd-even consistency: Even=937.2+/-138.4 ppm vs Odd=826.9+/-138.8 ppm (diff=0.56 sigma), ruling out a 2P eclipsing binary.",
+    "Secondary eclipse scan: phase 0.5 depth=-159.6+/-99.5 ppm (SNR=-1.60); all-phase scan 0.05-0.95 max dip +234.3 ppm at phase 0.115 (SNR=+2.34).",
+    "8-sector SPOC TPF centroid (S2,6,11,29,33,38,89,96): stacked detrended moment centroid shift is 1.55 mas (dcol=-0.97+/-2.37, drow=+1.22+/-2.81 mas, 0.59 sigma); PM-corrected diff-image offsets scatter without pointing to any neighbor.",
+    "Blend exclusion: contratio=0.0085; nearest 15.89 arcsec star TIC 149390651 (T=17.34) needs 3.1% eclipse and would induce a ~14 mas centroid shift (>5 sigma), excluded by our 1.55 mas limit; 37-41 arcsec stars would yield ~35 mas.",
+    "Catalogs & RV: Gaia DR3 RUWE=1.229, IPDfmp=1, NSS=0, RV=52.03+/-3.60 km/s (o_RV=16); SIMBAD, Gaia EBs/varisum, VSX, ASAS-SN, TESS-EB, and ExoFOP show no binary alerts."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "149390648-tce-2837",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
