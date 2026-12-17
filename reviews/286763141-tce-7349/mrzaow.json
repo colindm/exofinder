@@ -1,0 +1,17 @@
+{
+  "verdict": "planet-like",
+  "summary": "TIC 286763141 (TOI-6284) is a 21.0 pc M1.5V dwarf (0.47 Rsun, 3548 K, RUWE 1.19) hosting PC TOI-6284.01 (3.448d). This P=7.34932d, ~1.0-1.1 Re TCE shows consistent ~457 ppm flat-bottomed transits across 22 epochs in 6 SPOC sectors (S9-S99). Masking TOI-6284.01 and the S63 gap-edge ramp at k=200 brings odd/even depths to 1.58 sigma (PDCSAP) and 1.53 sigma (SAP). Phase-0.50 secondary is absent (+23 +/- 31 ppm), 6-sector TPF core matches aperture (469 vs 471 ppm), WCS centroid shifts 3.73 +/- 4.52 mas (0.83 sigma), and Zorro reaches d832=6.91 at 0.5 arcsec.",
+  "evidence": [
+    "Multi-planet M-dwarf host TIC 286763141 (TOI-6284): Tmag=9.723, Teff=3548 K, R*=0.468 Rsun, M*=0.465 Msun, d=21.0 pc, Gaia DR3 RUWE=1.19 (NSS=0); ExoFOP lists inner PC TOI-6284.01 (P=3.4476d, 320 ppm, 0.83 Re).",
+    "Consistent transits across 6 SPOC sectors (2019-2025): S9 (458 +/- 71 ppm), S62 (414 +/- 77 ppm), S63 (267 +/- 67 ppm), S89 (664 +/- 67 ppm), S90 (485 +/- 62 ppm), S99 (509 +/- 90 ppm); all 22 epochs positive in SAP (weighted PDCSAP 457.0 +/- 29.0 ppm, SNR 15.78).",
+    "Odd/even & secondary checks (masking TOI-6284.01 & flares): odd (519.9 +/- 37.9 ppm) vs even excluding S63 gap-edge k=200 (425.6 +/- 46.3 ppm) differ by 1.58 sigma (SAP 1.53 sigma), ruling out 2P=14.70d; phase-0.500 depth is +22.9 +/- 30.9 ppm (SNR 0.74, rules out P/2=3.675d).",
+    "Shape & duration: 20s-cadence profile shows a flat-bottomed box (core 559.5 ppm, wing 459.3 ppm, wing/core=0.821); duration 1.927h is 0.903x the circular b=0 limit (2.134h, a/R*=26.32), consistent with a ~1.0-1.1 Re planet.",
+    "6-sector stacked TPF aperture test: central 3x3 core (+469.3 +/- 33.8 ppm, SNR 13.87) matches full SPOC aperture (+471.1 +/- 29.2 ppm, SNR 16.15), while outer ring (+525.9 +/- 117.2 ppm) shows no blend excess.",
+    "6-sector stacked WCS sky centroid (N_in=4254): dRA*cosDec=+1.52 +/- 3.33 mas, dDec=+3.41 +/- 3.05 mas, total 3.73 +/- 4.52 mas (0.83 sigma), ruling out field neighbors at 25.7-36.2 arcsec (TIC 286763148/286763132/286763137).",
+    "High-res imaging & catalogs: Gemini Zorro speckle (2024-03-15) excludes companions to d832=6.91 mag and d562=5.51 mag at 0.5 arcsec; nearest TIC star at 13.42 arcsec (dT=+8.17) requires 71% eclipse; CfA SIMBAD/VizieR DR3-Var/VSX show only ROT/SOLAR_LIKE variability."
+  ],
+  "model": "antigravity-gemini",
+  "candidate": "286763141-tce-7349",
+  "handle": "mrzaow",
+  "reviewed": "2026-12-17"
+}
