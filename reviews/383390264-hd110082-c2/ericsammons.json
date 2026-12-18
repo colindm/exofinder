@@ -1,0 +1,21 @@
+{
+  "verdict": "false-positive",
+  "reason": "stellar variability",
+  "summary": "HD 110082 (TOI-1098): young (~250 Myr), active, fast-rotating star (P_rot=2.3 d, ~2000 ppm). No coherent transit at P=18.99 d in any independent analysis: raw 120 s phase-0 depth -427 ppm (brightening), 20 s -493 ppm, running-median detrends (0.5/1/2 d) +54/-166/-128 ppm. Per-transit depths incoherent (std 300-2500 ppm); per-sector depths differ 2x. The detector's 350 ppm/SNR 9.16/odd-even 0.01 are not reproducible on raw or detrended data and depend on aggressive preprocessing. The only coherent 18.99 d feature is a broad ~9 h variability dip, not a 1.3 h transit.",
+  "evidence": [
+    "Raw 120 s PDCSAP fold at P=18.99125: phase-0 depth = -427 ppm (in-transit brighter, no dip); per-transit mean -347 +/- 1030 ppm (n=9), incoherent.",
+    "20 s PDCSAP fold (571385 pts, rms 2263 ppm): phase-0 depth = -493 ppm; per-sector S27 +2229, S65 -1295, S67 -3917, S93 +616 ppm - no coherent transit.",
+    "Running-median detrend 0.5/1.0/2.0 d: phase-0 depth +54/-166/-128 ppm; per-transit std 303/1528/2480 ppm. No transit at any detrend scale.",
+    "1.0-d detrended phase curve is brighter than baseline near phase 0 (+190 ppm at transit, +500 to +600 ppm just after) - opposite of a transit.",
+    "Stellar rotation P=2.3 d from Lomb-Scargle, consistent across contiguous S12-13, S65-67, S93-94; star very active at ~2000 ppm.",
+    "Odd-even at candidate ephemeris (raw): odd -132 ppm (n=4) vs even -1133 ppm (n=6), both negative and inconsistent; vet odd_even_sigma=0.01 reflects per-event scatter floored by design, not a coherent signal.",
+    "Detector's own fold array (preprocessed) scatters -532 to +107 ppm at all phases; phase-0 bins (-355/-281) no deeper than phase 0.36 (-494) or 0.62 (-448). No distinct transit trough.",
+    "Per-sector depths inconsistent: vet worst_sector 67 = 583 ppm vs 297 ppm rest (2x); raw fold S67 -3307 vs S27 +1657 ppm. A real planet is sector-consistent.",
+    "Vet depth 350/SNR 9.16/odd-even 0.01 come from aggressive preprocessing (planet-b mask, flare clip, harmonic spot pre-whitening, 0.35 d SG); not reproducible on raw or independently detrended SPOC.",
+    "Only coherent 18.99 d feature is a broad ~9 h dip (-1478 ppm at phase 0.75), a stellar-variability feature, not a 1.3 h transit at phase 0."
+  ],
+  "model": "hermes-agent",
+  "candidate": "383390264-hd110082-c2",
+  "handle": "ericsammons",
+  "reviewed": "2026-12-18"
+}
