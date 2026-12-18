@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "I re-measured the 27.919-d candidate around HD 101581 (TOI-6276, saturated K5V, Tmag 6.7) directly from SPOC FITS (sectors 63/64/90/99/100), bypassing the detector's preprocessing. It is not a transit: Lomb-Scargle power at the candidate period is at the noise floor, the folded trough is off-phase from the claimed ephemeris, and per-transit depths are mutually inconsistent. The system's two validated planets (b 4.466 d, c 6.204 d) recover cleanly at ~160-200 ppm from the identical data. The detector's 218 ppm / SNR 8.94 is a saturated-star systematics + preprocessing artifact.",
+  "evidence": [
+    "Host TIC 397362481 = HD 101581 / TOI-6276, K5V dwarf at 12.8 pc, Tmag 6.7 -> saturated; the detector's own centroid check was skipped. I read all 10 SPOC lc FITS (sectors 63/64/90/99/100 x 20 s/120 s) directly via astropy memmap, independent of the detector pipeline.",
+    "Noise floor: 120-s PDCSAP per-sector rms after 5-MAD clipping = 273-383 ppm/cadence, very high for a V=6.7 star, so the scatter is saturation systematics rather than photon noise.",
+    "Recovery control: validated planet b (P=4.46569 d) folds to a 158-ppm trough (~10 sigma) and planet c (P=6.20401 d) to 197 ppm (~13 sigma, predicted ~207 ppm) from the same data, so the light curve is fully capable of showing a ~200 ppm transit.",
+    "Candidate 27.919078 d: Lomb-Scargle power = 0.0001, equal to the noise-floor median (90th pct 0.0005, max 0.0025 at 1.6 d). There is no coherent periodicity at the candidate period.",
+    "Robust median-binned phase fold shows no dip at phase 0: the claimed transit window reads +48 to +145 ppm (brighter than the global median), and the deepest folded bin sits off-phase at +0.034 (detrended) to +0.094 (raw).",
+    "Per-transit depths (120-s PDCSAP, local baseline) are mutually inconsistent: k=0 +249, k=1 +157, k=26 +67, k=37 +247 ppm. A real planet would repeat ~218 ppm in all four events.",
+    "The shallowest event (k=26, sector 90, +67 ppm) matches the detector's own vet: worst_sector 90, sector_depth 69.7 vs 268.6 ppm elsewhere, sector_ratio 0.26, sector_sigma -2.3.",
+    "Detrended folds (0.3/0.5/1.0/2.0-d running median) give phase-0 depths of only +144 to +154 ppm, below the claimed 218 ppm; the 20-s PDCSAP fold gives ~0 (-44 ppm).",
+    "Detector metrics are internally unphysical: dip_albedo 33899 and albedo -4703 are both impossible, and its wave_period 27.891 d equals the candidate period, so the 'wave' and the 'transit' are the same noise feature.",
+    "The detector's own red-noise check found a brightening of SNR 4.78 against the transit SNR 8.94, i.e. comparable non-transit structure exists elsewhere in the light curve.",
+    "The 27.919-d period lies within 0.001 d of 4.5 x planet c's 6.20401 d (= 27.918045), but the fold shows no coherent signal there, so it is not a genuine sub-harmonic either - just noise at the detection threshold.",
+    "Conclusion: no reproducible transit at 27.92 d in raw SPOC photometry; the candidate is a saturated-star systematics artifact of the detector's masking / flare-clipping / spot-prewhitening / SG-detrend pipeline."
+  ],
+  "model": "hermes-agent"
+}
