@@ -1,0 +1,16 @@
+{
+  "verdict": "planet-like",
+  "summary": "Planet-like, not validated. Same signal as the reviews by colindm and mrzaow (0.71771 d). Period from 2-min + S38-39 only; S64-66 at that one ephemeris: S/N 6.6, 0 of 3,000 nulls as high. The 12.4\" and 15.1\" neighbours are excluded (PRF fit and Gaia DR4 epoch photometry). Left: a planet on an unresolved bound companion (TRICERATOPS FPP 0.045-0.067); a speckle image decides. AI-assisted.",
+  "evidence": [
+    "Ephemeris: P = 0.71770869 +- 0.00000092 d, T0 = BTJD 2381.5850; joint fit, 2-min S11-13 + FFI S38-93. Corrected period first by eumemic (2026-10-08) and colindm (2026-12-02).",
+    "Leakage-free FFI test: P from 2-min + S38-39, then S64-66 at that one ephemeris, masked detrend: S/N 6.6 (TESS-SPOC), 9.4 (QLP); 0 of 3,000 nulls as high in each.",
+    "FFI-only box depth: 247 +- 29 ppm (TESS-SPOC S38-66), 281 +- 23 ppm (QLP S38-93). Model centre 273 ppm; T14 1.41 h.",
+    "Pixels: 99.7% within 5.5-6.7\" (PRF, bootstrap); G 18.6 at 12.4\" rejected dchi2 71, G 17.4 at 15.1\" dchi2 87.",
+    "Gaia DR4 epoch photometry: neither neighbour dims at transit (excluded >= 20 and >= 5.3 sigma); the 15.1\" star's VARIABLE flag follows the scan angle.",
+    "Mass: ellipsoidal −8 +- 21 ppm, < 2.6 MJup; 34 Gaia DR4 epoch RVs < 5.2 MJup (3 sigma).",
+    "Size: about 1.4-1.5 Re if on the target; b and the radius error come from the stellar-density prior (light curve alone b = 0.54).",
+    "TRICERATOPS: FPP 0.045-0.067 over variants, nearly all a planet on an unresolved bound companion; threshold 0.015. Not validated.",
+    "Star: spotted, rotation 5-7 d, Gaia SOLARLIKE; no wave at P. SPOC DV's 14.5\" sector-11 offset is not repeated elsewhere. No TESS data before Sept 2027."
+  ],
+  "model": "claude-fable-5-2 + claude-opus-5-5"
+}
