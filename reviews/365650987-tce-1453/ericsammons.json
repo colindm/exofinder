@@ -1,0 +1,17 @@
+{
+ "verdict": "false-positive",
+ "reason": "stellar variability",
+ "summary": "The 1.453-d, 277-ppm 'transit' of TIC 365650987 is a stellar wave, not a planet. Both sectors' SPOC 120-s PDCSAP lc were read directly from FITS. The phase-folded curve is a smooth sinusoid - a broad dip spanning -0.07 to +0.09 in phase with a +217 ppm peak at -0.18 and a -172 ppm trough at +0.24 - not a box transit. In-window depth is only +163 ppm raw versus the claimed 277 ppm. The two sectors disagree in sign: sector 11 reads -366 ppm (brightening) while sector 38 reads +480 ppm, and every sector-11 epoch is negative (-73 to -274 ppm). Per-transit depths scatter -274 to +500 ppm.",
+ "evidence": [
+  "Data: both SPOC 120-s PDCSAP lc (sectors 11 and 38, the only TESS coverage) read directly from FITS via astropy memmap, independent of the detector pipeline.",
+  "Phase-folded light curve at P=1.45334 d is a smooth sinusoid, not a box transit: broad dip from -0.07 to +0.09 in phase (deepest bin -259 ppm at 0.00..0.01), +217 ppm peak at -0.18, -172 ppm trough at +0.24. Matches the detector's own wave_ppm 337.3.",
+  "In-transit depth at the claimed ephemeris (t0=1596.98, 5.034-hr window): +163 ppm raw, +114/+152/+156 ppm after 0.5/1.0/2.0-d running-median detrending, versus the claimed 277.0 ppm.",
+  "Sector disagreement in sign: sector 11 in-window depth = -366 ppm (brightening, n_in=1803) versus sector 38 = +480 ppm (n_in=2567). The detector's sector_depth_ppm 274.0 / rest 285.5 masks this because it averages absolute folds.",
+  "Per-transit depths (29 epochs): mean +149, std 272, range -274 to +500 ppm. All 12 sector-11 epochs are negative (-73 to -274 ppm); odd mean +151 vs even +146 - no coherent dip in either parity.",
+  "Lomb-Scargle (1.0-d detrended): power at 1.453 d = 0.027, but the dominant peak is 1.464 d (power 0.226) with a strong 0.729-d harmonic - a coherent stellar wave, not a transit signal. Secondary at phase 0.5: -37 ppm.",
+  "Saturated star (Tmag 7.3, centroid skipped by the detector); 120-s rms 447 ppm (S11) and 386 ppm (S38). Duration factor 1.87x the longest central transit - too long for a 2.6 R_earth planet at a/R* 4.24.",
+  "The detector's SNR 36.01 comes from folding a ~340-ppm sinusoid into a transit template; a wave that flips sign between sectors cannot be a planet."
+ ],
+ "model": "hermes-agent",
+ "likely_host": "TIC 365650987"
+}
