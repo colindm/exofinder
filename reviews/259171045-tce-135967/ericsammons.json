@@ -1,0 +1,17 @@
+{
+ "verdict": "false-positive",
+ "reason": "systematic",
+ "summary": "The 135.967-d, 7355-ppm signal of TIC 259171045 is photon noise, not a planet. All 39 sectors of SPOC 120-s PDCSAP lc (plus 23 sectors of 20-s) were read directly from FITS. The star is so faint (1066 pc, M dwarf) that per-cadence rms is 14,000-24,000 ppm, matching the SPOC photon estimate (S14: rms 21,822 vs photon 22,886 ppm). Only 6 epochs are covered, and their depths are mutually inconsistent: -814, +35,166, -2,907, +10,149, +3,281, +11,795 ppm. The deepest 'transit' (k=5) is a broad 3.5% depression spanning at least +/-1.5 durations on 20-s data, not a 4.8-hr box. No periodic signal.",
+ "evidence": [
+  "Data: 39 sectors of SPOC 120-s PDCSAP lc (sectors 14-24, 26, 40-41, 47-51, 53, 55-60, 73-86) plus 23 sectors of 20-s lc, read directly from FITS via astropy memmap, independent of the detector pipeline.",
+  "Faint M dwarf (vet: R*=0.36 R_sun, M*=0.47 M_sun, 1066.6 pc, RUWE 1.16). Per-cadence rms 14,473-24,449 ppm per sector; S14 rms 21,822 ppm vs SPOC photon estimate 22,886 ppm - the scatter is photon noise, not stellar variability.",
+  "Per-transit depths at the 6 covered epochs (P=135.967 d, t0=1727.89, 4.802-hr window): k=1 -814, k=5 +35,166, k=8 -2,907, k=12 +10,149, k=13 +3,281, k=14 +11,795 ppm (mean +9,445, std 12,671). One epoch is a brightening, one is 4.8x the claimed 7355 ppm - no coherent transit.",
+  "The deepest epoch (k=5, t=2407.725) on 20-s data shows a broad depression of -25,000 to -39,000 ppm extending at least +/-1.5 durations from center, not a 4.802-hr box transit. A planet cannot produce a dip 5x deeper and 3x wider than the template.",
+  "Combined 120-s fold: in-window depth +8,177 ppm raw (+4,509 to +7,671 ppm after 0.5/1.0/2.0-d detrending) but the deepest phase bin sits off-phase at -0.107. Secondary at phase 0.5: +231 ppm.",
+  "Lomb-Scargle (1.0-d detrended): power at 135.967 d = 0.00000 (median 0.00000, max 0.00008); power at 2P (271.934 d) also 0.00000. No periodic signal.",
+  "Detector vet flags: worst sector 75 depth 21,826 ppm vs 4,372 ppm for the rest (sector_sigma 3.7, ratio 0.2); a second dip at phase 0.892 with SNR 6.12 (noise 6.86), 2,296 ppm; unphysical dip_albedo 14,608 / albedo -1,981; centroid offset 6.0 arcsec at only 1.4 sigma in 1 sector.",
+  "With per-cadence noise ~20,000 ppm and only ~144 cadences per transit window, a 7,355-ppm signal has per-transit SNR ~1.4 - the detector's SNR 20.18 is a noise-folding artifact of 6 inconsistent epochs."
+ ],
+ "model": "hermes-agent",
+ "likely_host": "TIC 259171045"
+}
