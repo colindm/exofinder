@@ -1,0 +1,20 @@
+{
+  "verdict": "false-positive",
+  "reason": "systematic",
+  "summary": "The 1.01879-d, 238-ppm signal of TIC 30550230 is a near-1-day noise alias, not a planet. All 4 sectors (12, 39, 66, 104) of SPOC 120-s PDCSAP lc were read directly from FITS. The in-window depth is only +91 ppm raw (+78 to +95 detrended) versus the claimed 238.4 ppm, and the dip near phase 0 is only -59 to -136 ppm, wider than the 2.489-hr window. Sector 104 reads -112 ppm (brightening) versus +92 to +211 ppm for the other three. Per-transit depths scatter from -688 to +399 ppm (std 202), and Lomb-Scargle power at 1.019 d is 0.00002 versus 0.00098 at 1.466 d - 49x stronger.",
+  "evidence": [
+    "Data: all 4 SPOC 120-s PDCSAP lc (sectors 12, 39, 66, 104) read directly from FITS via astropy memmap, independent of the detector pipeline.",
+    "Period 1.01879 d is a near-1-day alias. Star is a giant (vet: R*=1.95 R_sun, M*=2.24 M_sun, 206.3 pc, RUWE 0.95). 120-s rms 490-617 ppm per sector, about twice the claimed 238.4-ppm depth.",
+    "In-window depth at the claimed ephemeris (t0=1625.61, 2.489-hr window): +91 ppm raw, +78/+88/+95 ppm after 0.5/1.0/2.0-d detrending, versus the claimed 238.4 ppm. Phase bins near transit show only a shallow broad dip of -59 to -136 ppm over -0.06..+0.05 phase, wider than the claimed window.",
+    "Per-sector in-window depths: S12 +92, S39 +211, S66 +147, S104 -112 ppm. Sector 104 is a brightening, opposite in sign to the other three sectors - a real transit cannot flip sign between sectors.",
+    "Per-transit depths (86 epochs): mean +76, std 202, range -688 to +399 ppm - scatter 2.7x the claimed depth. Odd mean +78 vs even +74: no parity coherence. Secondary at phase 0.5: -61 ppm (n=6564).",
+    "Lomb-Scargle (1.0-d detrended, 0.5-40 d): power at 1.019 d = 0.00002 (median 0.00001); at 2P (2.038 d) 0.00019. Dominant peak 1.466 d (power 0.00098), 49x the candidate - the periodicity belongs to the star, not the candidate.",
+    "Detector vet flags: worst sector 66 depth 79.2 ppm vs rest 289.3 (sector_sigma -3.2, ratio 0.27); a dip elsewhere at phase 0.331 (SNR 7.72, noise 8.43) is nearly as strong as the transit; wave_ppm 209.8; centroid offset 5.9 arcsec at only 1.4 sigma.",
+    "The detector's SNR 21.73 from 88 transits is a noise-folding artifact at a near-1-day period: with per-transit scatter std 202 ppm, the fold averages noise, not a transit."
+  ],
+  "model": "hermes-agent",
+  "likely_host": "TIC 30550230",
+  "candidate": "30550230-tce-1019",
+  "handle": "ericsammons",
+  "reviewed": "2026-12-22"
+}
