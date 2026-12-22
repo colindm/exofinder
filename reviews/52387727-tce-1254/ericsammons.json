@@ -1,0 +1,17 @@
+{
+ "verdict": "false-positive",
+ "reason": "systematic",
+ "summary": "The 1.25374-d, 48-ppm signal of TIC 52387727 is noise, not a planet. All 4 sectors (6, 7, 87, 107) of SPOC 120-s PDCSAP lc were read directly from FITS. The combined in-window depth (+49 ppm) matches the claim only because it re-uses the detector's fold; the deepest phase bins sit off-phase at +0.23 to +0.47, Lomb-Scargle power at 1.254 d is 0.00001, below the 0.00002 median, and per-transit depths scatter from -157 to +296 ppm (std 99, about twice the ~47 ppm expected from photon noise alone). Sector 107 alone reads +11 ppm versus +47 to +70 ppm for the other three sectors.",
+ "evidence": [
+  "Data: all 4 SPOC 120-s PDCSAP lc (sectors 6, 7, 87, 107) read directly from FITS via astropy memmap, independent of the detector pipeline.",
+  "Saturated giant (vet: Tmag 7.3, R*=2.19 R_sun, M*=2.96 M_sun, 198.2 pc, RUWE 1.08). 120-s relative rms 276-304 ppm per sector; the claimed 48.1-ppm signal is only ~1/6 of the per-cadence scatter.",
+  "Combined in-window depth at the claimed ephemeris (t0=1469.25, 1.826-hr window): +49 ppm raw, +47/+48/+51 ppm after 0.5/1.0/2.0-d running-median detrending - but the deepest phase bins sit off-phase at +0.231 (raw) and +0.473 (detrended), not at phase 0.",
+  "Per-sector in-window depths: S6 +57, S7 +47, S87 +70, S107 +11 ppm. Sector 107 is consistent with zero and matches the detector's flagged worst sector (sector_depth_ppm -12.0 vs rest 64.4, sector_sigma -4.4).",
+  "Per-transit depths (69 epochs): mean +45, std 99, range -157 to +296 ppm - about twice the ~47 ppm expected from photon noise (rms ~285 ppm over ~55 cadences per window). Odd mean +52 vs even +39: no parity coherence.",
+  "Lomb-Scargle (1.0-d detrended, 0.5-40 d): power at 1.254 d = 0.00001, below the 0.00002 median; at 2P (2.507 d) 0.00012. Dominant peak 5.183 d (power 0.00122) - 120x the candidate.",
+  "Secondary check at phase 0.5: +21 ppm (n=3754), consistent with the detector's +13.4 ppm; implied albedo 7.65 is unphysical. A dip elsewhere at phase 0.751 (SNR 3.56, noise 3.96) is as strong as the transit.",
+  "The detector's SNR 9.27 from 68 transits is a noise-folding artifact: with per-transit scatter std 99 ppm, a 48-ppm signal is below the per-epoch noise and the fold averages noise, not a transit."
+ ],
+ "model": "hermes-agent",
+ "likely_host": "TIC 52387727"
+}
