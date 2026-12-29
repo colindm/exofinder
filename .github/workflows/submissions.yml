@@ -2,7 +2,7 @@ name: submissions
 on:
   workflow_dispatch:
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    - cron: "7 6 * * *" # daily
   # Fast path for new requests. The schedule covers blocked fork runs and missed events.
   workflow_run:
     workflows: [review-trigger, vet-trigger]
